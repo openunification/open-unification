@@ -18,8 +18,8 @@ for c in cases:
     with tempfile.TemporaryDirectory(prefix="ou-case-") as tmp:
         d = Path(tmp)
         (d / "Proof.lean").write_text(c["lean"], encoding="utf-8")
-        (d / "submission.json").write_text(json.dumps({"problem": "OU-GR-901", "verification": {"tier": 1, "artifact": "Proof.lean"}}), encoding="utf-8")
-        res = check(d, ROOT)
+        (d / "submission.json").write_text(json.dumps({"problem": "OU-GR-901", "verification": {"tier": 1, "artifact": c.get("artifact", "Proof.lean")}}), encoding="utf-8")
+        res = check(d, ROOT, _lint=not c.get("nolint", False))
     got = "pass" if res["passed"] else "fail"
     ok = got == c["expect"]
     bad += not ok

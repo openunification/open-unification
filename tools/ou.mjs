@@ -147,9 +147,13 @@ function appendLedger(partial) {
   const file = path.join(ROOT, 'ledger', 'ledger.jsonl');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.appendFileSync(file, JSON.stringify(entry) + '\n');
+  const headFile = path.join(ROOT, 'ledger', 'HEAD');
+  const oldHead = fs.existsSync(headFile) ? fs.readFileSync(headFile, 'utf8') : 'GENESIS\n';
+  fs.writeFileSync(headFile, `${entry.seq} ${entryHash(entry)}\n`);
   const r = spawnSync(process.execPath, [path.join(ROOT, 'tools', 'validate.mjs'), '--quiet'], { stdio: 'inherit' });
   if (r.status !== 0) {
     fs.writeFileSync(file, ledger.map((e) => JSON.stringify(e) + '\n').join(''));
+    fs.writeFileSync(headFile, oldHead);
     die('ledger entry rejected by validation; ledger restored');
   }
   console.log(`ledger entry #${entry.seq} appended (${entry.action}, ${entry.points} pts). Commit it through a pull request.`);

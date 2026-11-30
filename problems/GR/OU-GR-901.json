@@ -26,11 +26,7 @@
     "state": "established-result",
     "summary": "Textbook result (1905). Used here only to test the verification pipeline."
   },
-  "literature_verified": {
-    "date": "2026-11-29",
-    "by": "maintainer tooling (claude-opus-5-5, AI) at the direction of @mjg397; awaiting maintainer confirmation",
-    "method": "Textbook identity; algebraic verification by kernel-checked Lean proof in the demonstration submission."
-  },
+  "literature_verified": null,
   "partial_results": [],
   "known_limitations": [
     "Only 1+1 dimensions and only boosts; the full Lorentz group statement is a separate formalization task."
@@ -64,12 +60,18 @@
     "status": "statement",
     "lean_decl": "OpenUnification.Statements.OU_GR_901"
   },
-  "review_status": "literature-checked",
+  "review_status": "candidate",
   "history": [
     {
       "date": "2026-11-29",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Benchmark record created for the end-to-end verification demonstration.",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Review status returned to candidate: literature-checked requires a maintainer check, which has not yet happened (docs/AUDIT.md L9).",
       "ai_model": "claude-opus-5-5"
     }
   ]

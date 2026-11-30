@@ -1,3 +1,4 @@
+import { allocate } from './ledger.mjs';
 // Computes leaderboard and statistics purely from the ledger + repository data.
 // Demonstration entries are kept in the ledger for auditability but excluded from rankings and counts
 // of verified contributions.
@@ -23,9 +24,8 @@ export function computeLeaderboard(ledger, problemsById, { includeDemo = false }
     const kind = CATEGORY_OF_TYPE[award.type] || 'other';
     const cat = problemsById.get(award.problem)?.category || 'unknown';
     const year = e.date.slice(0, 4);
-    for (const r of e.recipients) {
-      const p = get(r.github);
-      const pts = Math.round(e.points * r.share);
+    for (const { github, points: pts } of allocate(e.points, e.recipients)) {
+      const p = get(github);
       p.points += pts;
       p.byCategory[cat] = (p.byCategory[cat] || 0) + pts;
       p.byYear[year] = (p.byYear[year] || 0) + pts;

@@ -62,7 +62,7 @@ test('reversal subtracts points and leaderboard reflects it', async () => {
   fs.cpSync(path.join(d, DEMO), path.join(d, sub), { recursive: true });
   const m = JSON.parse(fs.readFileSync(path.join(d, sub, 'submission.json'), 'utf8'));
   m.demonstration = false; fs.writeFileSync(path.join(d, sub, 'submission.json'), JSON.stringify(m));
-  assert.equal(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397').status, 0);
+  assert.equal(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397', '--split', 'alice=1').status, 0);
   const { computeLeaderboard } = await import(pathToFileURL(path.join(d, 'tools', 'lib', 'scoring.mjs')).href);
   let lb = computeLeaderboard(ledgerLines(d), new Map());
   assert.equal(lb[0].points, 5);
@@ -124,4 +124,55 @@ test('site build produces all required pages and API endpoints', () => {
   const api = JSON.parse(fs.readFileSync(path.join(d, 'site', 'dist', 'api', 'problems.json'), 'utf8'));
   const n = fs.readdirSync(path.join(d, 'problems'), { recursive: true }).filter((f) => String(f).endsWith('.json')).length;
   assert.equal(api.count, n, 'API count equals repository record count');
+});
+
+// ---- Regression tests for the pre-launch audit (docs/AUDIT.md) ----
+const nonDemoCopy = (d, slug) => {
+  const sub = `submissions/OU-GR-901/mjg397-${slug}`;
+  fs.cpSync(path.join(d, DEMO), path.join(d, sub), { recursive: true });
+  const f = path.join(d, sub, 'submission.json');
+  const m = JSON.parse(fs.readFileSync(f, 'utf8'));
+  m.demonstration = false; fs.writeFileSync(f, JSON.stringify(m, null, 2));
+  return sub;
+};
+
+test('audit M5: duplicate recipients rejected; split points sum exactly and reversals net to zero', async () => {
+  const d = sandbox();
+  const sub = nonDemoCopy(d, 'split');
+  const many = Array.from({ length: 10 }, () => 'alice=0.1').join(',');
+  assert.notEqual(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397', '--split', many).status, 0);
+  assert.equal(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397', '--split', 'alice=0.5,bob=0.5').status, 0);
+  const { computeLeaderboard } = await import(pathToFileURL(path.join(d, 'tools', 'lib', 'scoring.mjs')).href);
+  let lb = computeLeaderboard(ledgerLines(d), new Map());
+  assert.equal(lb.reduce((s, r) => s + r.points, 0), 5, 'parts must sum to the award');
+  assert.equal(node(d, 'tools/ou.mjs', 'reverse', '1', '--by', 'mjg397', '--note', 'x').status, 0);
+  lb = computeLeaderboard(ledgerLines(d), new Map());
+  assert.ok(lb.every((r) => r.points === 0), 'full reversal nets to zero');
+});
+
+test('audit M6/M7/L2/L6: reversal recipients, unknown types, negative points, self-approval and demo flag are checked', () => {
+  const d = sandbox();
+  const sub = nonDemoCopy(d, 'checks');
+  assert.notEqual(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397').status, 0, 'self-approval of non-demo award');
+  assert.equal(node(d, 'tools/ou.mjs', 'accept', sub, '--points', '5', '--by', 'mjg397', '--split', 'alice=1').status, 0);
+  const award = ledgerLines(d)[0];
+  const bad = [
+    { ...award, type: 'made-up-type' },
+    { ...award, points: -5 },
+    { ...award, demonstration: true },
+  ];
+  for (const e of bad) { writeLedger(d, [e]); fs.rmSync(path.join(d, 'ledger', 'HEAD'), { force: true }); assert.notEqual(validate(d).status, 0, JSON.stringify(e).slice(0, 80)); }
+  writeLedger(d, [award]);
+  fs.writeFileSync(path.join(d, 'ledger', 'HEAD'), 'GENESIS\n');
+  assert.notEqual(validate(d).status, 0, 'HEAD anchor must match');
+});
+
+test('audit H1: duplicate JSON keys in a problem record are rejected', () => {
+  const d = sandbox();
+  const f = path.join(d, 'problems', 'GR', 'OU-GR-901.json');
+  const txt = fs.readFileSync(f, 'utf8').trimEnd();
+  fs.writeFileSync(f, txt.slice(0, -1) + ', "points": {"value": 10000, "rationale": "x"}\n}\n');
+  const v = validate(d);
+  assert.notEqual(v.status, 0);
+  assert.match(v.stderr, /duplicate JSON key "points"/);
 });
