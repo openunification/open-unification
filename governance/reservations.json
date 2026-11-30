@@ -1,0 +1,21 @@
+{
+  "$comment": "Reservation policy. Reservations coordinate effort; they never block verification, review or submission. Changes require maintainer approval (protected path). See docs/RESERVATIONS.md.",
+  "issue": null,
+  "branch": "coordination",
+  "state_path": "reservations/state.json",
+  "log_path": "reservations/log.jsonl",
+  "by_class": {
+    "A": { "default_hours": 72, "max_hours": 168, "slots": 4 },
+    "B": { "default_hours": 24, "max_hours": 72, "slots": 2 },
+    "C": { "default_hours": 2, "max_hours": 12, "slots": 1 },
+    "D": { "default_hours": 2, "max_hours": 24, "slots": 1 },
+    "E": { "default_hours": 2, "max_hours": 6, "slots": 1 },
+    "F": { "default_hours": 24, "max_hours": 72, "slots": 2 }
+  },
+  "max_active_per_user": 3,
+  "max_new_per_user_per_7_days": 10,
+  "max_renewals": 3,
+  "max_collaborators": 5,
+  "cooldown_hours_after_abandon": 24,
+  "max_commands_per_comment": 5
+}

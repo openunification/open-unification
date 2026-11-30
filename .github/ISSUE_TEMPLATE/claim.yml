@@ -1,18 +1,15 @@
-name: Claim / work log for a problem
-description: Announce that you are working on a problem and log partial progress and dead ends.
-title: "Claim: OU-"
-labels: [claim]
+name: Discuss a problem
+description: Discuss a problem, ask questions, or coordinate with others. To reserve a problem, use the pinned "reservations" issue instead.
+title: "Discussion: OU-"
+labels: [discussion]
 body:
+  - type: markdown
+    attributes: { value: "To **reserve** a problem, comment `/reserve OU-XX-NNN` on the pinned issue labelled `reservations` (or run `node tools/ou.mjs reserve <ID>`). Record progress and dead ends in the problem's research notebook (`node tools/ou.mjs handoff`), not only in issue comments, so the next contributor can find them. See docs/RESERVATIONS.md." }
   - type: input
     id: problem
     attributes: { label: Problem ID, placeholder: OU-GR-023 }
     validations: { required: true }
   - type: textarea
-    id: plan
-    attributes: { label: Plan, description: "Approach, verification tier, expected artifact." }
+    id: topic
+    attributes: { label: "What would you like to discuss?" }
     validations: { required: true }
-  - type: input
-    id: ai
-    attributes: { label: AI systems you expect to use, placeholder: "e.g. claude-opus-5-5 via Claude Code; or none" }
-  - type: markdown
-    attributes: { value: "Claims are informational, not exclusive, and lapse after 30 days of inactivity. Please post progress and dead ends as comments." }

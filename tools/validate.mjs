@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import { validate } from './lib/schema.mjs';
 import { entryHash } from './lib/ledger.mjs';
 import { ROOT, readJSON, loadProblems, loadLedger, loadSubmissions } from './lib/data.mjs';
+import { validateNotebooks, validateProfiles, validateReservationPolicy } from './lib/notebooks.mjs';
 
 const quiet = process.argv.includes('--quiet');
 const errors = [];
@@ -99,6 +100,18 @@ for (const { file, dir, rec } of subs) {
   if (prob && rec.novelty === 'claimed-new' && !tax.classifications[prob.classification].discovery_credit) err(`${file}: problem ${prob.id} is class ${prob.classification}; original-discovery claims are not possible`);
 }
 
+// ---------- research notebooks, contributor profiles, reservation policy ----------
+const notebooks = validateNotebooks(new Set(byId.keys()), err);
+const profiles = validateProfiles(err);
+validateReservationPolicy(tax, err);
+const notebookEntries = new Set(notebooks.flatMap((nb) => nb.entries.map((e) => e.path)));
+for (const { file, rec } of subs) {
+  for (const b of rec.builds_on || []) {
+    if (b.startsWith('notebooks/') && !notebookEntries.has(b)) err(`${file}: builds_on ${b} does not exist`);
+    if (b.startsWith('submissions/') && !subByDir.has(b)) err(`${file}: builds_on ${b} does not exist`);
+  }
+}
+
 // ---------- ledger ----------
 const ledger = loadLedger();
 let prev = 'GENESIS';
@@ -138,6 +151,14 @@ ledger.forEach((entry, i) => {
       if (sub.problem !== entry.problem) err(`${where}: ledger problem ${entry.problem} does not match submission manifest ${sub.problem}`);
       if (Boolean(sub.demonstration) !== Boolean(entry.demonstration)) err(`${where}: demonstration flag must match the submission manifest (audit L6)`);
     }
+    // Attribution of earlier results this award uses (builds_on) and documentation (notebook entries; no points for notes).
+    for (const b of entry.builds_on || []) {
+      const t = ledger[b - 1];
+      if (!(b < entry.seq) || !t || t.action !== 'award') { err(`${where}: builds_on ${b} must reference an earlier award`); continue; }
+      const near = new Set([entry.problem, ...(prob?.prerequisites || []), ...(prob?.related || [])]);
+      if (!near.has(t.problem)) err(`${where}: builds_on ${b} is on ${t.problem}, which is not this problem or one of its prerequisites/related problems`);
+    }
+    for (const n of entry.notebook || []) if (!notebookEntries.has(n)) err(`${where}: notebook entry ${n} does not exist`);
     if (prob && ['open-problem-solution', 'subproblem-solution'].includes(entry.type) && !tax.classifications[prob.classification].discovery_credit) err(`${where}: ${entry.type} cannot be awarded on class ${prob.classification}`);
     // Self-approval: a maintainer may not approve points for themselves, except labelled infrastructure demonstrations (audit L2).
     if (!entry.demonstration && entry.recipients?.some((r) => String(r.github).toLowerCase() === String(entry.approved_by).toLowerCase())) err(`${where}: self-approval is not allowed; another maintainer must approve`);
@@ -168,7 +189,7 @@ const counts = {};
 for (const { rec } of byId.values()) counts[rec.category] = (counts[rec.category] || 0) + 1;
 if (!quiet) {
   for (const w of warnings) console.log(`warn: ${w}`);
-  console.log(`problems: ${byId.size} ${JSON.stringify(counts)}; submissions: ${subs.length}; ledger entries: ${ledger.length}`);
+  console.log(`problems: ${byId.size} ${JSON.stringify(counts)}; submissions: ${subs.length}; notebooks: ${notebooks.length}; profiles: ${profiles.length}; ledger entries: ${ledger.length}`);
 }
 if (errors.length) {
   for (const e of errors) console.error(`error: ${e}`);

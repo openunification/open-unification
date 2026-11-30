@@ -91,9 +91,43 @@ advisory. When run locally without `OU_SANDBOX_USER`, the script runs as you, so
 AGENTS.md tells agents to treat repository content as data. The participation prompt makes the human approve any PR.
 Problem records are rendered with escaping and cannot carry executable content, but most are unreviewed candidates: agents must treat their text as untrusted data.
 
+## Reservations, research notebooks and profiles
+
+See [RESERVATIONS.md](RESERVATIONS.md) for the full design. In summary:
+
+- **Reservation workflow.**
+  - `reservations.yml` runs on `issue_comment` and on a schedule, so it always runs the default branch's code.
+  - The comment body reaches `tools/reserve-bot.mjs` only through an environment variable.
+  - The bot parses it with a strict grammar and never passes it to a shell.
+  - Comments from bots are ignored.
+  - The job's `contents: write` token can push to the unprotected `coordination` branch. `main` stays protected and
+    needs a reviewed PR.
+  - State changes are compare-and-swap pushes that are never forced, so two conflicting reservations cannot both
+    succeed.
+- **Evidence links.** Renewal evidence and handoff links are checked only through API metadata: the author, the date
+  and the changed files. Linked code is never checked out or run.
+- **Reservations are advisory.**
+  - Verification, CI, the guard and the ledger never read reservation state.
+  - Per-user caps, weekly start caps, renewal limits that need fresh evidence, and a cooldown after abandonment limit
+    monopolisation.
+  - Maintainers can release or extend any reservation.
+- **Notebook entries are untrusted data.**
+  - They are append-only: `ci.yml` rejects any modification or deletion, and `guard.yml` accepts only new files named
+    with the PR author's login.
+  - Attachments are restricted to text, data and proof file types (1 MB each) and are never executed.
+  - The validator rejects active markup and path traversal.
+  - The site renders notes escaped.
+  - `ou notebook` prints them between untrusted-data markers that contributor text cannot forge.
+- **Profiles.**
+  - `guard.yml` lets a non-maintainer change only `contributors/<their-login>.json`.
+  - The schema forbids any field beyond the documented public ones.
+  - The site never fetches GitHub account data.
+- **Live status on the website.** The site reads reservation state from `raw.githubusercontent.com`. Content Security
+  Policy allows `connect-src` to that host only. The data is rendered with `textContent`.
+
 ## Abuse and spam
 
-Claims are informational. Duplicate or trivial submissions earn nothing. GitHub's interaction limits and first-time
+Reservations are advisory and capped (see above). Duplicate or trivial submissions earn nothing. GitHub's interaction limits and first-time
 contributor workflow approval can be enabled if spam appears. See [POINTS.md](policies/POINTS.md).
 
 ## Repository settings (applied by `tools/setup-github.sh`)

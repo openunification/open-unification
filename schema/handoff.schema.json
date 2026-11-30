@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openunification.github.io/open-unification/schema/handoff.schema.json",
+  "title": "Research-notebook handoff entry (notebooks/<PROBLEM-ID>/entries/<YYYY-MM-DD>-<login>-<slug>.json). Immutable once merged; later entries supersede earlier ones without deleting them. Notes earn no points by themselves.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["problem", "date", "submitter", "contributors", "ai_models", "summary", "objectives", "starting_assumptions", "approaches", "intermediate_results", "counterexamples", "open_questions", "next_steps", "reproduction", "verification_status", "references"],
+  "properties": {
+    "problem": { "type": "string", "pattern": "^OU-[A-Z]+-[0-9]{3}$" },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "submitter": { "type": "string", "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$", "description": "GitHub login of the person adding the entry; must match the file name." },
+    "reservation": { "type": ["string", "null"], "pattern": "^R-[0-9]{6}$" },
+    "contributors": {
+      "type": "array", "minItems": 1, "maxItems": 20,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "role"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "github": { "type": "string", "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$" },
+          "role": { "type": "string", "maxLength": 200 }
+        }
+      }
+    },
+    "ai_models": {
+      "type": "array", "maxItems": 20, "description": "Every AI system that materially contributed. Empty only if none was used.",
+      "items": { "type": "object", "additionalProperties": false, "required": ["name", "role"], "properties": { "name": { "type": "string", "maxLength": 120 }, "provider": { "type": "string", "maxLength": 120 }, "role": { "type": "string", "maxLength": 300 } } }
+    },
+    "summary": { "type": "string", "minLength": 30, "maxLength": 1500, "description": "What this investigation established, in a few sentences." },
+    "objectives": { "type": "string", "minLength": 10, "maxLength": 2000 },
+    "starting_assumptions": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 600 } },
+    "approaches": {
+      "type": "array", "minItems": 1, "maxItems": 30,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "description", "outcome"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3, "maxLength": 160 },
+          "description": { "type": "string", "maxLength": 4000 },
+          "outcome": { "enum": ["succeeded", "partial", "failed", "abandoned", "in-progress"] },
+          "reason": { "type": "string", "maxLength": 3000, "description": "Why it failed or was abandoned; required for those outcomes." }
+        }
+      }
+    },
+    "derivations": { "type": "string", "maxLength": 20000, "description": "Mathematical work in Markdown with $...$ math, or a pointer to an attachment." },
+    "experiments": {
+      "type": "array", "maxItems": 50,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["description", "result"],
+        "properties": {
+          "description": { "type": "string", "maxLength": 2000 },
+          "code": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*$", "description": "Path of an attachment, relative to the entry's attachment directory." },
+          "result": { "type": "string", "maxLength": 3000 }
+        }
+      }
+    },
+    "artifacts": { "type": "array", "maxItems": 50, "items": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*$" }, "description": "Attachments (code, proofs, data) in the directory named like this file without .json." },
+    "references": {
+      "type": "array", "maxItems": 60,
+      "items": { "type": "object", "additionalProperties": false, "required": ["citation"], "properties": { "citation": { "type": "string", "maxLength": 400 }, "arxiv": { "type": "string" }, "doi": { "type": "string" }, "url": { "type": "string", "pattern": "^https://" } } }
+    },
+    "intermediate_results": {
+      "type": "array", "maxItems": 50,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["statement", "status"],
+        "properties": {
+          "statement": { "type": "string", "maxLength": 3000 },
+          "status": { "enum": ["proved-informally", "checked-in-lean", "symbolically-verified", "numerical-evidence", "conjectured", "retracted"] },
+          "artifact": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*$" }
+        }
+      }
+    },
+    "counterexamples": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 3000 } },
+    "open_questions": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 1500 } },
+    "next_steps": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 1500 } },
+    "reproduction": { "type": "string", "minLength": 10, "maxLength": 4000, "description": "How someone else can reproduce every computational or formal claim above." },
+    "verification_status": { "enum": ["unverified", "self-checked", "ci-verified", "independently-verified"] },
+    "builds_on": { "type": "array", "maxItems": 30, "items": { "type": "string", "pattern": "^(notebooks/OU-[A-Z]+-[0-9]{3}/entries/[0-9]{4}-[0-9]{2}-[0-9]{2}-[A-Za-z0-9-]+\\.json|submissions/OU-[A-Z]+-[0-9]{3}/[A-Za-z0-9-]+|ledger#[0-9]+)$" }, "description": "Earlier entries, submissions or ledger awards this investigation continues." },
+    "related_submissions": { "type": "array", "maxItems": 20, "items": { "type": "string", "pattern": "^submissions/OU-[A-Z]+-[0-9]{3}/[A-Za-z0-9-]+$" } }
+  }
+}

@@ -64,6 +64,24 @@ jobs:
             bad=$(printf '%s\n' "$files" | grep -E '^submissions/' | awk -F/ 'NF>=4 {print $3}' | sort -u | grep -viE "^${author_lc}-" || true)
             if [ -n "$bad" ]; then echo "::error::Submission directories must start with your login ($AUTHOR-): $bad"; exit 1; fi
 
+            # Contributor profiles: you may add or edit only your own (contributors/<your-login>.json).
+            badp=$(printf '%s\n' "$files" | grep -E '^contributors/' | grep -vxF "contributors/${author_lc}.json" || true)
+            if [ -n "$badp" ]; then echo "::error::You may only add or edit your own profile, contributors/${author_lc}.json: $badp"; exit 1; fi
+
+            # Research notebooks: entries are append-only and must carry your login; state.json edits are reviewed.
+            changes=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | select(.filename | startswith("notebooks/")) | "\(.status) \(.filename)"')
+            while read -r st fn; do
+              [ -z "$fn" ] && continue
+              if printf '%s' "$fn" | grep -qE '^notebooks/OU-[A-Z]+-[0-9]{3}/state\.json$'; then continue; fi
+              if ! printf '%s' "$fn" | grep -qE '^notebooks/OU-[A-Z]+-[0-9]{3}/entries/[^/]+'; then echo "::error::$fn: notebooks contain only state.json and entries/"; exit 1; fi
+              if [ "$st" != added ]; then echo "::error::$fn: notebook entries are immutable once merged ($st). Add a new entry instead."; exit 1; fi
+              entry=$(printf '%s' "$fn" | cut -d/ -f4 | tr '[:upper:]' '[:lower:]')
+              case "$entry" in
+                [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-"$author_lc"-*) ;;
+                *) echo "::error::$fn: notebook entries must be named <YYYY-MM-DD>-$AUTHOR-<slug>"; exit 1 ;;
+              esac
+            done <<< "$changes"
+
             # Problem records: compare PARSED base and head JSON for maintainer-controlled fields (audit H1).
             for f in $(printf '%s\n' "$files" | grep -E '^problems/[A-Z]+/OU-[A-Z]+-[0-9]{3}\.json$' || true); do
               fetch() { gh api "repos/$REPO/contents/$f?ref=$1" --jq .content 2>/dev/null | base64 -d 2>/dev/null || true; }
