@@ -10,8 +10,11 @@
    decision and its reasons are recorded.
 4. **AI systems receive attribution, not points.** Points go only to the humans responsible for a contribution.
    Declared AI models are recorded in the ledger and shown on the result page.
-5. **Organizational roles are not authorship.** Maintainers who review or accept a result are not its authors
-   unless they are listed as contributors.
+5. **Organizational roles are not authorship of results.** Maintainers who review or accept a result are not its
+   authors unless they are listed as contributors. Creating and maintaining the platform (infrastructure,
+   verification system, curated database) is credited separately: to its creator, Michael Grillo (@mjg397), and the
+   project contributors in `CITATION.cff`, the README and the About page. It earns no points. Points are only for
+   accepted contributions to problems, which the founder earns like anyone else.
 6. **Prior work** must be cited in `prior_work`. Building on another contributor's accepted result requires citing
    its ledger number.
 7. **Citation.** Each accepted result has a stable citation: contributors, title, record ID and ledger number,
