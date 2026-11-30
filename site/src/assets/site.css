@@ -16,7 +16,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+body { overflow-wrap: break-word; margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
 a { color: var(--accent); text-underline-offset: 2px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
@@ -28,8 +28,9 @@ code { font-family: var(--mono); font-size: .9em; background: var(--accent-soft)
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
 .skip { position: absolute; left: -9999px; } .skip:focus { left: 1rem; top: 1rem; background: var(--surface); padding: .5rem; z-index: 9; }
 .site-header { border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: 0; z-index: 5; }
-.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: .6rem; padding-bottom: .6rem; }
+.header-inner { min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: .6rem; padding-bottom: .6rem; }
 .brand { display: flex; align-items: center; gap: .5rem; font-family: var(--serif); font-size: 1.2rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+nav { min-width: 0; max-width: 100%; }
 nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin: 0; padding: 0; }
 nav a { color: var(--ink); text-decoration: none; font-size: .95rem; padding: .2rem 0; }
 nav a[aria-current="page"] { color: var(--accent); border-bottom: 2px solid var(--accent); }
@@ -61,13 +62,13 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 @media (max-width: 640px) { .kv { grid-template-columns: 1fr; } .kv dd { margin-bottom: .4rem; } }
 .refs li { margin-bottom: .5rem; }
 .filters { display: flex; flex-wrap: wrap; gap: .6rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .8rem; margin: 1rem 0; }
-.filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); }
-.filters input, .filters select, .graph-controls select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: .35rem .5rem; min-width: 10rem; max-width: 100%; }
+.filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); flex: 1 1 11rem; min-width: 0; }
+.filters input, .filters select, .graph-controls select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: .35rem .5rem; width: 100%; min-width: 0; max-width: 100%; }
 .ptable { width: 100%; border-collapse: collapse; background: var(--surface); font-size: .93rem; }
 .ptable caption { text-align: left; color: var(--muted); padding: .3rem 0; }
 .ptable th, .ptable td { border-bottom: 1px solid var(--line); padding: .5rem .45rem; text-align: left; vertical-align: top; }
 .ptable th { font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
-@media (max-width: 760px) { .ptable thead { display: none; } .ptable tr { display: block; border-bottom: 1px solid var(--line); padding: .4rem 0; } .ptable td { display: inline-block; border: 0; padding: .15rem .4rem; } .ptable td:nth-child(2) { display: block; } }
+@media (max-width: 760px) { .ptable, .ptable tbody, .ptable caption { display: block; width: 100%; } .ptable thead { display: none; } .ptable tr { display: block; border-bottom: 1px solid var(--line); padding: .4rem 0; } .ptable td { display: inline-block; border: 0; padding: .15rem .4rem; } .ptable td:nth-child(2) { display: block; } }
 .legend { margin: .5rem 0; } .legend dd { margin: 0 0 .5rem 0; }
 .result { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .3rem 1rem .8rem; margin: 1rem 0; }
 .result.demo { border-style: dashed; } .result.reversed { opacity: .7; }
@@ -92,3 +93,5 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .tabs h3 { margin-top: 1.6rem; }
 details > summary { cursor: pointer; font-weight: 600; }
 @media print { .site-header, .site-footer, .filters, .actions { display: none; } }
+@media (max-width: 640px) { .badge { white-space: normal; } .graph-controls label { flex: 1 1 100%; } .graph-controls select { min-width: 0; width: 100%; } h1 { word-break: break-word; } }
+main { overflow-x: clip; }

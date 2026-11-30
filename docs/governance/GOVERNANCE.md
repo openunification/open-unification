@@ -43,7 +43,7 @@ advanced graduate students) to:
 - review trusted Lean statements;
 - serve as area reviewers for tier 4–5 submissions.
 
-To volunteer, open a discussion in the "Reviewers" category with your area and a public profile (homepage, ORCID or
+To volunteer, open a discussion titled "Reviewer: <area>" (General category) with a public profile (homepage, ORCID or
 arXiv author page). Maintainers verify the profile before listing anyone. Reviewer listings show only the name and
 affiliation that the reviewer chooses to publish. Outreach templates are in
 [docs/outreach/OUTREACH_DRAFTS.md](../outreach/OUTREACH_DRAFTS.md).
