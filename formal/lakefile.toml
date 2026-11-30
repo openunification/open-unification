@@ -1,5 +1,5 @@
 # Trusted verification environment. Contributors must not modify this directory in submission PRs
-# (enforced by CODEOWNERS + the check-protected-paths CI job).
+# (enforced by CODEOWNERS + the `protected-paths` guard job).
 name = "OpenUnification"
 defaultTargets = ["OpenUnification"]
 

@@ -115,25 +115,53 @@ ledger.forEach((entry, i) => {
   if (entry.recipients) {
     const total = entry.recipients.reduce((s, r) => s + r.share, 0);
     if (Math.abs(total - 1) > 1e-9) err(`${where}: recipient shares must sum to 1`);
+    const logins = entry.recipients.map((r) => String(r.github).toLowerCase());
+    if (new Set(logins).size !== logins.length) err(`${where}: duplicate recipients (audit M5)`);
+    if (entry.recipients.some((r) => !(r.share > 0))) err(`${where}: every recipient share must be positive`);
   }
   if (entry.action === 'award') {
     if (awarded.has(entry.submission)) err(`${where}: submission ${entry.submission} already awarded at seq ${awarded.get(entry.submission)} (double counting)`);
     awarded.set(entry.submission, entry.seq);
+    if (entry.reverses != null) err(`${where}: an award must not carry "reverses"`);
     const range = tax.contribution_types[entry.type];
+    if (!range) err(`${where}: unknown contribution type "${entry.type}" (audit M7)`);
+    if (!(entry.points > 0)) err(`${where}: award points must be positive (audit M7)`);
     if (range && entry.type !== 'major-breakthrough' && (entry.points < range[0] || entry.points > range[1])) err(`${where}: ${entry.points} points outside ${entry.type} range ${range}`);
     const prob = byId.get(entry.problem)?.rec;
     if (!prob) err(`${where}: unknown problem ${entry.problem}`);
     else if (entry.type !== 'major-breakthrough' && entry.points > Math.max(prob.points.value, range ? range[0] : 0)) err(`${where}: ${entry.points} points exceeds problem ${prob.id} value ${prob.points.value}`);
-    if (!subByDir.has(entry.submission)) err(`${where}: submission ${entry.submission} does not exist in repository`);
+    if (prob && entry.type === 'major-breakthrough' && prob.classification !== 'A') err(`${where}: major-breakthrough awards are only possible on class A problems (audit M7)`);
+    if (prob && entry.type === 'major-breakthrough' && entry.points > 10 * tax.classifications.A.points[1]) err(`${where}: major-breakthrough award exceeds the hard cap of ${10 * tax.classifications.A.points[1]}`);
+    const sub = subByDir.get(entry.submission);
+    if (!sub) err(`${where}: submission ${entry.submission} does not exist in repository`);
+    else {
+      if (sub.problem !== entry.problem) err(`${where}: ledger problem ${entry.problem} does not match submission manifest ${sub.problem}`);
+      if (Boolean(sub.demonstration) !== Boolean(entry.demonstration)) err(`${where}: demonstration flag must match the submission manifest (audit L6)`);
+    }
     if (prob && ['open-problem-solution', 'subproblem-solution'].includes(entry.type) && !tax.classifications[prob.classification].discovery_credit) err(`${where}: ${entry.type} cannot be awarded on class ${prob.classification}`);
+    // Self-approval: a maintainer may not approve points for themselves, except labelled infrastructure demonstrations (audit L2).
+    if (!entry.demonstration && entry.recipients?.some((r) => String(r.github).toLowerCase() === String(entry.approved_by).toLowerCase())) err(`${where}: self-approval is not allowed; another maintainer must approve`);
   } else if (entry.action === 'reversal') {
-    const target = ledger[entry.reverses - 1];
-    if (!target || target.action !== 'award') err(`${where}: reverses must reference an award`);
+    const target = entry.reverses >= 1 && entry.reverses < entry.seq ? ledger[entry.reverses - 1] : null;
+    if (!target || target.action !== 'award') err(`${where}: reverses must reference an earlier award`);
     else if (reversed.has(entry.reverses)) err(`${where}: award ${entry.reverses} already reversed`);
-    else if (entry.points !== -target.points) err(`${where}: reversal points must be ${-target.points}`);
+    else {
+      if (entry.points !== -target.points) err(`${where}: reversal points must be ${-target.points}`);
+      // A reversal must debit exactly the original recipients with the original shares (audit M6).
+      const norm = (rs) => JSON.stringify((rs || []).map((r) => [String(r.github).toLowerCase(), r.share]).sort());
+      if (norm(entry.recipients) !== norm(target.recipients)) err(`${where}: reversal recipients must equal those of award #${entry.reverses}`);
+      for (const k of ['submission', 'problem', 'type', 'demonstration']) if (entry[k] !== target[k]) err(`${where}: reversal ${k} must equal that of award #${entry.reverses}`);
+    }
     reversed.add(entry.reverses);
   }
 });
+// Anchor the head of the chain so that editing the final entry is also detected (audit L1).
+{
+  const headFile = path.join(ROOT, 'ledger', 'HEAD');
+  const head = fs.existsSync(headFile) ? fs.readFileSync(headFile, 'utf8').trim() : 'GENESIS';
+  const expected = ledger.length ? `${ledger.length} ${prev}` : 'GENESIS';
+  if (head !== expected) err(`ledger/HEAD is "${head}" but the ledger hashes to "${expected}" (entries edited, or HEAD not updated by tools/ou.mjs)`);
+}
 
 // ---------- report ----------
 const counts = {};

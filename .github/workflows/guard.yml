@@ -1,6 +1,6 @@
 # Protected-path guard. Uses pull_request_target so that THIS file always comes from the base branch and cannot be
-# edited by the PR it judges. It NEVER checks out or executes pull-request code: it only reads the list of changed
-# files and the author's association through the API.
+# edited by the PR it judges. It NEVER checks out or executes pull-request code: it reads file lists and file
+# contents through the API and only parses JSON with jq.
 name: guard
 
 on:
@@ -15,44 +15,66 @@ permissions:
 jobs:
   protected-paths:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Check changed files
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
-          ASSOC: ${{ github.event.pull_request.author_association }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
-          LABELS: ${{ toJSON(github.event.pull_request.labels.*.name) }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          CHANGED: ${{ github.event.pull_request.changed_files }}
         run: |
-          files=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)')
-          protected=$(printf '%s\n' "$files" | grep -E '^(\.github/|formal/|verification/|ledger/|schema/|governance/|tools/|site/|graph/|tests/|package(-lock)?\.json$|AGENTS\.md$|CODEOWNERS$|SECURITY\.md$|LICENSE)' || true)
-          submissions=$(printf '%s\n' "$files" | grep -E '^submissions/' || true)
-          echo "author=$AUTHOR association=$ASSOC"
-          if [ -n "$protected" ]; then
-            if [ "$ASSOC" = "OWNER" ] || [ "$ASSOC" = "MEMBER" ]; then
-              echo "::notice::Protected paths changed by a project member; CODEOWNERS review is required."
-              printf '%s\n' "$protected"
+          set -euo pipefail
+          # Fail closed: the files API lists at most 3000 files (audit M3).
+          if [ "$CHANGED" -ge 2900 ]; then echo "::error::PR changes $CHANGED files; too large to verify. Split it."; exit 1; fi
+
+          # Maintainers come from the trusted base-branch governance file, not from org-membership visibility (audit M2).
+          maintainers=$(gh api "repos/$REPO/contents/governance/maintainers.json?ref=$BASE_SHA" --jq .content | base64 -d | jq -r '.maintainers[].github | ascii_downcase')
+          author_lc=$(printf '%s' "$AUTHOR" | tr '[:upper:]' '[:lower:]')
+          is_maintainer=false
+          printf '%s\n' "$maintainers" | grep -qxF "$author_lc" && is_maintainer=true
+          echo "author=$AUTHOR maintainer=$is_maintainer"
+
+          files=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)' | sort -u)
+          protected=$(printf '%s\n' "$files" | grep -E '^(\.github/|formal/|verification/|ledger/|schema/|governance/|tools/|site/|graph/|tests/|package(-lock)?\.json$|AGENTS\.md$|CODEOWNERS$|SECURITY\.md$|LICENSE|\.gitattributes$)' || true)
+
+          if [ -n "$protected" ] && [ "$is_maintainer" != true ]; then
+            if [ "$AUTHOR" = "dependabot[bot]" ]; then
+              # Dependabot may only touch dependency manifests and pinned action SHAs; CODEOWNERS review still applies.
+              other=$(printf '%s\n' "$protected" | grep -vE '^(package(-lock)?\.json|verification/symbolic/requirements\.txt|\.github/workflows/[A-Za-z0-9_.-]+\.yml)$' || true)
+              if [ -n "$other" ]; then echo "::error::Dependabot PR touches unexpected protected paths:"; printf '%s\n' "$other"; exit 1; fi
+              echo "::notice::Dependabot dependency update; maintainer review required."
             else
               echo "::error::This pull request modifies protected paths. Submission PRs may only add files under submissions/<ID>/<login>-<slug>/ (or edit scientific fields of problem records)."
               printf '%s\n' "$protected"
               exit 1
             fi
           fi
-          # Submission directories must belong to the PR author (prevents attributing work to someone else).
-          bad=$(printf '%s\n' "$submissions" | awk -F/ 'NF>=4 {print $3}' | sort -u | grep -viE "^${AUTHOR}-" || true)
-          if [ -n "$bad" ] && [ "$ASSOC" != "OWNER" ] && [ "$ASSOC" != "MEMBER" ]; then
-            echo "::error::Submission directories must start with your login ($AUTHOR-): $bad"
-            exit 1
-          fi
-          # Problem record edits from outsiders must not touch maintainer-controlled fields (checked by diff).
-          recs=$(printf '%s\n' "$files" | grep -E '^problems/.+\.json$' || true)
-          if [ -n "$recs" ] && [ "$ASSOC" != "OWNER" ] && [ "$ASSOC" != "MEMBER" ]; then
-            patch=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | select(.filename|startswith("problems/")) | .patch // ""')
-            if printf '%s\n' "$patch" | grep -E '^[+-][[:space:]]*"(points|review_status|literature_verified|id|value)"' ; then
-              echo "::error::Problem-record PRs from contributors may not change id, points, review_status or literature_verified."
-              exit 1
-            fi
+
+          if [ "$is_maintainer" != true ]; then
+            # Submission directories must belong to the PR author.
+            bad=$(printf '%s\n' "$files" | grep -E '^submissions/' | awk -F/ 'NF>=4 {print $3}' | sort -u | grep -viE "^${author_lc}-" || true)
+            if [ -n "$bad" ]; then echo "::error::Submission directories must start with your login ($AUTHOR-): $bad"; exit 1; fi
+
+            # Problem records: compare PARSED base and head JSON for maintainer-controlled fields (audit H1).
+            for f in $(printf '%s\n' "$files" | grep -E '^problems/[A-Z]+/OU-[A-Z]+-[0-9]{3}\.json$' || true); do
+              fetch() { gh api "repos/$REPO/contents/$f?ref=$1" --jq .content 2>/dev/null | base64 -d 2>/dev/null || true; }
+              base=$(fetch "$BASE_SHA"); head=$(fetch "$HEAD_SHA")
+              if [ -z "$head" ]; then echo "::error::$f: contributors may not delete or rename problem records"; exit 1; fi
+              if ! printf '%s' "$head" | jq -e . >/dev/null; then echo "::error::$f: invalid JSON"; exit 1; fi
+              if [ -z "$base" ]; then
+                ok=$(printf '%s' "$head" | jq -r '(.review_status == "candidate") and (.literature_verified == null) and ((.formalization.lean_decl // null) == null)')
+                [ "$ok" = true ] || { echo "::error::$f: new records must be candidates without literature_verified or lean_decl"; exit 1; }
+                continue
+              fi
+              sel='{id, category, points, review_status, literature_verified, lean_decl: .formalization.lean_decl}'
+              if [ "$(printf '%s' "$base" | jq -S "$sel")" != "$(printf '%s' "$head" | jq -S "$sel")" ]; then
+                echo "::error::$f: contributors may not change id, category, points, review_status, literature_verified or lean_decl"
+                exit 1
+              fi
+            done
           fi
           echo "guard passed"

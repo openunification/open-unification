@@ -4,10 +4,14 @@
 Usage: python verification/symbolic/run_derivation.py <submission-dir> [--json OUT] [--timeout S]
 
 The submission's derivation script is UNTRUSTED. It is run:
-  * from a fresh temporary copy of the submission directory (it cannot see the repository),
+  * from a fresh temporary copy of the submission directory as its working directory,
   * with `python -I` (isolated mode: no user site-packages, no PYTHON* env vars, script dir not trusted),
   * with a scrubbed environment (no tokens/secrets), a wall-clock timeout and (on POSIX) CPU/memory limits,
+  * in CI, as the separate unprivileged user named by OU_SANDBOX_USER inside a fresh network namespace, so it
+    cannot modify the runner's files (trusted checkout, PR checkout, verdicts) or use the network,
   * only inside an unprivileged CI job with a read-only token and no secrets (see .github/workflows/verify.yml).
+Without OU_SANDBOX_USER (local use) the script runs as the current user and CAN read your files: only run
+submissions you have read.
 
 Contract: the script must state its assumptions, and print one line per check of the form
     OU-CHECK PASS <name>   or   OU-CHECK FAIL <name>
@@ -54,8 +58,20 @@ def run(sub: Path, timeout: int) -> dict:
         work = Path(tmp) / "sub"
         shutil.copytree(sub, work)
         env = {"PATH": os.environ.get("PATH", ""), "HOME": tmp, "TMPDIR": tmp, "PYTHONHASHSEED": "0", "SYSTEMROOT": os.environ.get("SYSTEMROOT", "")}
+        cmd = [sys.executable, "-I", art]
+        user = os.environ.get("OU_SANDBOX_USER")
+        if user and os.name == "posix":
+            if not re.fullmatch(r"[a-z_][a-z0-9_-]{0,31}", user):
+                res["errors"].append("invalid OU_SANDBOX_USER")
+                return res
+            os.chmod(tmp, 0o777)
+            for root, dirs, files in os.walk(tmp):
+                for n in dirs + files:
+                    os.chmod(os.path.join(root, n), 0o777)
+            envargs = [f"{k}={v}" for k, v in env.items() if v]
+            cmd = ["sudo", "-n", "unshare", "--net", "--", "sudo", "-n", "-u", user, "env", "-i", *envargs, *cmd]
         try:
-            p = subprocess.run([sys.executable, "-I", art], cwd=work, env=env, capture_output=True, text=True, timeout=timeout,
+            p = subprocess.run(cmd, cwd=work, env=env, capture_output=True, text=True, timeout=timeout,
                                preexec_fn=limits if os.name == "posix" else None)
         except subprocess.TimeoutExpired:
             res["errors"].append(f"timed out after {timeout}s")

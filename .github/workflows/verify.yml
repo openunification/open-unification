@@ -34,6 +34,8 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
+          # Delete first so that files the PR ADDED under protected directories cannot survive (audit L3).
+          rm -rf tools schema verification formal governance ledger graph tests site
           git checkout "$BASE_SHA" -- tools schema verification formal governance ledger graph tests site package.json package-lock.json
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -129,9 +131,14 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install --no-cache-dir -r trusted/verification/symbolic/requirements.txt
+      - name: Create unprivileged sandbox user
+        run: sudo useradd --system --no-create-home --shell /usr/sbin/nologin ouexec
       - name: Run derivations
         env:
           DIRS: ${{ needs.validate.outputs.symbolic }}
+          # Untrusted scripts run as `ouexec` in a fresh network namespace; they cannot write the runner's files
+          # (trusted/, pr/, verdicts/) or reach the network (audit M8).
+          OU_SANDBOX_USER: ouexec
         run: |
           status=0
           mkdir -p verdicts
@@ -146,3 +153,21 @@ jobs:
         with:
           name: symbolic-verdicts
           path: verdicts/
+
+  verdict:
+    # Single required check that cannot be skipped: it fails if any verification job failed or was cancelled (audit M1).
+    name: verification verdict
+    needs: [validate, lean, symbolic]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Aggregate
+        env:
+          VALIDATE: ${{ needs.validate.result }}
+          LEAN: ${{ needs.lean.result }}
+          SYMBOLIC: ${{ needs.symbolic.result }}
+        run: |
+          echo "validate=$VALIDATE lean=$LEAN symbolic=$SYMBOLIC"
+          [ "$VALIDATE" = success ] || exit 1
+          for r in "$LEAN" "$SYMBOLIC"; do case "$r" in success|skipped) ;; *) exit 1;; esac; done

@@ -23,6 +23,15 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --ignore-scripts
+      - name: Ledger is append-only relative to the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch -q --depth=1 origin "$BASE_SHA"
+          git show FETCH_HEAD:ledger/ledger.jsonl > /tmp/base-ledger.jsonl
+          n=$(wc -c < /tmp/base-ledger.jsonl)
+          head -c "$n" ledger/ledger.jsonl | cmp -s - /tmp/base-ledger.jsonl || { echo "::error::ledger/ledger.jsonl must only be appended to"; exit 1; }
       - run: npm audit --audit-level=moderate
       - run: node tools/validate.mjs
       - run: npm test

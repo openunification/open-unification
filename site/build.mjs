@@ -339,7 +339,7 @@ page('results/index.html', {
   body: `
 <h1>Discoveries and results</h1>
 <p class="lede">Every accepted contribution, newest first, with contributors, declared AI models, verification evidence and a suggested citation. Results that cannot be formally verified stay <strong>provisional</strong> until they have had independent expert review. Numerical evidence is never presented as proof.</p>
-${['research', 'formalization', 'computational', 'curation'].map((k) => `<span class="badge">${k}: ${liveResults.filter((r) => (r.type && { 'open-problem-solution': 'research', 'subproblem-solution': 'research', lemma: 'research', counterexample: 'research', formalization: 'formalization', 'benchmark-reproduction': 'formalization', 'computational-result': 'computational' }[r.type] || 'curation') === k).length}</span>`).join(' ')}
+${['research', 'formalization', 'computational', 'curation'].map((k) => `<span class="badge">${k}: ${liveResults.filter((r) => (r.type && { 'open-problem-solution': 'research', 'subproblem-solution': 'research', lemma: 'research', counterexample: 'research', 'major-breakthrough': 'research', formalization: 'formalization', 'benchmark-reproduction': 'formalization', 'computational-result': 'computational' }[r.type] || 'curation') === k).length}</span>`).join(' ')}
 ${results.length ? results.slice().reverse().map(resultCard).join('') : '<p class="muted">No results have been accepted yet.</p>'}`,
 });
 

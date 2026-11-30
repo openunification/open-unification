@@ -61,7 +61,7 @@ echo "== GitHub Pages (Actions build)"
 echo "== branch protection on main"
 "$GH" api -X PUT "repos/$REPO/branches/main/protection" --input - --silent <<'JSON'
 {
-  "required_status_checks": { "strict": true, "contexts": ["protected-paths", "test", "validate database and detect submissions"] },
+  "required_status_checks": { "strict": true, "contexts": ["protected-paths", "test", "validate database and detect submissions", "verification verdict"] },
   "enforce_admins": false,
   "required_pull_request_reviews": { "required_approving_review_count": 1, "require_code_owner_reviews": true, "dismiss_stale_reviews": true },
   "restrictions": null,
