@@ -1,0 +1,107 @@
+{
+  "id": "OU-COSMO-008",
+  "title": "Is dark energy a cosmological constant? Testing w(z) = −1",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the dark-energy equation of state w = p/ρ is exactly −1 at all redshifts, as for a cosmological constant, or evolves. Recent BAO measurements combined with CMB and supernovae show a mild preference for evolving dark energy in the w0–wa parametrization. This is an observational question.",
+    "formal": "In the Chevallier–Polarski–Linder parametrization $w(a)=w_0+w_a(1-a)$, determine whether $(w_0,w_a)=(-1,0)$ is excluded at high significance by combined data, robustly against supernova-sample and modelling choices; more generally test $w(z)\\equiv-1$ non-parametrically."
+  },
+  "definitions": [
+    "$w=p/\\rho$ for the dark-energy component; CPL parametrization."
+  ],
+  "assumptions": [
+    "Flat FLRW background with standard matter content."
+  ],
+  "physical_interpretation": "An evolving $w$ would rule out a pure cosmological constant and point to a dynamical field or modified gravity.",
+  "references": [
+    {
+      "citation": "DESI Collaboration, DESI 2024 VI: Cosmological constraints from the measurements of baryon acoustic oscillations (2024)",
+      "arxiv": "2404.03002",
+      "role": "status",
+      "arxiv_title": "DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations"
+    },
+    {
+      "citation": "DESI Collaboration, DESI DR2 Results II: Measurements of baryon acoustic oscillations and cosmological constraints (2025)",
+      "arxiv": "2503.14738",
+      "role": "status",
+      "arxiv_title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints"
+    },
+    {
+      "citation": "M. Chevallier and D. Polarski, Accelerating universes with scaling dark matter, Int. J. Mod. Phys. D 10 (2001)",
+      "arxiv": "gr-qc/0009008",
+      "role": "original",
+      "arxiv_title": "Accelerating Universes with Scaling Dark Matter"
+    },
+    {
+      "citation": "E. V. Linder, Exploring the expansion history of the universe, Phys. Rev. Lett. 90 (2003)",
+      "arxiv": "astro-ph/0208512",
+      "role": "original",
+      "arxiv_title": "Exploring the Expansion History of the Universe"
+    },
+    {
+      "citation": "E. J. Copeland, M. Sami and S. Tsujikawa, Dynamics of dark energy, Int. J. Mod. Phys. D 15 (2006)",
+      "arxiv": "hep-th/0603057",
+      "role": "review",
+      "arxiv_title": "Dynamics of dark energy"
+    },
+    {
+      "citation": "V. Sahni and A. Starobinsky, Reconstructing dark energy, Int. J. Mod. Phys. D 15 (2006)",
+      "arxiv": "astro-ph/0610026",
+      "role": "review",
+      "arxiv_title": "Reconstructing Dark Energy"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "DESI DR1 (2024) and DR2 (2025) BAO, combined with CMB and supernova data, report a preference for $w_0>-1$, $w_a<0$ at roughly 2.5–4σ depending on the supernova sample; not yet conclusive (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Planck-only constraints consistent with $w=-1$.",
+    "DESI combinations prefer dynamical dark energy at moderate significance."
+  ],
+  "known_limitations": [
+    "Parametrization-dependent; significance sensitive to supernova systematics. Empirical question, no theorem."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      5,
+      3
+    ],
+    "requirements": "Independent data and analysis pipelines; blind analyses; robustness to parametrization."
+  },
+  "tools": [
+    "Boltzmann codes",
+    "MCMC",
+    "Gaussian-process reconstruction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-019",
+    "OU-COSMO-001",
+    "OU-COSMO-002"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "A confirmed deviation from $w=-1$ would change which vacuum-energy explanations remain viable, an indirect constraint on unified models.",
+  "points": {
+    "value": 500,
+    "rationale": "Important empirical subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

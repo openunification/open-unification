@@ -1,0 +1,80 @@
+{
+  "id": "OU-QF-007",
+  "title": "Gleason's theorem (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Gleason's theorem: on a separable real or complex Hilbert space of dimension at least 3, every probability measure on the lattice of closed subspaces (countably additive over orthogonal decompositions) is given by a density operator via the trace formula. As a stepping stone, formalize Busch's much simpler POVM version, valid also in dimension 2.",
+    "formal": "Let $\\mathcal H$ be separable with $\\dim\\mathcal H\\ge3$ and $\\mu:\\mathcal P(\\mathcal H)\\to[0,1]$ with $\\mu(1)=1$ and $\\mu(\\sum_iP_i)=\\sum_i\\mu(P_i)$ for countable families of mutually orthogonal projections. Then there is a unique positive trace-class $\\rho$ with $\\mathrm{Tr}\\rho=1$ such that $\\mu(P)=\\mathrm{Tr}(\\rho P)$ for all $P$. (Busch: the same conclusion for generalized probability measures on effects, any dimension.)"
+  },
+  "definitions": [
+    "Frame function: function on unit vectors whose sum over every orthonormal basis is constant.",
+    "Effect: operator $0\\le E\\le1$."
+  ],
+  "assumptions": [
+    "Separable Hilbert space; for the finite-dimensional case $\\mathcal H=\\mathbb C^n$, $n\\ge3$."
+  ],
+  "physical_interpretation": "Explains why the Born rule is the only probability assignment compatible with the lattice structure of quantum propositions (under the stated assumptions), and underlies the Kochen–Specker theorem.",
+  "references": [
+    {
+      "citation": "A. M. Gleason, Measures on the closed subspaces of a Hilbert space, J. Math. Mech. 6 (1957) 885",
+      "doi": "10.1512/iumj.1957.6.56050",
+      "role": "original"
+    },
+    {
+      "citation": "P. Busch, Quantum states and generalized observables: a simple proof of Gleason's theorem, Phys. Rev. Lett. 91 (2003) 120403",
+      "arxiv": "quant-ph/9909073",
+      "role": "partial-result",
+      "arxiv_title": "Quantum states and generalized observables: a simple proof of Gleason's theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Gleason 1957; Busch's POVM version 2003). To the curator's knowledge no complete machine-checked proof of Gleason's theorem exists in Lean/Mathlib. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary proofs of the finite-dimensional case exist in the literature (not cited here)."
+  ],
+  "known_limitations": [
+    "The core difficulty is proving continuity of frame functions in dimension 3.",
+    "Needs definitions of frame functions and trace-class operators beyond current Mathlib coverage."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof; first Busch's version and the finite-dimensional real case, then the full theorem."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (InnerProductSpace, trace)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-005",
+    "OU-QF-001"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Clarifies the logical status of the Born rule; no unification claim.",
+  "points": {
+    "value": 100,
+    "rationale": "Substantial formalization; top of C range."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

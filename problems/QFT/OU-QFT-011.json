@@ -1,0 +1,92 @@
+{
+  "id": "OU-QFT-011",
+  "title": "The a-theorem for renormalization-group flows in six dimensions",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that for any renormalization-group flow between unitary conformal field theories in six spacetime dimensions, the Euler-anomaly coefficient a decreases: a_UV > a_IR, extending the 2D c-theorem, the 3D F-theorem and the 4D a-theorem.",
+    "formal": "For a unitary, Poincaré-invariant QFT in $d=6$ interpolating between conformal fixed points $\\mathrm{CFT}_{UV}$ and $\\mathrm{CFT}_{IR}$, with $a$ defined by $\\langle T^\\mu{}_\\mu\\rangle = -a\\,E_6 + \\sum_i c_i I_i$ on curved backgrounds, prove $a_{UV} - a_{IR} > 0$."
+  },
+  "definitions": [
+    "Trace (Weyl) anomaly; Euler density $E_6$; dilaton effective action."
+  ],
+  "assumptions": [
+    "Unitarity (reflection positivity), locality, existence of the UV and IR fixed points."
+  ],
+  "physical_interpretation": "Monotonicity theorems formalize the intuition that RG flow discards degrees of freedom; they constrain which theories can flow to which, including constraints on proposed UV completions.",
+  "references": [
+    {
+      "citation": "Z. Komargodski and A. Schwimmer, On renormalization group flows in four dimensions (2011)",
+      "arxiv": "1107.3987",
+      "role": "partial-result",
+      "arxiv_title": "On Renormalization Group Flows in Four Dimensions"
+    },
+    {
+      "citation": "H. Casini and M. Huerta, On the RG running of the entanglement entropy of a circle (2012)",
+      "arxiv": "1202.5650",
+      "role": "partial-result",
+      "arxiv_title": "On the RG running of the entanglement entropy of a circle"
+    },
+    {
+      "citation": "H. Elvang, D. Z. Freedman, L.-Y. Hung, M. Kiermaier, R. C. Myers and S. Theisen, On renormalization group flows and the a-theorem in 6d (2012)",
+      "arxiv": "1205.3994",
+      "role": "partial-result",
+      "arxiv_title": "On renormalization group flows and the a-theorem in 6d"
+    },
+    {
+      "citation": "C. Córdova, T. T. Dumitrescu and K. Intriligator, N = (1,0) anomaly multiplet relations in six dimensions (2019)",
+      "arxiv": "1912.13475",
+      "role": "background",
+      "arxiv_title": "${\\cal N}=(1,0)$ Anomaly Multiplet Relations in Six Dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. The 4D a-theorem was established by Komargodski–Schwimmer via dilaton scattering and positivity of a forward dispersion relation; in 6D the relevant dilaton amplitude vanishes in the forward limit (Elvang et al. 2012), so the argument does not carry over. Results for supersymmetric flows exist (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "2D c-theorem (Zamolodchikov), 3D F-theorem via entanglement (Casini–Huerta 2012), 4D a-theorem (Komargodski–Schwimmer 2011).",
+    "Dilaton effective action in 6D to six-derivative order (Elvang et al. 2012).",
+    "Supersymmetric 6D flows on tensor branches analysed via anomaly matching."
+  ],
+  "known_limitations": [
+    "Forward-limit positivity is unavailable in 6D; non-forward or higher-point positivity is needed."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review."
+  },
+  "tools": [
+    "dispersion relations",
+    "anomaly matching",
+    "entanglement entropy",
+    "conformal field theory"
+  ],
+  "prerequisites": [],
+  "related": [],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Six-dimensional SCFTs arise in string/M-theory; monotonicity theorems constrain the landscape of QFTs that could emerge from a unified framework. The relevance is structural.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-posed, literature-recognized open problem with known obstructions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

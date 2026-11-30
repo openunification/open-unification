@@ -1,0 +1,80 @@
+{
+  "id": "OU-QG-016",
+  "title": "Reproducing the scale-dependent spectral dimension in 4D CDT",
+  "category": "QG",
+  "classification": "D",
+  "statement": {
+    "informal": "Independently reproduce the measurement of the spectral dimension of the de Sitter phase of four-dimensional CDT, which is approximately 4 at large diffusion times and decreases towards about 2 at short scales, with full error analysis and study of discretization and finite-size effects.",
+    "formal": "On ensembles of 4D causal triangulations in phase C, compute the return probability $P(\\sigma)$ of a random walk and $D_S(\\sigma)=-2\\,d\\log P(\\sigma)/d\\log\\sigma$; determine $D_S$ at large and small $\\sigma$ with uncertainties (the original report gave $D_S(\\infty)\\approx4.02\\pm0.1$ and $D_S(0)\\approx1.80\\pm0.25$) and test stability under changes of volume and couplings."
+  },
+  "definitions": [
+    "Spectral dimension: effective dimension seen by a diffusion process."
+  ],
+  "assumptions": [
+    "Same discretized action and phase as in the cited work."
+  ],
+  "physical_interpretation": "Dimensional reduction at short scales is reported in several approaches; reproducible measurements allow quantitative comparison.",
+  "references": [
+    {
+      "citation": "J. Ambjørn, J. Jurkiewicz, R. Loll, Spectral dimension of the universe is scale dependent, Phys. Rev. Lett. 95 (2005) 171301",
+      "arxiv": "hep-th/0505113",
+      "role": "original",
+      "arxiv_title": "Spectral Dimension of the Universe"
+    },
+    {
+      "citation": "S. Carlip, Dimension and dimensional reduction in quantum gravity, Class. Quant. Grav. 34 (2017) 193001",
+      "arxiv": "1705.05417",
+      "role": "review",
+      "arxiv_title": "Dimension and Dimensional Reduction in Quantum Gravity"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "The original measurement is established; later studies report somewhat different short-distance values, so the precise UV value is not settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Short-scale values are sensitive to discretization artefacts.",
+    "Numerical evidence is never a proof."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, raw data, and independent re-run with statistical error analysis."
+  },
+  "tools": [
+    "Monte Carlo simulation",
+    "random walks",
+    "statistical analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-014",
+    "OU-QG-017"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Quantitative cross-approach comparison of short-distance structure; no unification claim.",
+  "points": {
+    "value": 200,
+    "rationale": "Substantial but well-defined computational project."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

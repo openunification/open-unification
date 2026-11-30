@@ -1,0 +1,117 @@
+{
+  "id": "OU-BHQI-004",
+  "title": "Firewall paradox: smoothness of the horizon of an old black hole",
+  "category": "BHQI",
+  "classification": "A",
+  "statement": {
+    "informal": "Almheiri–Marolf–Polchinski–Sully (AMPS) argued that unitarity of evaporation, validity of effective field theory outside the stretched horizon, and the equivalence principle for an infalling observer (a smooth horizon) cannot all hold for a black hole past its Page time, because late Hawking quanta would have to be maximally entangled both with early radiation and with interior partner modes, violating monogamy of entanglement. Determine which assumption fails and give a consistent description of the interior of an old black hole.",
+    "formal": "Let $B$ be a late outgoing Hawking mode, $\\tilde B$ its interior partner and $R$ the early radiation. Smoothness requires $S(B\\tilde B)\\approx 0$; unitarity after the Page time requires $S(BR)<S(R)$; strong subadditivity $S(R B)+S(B\\tilde B)\\geq S(B)+S(RB\\tilde B)$ then yields a contradiction with the assumed near-thermality of $B$. Identify which input fails and construct the interior operators (if any) consistent with quantum mechanics."
+  },
+  "definitions": [
+    "Monogamy of entanglement: a quantum system maximally entangled with one system cannot be entangled with another.",
+    "Firewall: a high-energy surface at the horizon replacing the smooth vacuum for an infalling observer."
+  ],
+  "assumptions": [
+    "Black hole older than its Page time.",
+    "Exact unitarity of the S-matrix as seen from outside."
+  ],
+  "physical_interpretation": "Determines what an observer falling into an old black hole experiences and how the black hole interior is described in a unitary theory.",
+  "references": [
+    {
+      "citation": "A. Almheiri, D. Marolf, J. Polchinski, J. Sully, Black Holes: Complementarity or Firewalls?, JHEP 02 (2013) 062",
+      "arxiv": "1207.3123",
+      "role": "original",
+      "arxiv_title": "Black Holes: Complementarity or Firewalls?"
+    },
+    {
+      "citation": "A. Almheiri, D. Marolf, J. Polchinski, D. Stanford, J. Sully, An Apologia for Firewalls, JHEP 09 (2013) 018",
+      "arxiv": "1304.6483",
+      "role": "status",
+      "arxiv_title": "An Apologia for Firewalls"
+    },
+    {
+      "citation": "L. Susskind, L. Thorlacius, J. Uglum, The Stretched Horizon and Black Hole Complementarity, Phys. Rev. D 48, 3743 (1993)",
+      "arxiv": "hep-th/9306069",
+      "role": "background",
+      "arxiv_title": "The Stretched Horizon and Black Hole Complementarity"
+    },
+    {
+      "citation": "K. Papadodimas, S. Raju, An Infalling Observer in AdS/CFT, JHEP 10 (2013) 212",
+      "arxiv": "1211.6767",
+      "role": "partial-result",
+      "arxiv_title": "An Infalling Observer in AdS/CFT"
+    },
+    {
+      "citation": "J. Maldacena, L. Susskind, Cool horizons for entangled black holes, Fortsch. Phys. 61, 781 (2013)",
+      "arxiv": "1306.0533",
+      "role": "partial-result",
+      "arxiv_title": "Cool horizons for entangled black holes"
+    },
+    {
+      "citation": "G. Penington, S. H. Shenker, D. Stanford, Z. Yang, Replica wormholes and the black hole interior, JHEP (2022)",
+      "arxiv": "1911.11977",
+      "role": "partial-result",
+      "arxiv_title": "Replica wormholes and the black hole interior"
+    },
+    {
+      "citation": "D. Harlow, Jerusalem Lectures on Black Holes and Quantum Information, Rev. Mod. Phys. 88, 015002 (2016)",
+      "arxiv": "1409.1231",
+      "role": "review",
+      "arxiv_title": "Jerusalem Lectures on Black Holes and Quantum Information"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "No consensus. Proposals include state-dependent interior reconstruction (Papadodimas–Raju), ER=EPR (Maldacena–Susskind), computational-complexity obstructions (Harlow–Hayden), and the entanglement-wedge/island picture in which the interior is encoded in the radiation after the Page time; whether this last picture fully dissolves the paradox is debated (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Island computations indicate that after the Page time the interior partner modes lie in the entanglement wedge of the radiation, so $\\tilde B$ and $R$ are not independent systems (Penington et al.).",
+    "State-dependent interior operators in AdS/CFT (Papadodimas–Raju)."
+  ],
+  "known_limitations": [
+    "State dependence raises questions about the linearity of quantum mechanics.",
+    "Most proposals lack a fully non-perturbative formulation of the interior."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A resolution must be internally consistent and reviewed by experts; it must specify which AMPS assumption fails and remain consistent with known semiclassical physics."
+  },
+  "tools": [
+    "quantum information theory",
+    "AdS/CFT",
+    "effective field theory in curved spacetime"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-001",
+    "OU-BHQI-010",
+    "OU-BHQI-023"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Constrains how locality and effective field theory can emerge from a unitary quantum-gravitational theory; does not by itself select a unified framework.",
+  "points": {
+    "value": 5000,
+    "rationale": "Central open conceptual problem, sharper than but closely tied to the information problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

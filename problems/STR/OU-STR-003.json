@@ -1,0 +1,98 @@
+{
+  "id": "OU-STR-003",
+  "title": "Holographic description of quantum gravity in de Sitter space",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Find a consistent non-perturbative formulation of quantum gravity in de Sitter space — relevant to inflation and to the observed positive cosmological constant — for example a dS/CFT correspondence relating late-time wavefunctions to a Euclidean CFT on $\\mathcal{I}^+$, a static-patch holographic description, or an alternative, and resolve the meaning of the finite Gibbons–Hawking entropy.",
+    "formal": "Construct a quantum theory whose observables reproduce the late-time wavefunction $\\Psi[\\phi_0]$ of gravity in $dS_{d+1}$ via $\\Psi[\\phi_0]=Z_{\\rm CFT_d}[\\phi_0]$ (dS/CFT) or reproduce static-patch observables with a Hilbert space of dimension $e^{S_{GH}}$, $S_{GH}=\\frac{\\pi\\ell_{dS}^2}{G}$ in four dimensions, consistently with bulk unitarity."
+  },
+  "definitions": [
+    "Gibbons–Hawking entropy of the cosmological horizon.",
+    "dS/CFT: proposed duality between gravity in de Sitter and a Euclidean (generally non-unitary) CFT at future infinity."
+  ],
+  "assumptions": [
+    "Positive cosmological constant; semiclassical gravity valid at scales $\\ll\\ell_{dS}$."
+  ],
+  "physical_interpretation": "Our universe appears to be approaching de Sitter; a holographic description would bear on the cosmological constant, inflation and the measure problem.",
+  "references": [
+    {
+      "citation": "A. Strominger, The dS/CFT Correspondence, JHEP 10 (2001) 034",
+      "arxiv": "hep-th/0106113",
+      "role": "original",
+      "arxiv_title": "The dS/CFT Correspondence"
+    },
+    {
+      "citation": "E. Witten, Quantum Gravity In De Sitter Space (2001)",
+      "arxiv": "hep-th/0106109",
+      "role": "original",
+      "arxiv_title": "Quantum Gravity In De Sitter Space"
+    },
+    {
+      "citation": "D. Anninos, T. Hartman, A. Strominger, Higher Spin Realization of the dS/CFT Correspondence, Class. Quant. Grav. 34, 015009 (2017)",
+      "arxiv": "1108.5735",
+      "role": "partial-result",
+      "arxiv_title": "Higher Spin Realization of the dS/CFT Correspondence"
+    },
+    {
+      "citation": "D. Anninos, De Sitter Musings, Int. J. Mod. Phys. A 27, 1230013 (2012)",
+      "arxiv": "1205.3855",
+      "role": "review",
+      "arxiv_title": "De Sitter Musings"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Only partial models exist (higher-spin dS/CFT with Sp(N) CFTs, low-dimensional models, static-patch proposals); no construction exists for Einstein gravity in dS4. It is also unclear whether string theory admits controlled dS vacua (see OU-STR-006) (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Higher-spin realization with anticommuting Sp(N) vector models (Anninos–Hartman–Strominger).",
+    "Semiclassical computations of dS entropy and late-time correlators."
+  ],
+  "known_limitations": [
+    "No supersymmetric dS vacua; finite entropy suggests a finite-dimensional Hilbert space, in tension with continuous symmetry.",
+    "dS/CFT duals are generally non-unitary."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review."
+  },
+  "tools": [
+    "conformal field theory",
+    "cosmological correlators",
+    "Euclidean path integral"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-002",
+    "OU-STR-006",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Directly relevant to the universe we observe; resolution would clarify whether holography extends to cosmologies with positive vacuum energy.",
+  "points": {
+    "value": 4000,
+    "rationale": "Major open problem; foundational ambiguities remain."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

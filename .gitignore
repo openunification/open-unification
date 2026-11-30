@@ -1,0 +1,10 @@
+formal/.lake/
+.lake/
+node_modules/
+site/dist/
+__pycache__/
+*.pyc
+.venv/
+tests/tmp/
+.env
+*.local.json

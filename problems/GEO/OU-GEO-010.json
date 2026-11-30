@@ -1,0 +1,88 @@
+{
+  "id": "OU-GEO-010",
+  "title": "The 11/8 conjecture for smooth spin 4-manifolds",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove Matsumoto's 11/8 conjecture: every closed smooth spin 4-manifold X satisfies b₂(X) ≥ (11/8)|σ(X)|, equivalently its intersection form, if indefinite, is of the form 2k(−E₈) ⊕ m H with m ≥ 3k.",
+    "formal": "For every closed smooth spin $4$-manifold $X$, $b_2(X)\\ge\\tfrac{11}{8}|\\sigma(X)|$."
+  },
+  "definitions": [
+    "Intersection form on H²(X; ℤ), even for spin manifolds, with signature σ and rank b₂.",
+    "H: the hyperbolic form [[0,1],[1,0]]."
+  ],
+  "assumptions": [
+    "Smooth (not merely topological) category; by Freedman's work every even unimodular form is realized topologically."
+  ],
+  "physical_interpretation": "Seiberg–Witten and Bauer–Furuta invariants, which originated in supersymmetric gauge theory, provide the main tools; the problem probes which smooth 4-geometries can occur as (Euclidean) spacetimes.",
+  "references": [
+    {
+      "citation": "M. Furuta, Monopole equation and the 11/8-conjecture, Math. Res. Lett. 8, 279 (2001)",
+      "doi": "10.4310/MRL.2001.v8.n3.a5",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. J. Hopkins, J. Lin, X. D. Shi and Z. Xu, Intersection forms of spin 4-manifolds and the Pin(2)-equivariant Mahowald invariant (2018)",
+      "arxiv": "1812.04052",
+      "role": "partial-result",
+      "arxiv_title": "Intersection Forms of Spin 4-Manifolds and the Pin(2)-Equivariant Mahowald Invariant"
+    },
+    {
+      "citation": "E. Witten, Monopoles and four-manifolds, Math. Res. Lett. 1, 769 (1994)",
+      "arxiv": "hep-th/9411102",
+      "role": "background",
+      "arxiv_title": "Monopoles and Four-Manifolds"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Furuta (2001) proved the 10/8 theorem b₂ ≥ (10/8)|σ| + 2 (σ ≠ 0); Hopkins–Lin–Shi–Xu (2018) improved the additive constant using Pin(2)-equivariant stable homotopy theory. The 11/8 bound remains unproved (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Furuta's 10/8 theorem via Pin(2)-equivariant Seiberg–Witten theory.",
+    "Hopkins–Lin–Shi–Xu: sharper bounds via the Pin(2)-equivariant Mahowald invariant."
+  ],
+  "known_limitations": [
+    "Equivariant stable homotopy methods appear insufficient on their own to reach 11/8."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review."
+  },
+  "tools": [
+    "Seiberg–Witten theory",
+    "equivariant stable homotopy theory",
+    "Bauer–Furuta invariants"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-009",
+    "OU-GEO-022"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "A central problem of 4-manifold topology whose tools come from gauge theory; its relevance to physical unification is indirect.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-defining open problem in smooth 4-manifold topology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

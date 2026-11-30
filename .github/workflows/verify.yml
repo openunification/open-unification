@@ -1,0 +1,148 @@
+# UNTRUSTED verification of pull requests.
+# - Trigger: pull_request (forks get a read-only GITHUB_TOKEN and no secrets).
+# - Every protected path (verifier, statements, schema, tools, ledger, governance) is restored from the BASE branch
+#   before anything runs, so a PR cannot change the rules it is judged by. guard.yml independently fails PRs that
+#   touch protected paths, which covers attempts to edit this workflow file.
+# - Results are advisory. Acceptance and scoring are separate maintainer actions.
+name: verify
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: validate database and detect submissions
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      lean: ${{ steps.detect.outputs.lean }}
+      symbolic: ${{ steps.detect.outputs.symbolic }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Restore protected paths from base branch
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git checkout "$BASE_SHA" -- tools schema verification formal governance ledger graph tests site package.json package-lock.json
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Validate database (base-branch validator, PR data)
+        run: node tools/validate.mjs
+      - name: Detect changed submissions
+        id: detect
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          dirs=$(git diff --name-only "$BASE_SHA"...HEAD -- submissions | awk -F/ 'NF>=4 {print $1"/"$2"/"$3}' | sort -u | grep -E '^submissions/OU-[A-Z]+-[0-9]{3}/[A-Za-z0-9-]+$' || true)
+          lean=""; sym=""
+          for d in $dirs; do
+            [ -f "$d/submission.json" ] || continue
+            tier=$(node -e "console.log(JSON.parse(require('fs').readFileSync('$d/submission.json','utf8')).verification.tier)")
+            case "$tier" in 1) lean="$lean $d";; 2|3) sym="$sym $d";; esac
+          done
+          echo "lean=$(echo $lean | xargs)" >> "$GITHUB_OUTPUT"
+          echo "symbolic=$(echo $sym | xargs)" >> "$GITHUB_OUTPUT"
+          echo "Lean submissions: ${lean:-none}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Symbolic/computational submissions: ${sym:-none}" >> "$GITHUB_STEP_SUMMARY"
+
+  lean:
+    name: tier 1 — Lean kernel check
+    needs: validate
+    if: needs.validate.outputs.lean != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out trusted base branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Check out PR (data only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: pr
+          persist-credentials: false
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: trusted/formal/.lake
+          key: lake-${{ runner.os }}-${{ hashFiles('trusted/formal/lake-manifest.json', 'trusted/formal/lean-toolchain', 'trusted/formal/OpenUnification/**') }}
+          restore-keys: lake-${{ runner.os }}-
+      - name: Build trusted environment
+        working-directory: trusted/formal
+        run: |
+          lake exe cache get
+          lake build
+      - name: Verify submissions
+        env:
+          DIRS: ${{ needs.validate.outputs.lean }}
+        run: |
+          status=0
+          mkdir -p verdicts
+          for d in $DIRS; do
+            name=$(echo "$d" | tr '/' '_')
+            # The trusted checker runs from the base checkout; only the submission directory comes from the PR.
+            timeout 1500 python3 trusted/verification/lean/check_submission.py "pr/$d" --trusted-root trusted --json "verdicts/$name.json" || status=1
+            python3 -c "import json,sys;r=json.load(open('verdicts/$name.json'));print(f\"### {r['submission']}\n\n**{'PASS' if r['passed'] else 'FAIL'}** — statement \`{r.get('statement')}\`, axioms {r.get('axioms')}\n\n\" + ''.join(f'- {e}\n' for e in r['errors']))" >> "$GITHUB_STEP_SUMMARY"
+          done
+          exit $status
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: lean-verdicts
+          path: verdicts/
+
+  symbolic:
+    name: tier 2/3 — symbolic and computational reproduction
+    needs: validate
+    if: needs.validate.outputs.symbolic != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: pr
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --no-cache-dir -r trusted/verification/symbolic/requirements.txt
+      - name: Run derivations
+        env:
+          DIRS: ${{ needs.validate.outputs.symbolic }}
+        run: |
+          status=0
+          mkdir -p verdicts
+          for d in $DIRS; do
+            name=$(echo "$d" | tr '/' '_')
+            python trusted/verification/symbolic/run_derivation.py "pr/$d" --json "verdicts/$name.json" || status=1
+            python -c "import json;r=json.load(open('verdicts/$name.json'));print(f\"### {r['submission']}\n\n**{'PASS' if r['passed'] else 'FAIL'}** checks: {r['checks']}\n\n\" + ''.join(f'- {e}\n' for e in r['errors']))" >> "$GITHUB_STEP_SUMMARY"
+          done
+          exit $status
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: symbolic-verdicts
+          path: verdicts/

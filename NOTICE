@@ -1,0 +1,12 @@
+Open Unification
+Copyright 2026 Open Unification contributors
+
+This product includes software developed by the Open Unification contributors, licensed under the Apache License,
+Version 2.0. Problem records and documentation are licensed under CC BY 4.0.
+
+Third-party components distributed with the built website:
+- KaTeX (https://katex.org/), MIT License, Copyright (c) 2013-2020 Khan Academy and other contributors.
+
+Design inspiration (no code copied): the participation model of Left to Solve / open-math-agents (Apache-2.0),
+statement-annotation practices of google-deepmind/formal-conjectures (Apache-2.0), and Physlib (Apache-2.0).
+Mathlib (Apache-2.0) is a build-time dependency of formal/ and is not redistributed in this repository.

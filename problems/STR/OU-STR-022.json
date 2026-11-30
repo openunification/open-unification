@@ -1,0 +1,74 @@
+{
+  "id": "OU-STR-022",
+  "title": "Formalization: modular invariance of the bosonic string one-loop integrand",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "Prove in Lean 4 that the one-loop closed bosonic string vacuum amplitude integrand $\\tau_2^{-12}|\\eta(\\tau)|^{-48}\\,d^2\\tau/\\tau_2^2$ on the upper half-plane is invariant under the modular group $SL(2,\\mathbb{Z})$, using the transformation laws of the Dedekind eta function.",
+    "formal": "With $\\tau=\\tau_1+i\\tau_2$, $\\eta(\\tau)=q^{1/24}\\prod_{n\\ge1}(1-q^n)$, prove that $F(\\tau)=\\tau_2^{-12}|\\eta(\\tau)|^{-48}$ satisfies $F(\\tau+1)=F(\\tau)$ and $F(-1/\\tau)=|\\tau|^{24}\\cdot|\\tau|^{-24}F(\\tau)=F(\\tau)$, using $\\eta(\\tau+1)=e^{i\\pi/12}\\eta(\\tau)$, $\\eta(-1/\\tau)=\\sqrt{-i\\tau}\\,\\eta(\\tau)$ and $\\operatorname{Im}(-1/\\tau)=\\tau_2/|\\tau|^2$; and that $d\\tau_1d\\tau_2/\\tau_2^2$ is $SL(2,\\mathbb{Z})$-invariant."
+  },
+  "definitions": [
+    "Dedekind eta function; modular group; fundamental domain."
+  ],
+  "assumptions": [
+    "Bosonic string in 26 flat dimensions (24 transverse oscillators)."
+  ],
+  "physical_interpretation": "Modular invariance restricts the integration to a fundamental domain, removing the ultraviolet region and explaining the UV finiteness of the one-loop string amplitude (up to the tachyon IR divergence).",
+  "references": [
+    {
+      "citation": "D. Tong, Lectures on String Theory (2009)",
+      "arxiv": "0908.0333",
+      "role": "background",
+      "arxiv_title": "Lectures on String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; relies on the classical eta transformation law. Whether Mathlib contains the eta function and its $S$-transformation requires verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The $S$-transformation of η follows from Poisson summation or Jacobi's triple product."
+  ],
+  "known_limitations": [
+    "If the η $S$-law is absent from Mathlib, it must be proved first (more substantial)."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (UpperHalfPlane, ModularGroup, modular forms)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-004",
+    "OU-STR-017",
+    "OU-STR-019"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure; formal handle on the modular-invariance mechanism behind string UV finiteness at one loop.",
+  "points": {
+    "value": 50,
+    "rationale": "Middle of C range; difficulty depends on Mathlib's eta-function coverage."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

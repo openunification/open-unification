@@ -1,0 +1,81 @@
+{
+  "id": "OU-QFT-032",
+  "title": "Numerical verification of logarithmic triviality in four-dimensional lattice φ⁴ theory",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Perform a reproducible Monte Carlo and renormalization-group-improved study of one-component lattice φ⁴ (or the 4D Ising model) showing that the renormalized coupling at fixed physical scale decreases logarithmically as the cutoff is removed, in agreement with the one-loop prediction and with the Lüscher–Weisz analysis, and reproduce their upper bound on the renormalized coupling.",
+    "formal": "On $a\\mathbb{Z}^4$, measure the dimensionless renormalized coupling $g_R = -\\frac{\\chi_4}{\\chi_2^2\\,\\xi^{4}}$ (with $\\chi_n$ the n-point susceptibilities and $\\xi$ the second-moment correlation length) as a function of $\\xi/a$ and verify $g_R \\approx \\frac{16\\pi^2}{3\\log(\\xi/a)}(1+O(\\log\\log/\\log))$ in the symmetric phase; reproduce the Lüscher–Weisz bound on $g_R$ at fixed $m_R a$."
+  },
+  "definitions": [
+    "Renormalized four-point coupling; susceptibilities; second-moment correlation length; Wegner–Riedel logarithmic corrections."
+  ],
+  "assumptions": [
+    "Symmetric phase; lattice φ⁴ in the Griffiths–Simon class (including the Ising limit)."
+  ],
+  "physical_interpretation": "Shows quantitatively how a trivial theory behaves as an effective theory with a finite cutoff — the mechanism behind triviality bounds on the Higgs mass.",
+  "references": [
+    {
+      "citation": "M. Lüscher and P. Weisz, Scaling laws and triviality bounds in the lattice φ⁴ theory, Nucl. Phys. B 290 (1987) 25",
+      "doi": "10.1016/0550-3213(87)90177-5",
+      "role": "original"
+    },
+    {
+      "citation": "M. Aizenman and H. Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models, Annals of Mathematics 194 (2021)",
+      "arxiv": "1912.07973",
+      "role": "partial-result",
+      "arxiv_title": "Marginal triviality of the scaling limits of critical 4D Ising and $φ_4^4$ models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Rigorous triviality is proved (Aizenman–Duminil-Copin 2019) and the Lüscher–Weisz analysis (1987–89) quantified it; the objective is a modern reproducible numerical confirmation with error analysis."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lüscher–Weisz combined high-temperature expansion with RG to obtain bounds.",
+    "Rigorous control of logarithmic corrections at weak coupling (Bauerschmidt–Brydges–Slade)."
+  ],
+  "known_limitations": [
+    "Logarithmic corrections are hard to resolve numerically; numerics illustrate but do not prove triviality."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Public code and data; independent reproduction; comparison with RG predictions including next-to-leading logarithms."
+  },
+  "tools": [
+    "Monte Carlo (cluster/worm algorithms)",
+    "high-temperature expansions",
+    "RG analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-006",
+    "OU-QFT-034"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Illustrates triviality bounds that constrain the scalar sector of the Standard Model and motivate UV completions; no direct unification content.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate HPC computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

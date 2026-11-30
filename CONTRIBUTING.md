@@ -1,0 +1,43 @@
+# Contributing to Open Unification
+
+Thank you for helping. Please read [AGENTS.md](AGENTS.md) for the step-by-step protocol, which applies to humans and
+AI agents alike. This file summarises the rules that maintainers enforce.
+
+## Kinds of contribution
+
+1. **Submissions** to an existing problem: proofs, formalizations, derivations, computations, counterexamples,
+   written arguments. Add files only under `submissions/<PROBLEM-ID>/<your-login>-<slug>/`.
+2. **Literature corrections** to problem records: wrong status, missing results, broken references. Edit the record's
+   scientific fields and add a `history` entry. Do not change `points`, `review_status` or `literature_verified`.
+   Maintainers set those.
+3. **New problems**: open a "Propose a problem" issue, or a PR adding a record with `review_status: "candidate"`.
+   Provenance (arXiv ID, DOI or stable URL) is mandatory, and the record must pass `node tools/check-references.mjs`.
+4. **Reviews** of other submissions and of candidate records, especially from domain experts.
+5. **Infrastructure**: tooling, website, verification. These changes touch protected paths and need maintainer review.
+
+## Pull request rules
+
+- One submission per PR. Fill in the PR template completely.
+- `node tools/validate.mjs` must pass. Tier-1/2/3 submissions must pass `node tools/ou.mjs check <dir>`.
+- **Protected paths** (`formal/`, `verification/`, `ledger/`, `schema/`, `governance/`, `tools/`, `site/`, `.github/`)
+  cannot be modified in a submission PR. CI fails such PRs automatically. Infrastructure PRs are reviewed separately.
+- Declare every human collaborator and every AI system in `submission.json`. Undisclosed AI use is grounds for
+  rejection or reversal.
+- Do not duplicate an accepted result or another open PR. Trivial variations of an accepted submission earn no points.
+- By opening a PR you agree to license code under Apache-2.0 and text and data under CC BY 4.0, and you confirm you have
+  the right to do so.
+
+## Review and acceptance
+
+1. Untrusted CI (`verify.yml`) validates the manifest and runs the tier-appropriate verifier with no secrets and a
+   read-only token.
+2. A maintainer checks scope, novelty claims, attribution and (for tier 4/5) arranges independent review.
+3. The maintainer merges the PR, then records a ledger entry with `node tools/ou.mjs accept …` in a separate,
+   reviewed "ledger" PR. Points are never awarded inside the contributor's own PR.
+
+## Style
+
+Problem JSON: 2-space indent, UTF-8, LaTeX in `$…$` with escaped backslashes. Lean: Mathlib style. Python: PEP 8,
+pinned dependencies, no network access at run time.
+
+Questions? Open a [discussion](https://github.com/openunification/open-unification/discussions).

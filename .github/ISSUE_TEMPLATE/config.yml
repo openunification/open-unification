@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and collaboration
+    url: https://github.com/openunification/open-unification/discussions
+    about: Ask questions, propose collaborations, volunteer as a reviewer.
+  - name: Security vulnerability
+    url: https://github.com/openunification/open-unification/security/advisories/new
+    about: Report privately. Do not open a public issue.

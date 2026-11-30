@@ -1,0 +1,79 @@
+{
+  "id": "OU-GR-030",
+  "title": "Numerical investigation of AdS turbulent instability and islands of stability",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce the Bizoń–Rostworowski weakly turbulent instability of AdS4 for the spherically symmetric Einstein–massless scalar system, and map collapse time versus amplitude, including the small-amplitude scaling t_H ∝ ε^{-2} and the existence of non-collapsing (time-periodic) data.",
+    "formal": "For Gaussian-type data of amplitude $\\varepsilon$ in global AdS$_4$ with reflecting boundary conditions, compute the horizon-formation time $t_H(\\varepsilon)$, test $t_H\\sim\\varepsilon^{-2}$ as $\\varepsilon\\to0$, and identify data families (e.g. near single-mode) that do not collapse over times $\\gg\\varepsilon^{-2}$."
+  },
+  "definitions": [
+    "Energy cascade: transfer of energy to high-frequency eigenmodes of the linearized problem (fully resonant spectrum)."
+  ],
+  "assumptions": [
+    "Spherical symmetry; massless scalar; global AdS$_4$."
+  ],
+  "physical_interpretation": "Energy cascades in AdS model thermalization in holographic duals.",
+  "references": [
+    {
+      "citation": "P. Bizoń and A. Rostworowski, Weakly turbulent instability of anti-de Sitter spacetime, Phys. Rev. Lett. 107 (2011)",
+      "arxiv": "1104.3702",
+      "role": "original",
+      "arxiv_title": "On weakly turbulent instability of anti-de Sitter space"
+    },
+    {
+      "citation": "G. Moschidis, A proof of the instability of AdS for the Einstein–null dust system with an inner mirror (2017)",
+      "arxiv": "1704.08681",
+      "role": "partial-result",
+      "arxiv_title": "A proof of the instability of AdS for the Einstein--null dust system with an inner mirror"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Numerical results widely reproduced; the small-amplitude limit and stability islands remain debated in the literature (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bizoń–Rostworowski (2011) original numerics; rigorous results for related models by Moschidis."
+  ],
+  "known_limitations": [
+    "Long-time integration requires very high resolution; numerical evidence is not proof."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, convergence tests, comparison with resonant (two-time framework) approximations."
+  },
+  "tools": [
+    "pseudo-spectral methods",
+    "Python/Julia"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-008"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Provides numerical evidence bearing on the stability of the backgrounds used in holography.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial computational investigation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

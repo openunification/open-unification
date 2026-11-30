@@ -1,0 +1,81 @@
+{
+  "id": "OU-QFT-022",
+  "title": "Formalize the Dirac gamma-matrix trace identities in four dimensions",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify, for the Dirac (or Weyl) representation of the Clifford algebra Cl(1,3) by 4×4 complex matrices, the anticommutation relations and the standard trace identities used in Feynman-diagram calculations.",
+    "formal": "With $\\eta=\\mathrm{diag}(1,-1,-1,-1)$ and explicit $\\gamma^\\mu\\in M_4(\\mathbb{C})$: (i) $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}\\mathbb{1}$; (ii) $\\operatorname{tr}\\mathbb{1}=4$; (iii) $\\operatorname{tr}(\\gamma^\\mu\\gamma^\\nu)=4\\eta^{\\mu\\nu}$; (iv) the trace of a product of an odd number of gamma matrices vanishes; (v) $\\operatorname{tr}(\\gamma^\\mu\\gamma^\\nu\\gamma^\\rho\\gamma^\\sigma)=4(\\eta^{\\mu\\nu}\\eta^{\\rho\\sigma}-\\eta^{\\mu\\rho}\\eta^{\\nu\\sigma}+\\eta^{\\mu\\sigma}\\eta^{\\nu\\rho})$; (vi) $\\gamma^5=i\\gamma^0\\gamma^1\\gamma^2\\gamma^3$ satisfies $(\\gamma^5)^2=\\mathbb{1}$, $\\{\\gamma^5,\\gamma^\\mu\\}=0$, $\\operatorname{tr}\\gamma^5=0$."
+  },
+  "definitions": [
+    "Clifford algebra Cl(1,3); Dirac representation $\\gamma^0=\\begin{pmatrix}\\mathbb{1}&0\\\\0&-\\mathbb{1}\\end{pmatrix}$, $\\gamma^i=\\begin{pmatrix}0&\\sigma^i\\\\-\\sigma^i&0\\end{pmatrix}$."
+  ],
+  "assumptions": [
+    "Mostly-minus metric signature (the identities change by signs in the mostly-plus convention)."
+  ],
+  "physical_interpretation": "These identities are used in essentially every QED and electroweak cross-section calculation; their verification is a natural low-level benchmark for formalized physics.",
+  "references": [
+    {
+      "citation": "P. A. M. Dirac, The quantum theory of the electron, Proc. R. Soc. Lond. A 117 (1928) 610",
+      "doi": "10.1098/rspa.1928.0023",
+      "role": "original"
+    },
+    {
+      "citation": "C. C. Nishi, Simple derivation of general Fierz-type identities, Am. J. Phys. 73 (2005) 1160",
+      "arxiv": "hep-ph/0412245",
+      "role": "background",
+      "arxiv_title": "Simple derivation of general Fierz-type identities"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established elementary results. Explicit matrix computations are directly checkable in Lean/Mathlib (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Items (i)–(iv) and (vi) follow by finite matrix computation; (v) follows from (i) and cyclicity of the trace, or by direct computation over 256 index choices."
+  ],
+  "known_limitations": [
+    "Representation-independence (any representation of Cl(1,3) on C⁴ is equivalent) is a separate, harder statement."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (e.g. by `decide`/`norm_num`/`simp` over explicit matrices) kernel-checked against Mathlib; SymPy cross-check optional."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-021",
+    "OU-XT-006"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Infrastructure for verified perturbative computations in the Standard Model; no direct unification content.",
+  "points": {
+    "value": 20,
+    "rationale": "Elementary formalization at the bottom of the C range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

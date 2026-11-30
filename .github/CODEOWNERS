@@ -1,0 +1,10 @@
+# Protected paths: changes require review by the founding maintainer.
+*                    @mjg397
+/.github/            @mjg397
+/formal/             @mjg397
+/verification/       @mjg397
+/ledger/             @mjg397
+/schema/             @mjg397
+/governance/         @mjg397
+/tools/              @mjg397
+/site/               @mjg397

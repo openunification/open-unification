@@ -1,0 +1,80 @@
+{
+  "id": "OU-QFT-025",
+  "title": "Benchmark: one-loop beta function and asymptotic freedom of SU(N) Yang–Mills with fermions",
+  "category": "QFT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the one-loop beta function of SU(N) gauge theory with n_f Dirac fermions in the fundamental representation, β(g) = −(g³/16π²)(11N/3 − 2n_f/3), and the resulting asymptotic-freedom condition n_f < 11N/2 (n_f ≤ 16 for N = 3).",
+    "formal": "$\\mu\\frac{dg}{d\\mu} = -\\frac{b_0 g^3}{16\\pi^2}+O(g^5)$ with $b_0=\\frac{11}{3}C_2(G)-\\frac{4}{3}T(R)\\,n_f$, $C_2(SU(N))=N$, $T(\\mathrm{fund})=\\tfrac12$; hence $b_0=\\frac{11N-2n_f}{3}>0 \\iff n_f<\\tfrac{11N}{2}$."
+  },
+  "definitions": [
+    "Quadratic Casimir $C_2(G)$; Dynkin index $T(R)$; background-field method."
+  ],
+  "assumptions": [
+    "Dimensional regularization; minimal subtraction; massless (or mass-independent scheme) fermions."
+  ],
+  "physical_interpretation": "Asymptotic freedom explains why quarks behave as nearly free particles at high momentum transfer while being confined at low energies (Nobel Prize 2004).",
+  "references": [
+    {
+      "citation": "D. J. Gross and F. Wilczek, Ultraviolet behavior of non-abelian gauge theories, Phys. Rev. Lett. 30 (1973) 1343",
+      "doi": "10.1103/PhysRevLett.30.1343",
+      "role": "original"
+    },
+    {
+      "citation": "H. D. Politzer, Reliable perturbative results for strong interactions?, Phys. Rev. Lett. 30 (1973) 1346",
+      "doi": "10.1103/PhysRevLett.30.1346",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result (1973)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Two-loop coefficient $b_1 = \\frac{34}{3}N^2-\\frac{10}{3}N n_f-\\frac{N^2-1}{N}n_f$ is a natural extension (scheme-independent)."
+  ],
+  "known_limitations": [
+    "Only the first two coefficients are scheme independent."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      1
+    ],
+    "requirements": "Symbolic derivation (SymPy/FORM) of the one-loop coefficient from the gluon self-energy or background-field effective action; the inequality $b_0>0\\iff n_f<11N/2$ is Lean-checkable."
+  },
+  "tools": [
+    "SymPy",
+    "FORM",
+    "Lean 4"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-001",
+    "OU-QFT-005"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Running couplings are the basic input to gauge-coupling unification analyses; this benchmark checks the infrastructure for such computations.",
+  "points": {
+    "value": 10,
+    "rationale": "Standard benchmark computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

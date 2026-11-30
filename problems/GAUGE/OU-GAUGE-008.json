@@ -1,0 +1,86 @@
+{
+  "id": "OU-GAUGE-008",
+  "title": "The electroweak hierarchy problem and naturalness (speculative framing)",
+  "category": "GAUGE",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established, precisely formulated conjecture: is there a mechanism (symmetry, dynamics, anthropic selection, or a reformulated notion of naturalness) that explains why the Higgs mass parameter is some 16–17 orders of magnitude below the Planck scale despite its quadratic sensitivity to heavy thresholds? The problem is widely discussed in the literature, but its formulation depends on criteria of naturalness that are themselves contested, so it is recorded here as class F.",
+    "formal": null
+  },
+  "definitions": [
+    "Technical naturalness ('t Hooft): a small parameter is natural if setting it to zero enhances the symmetry.",
+    "Fine-tuning measures, e.g. the Barbieri–Giudice sensitivity Δ = max |∂ log m_Z² / ∂ log p_i|."
+  ],
+  "assumptions": [
+    "Effective field theory reasoning with heavy new physics coupled to the Higgs sector."
+  ],
+  "physical_interpretation": "Concerns the stability of the electroweak scale against quantum corrections from heavier physics; motivated supersymmetry, compositeness and extra dimensions at the TeV scale.",
+  "references": [
+    {
+      "citation": "G. F. Giudice, Naturally speaking: the naturalness criterion and physics at the LHC (2008)",
+      "arxiv": "0801.2562",
+      "role": "review",
+      "arxiv_title": "Naturally Speaking: The Naturalness Criterion and Physics at the LHC"
+    },
+    {
+      "citation": "G. F. Giudice, Naturalness after LHC8, PoS EPS-HEP2013 (2013) 163",
+      "arxiv": "1307.7879",
+      "role": "status",
+      "arxiv_title": "Naturalness after LHC8"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative and unresolved. LHC searches have not found the TeV-scale new physics predicted by the most popular natural scenarios, prompting re-examination of the naturalness criterion itself (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Veltman's one-loop observation that the quadratic sensitivity is proportional to a combination of the form m_H² + 2m_W² + m_Z² − 4m_t² (benchmark computation).",
+    "Proposed mechanisms: low-scale supersymmetry, composite Higgs, relaxion, anthropic/landscape arguments."
+  ],
+  "known_limitations": [
+    "No agreed precise mathematical statement; the quadratic divergence is regularization dependent, and the physical content resides in sensitivity to heavy thresholds.",
+    "Any ‘solution’ is model-dependent and ultimately empirical."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Arguments subject to expert review and experimental tests; no formal resolution criterion exists."
+  },
+  "tools": [
+    "effective field theory",
+    "renormalization group",
+    "model building"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-007",
+    "OU-GAUGE-021",
+    "OU-GAUGE-022"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Naturalness reasoning has strongly shaped expectations for physics beyond the Standard Model; whether that reasoning is reliable is itself the open question.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F: speculative/ill-posed as a mathematical problem; no points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "OU-GR-032",
+  "title": "Compute Kerr quasinormal modes via Leaver's continued fraction and test mode stability numerically",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement Leaver's continued-fraction method for the Teukolsky equation, reproduce published Kerr quasinormal-mode frequencies (e.g. Schwarzschild ℓ=2 fundamental Mω ≈ 0.3737 − 0.0890i), and scan the subextremal range for absence of growing modes, consistent with Whiting's and Teixeira da Costa's mode-stability theorems.",
+    "formal": "For spin weight $s=-2$, $\\ell=2,3$, $m=-\\ell..\\ell$, overtone $n\\le3$, compute $M\\omega_{\\ell mn}(a/M)$ for $a/M\\in[0,0.999]$ to 8 significant digits, compare with Berti–Cardoso–Starinets tables, and confirm $\\mathrm{Im}\\,\\omega<0$ throughout."
+  },
+  "definitions": [
+    "Quasinormal modes: solutions with ingoing condition at the horizon and outgoing at infinity."
+  ],
+  "assumptions": [
+    "Kerr background; Teukolsky master equation."
+  ],
+  "physical_interpretation": "Ringdown frequencies are used in black-hole spectroscopy tests of GR.",
+  "references": [
+    {
+      "citation": "E. W. Leaver, An analytic representation for the quasi-normal modes of Kerr black holes, Proc. R. Soc. Lond. A 402 (1985) 285",
+      "doi": "10.1098/rspa.1985.0119",
+      "role": "original"
+    },
+    {
+      "citation": "E. Berti, V. Cardoso and A. O. Starinets, Quasinormal modes of black holes and black branes, Class. Quantum Grav. 26 (2009)",
+      "arxiv": "0905.2975",
+      "role": "review",
+      "arxiv_title": "Quasinormal modes of black holes and black branes"
+    },
+    {
+      "citation": "B. F. Whiting, Mode stability of the Kerr black hole, J. Math. Phys. 30 (1989) 1301",
+      "doi": "10.1063/1.528308",
+      "role": "original"
+    },
+    {
+      "citation": "R. Teixeira da Costa, Mode stability for the Teukolsky equation on extremal and subextremal Kerr spacetimes, Comm. Math. Phys. (2020)",
+      "arxiv": "1910.02854",
+      "role": "partial-result",
+      "arxiv_title": "Mode stability for the Teukolsky equation on extremal and subextremal Kerr spacetimes"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established: Leaver (1985); tables in Berti–Cardoso–Starinets; mode stability proven (Whiting 1989; Teixeira da Costa 2019)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Schwarzschild $\\ell=2$, $n=0$: $M\\omega\\approx0.37367-0.08896i$."
+  ],
+  "known_limitations": [
+    "Near-extremal and high overtones require care (branch cuts, convergence)."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, convergence in continued-fraction depth, comparison with published tables."
+  },
+  "tools": [
+    "Python/mpmath",
+    "qnm package"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-004",
+    "OU-GR-034"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Ringdown tests constrain deviations from Kerr predicted by some extensions of GR.",
+  "points": {
+    "value": 100,
+    "rationale": "Moderate computational benchmark-style investigation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Trusted verification environment. Contributors must not modify this directory in submission PRs
+# (enforced by CODEOWNERS + the check-protected-paths CI job).
+name = "OpenUnification"
+defaultTargets = ["OpenUnification"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "OpenUnification"

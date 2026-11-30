@@ -1,0 +1,85 @@
+{
+  "id": "OU-GEO-019",
+  "title": "The Strominger–Yau–Zaslow conjecture: special Lagrangian torus fibrations",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that Calabi–Yau manifolds near a large complex structure limit admit (possibly singular) special Lagrangian torus fibrations, and that mirror manifolds are obtained by dualizing the torus fibres, as conjectured by Strominger, Yau and Zaslow.",
+    "formal": "For a maximally degenerating family $X_t$ of Calabi–Yau $n$-folds with Ricci-flat Kähler metrics $\\omega_t$, show that for $|t|$ small there is a fibration $f:X_t\\to B$ whose generic fibres are special Lagrangian $T^n$ (with respect to $\\omega_t$ and holomorphic volume form $\\Omega_t$) on the complement of a set of small measure, and that the mirror is obtained by fibrewise T-duality with appropriate corrections."
+  },
+  "definitions": [
+    "Special Lagrangian: Lagrangian L with Im(e^{iθ}Ω)|_L = 0.",
+    "Large complex structure limit: maximal unipotent monodromy degeneration."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Geometric interpretation of mirror symmetry as T-duality on D-brane moduli spaces.",
+  "references": [
+    {
+      "citation": "A. Strominger, S.-T. Yau and E. Zaslow, Mirror symmetry is T-duality, Nucl. Phys. B 479, 243 (1996)",
+      "arxiv": "hep-th/9606040",
+      "role": "original",
+      "arxiv_title": "Mirror Symmetry is T-Duality"
+    },
+    {
+      "citation": "M. Gross and B. Siebert, From real affine geometry to complex geometry, Ann. of Math. 174, 1301 (2011)",
+      "arxiv": "math/0703822",
+      "role": "partial-result",
+      "arxiv_title": "From real affine geometry to complex geometry"
+    },
+    {
+      "citation": "Y. Li, Metric SYZ conjecture and non-archimedean geometry (2020)",
+      "arxiv": "2007.01384",
+      "role": "partial-result",
+      "arxiv_title": "Metric SYZ conjecture and non-archimedean geometry"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the Gross–Siebert program gives an algebro-geometric version; Yang Li and others proved metric versions (fibrations on most of the manifold) for certain families such as Fermat-type hypersurfaces; the full conjecture is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Gross–Siebert: reconstruction of mirrors from affine manifolds with singularities.",
+    "Y. Li: metric SYZ conjecture on large subsets for certain degenerations."
+  ],
+  "known_limitations": [
+    "Singular fibres and their behaviour are not fully understood in dimension ≥ 3."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review."
+  },
+  "tools": [
+    "geometric analysis",
+    "non-archimedean geometry",
+    "tropical geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-018"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Geometric understanding of a string duality; no direct unification claim.",
+  "points": {
+    "value": 900,
+    "rationale": "Major sharply posed geometric conjecture; recorded as B because it is one route to the broader mirror-symmetry program."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

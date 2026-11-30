@@ -1,0 +1,86 @@
+{
+  "id": "OU-QFT-003",
+  "title": "Existence or triviality of continuum quantum electrodynamics in four dimensions",
+  "category": "QFT",
+  "classification": "A",
+  "statement": {
+    "informal": "Decide rigorously whether four-dimensional quantum electrodynamics (an abelian U(1) gauge field coupled to charged Dirac fermions) admits a non-trivial continuum limit, or whether — as suggested by the Landau pole of the one-loop running coupling — every continuum limit of the regularized theory has vanishing renormalized charge.",
+    "formal": "Let $\\{\\mu_{a,e_0}\\}$ be lattice QED measures (lattice spacing $a$, bare charge $e_0$, fermion mass tuned so that $m_R a \\to 0$). Determine whether there exist bare-parameter trajectories along which the Schwinger functions converge as $a \\to 0$ to Osterwalder–Schrader-positive limits with renormalized charge $e_R > 0$, or prove that every such limit has $e_R = 0$."
+  },
+  "definitions": [
+    "Landau pole: the scale $\\Lambda_L \\sim m\\,\\exp(6\\pi^2/e^2)$ (one loop, one Dirac fermion) at which the perturbative running coupling diverges.",
+    "Triviality: the continuum limit exists only as a free theory."
+  ],
+  "assumptions": [
+    "Euclidean lattice regularization (e.g. non-compact gauge action with Wilson or staggered fermions) or any other admissible regularization."
+  ],
+  "physical_interpretation": "QED is the most precisely tested physical theory, but it is only known as a perturbative expansion or effective theory. If continuum QED is trivial, the electromagnetic (hypercharge) sector of the Standard Model cannot be a fundamental QFT on its own and must be embedded in a larger structure at very high energies.",
+  "references": [
+    {
+      "citation": "M. Göckeler, R. Horsley, V. Linke, P. Rakow, G. Schierholz and H. Stüben, Is there a Landau pole problem in QED?, Phys. Rev. Lett. 80 (1998) 4119",
+      "arxiv": "hep-th/9712244",
+      "role": "partial-result",
+      "arxiv_title": "Is there a Landau Pole Problem in QED?"
+    },
+    {
+      "citation": "J. Schwinger, On gauge invariance and vacuum polarization, Phys. Rev. 82 (1951) 664",
+      "doi": "10.1103/PhysRev.82.664",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. One-loop and higher-order perturbation theory exhibit a Landau pole; lattice studies (e.g. Göckeler et al. 1998) indicate that chiral symmetry breaking intervenes before the Landau pole is reached and that the renormalized coupling vanishes in the continuum limit, but there is no proof (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous triviality results for φ⁴ (OU-QFT-006) provide the template for a possible triviality proof.",
+    "Lattice Monte Carlo evidence for triviality of non-compact lattice QED with dynamical fermions."
+  ],
+  "known_limitations": [
+    "Fermions make random-current/correlation-inequality techniques used for φ⁴ unavailable.",
+    "The Landau pole lies far above the Planck scale for physical couplings, so the question is of mathematical rather than direct phenomenological significance."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      3
+    ],
+    "requirements": "A proof (either direction) subject to expert review; numerical studies count only as supporting evidence."
+  },
+  "tools": [
+    "lattice gauge theory",
+    "constructive QFT",
+    "renormalization group",
+    "Monte Carlo simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-002",
+    "OU-QFT-006",
+    "OU-QFT-034"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Triviality of U(1) gauge theory is one of the standard arguments that the Standard Model needs a UV completion (e.g. embedding of hypercharge into a non-abelian group or coupling to gravity). Settling it would make that argument rigorous; it does not by itself determine the completion.",
+  "points": {
+    "value": 3000,
+    "rationale": "Long-standing, literature-recognized open problem; less central than the Yang–Mills problem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

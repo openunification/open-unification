@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openunification.github.io/open-unification/schema/ledger-entry.schema.json",
+  "title": "Points ledger entry (one JSON object per line in ledger/ledger.jsonl). Append-only, hash-chained, written only by tools/ou.mjs accept|reverse under maintainer credentials.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["seq", "date", "action", "submission", "problem", "type", "points", "recipients", "contributors", "ai_models", "approved_by", "evidence", "demonstration", "prev_hash"],
+  "properties": {
+    "seq": { "type": "integer", "minimum": 1 },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "action": { "enum": ["award", "reversal"] },
+    "reverses": { "type": "integer", "minimum": 1 },
+    "submission": { "type": "string", "pattern": "^submissions/OU-[A-Z]+-[0-9]{3}/[A-Za-z0-9-]+$" },
+    "problem": { "type": "string" },
+    "type": { "type": "string" },
+    "points": { "type": "integer" },
+    "recipients": {
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "additionalProperties": false, "required": ["github", "share"], "properties": { "github": { "type": "string" }, "share": { "type": "number", "minimum": 0, "maximum": 1 } } }
+    },
+    "contributors": { "type": "array", "items": { "type": "string" } },
+    "ai_models": { "type": "array", "items": { "type": "string" } },
+    "approved_by": { "type": "string" },
+    "pr": { "type": ["integer", "null"] },
+    "evidence": { "type": "string", "description": "Link or description of verification evidence (CI run, review record)." },
+    "demonstration": { "type": "boolean" },
+    "note": { "type": "string" },
+    "prev_hash": { "type": "string", "pattern": "^(GENESIS|[0-9a-f]{64})$" }
+  }
+}

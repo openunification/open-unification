@@ -1,0 +1,93 @@
+{
+  "id": "OU-GAUGE-024",
+  "title": "Origin of fermion masses and mixing (the flavour puzzle; speculative framing)",
+  "category": "GAUGE",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established precisely formulated conjecture: is there an underlying principle (horizontal symmetries, Froggatt–Nielsen charges, modular flavour symmetry, geometric localization, or a numerical relation such as Koide's formula for charged leptons) that determines the observed hierarchical fermion masses, CKM and PMNS mixing, from fewer parameters than the Standard Model's Yukawa matrices?",
+    "formal": null
+  },
+  "definitions": [
+    "Koide relation: (m_e + m_μ + m_τ)/(√m_e + √m_μ + √m_τ)² ≈ 2/3, an empirical numerical coincidence of unknown significance.",
+    "Froggatt–Nielsen mechanism: Yukawa hierarchies from powers of a small symmetry-breaking ratio."
+  ],
+  "assumptions": [
+    "Standard Model Yukawa sector with three generations."
+  ],
+  "physical_interpretation": "Most of the Standard Model's free parameters reside in the flavour sector; a principle reducing them would be a major advance in understanding.",
+  "references": [
+    {
+      "citation": "C. D. Froggatt and H. B. Nielsen, Hierarchy of quark masses, Cabibbo angles and CP violation, Nucl. Phys. B 147, 277 (1979)",
+      "doi": "10.1016/0550-3213(79)90316-X",
+      "role": "original"
+    },
+    {
+      "citation": "F. Feruglio, Are neutrino masses modular forms?, (2017)",
+      "arxiv": "1706.08749",
+      "role": "partial-result",
+      "arxiv_title": "Are neutrino masses modular forms?"
+    },
+    {
+      "citation": "A. Rivero and A. Gsponer, The strange formula of Dr. Koide (2005)",
+      "arxiv": "hep-ph/0505220",
+      "role": "background",
+      "arxiv_title": "The strange formula of Dr. Koide"
+    },
+    {
+      "citation": "C. Jarlskog, Commutator of the quark mass matrices in the standard electroweak model and a measure of maximal CP nonconservation, Phys. Rev. Lett. 55, 1039 (1985)",
+      "doi": "10.1103/PhysRevLett.55.1039",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative; many models fit the data but none is established, and numerical relations such as Koide's are not derived from any accepted theory."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Froggatt–Nielsen and modular-flavour models reproduce hierarchies with order-one coefficients."
+  ],
+  "known_limitations": [
+    "Large model space and few sharp predictions; numerical coincidences are prone to look-elsewhere effects.",
+    "No precise criterion distinguishes an explanation from a reparametrization."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Model proposals reviewed by experts and confronted with precision flavour data."
+  },
+  "tools": [
+    "group theory",
+    "model building",
+    "global fits"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-023",
+    "OU-GAUGE-025"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Flavour structure is often argued to originate in a UV framework (GUTs, compactification geometry); this remains a hope, not a result.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F: speculative, no points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

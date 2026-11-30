@@ -1,0 +1,79 @@
+{
+  "id": "OU-GEO-006",
+  "title": "Formalize Chern–Weil theory and integrality of the instanton number",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Chern–Weil theory for principal bundles with connection: for an invariant polynomial P, the form P(F_A) is closed and its de Rham class is independent of the connection A; and, as a corollary, for an SU(2) bundle over a closed oriented 4-manifold, the instanton number (1/8π²)∫ tr(F∧F) equals (up to the sign convention) the second Chern number c₂ ∈ ℤ.",
+    "formal": "For a principal $G$-bundle $P\\to M$ with connections $A_0,A_1$ and $\\mathrm{Ad}$-invariant polynomial $f$: $d f(F_{A})=0$ and $f(F_{A_1})-f(F_{A_0})=d\\,Tf(A_0,A_1)$; for $G=SU(2)$ and $\\dim M=4$ closed oriented, $\\frac{1}{8\\pi^2}\\int_M\\operatorname{tr}(F_A\\wedge F_A)=c_2(P)[M]\\in\\mathbb{Z}$."
+  },
+  "definitions": [
+    "Transgression form Tf(A₀,A₁) along the straight-line path of connections.",
+    "Instanton number: the integer topological charge of a gauge field configuration."
+  ],
+  "assumptions": [
+    "Smooth compact manifolds; G compact Lie group."
+  ],
+  "physical_interpretation": "Integrality of the topological charge underlies θ-vacua, instantons and the quantization of Chern–Simons levels.",
+  "references": [
+    {
+      "citation": "T. Eguchi, P. B. Gilkey and A. J. Hanson, Gravitation, gauge theories and differential geometry, Phys. Rept. 66, 213 (1980)",
+      "doi": "10.1016/0370-1573(80)90130-1",
+      "role": "review"
+    },
+    {
+      "citation": "A. A. Belavin, A. M. Polyakov, A. S. Schwartz and Yu. S. Tyupkin, Pseudoparticle solutions of the Yang–Mills equations, Phys. Lett. B 59, 85 (1975)",
+      "doi": "10.1016/0370-2693(75)90163-X",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established. Mathlib has differential forms only partially and lacks connections on principal bundles; definitions are needed."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The closedness and transgression formula are local computations once connections and curvature are defined."
+  ],
+  "known_limitations": [
+    "Integrality requires identifying the de Rham class with an integral characteristic class (e.g. via Chern classes defined topologically)."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (manifolds, differential forms)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-005",
+    "OU-GEO-007",
+    "OU-GEO-023"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Topological quantization of gauge fields is common to all gauge-theoretic frameworks; infrastructure only.",
+  "points": {
+    "value": 80,
+    "rationale": "Substantial formalization requiring new differential-geometric definitions."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

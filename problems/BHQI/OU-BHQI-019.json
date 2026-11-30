@@ -1,0 +1,102 @@
+{
+  "id": "OU-BHQI-019",
+  "title": "The fast scrambling conjecture",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Sekino and Susskind conjectured that black holes scramble information in a time $t_*\\sim\\frac{\\beta}{2\\pi}\\log S$ and that no physical system scrambles faster than logarithmically in its number of degrees of freedom. Give a precise formulation and prove the lower bound on scrambling time for a broad class of local or k-local quantum systems, and establish that black holes saturate it.",
+    "formal": "For a family of $N$-qudit Hamiltonians $H_N$ with bounded interaction norm per site and $k$-local interactions, show that the time $t_*$ after which any initially local perturbation has spread so that every subsystem of size $\\le N/2$ is nearly maximally entangled with the rest obeys $t_*\\ge c\\,\\log N$ for a constant $c>0$ depending on the interaction bound; and show that the out-of-time-order correlators of holographic black holes decay at $t_*=\\frac{\\beta}{2\\pi}\\log S+O(\\beta)$."
+  },
+  "definitions": [
+    "Scrambling: spreading of initially localized quantum information over all degrees of freedom, diagnosed by decay of out-of-time-order correlators or by decoupling.",
+    "Hayden–Preskill protocol: information thrown into an old black hole can be recovered from the radiation after roughly a scrambling time."
+  ],
+  "assumptions": [
+    "Bounded-norm $k$-local interactions with bounded degree, or appropriate generalizations."
+  ],
+  "physical_interpretation": "Determines how fast black holes can return information in the Hayden–Preskill protocol and characterizes black holes as extremal quantum information processors.",
+  "references": [
+    {
+      "citation": "P. Hayden, J. Preskill, Black holes as mirrors: quantum information in random subsystems, JHEP 09 (2007) 120",
+      "arxiv": "0708.4025",
+      "role": "original",
+      "arxiv_title": "Black holes as mirrors: quantum information in random subsystems"
+    },
+    {
+      "citation": "Y. Sekino, L. Susskind, Fast Scramblers, JHEP 10 (2008) 065",
+      "arxiv": "0808.2096",
+      "role": "original",
+      "arxiv_title": "Fast Scramblers"
+    },
+    {
+      "citation": "N. Lashkari, D. Stanford, M. Hastings, T. Osborne, P. Hayden, Towards the fast scrambling conjecture, JHEP 04 (2013) 022",
+      "arxiv": "1111.6580",
+      "role": "partial-result",
+      "arxiv_title": "Towards the fast scrambling conjecture"
+    },
+    {
+      "citation": "S. H. Shenker, D. Stanford, Black holes and the butterfly effect, JHEP 03 (2014) 067",
+      "arxiv": "1306.0622",
+      "role": "partial-result",
+      "arxiv_title": "Black holes and the butterfly effect"
+    },
+    {
+      "citation": "J. Maldacena, S. H. Shenker, D. Stanford, A bound on chaos, JHEP 08 (2016) 106",
+      "arxiv": "1503.01409",
+      "role": "original",
+      "arxiv_title": "A bound on chaos"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Lieb–Robinson-type arguments give logarithmic lower bounds for certain classes of interactions, and fast scrambling in time ~log N has been shown for some non-local models (Lashkari et al.). Holographic black holes scramble at $\\frac{\\beta}{2\\pi}\\log S$ (Shenker–Stanford). A general lower bound with a sharp constant is not established (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Fast scrambling for a class of Brownian / non-local Hamiltonians (Lashkari et al.).",
+    "Shock-wave computation of scrambling time in AdS black holes (Shenker–Stanford).",
+    "Chaos bound $\\lambda_L\\le2\\pi/\\beta$ (Maldacena–Shenker–Stanford)."
+  ],
+  "known_limitations": [
+    "Different definitions of scrambling (OTOC decay vs decoupling) may give different times."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous proof for a clearly specified class of Hamiltonians, reviewed by experts."
+  },
+  "tools": [
+    "Lieb–Robinson bounds",
+    "random circuits",
+    "quantum information theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-020",
+    "OU-BHQI-022"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Constrains the dynamics any microscopic theory of black holes must have.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed subproblem once the class of systems is fixed."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

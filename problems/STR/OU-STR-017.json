@@ -1,0 +1,73 @@
+{
+  "id": "OU-STR-017",
+  "title": "Formalization: light-cone critical dimension arithmetic D = 26 from ζ(−1) = −1/12",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "In light-cone quantization of the bosonic string, the transverse zero-point contribution $\\frac{D-2}{2}\\sum_{n\\ge1}n$, regularized as $\\frac{D-2}{2}\\zeta(-1)=-\\frac{D-2}{24}$, must equal $-1$ for closure of the Lorentz algebra (convention $M^2=\\frac{4}{\\alpha'}(N-1)$). Formalize the arithmetic consequence in Lean 4: using Mathlib's Riemann zeta function, prove that $\\frac{D-2}{2}\\zeta(-1)=-1$ iff $D=26$.",
+    "formal": "Prove in Lean: riemannZeta(-1) = -1/12, and for real $D$, $\\frac{D-2}{2}\\cdot\\zeta(-1)=-1\\iff D=26$. (The physical identification of $\\sum n$ with $\\zeta(-1)$ and the Lorentz-invariance argument are not formalized.)"
+  },
+  "definitions": [
+    "Riemann zeta function, analytically continued; $\\zeta(-1)=-B_2/2=-1/12$."
+  ],
+  "assumptions": [
+    "Bosonic string in light-cone gauge; the physical step from closure of the Lorentz algebra to $a=-1$ is taken as given."
+  ],
+  "physical_interpretation": "The critical dimension is the classic statement that consistent bosonic string quantization requires 26 spacetime dimensions (10 for the superstring).",
+  "references": [
+    {
+      "citation": "D. Tong, Lectures on String Theory (2009)",
+      "arxiv": "0908.0333",
+      "role": "background",
+      "arxiv_title": "Lectures on String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; Mathlib contains the values of ζ at negative integers via Bernoulli numbers (requires verification of the exact lemma name)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Covariant derivation via Virasoro central charge cancellation $c_X+c_{gh}=D-26=0$."
+  ],
+  "known_limitations": [
+    "Formalizes only the arithmetic, not the physics derivation; this limitation must be stated in the trusted statement file."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against a trusted statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (riemannZeta, Bernoulli numbers)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-018",
+    "OU-STR-022"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure; a small formal link between string consistency conditions and number theory.",
+  "points": {
+    "value": 25,
+    "rationale": "Lower end of C range: short formalization once the Mathlib lemma is located."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

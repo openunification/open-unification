@@ -1,0 +1,81 @@
+{
+  "id": "OU-XT-009",
+  "title": "Derive the six-dimensional gravitational anomaly constraint H − V + 29T = 273",
+  "category": "XT",
+  "classification": "C",
+  "statement": {
+    "informal": "Derive, from the irreducible tr R⁴ part of the anomaly polynomial, the condition H − V + 29T = 273 on the numbers of hypermultiplets H, vector multiplets V and tensor multiplets T in six-dimensional N = (1,0) supergravity, and formalize the final linear-arithmetic step.",
+    "formal": "With $\\operatorname{tr}R^4$ coefficients (in common units) $+245$ for the gravitino, $+28$ for a self-dual 2-form, $-28$ for an anti-self-dual 2-form, $\\pm1$ for a Weyl fermion of each chirality, and multiplet content: gravity multiplet (gravitino, self-dual tensor), tensor multiplet (anti-self-dual tensor, one fermion of opposite chirality to the gravitino), vector multiplet (gaugino, same chirality), hypermultiplet (hyperino, opposite chirality), cancellation of the $\\operatorname{tr}R^4$ term requires $273 - 29T + V - H = 0$."
+  },
+  "definitions": [
+    "Anomaly polynomial $I_8$; Green–Schwarz–Sagnotti mechanism; (1,0) supermultiplets."
+  ],
+  "assumptions": [
+    "Six-dimensional (1,0) supergravity; anomaly coefficients as in Alvarez-Gaumé–Witten (1984)."
+  ],
+  "physical_interpretation": "This is a sharp example of how quantum consistency (anomaly freedom) of gravity coupled to gauge fields and matter constrains the matter content — a toy model of 'cross-sector' consistency conditions.",
+  "references": [
+    {
+      "citation": "L. Alvarez-Gaumé and E. Witten, Gravitational anomalies, Nucl. Phys. B 234 (1984) 269",
+      "doi": "10.1016/0550-3213(84)90066-X",
+      "role": "original"
+    },
+    {
+      "citation": "W. Taylor, TASI lectures on supergravity and string vacua in various dimensions (2011)",
+      "arxiv": "1104.2051",
+      "role": "review",
+      "arxiv_title": "TASI Lectures on Supergravity and String Vacua in Various Dimensions"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Green–Schwarz–West 1985; Sagnotti 1992). Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The arithmetic step is linear and immediately Lean-checkable once the coefficients are given."
+  ],
+  "known_limitations": [
+    "Deriving the coefficients 245, 28, 1 requires index-theorem computations (Alvarez-Gaumé–Witten); those are the substantive part."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      1
+    ],
+    "requirements": "Symbolic derivation of the tr R⁴ coefficients (SymPy) and Lean check of the final linear identity."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4",
+    "characteristic classes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-006"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-GAUGE",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Anomaly constraints in 6D sharply limit consistent gravity-plus-gauge theories and are used in swampland discussions; the record is a formalization/derivation task, not a claim about our universe.",
+  "points": {
+    "value": 40,
+    "rationale": "Moderate symbolic derivation plus elementary formal step."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

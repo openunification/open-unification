@@ -1,0 +1,92 @@
+{
+  "id": "OU-QFT-024",
+  "title": "Formalize Radzikowski's microlocal characterization of Hadamard states",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify Radzikowski's theorem: on a globally hyperbolic spacetime, a quasi-free state of the Klein–Gordon field is Hadamard (its two-point function has the Hadamard short-distance form) if and only if the wavefront set of its two-point distribution satisfies the microlocal spectrum condition.",
+    "formal": "Let $(M,g)$ be globally hyperbolic and $\\omega_2\\in\\mathcal{D}'(M\\times M)$ the two-point function of a quasi-free state of $(\\Box_g+m^2+\\xi R)\\phi=0$. Then $\\omega_2$ is of global Hadamard form iff $\\mathrm{WF}(\\omega_2)=\\{(x,k;x',-k'):(x,k)\\sim(x',k'),\\ k\\in\\overline{V}_+\\}$, where $\\sim$ means joined by a null geodesic with $k'$ the parallel transport of $k$."
+  },
+  "definitions": [
+    "Wavefront set; Hadamard parametrix; microlocal spectrum condition; global hyperbolicity."
+  ],
+  "assumptions": [
+    "Linear scalar field; smooth globally hyperbolic Lorentzian manifold."
+  ],
+  "physical_interpretation": "Hadamard states are the physically admissible states for QFT in curved spacetime: they allow a renormalized stress-energy tensor, and they are the input for semiclassical gravity and for the perturbative construction of interacting fields on curved backgrounds.",
+  "references": [
+    {
+      "citation": "M. J. Radzikowski, Micro-local approach to the Hadamard condition in quantum field theory on curved space-time, Commun. Math. Phys. 179 (1996) 529",
+      "doi": "10.1007/BF02100096",
+      "role": "original"
+    },
+    {
+      "citation": "S. A. Fulling, F. J. Narcowich and R. M. Wald, Singularity structure of the two-point function in quantum field theory in curved spacetime, II, Ann. Phys. 136 (1981) 243",
+      "doi": "10.1016/0003-4916(81)90098-1",
+      "role": "background"
+    },
+    {
+      "citation": "R. Brunetti and K. Fredenhagen, Microlocal analysis and interacting quantum field theories: renormalization on physical backgrounds, Commun. Math. Phys. 208 (2000) 623",
+      "arxiv": "math-ph/9903028",
+      "role": "partial-result",
+      "arxiv_title": "Microlocal Analysis and Interacting Quantum Field Theories: Renormalization on Physical Backgrounds"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Quantum fields in curved spacetime (2014)",
+      "arxiv": "1401.2026",
+      "role": "review",
+      "arxiv_title": "Quantum fields in curved spacetime"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Radzikowski 1996; existence of Hadamard states on globally hyperbolic spacetimes by Fulling–Narcowich–Wald 1981). Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The local (Hadamard ⇒ microlocal) direction is a direct wavefront-set computation."
+  ],
+  "known_limitations": [
+    "Mathlib lacks distributions on manifolds and wavefront sets; Hörmander's propagation-of-singularities theorem is needed."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof kernel-checked with a reviewed statement."
+  },
+  "tools": [
+    "Lean 4",
+    "microlocal analysis",
+    "Lorentzian geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-012",
+    "OU-XT-002",
+    "OU-XT-003"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "QFT in curved spacetime is the best-understood interface between quantum theory and gravity; formalizing its state space underpins semiclassical analyses of black holes and cosmology.",
+  "points": {
+    "value": 80,
+    "rationale": "Large formalization requiring microlocal analysis infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

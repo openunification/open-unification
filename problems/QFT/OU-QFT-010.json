@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-010",
+  "title": "Compactly localized observables in deformed (wedge-local) quantum field theories in d ≥ 3",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Warped-convolution (Rieffel) deformations of the free field produce wedge-local quantum field theories in any dimension with non-trivial two-particle scattering. Determine whether the associated nets of von Neumann algebras for bounded (double-cone) regions, defined as intersections of wedge algebras, are non-trivial in spacetime dimension d ≥ 3 — which would yield new interacting Haag–Kastler models — or prove that they are trivial.",
+    "formal": "Let $W \\mapsto \\mathcal{A}_\\theta(W)$ be the wedge net of the Grosse–Lechner / Buchholz–Lechner–Summers deformation of the free scalar field on $\\mathbb{R}^{1,d-1}$, $d\\ge3$, and $\\mathcal{A}_\\theta(O)=\\bigcap_{W\\supset O}\\mathcal{A}_\\theta(W)$. Decide whether $\\mathcal{A}_\\theta(O)\\neq\\mathbb{C}\\mathbb{1}$ for some double cone $O$ (equivalently, whether $\\Omega$ is cyclic for $\\mathcal{A}_\\theta(O)$)."
+  },
+  "definitions": [
+    "Haag–Kastler net; wedge region; Tomita–Takesaki modular theory; warped convolution."
+  ],
+  "assumptions": [
+    "Deformation parameter θ ≠ 0; massive or massless free field as the undeformed theory."
+  ],
+  "physical_interpretation": "In two dimensions, the analogous wedge-first strategy (Lechner) constructed integrable models with factorizing S-matrices, via modular nuclearity, without any perturbation theory. Extending it to higher dimensions would be a completely non-Lagrangian route to interacting relativistic QFT.",
+  "references": [
+    {
+      "citation": "H. Grosse and G. Lechner, Wedge-local quantum fields and noncommutative Minkowski space, JHEP 11 (2007) 012",
+      "arxiv": "0706.3992",
+      "role": "original",
+      "arxiv_title": "Wedge-Local Quantum Fields and Noncommutative Minkowski Space"
+    },
+    {
+      "citation": "D. Buchholz, G. Lechner and S. J. Summers, Warped convolutions, Rieffel deformations and the construction of quantum field theories, Commun. Math. Phys. 304 (2011) 95",
+      "arxiv": "1005.2656",
+      "role": "original",
+      "arxiv_title": "Warped Convolutions, Rieffel Deformations and the Construction of Quantum Field Theories"
+    },
+    {
+      "citation": "G. Lechner, Construction of quantum field theories with factorizing S-matrices, Commun. Math. Phys. 277 (2008) 821",
+      "arxiv": "math-ph/0601022",
+      "role": "partial-result",
+      "arxiv_title": "Construction of Quantum Field Theories with Factorizing S-Matrices"
+    },
+    {
+      "citation": "R. Haag and D. Kastler, An algebraic approach to quantum field theory, J. Math. Phys. 5 (1964) 848",
+      "doi": "10.1063/1.1704187",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Wedge-local models with non-trivial two-particle S-matrix exist in all dimensions; Grosse–Lechner obtained partial negative results on sharper localization. In d = 2 Lechner established non-trivial double-cone algebras for a class of factorizing S-matrices. For d ≥ 3 the question appears open, with the expectation in parts of the literature that the deformed double-cone algebras may be trivial (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Wedge-local deformations with non-trivial S-matrix (Grosse–Lechner 2007; Buchholz–Lechner–Summers 2011).",
+    "Existence of local observables via modular nuclearity in 2D integrable models (Lechner 2008)."
+  ],
+  "known_limitations": [
+    "Rieffel deformations with translation actions are known to produce non-local features; a negative answer would rule out this route."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review in operator algebras."
+  },
+  "tools": [
+    "Tomita–Takesaki modular theory",
+    "operator algebras",
+    "Haag–Kastler axioms",
+    "modular nuclearity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-002",
+    "OU-QFT-013"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Would offer a non-perturbative, operator-algebraic route to interacting relativistic QFTs in higher dimensions, of methodological relevance to any framework built on local quantum physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise question about a specific construction; a negative answer is also valuable."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

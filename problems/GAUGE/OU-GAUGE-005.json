@@ -1,0 +1,98 @@
+{
+  "id": "OU-GAUGE-005",
+  "title": "Spontaneous chiral symmetry breaking in massless QCD",
+  "category": "GAUGE",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that in quantum chromodynamics with gauge group SU(3) and N_f massless quark flavours (for N_f below the conformal window, e.g. N_f = 2 or 3), the chiral symmetry SU(N_f)_L × SU(N_f)_R is spontaneously broken to the diagonal SU(N_f)_V, with a non-vanishing quark condensate and N_f² − 1 massless Goldstone bosons.",
+    "formal": "In a rigorous construction of massless $SU(3)$ QCD with $N_f\\in\\{2,3\\}$ (or in the chiral limit $m_q\\to 0$ of the lattice theory taken after the infinite-volume limit), show $\\langle\\bar\\psi\\psi\\rangle\\neq 0$; equivalently, by the Banks–Casher relation, that the spectral density of the Dirac operator satisfies $\\rho(0)=\\lim_{\\lambda\\to 0}\\lim_{m\\to 0}\\lim_{V\\to\\infty}\\rho_V(\\lambda)>0$."
+  },
+  "definitions": [
+    "Quark condensate $\\langle\\bar\\psi\\psi\\rangle$, the order parameter for chiral symmetry breaking.",
+    "Banks–Casher relation: $\\langle\\bar\\psi\\psi\\rangle=-\\pi\\rho(0)$ in the chiral limit."
+  ],
+  "assumptions": [
+    "Order of limits: infinite volume before massless limit.",
+    "N_f small enough that the theory is asymptotically free and believed to confine."
+  ],
+  "physical_interpretation": "Chiral symmetry breaking explains why pions are light and generates most of the mass of ordinary hadronic matter.",
+  "references": [
+    {
+      "citation": "T. Banks and A. Casher, Chiral symmetry breaking in confining theories, Nucl. Phys. B 169, 103 (1980)",
+      "doi": "10.1016/0550-3213(80)90255-2",
+      "role": "original"
+    },
+    {
+      "citation": "S. Coleman and E. Witten, Chiral-symmetry breakdown in large-N chromodynamics, Phys. Rev. Lett. 45, 100 (1980)",
+      "doi": "10.1103/PhysRevLett.45.100",
+      "role": "partial-result"
+    },
+    {
+      "citation": "C. Vafa and E. Witten, Restrictions on symmetry breaking in vector-like gauge theories, Nucl. Phys. B 234, 173 (1984)",
+      "doi": "10.1016/0550-3213(84)90230-X",
+      "role": "partial-result"
+    },
+    {
+      "citation": "Y. Aoki et al. (Flavour Lattice Averaging Group), FLAG Review 2021, Eur. Phys. J. C 82, 869 (2022)",
+      "arxiv": "2111.09849",
+      "role": "status",
+      "arxiv_title": "FLAG Review 2021"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a theorem. Large-N arguments (Coleman–Witten), 't Hooft anomaly matching (excludes unbroken chiral symmetry with massless composite fermions for N_f ≥ 3 under standard assumptions) and lattice QCD (FLAG averages of the condensate and low-energy constants) give strong support."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Vafa–Witten (1984): vector-like global symmetries are not spontaneously broken in vector-like theories with θ = 0.",
+    "Coleman–Witten (1980): chiral symmetry breaking at large N under assumptions.",
+    "Lattice determinations of the condensate and chiral low-energy constants."
+  ],
+  "known_limitations": [
+    "Requires non-perturbative control of four-dimensional QCD; the existence of QCD itself is not established (compare OU-QFT-001).",
+    "Anomaly matching arguments constrain but do not prove the breaking."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous proof subject to structured expert review."
+  },
+  "tools": [
+    "constructive QFT",
+    "lattice QCD",
+    "anomaly matching",
+    "random matrix theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-001",
+    "OU-GAUGE-001",
+    "OU-GAUGE-030",
+    "OU-GAUGE-027"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Chiral symmetry breaking is a defining feature of the observed strong interaction; a rigorous derivation would strengthen the mathematical status of the Standard Model, not unify interactions per se.",
+  "points": {
+    "value": 4000,
+    "rationale": "Major open problem in non-perturbative QFT; less central than confinement/mass gap but comparably hard."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "OU-QF-009",
+  "title": "GHZ–Mermin argument: nonlocality without inequalities (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Greenberger–Horne–Zeilinger argument in Mermin's form: the three-qubit GHZ state is an eigenstate of XXX with eigenvalue +1 and of XYY, YXY, YYX with eigenvalue −1, which is inconsistent with any assignment of local ±1 values.",
+    "formal": "For $|\\mathrm{GHZ}\\rangle=(|000\\rangle+|111\\rangle)/\\sqrt2$ prove (i) $X\\otimes X\\otimes X|\\mathrm{GHZ}\\rangle=|\\mathrm{GHZ}\\rangle$ and $X\\otimes Y\\otimes Y|\\mathrm{GHZ}\\rangle=Y\\otimes X\\otimes Y|\\mathrm{GHZ}\\rangle=Y\\otimes Y\\otimes X|\\mathrm{GHZ}\\rangle=-|\\mathrm{GHZ}\\rangle$; (ii) there are no $x_i,y_i\\in\\{-1,1\\}$ with $x_1x_2x_3=1$ and $x_1y_2y_3=y_1x_2y_3=y_1y_2x_3=-1$."
+  },
+  "definitions": [
+    "Pauli matrices $X$, $Y$."
+  ],
+  "assumptions": [
+    "Local deterministic value assignments for each qubit and setting."
+  ],
+  "physical_interpretation": "Demonstrates incompatibility of quantum mechanics with local realism in a single-run, inequality-free form.",
+  "references": [
+    {
+      "citation": "D. M. Greenberger, M. A. Horne, A. Shimony, A. Zeilinger, Bell's theorem without inequalities, Am. J. Phys. 58 (1990) 1131",
+      "doi": "10.1119/1.16243",
+      "role": "original"
+    },
+    {
+      "citation": "N. D. Mermin, Hidden variables and the two theorems of John Bell, Rev. Mod. Phys. 65 (1993) 803",
+      "arxiv": "1802.10119",
+      "role": "background",
+      "arxiv_title": "Hidden Variables and the Two Theorems of John Bell"
+    },
+    {
+      "citation": "N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner, Bell nonlocality, Rev. Mod. Phys. 86 (2014) 419",
+      "arxiv": "1303.2849",
+      "role": "review",
+      "arxiv_title": "Bell nonlocality"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Greenberger–Horne–Zeilinger 1989; Mermin 1990 formulation)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof: (i) by explicit 8×8 matrix computation, (ii) by decide."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Matrix)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-002",
+    "OU-QF-005"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Foundational benchmark; no unification claim.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary finite Lean task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

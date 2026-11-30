@@ -1,0 +1,79 @@
+{
+  "id": "OU-BHQI-011",
+  "title": "Formalization: the no-cloning theorem",
+  "category": "BHQI",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the no-cloning theorem: no linear (in particular no unitary) map can copy an arbitrary unknown quantum state. The theorem is the starting point of the black hole complementarity argument that information cannot be duplicated inside and outside the horizon.",
+    "formal": "Let $H$ be a complex inner-product space with $\\dim H\\ge2$ and $e\\in H$ a unit vector. There is no linear map $U:H\\otimes H\\to H\\otimes H$ with $U(\\psi\\otimes e)=\\psi\\otimes\\psi$ for all $\\psi\\in H$."
+  },
+  "definitions": [
+    "Tensor product of complex vector spaces; linear maps."
+  ],
+  "assumptions": [
+    "Finite-dimensional complex Hilbert space of dimension at least two."
+  ],
+  "physical_interpretation": "Quantum information cannot be copied; in black hole physics this motivates complementarity, since an observer inside and one outside cannot both hold the same information as independent systems.",
+  "references": [
+    {
+      "citation": "W. K. Wootters, W. H. Zurek, A single quantum cannot be cloned, Nature 299, 802 (1982)",
+      "doi": "10.1038/299802a0",
+      "role": "original"
+    },
+    {
+      "citation": "L. Susskind, L. Thorlacius, J. Uglum, The Stretched Horizon and Black Hole Complementarity, Phys. Rev. D 48, 3743 (1993)",
+      "arxiv": "hep-th/9306069",
+      "role": "background",
+      "arxiv_title": "The Stretched Horizon and Black Hole Complementarity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1982). Elementary linear algebra; a formal proof may already exist in some library and should be checked."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof: apply linearity to $\\psi=\\phi_1+\\phi_2$ for orthonormal $\\phi_1,\\phi_2$; the cross terms $\\phi_1\\otimes\\phi_2+\\phi_2\\otimes\\phi_1$ yield a contradiction."
+  ],
+  "known_limitations": [
+    "Linear-map version is stronger than the unitary version and easier to formalize."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (TensorProduct, LinearMap)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-004",
+    "OU-BHQI-010"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Infrastructure; the theorem is a basic constraint any account of black hole information must respect.",
+  "points": {
+    "value": 20,
+    "rationale": "Lower end of C range: short linear-algebra formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "OU-GEO-007",
+  "title": "Symbolic verification of BPST and ADHM instantons for low charge",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly verify symbolically that the BPST instanton is self-dual with action 8π²/g² and topological charge 1, and that the ADHM construction for gauge group SU(2) with charge k = 1 and k = 2 produces anti-self-dual (or self-dual, per convention) connections with charge k; confirm the dimension count of the framed moduli space (8k real parameters for SU(2) on ℝ⁴) by computing the rank of the linearized ADHM constraints at generic data.",
+    "formal": "Verify $F=\\star F$ (or $-\\star F$) and $\\frac{1}{8\\pi^2}\\int\\operatorname{tr}F\\wedge F=k$ for the ADHM connections with $k\\in\\{1,2\\}$, and that the space of ADHM data modulo $O(k)$ (for $Sp(1)$) has real dimension $8k$ at generic points."
+  },
+  "definitions": [
+    "ADHM data: linear-algebraic data satisfying quadratic moment-map equations whose solutions parametrize instantons.",
+    "Framed moduli space: instantons modulo gauge transformations trivial at infinity."
+  ],
+  "assumptions": [
+    "Euclidean ℝ⁴ or S⁴; explicit conventions for self-duality."
+  ],
+  "physical_interpretation": "Instantons describe tunnelling between gauge vacua and underlie θ-dependence and anomalous symmetry breaking.",
+  "references": [
+    {
+      "citation": "A. A. Belavin, A. M. Polyakov, A. S. Schwartz and Yu. S. Tyupkin, Pseudoparticle solutions of the Yang–Mills equations, Phys. Lett. B 59, 85 (1975)",
+      "doi": "10.1016/0370-2693(75)90163-X",
+      "role": "original"
+    },
+    {
+      "citation": "M. F. Atiyah, N. J. Hitchin, V. G. Drinfeld and Yu. I. Manin, Construction of instantons, Phys. Lett. A 65, 185 (1978)",
+      "doi": "10.1016/0375-9601(78)90141-X",
+      "role": "original"
+    },
+    {
+      "citation": "T. Eguchi, P. B. Gilkey and A. J. Hanson, Gravitation, gauge theories and differential geometry, Phys. Rept. 66, 213 (1980)",
+      "doi": "10.1016/0370-1573(80)90130-1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (BPST 1975, ADHM 1978). The objective is an open, reproducible symbolic verification usable as a benchmark for symbolic tools."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "k = 1 reproduces BPST; 't Hooft's ansatz gives a subfamily for higher k."
+  ],
+  "known_limitations": [
+    "Symbolic integration of tr F∧F for k = 2 may require numerical quadrature or index-theoretic shortcuts; state what is verified exactly."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Open symbolic code (SymPy/Cadabra/Mathematica) with reproducible outputs."
+  },
+  "tools": [
+    "SymPy",
+    "Cadabra",
+    "Mathematica"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-006",
+    "OU-GEO-008",
+    "OU-GEO-005"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark for symbolic infrastructure in non-abelian gauge theory; no direct unification content.",
+  "points": {
+    "value": 80,
+    "rationale": "Reproducible symbolic computation of moderate complexity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

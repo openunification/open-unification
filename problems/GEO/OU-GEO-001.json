@@ -1,0 +1,78 @@
+{
+  "id": "OU-GEO-001",
+  "title": "Formalize the multiplication rule and exponential formula for Pauli matrices",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the basic identities of the Pauli matrices σ₁, σ₂, σ₃: σ_iσ_j = δ_ij I + i ε_ijk σ_k; tr σ_i = 0, det σ_i = −1, σ_i† = σ_i; the vector identity (a·σ)(b·σ) = (a·b) I + i (a×b)·σ for real vectors a, b; and exp(iθ n·σ) = cos θ I + i sin θ n·σ for a real unit vector n.",
+    "formal": "For $\\sigma_i\\in M_2(\\mathbb{C})$: $\\sigma_i\\sigma_j=\\delta_{ij}I+i\\sum_k\\epsilon_{ijk}\\sigma_k$; $\\forall a,b\\in\\mathbb{R}^3$, $(a\\cdot\\sigma)(b\\cdot\\sigma)=(a\\cdot b)I+i(a\\times b)\\cdot\\sigma$; and for $|n|=1$, $\\exp(i\\theta\\,n\\cdot\\sigma)=\\cos\\theta\\,I+i\\sin\\theta\\,n\\cdot\\sigma$."
+  },
+  "definitions": [
+    "σ₁ = [[0,1],[1,0]], σ₂ = [[0,−i],[i,0]], σ₃ = [[1,0],[0,−1]]."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Pauli matrices represent spin-1/2 angular momentum and generate su(2); the exponential formula describes spin rotations (with a 4π periodicity revealing the double cover).",
+  "references": [
+    {
+      "citation": "W. Pauli, Zur Quantenmechanik des magnetischen Elektrons, Z. Phys. 43, 601 (1927)",
+      "doi": "10.1007/BF01397326",
+      "role": "original"
+    },
+    {
+      "citation": "J. Tooby-Smith, HepLean: Digitalising high energy physics, (2024)",
+      "arxiv": "2405.08863",
+      "role": "background",
+      "arxiv_title": "HepLean: Digitalising high energy physics"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established. Per the curator's knowledge, PhysLean/HepLean contains Pauli-matrix definitions and some identities; the exponential formula via Mathlib's matrix exponential may be new. Check existing formalizations first."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Products are explicit 2×2 computations; the exponential follows from (n·σ)² = I and power-series splitting."
+  ],
+  "known_limitations": [
+    "Matrix exponential lemmas in Mathlib require care (NormedSpace.exp over a normed algebra)."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Matrix, NormedSpace.exp)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-002",
+    "OU-GEO-003",
+    "OU-GEO-004"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Spinor algebra is basic infrastructure for any formalized treatment of fermions and gauge theory; no direct unification content.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary formalization; the exponential formula adds modest difficulty."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

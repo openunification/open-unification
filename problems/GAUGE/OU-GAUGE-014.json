@@ -1,0 +1,81 @@
+{
+  "id": "OU-GAUGE-014",
+  "title": "Enumeration of anomaly-free U(1) extensions of the Standard Model with bounded charges",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly enumerate all anomaly-free integer charge assignments for an additional U(1)′ gauge symmetry acting on the Standard Model fermions (with three right-handed neutrinos, family non-universal charges allowed) with |charges| ≤ N for a stated bound N, using the general solution of the U(1) anomaly equations, and cross-check against brute-force enumeration for small N.",
+    "formal": "Enumerate $\\{z\\in\\mathbb{Z}^{n}:\\ \\|z\\|_\\infty\\le N,\\ \\sum_i z_i=0,\\ \\sum_i z_i^3=0\\}$ (the pure-U(1) case, $n$ chiral fields) and, for the SM extension, integer solutions of the full set of mixed anomaly conditions; compare counts with the parametrizations of Costa–Dobrescu–Fox and Allanach–Gripaios–Tooby-Smith."
+  },
+  "definitions": [
+    "Anomaly-free U(1): charges z_i of left-handed Weyl fermions satisfying the linear (gravitational) and cubic conditions."
+  ],
+  "assumptions": [
+    "Left-handed Weyl fermions; charges normalized to coprime integers."
+  ],
+  "physical_interpretation": "Anomaly-free U(1)′ symmetries (e.g. B − L, L_μ − L_τ) are among the most studied extensions of the Standard Model.",
+  "references": [
+    {
+      "citation": "D. B. Costa, B. A. Dobrescu and P. J. Fox, General solution to the U(1) anomaly equations, Phys. Rev. Lett. (2019)",
+      "arxiv": "1905.13729",
+      "role": "original",
+      "arxiv_title": "General solution to the U(1) anomaly equations"
+    },
+    {
+      "citation": "B. C. Allanach, B. Gripaios and J. Tooby-Smith, Geometric general solution to the U(1) anomaly equations, JHEP (2020)",
+      "arxiv": "1912.04804",
+      "role": "partial-result",
+      "arxiv_title": "Geometric General Solution to the $U(1)$ Anomaly Equations"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "General parametrizations of solutions exist (2019–2020); systematic catalogues for SM extensions with bounded charges are partially available in the literature (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Explicit rational parametrization of all solutions of Σz = Σz³ = 0 (Costa–Dobrescu–Fox)."
+  ],
+  "known_limitations": [
+    "Counts grow rapidly with N and n; exhaustive search requires careful pruning and symmetry reduction."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open code; counts reproduced by two independent methods."
+  },
+  "tools": [
+    "Python",
+    "SageMath",
+    "integer programming"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-013",
+    "OU-XT-006"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Maps the space of consistent minimal gauge extensions of the Standard Model; no direct unification claim.",
+  "points": {
+    "value": 100,
+    "rationale": "Reproducible combinatorial computation with independent cross-check."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

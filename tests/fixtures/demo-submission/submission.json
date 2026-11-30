@@ -1,0 +1,23 @@
+{
+  "problem": "OU-GR-901",
+  "title": "DEMONSTRATION: Lean proof of 1+1D Minkowski interval invariance",
+  "type": "benchmark-reproduction",
+  "submitter": "mjg397",
+  "contributors": [
+    { "name": "mjg397", "github": "mjg397", "role": "Submitted the demonstration as founding maintainer", "share": 1 }
+  ],
+  "ai_models": [
+    { "name": "claude-opus-5-5", "provider": "Anthropic", "role": "Wrote the Lean proof and the pipeline under maintainer direction" }
+  ],
+  "summary": "End-to-end infrastructure demonstration. The 1905 textbook identity t'^2 - x'^2 = t^2 - x^2 for a 1+1D Lorentz boost is proved by factoring the left side as γ^2(1 - v^2)(t^2 - x^2) and applying the hypothesis γ^2(1 - v^2) = 1. Reproduces a known result; claims no novelty.",
+  "novelty": "reproduction",
+  "prior_work": ["A. Einstein, Annalen der Physik 17 (1905) 891, doi:10.1002/andp.19053221004"],
+  "verification": {
+    "tier": 1,
+    "artifact": "Proof.lean",
+    "environment": "Lean leanprover/lean4:v4.36.0, Mathlib v4.36.0 (formal/lake-manifest.json)",
+    "limitations": "Benchmark only."
+  },
+  "demonstration": true,
+  "license_agreement": true
+}

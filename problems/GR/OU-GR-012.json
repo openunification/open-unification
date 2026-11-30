@@ -1,0 +1,88 @@
+{
+  "id": "OU-GR-012",
+  "title": "Nonlinear dynamics of perturbations of extremal Kerr and extremal Reissner–Nordström",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Linear waves on extremal black holes exhibit the Aretakis instability: transversal derivatives along the horizon do not decay and higher derivatives grow. Determine whether small nonlinear perturbations of extremal Reissner–Nordström or extremal Kerr remain close to the extremal family (in a weak sense) or are unstable.",
+    "formal": "For the Einstein (–Maxwell) equations, consider data $\\varepsilon$-close to extremal Reissner–Nordström (resp. extremal Kerr) data. Determine whether the MGHD contains a horizon whose geometry converges to an extremal (or subextremal) member of the family, and characterize the asymptotics of transversal derivatives of the metric along the horizon."
+  },
+  "definitions": [
+    "Extremal: $|Q|=M$ (Reissner–Nordström) or $|a|=M$ (Kerr); zero surface gravity.",
+    "Aretakis constants: conserved transversal-derivative charges on extremal horizons."
+  ],
+  "assumptions": [
+    "Asymptotically flat; Einstein–Maxwell or vacuum."
+  ],
+  "physical_interpretation": "Extremal black holes have zero temperature and are central in string-theoretic microstate counting; their classical dynamical stability is unclear.",
+  "references": [
+    {
+      "citation": "S. Aretakis, The wave equation on extreme Reissner–Nordström black hole spacetimes: stability and instability results (2010)",
+      "arxiv": "1006.0283",
+      "role": "partial-result",
+      "arxiv_title": "The Wave Equation on Extreme Reissner-Nordström Black Hole Spacetimes: Stability and Instability Results"
+    },
+    {
+      "citation": "S. Aretakis, Horizon instability of extremal black holes (2012)",
+      "arxiv": "1206.6598",
+      "role": "partial-result",
+      "arxiv_title": "Horizon Instability of Extremal Black Holes"
+    },
+    {
+      "citation": "R. Teixeira da Costa, Mode stability for the Teukolsky equation on extremal and subextremal Kerr spacetimes, Comm. Math. Phys. (2020)",
+      "arxiv": "1910.02854",
+      "role": "partial-result",
+      "arxiv_title": "Mode stability for the Teukolsky equation on extremal and subextremal Kerr spacetimes"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Linear Aretakis instability established for scalar waves on extremal RN and Kerr; mode stability holds for extremal Kerr (Teixeira da Costa). Nonlinear behaviour is open; perturbations generically are expected to become subextremal (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Aretakis (2010–2012): linear horizon instability on extremal RN and Kerr.",
+    "Teixeira da Costa (2019): mode stability for Teukolsky on extremal Kerr."
+  ],
+  "known_limitations": [
+    "Lack of redshift at the horizon prevents standard decay arguments."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      3
+    ],
+    "requirements": "Full proof subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "vector-field method",
+    "horizon hair / conservation laws"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-004"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Extremal black holes are key test systems in microscopic entropy computations; their classical stability determines whether they are physically attainable end states.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise open subproblem with clear partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

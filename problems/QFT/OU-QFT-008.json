@@ -1,0 +1,91 @@
+{
+  "id": "OU-QFT-008",
+  "title": "Non-perturbative construction of the Grosse–Wulkenhaar model on Moyal space",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Construct non-perturbatively the Grosse–Wulkenhaar φ⁴ model on four-dimensional Moyal (noncommutative) space — the φ⁴ theory with harmonic-oscillator (Langmann–Szabo) term, which is perturbatively renormalizable and has vanishing beta function at the self-dual point — as a well-defined measure or set of correlation functions at generic coupling, and determine which Osterwalder–Schrader-type properties it satisfies.",
+    "formal": "In the matrix basis, the model is $S[\\Phi]=\\operatorname{Tr}(E\\Phi^2 + \\tfrac{\\lambda}{4}\\Phi^4)$ with $E$ an unbounded positive diagonal operator; construct the limit of the matrix-model measures $Z^{-1}e^{-N S[\\Phi]}d\\Phi$ under the double-scaling (UV) limit with renormalization of $E$ and $\\lambda$, for $\\lambda$ in an open set, and show non-triviality of the limiting correlation functions."
+  },
+  "definitions": [
+    "Moyal product; Langmann–Szabo duality; matrix basis; self-dual point Ω = 1."
+  ],
+  "assumptions": [
+    "Euclidean signature; four noncommutative dimensions with fixed noncommutativity parameter θ."
+  ],
+  "physical_interpretation": "The model is a rare example of a four-dimensional quantum field theory without a Landau pole, by virtue of noncommutativity of space; it shows how UV/IR mixing and a modified short-distance structure can tame triviality.",
+  "references": [
+    {
+      "citation": "H. Grosse and R. Wulkenhaar, Renormalisation of φ⁴-theory on noncommutative R⁴ in the matrix base, Commun. Math. Phys. 256 (2005) 305",
+      "arxiv": "hep-th/0401128",
+      "role": "original",
+      "arxiv_title": "Renormalisation of φ^4-theory on noncommutative R^4 in the matrix base"
+    },
+    {
+      "citation": "M. Disertori, R. Gurau, J. Magnen and V. Rivasseau, Vanishing of beta function of non-commutative Φ⁴₄ theory to all orders, Phys. Lett. B 649 (2007) 95",
+      "arxiv": "hep-th/0612251",
+      "role": "partial-result",
+      "arxiv_title": "Vanishing of Beta Function of Non Commutative $Φ^4_4$ Theory to all orders"
+    },
+    {
+      "citation": "H. Grosse and R. Wulkenhaar, Self-dual noncommutative φ⁴-theory in four dimensions is a non-perturbatively solvable and non-trivial quantum field theory, Commun. Math. Phys. 329 (2014) 1069",
+      "arxiv": "1205.0465",
+      "role": "partial-result",
+      "arxiv_title": "Self-dual noncommutative φ^4-theory in four dimensions is a non-perturbatively solvable and non-trivial quantum field theory"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Perturbative renormalizability and vanishing of the beta function to all orders at the self-dual point are established; exact non-perturbative solutions of the planar sector and claims of non-triviality exist (Grosse–Wulkenhaar 2012). A complete constructive treatment at generic coupling, including positivity properties, appears open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "All-order renormalizability (Grosse–Wulkenhaar 2004).",
+    "Vanishing beta function at Ω = 1 (Disertori–Gurau–Magnen–Rivasseau 2006).",
+    "Non-perturbative solution of the planar large-matrix limit (Grosse–Wulkenhaar 2012)."
+  ],
+  "known_limitations": [
+    "Not a QFT on commutative Minkowski space; Wightman axioms do not directly apply.",
+    "Reflection positivity in this setting is subtle and only partially understood."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review."
+  },
+  "tools": [
+    "matrix models",
+    "constructive QFT",
+    "Schwinger–Dyson equations",
+    "noncommutative geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-002",
+    "OU-QFT-006"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Noncommutative spacetimes arise in some quantum gravity and string theory scenarios; a rigorous construction would show that modifying short-distance geometry can make a four-dimensional scalar QFT non-trivial. Its relevance to physical unification is indirect.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-posed subproblem with substantial partial results."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

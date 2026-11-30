@@ -1,0 +1,83 @@
+{
+  "id": "OU-BHQI-018",
+  "title": "The quantum focusing conjecture",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Bousso–Fisher–Leichenauer–Wall conjectured that the quantum expansion — the functional derivative of generalized entropy along a null congruence per unit area — cannot increase along the congruence. The conjecture implies the generalized second law, the quantum Bousso bound and the quantum null energy condition (QNEC); the QNEC has been proved in quantum field theory. Prove or refute the full quantum focusing conjecture in semiclassical gravity.",
+    "formal": "For a null congruence $N$ orthogonal to a codimension-2 surface $\\sigma$, define the quantum expansion $\\Theta[\\sigma;y]=\\frac{4G\\hbar}{\\sqrt h(y)}\\frac{\\delta S_{\\rm gen}}{\\delta V(y)}$. Show $\\frac{\\delta\\Theta[\\sigma;y_1]}{\\delta V(y_2)}\\le0$ for all $y_1,y_2$ (the off-diagonal part follows from strong subadditivity; the diagonal part is the open content)."
+  },
+  "definitions": [
+    "Quantum expansion; generalized entropy $S_{\\rm gen}$.",
+    "QNEC: $\\langle T_{kk}\\rangle\\ge\\frac{\\hbar}{2\\pi}S''_{\\rm out}$ per unit area."
+  ],
+  "assumptions": [
+    "Semiclassical gravity; local quantum field theory matter."
+  ],
+  "physical_interpretation": "A quantum generalization of the classical focusing of light rays, from which several entropy bounds follow.",
+  "references": [
+    {
+      "citation": "R. Bousso, Z. Fisher, S. Leichenauer, A. C. Wall, A Quantum Focussing Conjecture, Phys. Rev. D 93, 064044 (2016)",
+      "arxiv": "1506.02669",
+      "role": "original",
+      "arxiv_title": "A Quantum Focussing Conjecture"
+    },
+    {
+      "citation": "R. Bousso, Z. Fisher, J. Koeller, S. Leichenauer, A. C. Wall, Proof of the Quantum Null Energy Condition, Phys. Rev. D 93, 024017 (2016)",
+      "arxiv": "1509.02542",
+      "role": "partial-result",
+      "arxiv_title": "Proof of the Quantum Null Energy Condition"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The non-gravitational limit (QNEC) is proved for free fields and, by other methods, for general QFTs; the full conjecture with dynamical gravity remains unproven. Some work has questioned the diagonal (local) form in specific settings (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "QNEC proved for free and superrenormalizable theories (Bousso et al. 2016) and subsequently for general QFTs via modular methods.",
+    "Implies GSL and quantum Bousso bound if true."
+  ],
+  "known_limitations": [
+    "Diagonal term involves coincident-point limits whose regularization in gravity is subtle."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample under stated assumptions, expert review."
+  },
+  "tools": [
+    "modular theory",
+    "semiclassical gravity",
+    "QFT entanglement"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-016",
+    "OU-BHQI-017"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Would provide a unifying semiclassical principle behind gravitational entropy bounds; it is a consistency property, not a dynamical theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise open conjecture with proven non-gravitational limit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

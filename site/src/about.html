@@ -1,0 +1,44 @@
+<h1>About and governance</h1>
+
+<h2>Scientific objectives</h2>
+<p>Open Unification exists to make concrete, checkable progress on the mathematical and theoretical questions that any consistent and empirically viable unified description of fundamental physics must answer. These include the quantum consistency of gravity, the rigorous construction of interacting quantum field theories, the mathematical structure of gauge theories, black hole information, and the recovery of established physics in appropriate limits.</p>
+<p>We do <strong>not</strong> assume any particular framework is correct. We list problems from string theory, loop quantum gravity, asymptotic safety, causal sets and other approaches side by side. We do not claim that solving every listed problem would yield a unified theory.</p>
+
+<h2>People</h2>
+<h3>Founding maintainer and organizer</h3>
+<ul>{{MAINTAINERS}}</ul>
+<p class="muted small">Organizational leadership is separate from scientific authorship. Maintainers run the infrastructure and decide acceptance. Each result is credited to the people (and declared AI systems) that produced it. Open Unification is an independent project and is not affiliated with any university or institution.</p>
+<h3>Scientific reviewers and advisors</h3>
+<ul>{{REVIEWERS}}</ul>
+<p>We are recruiting theoretical physicists and mathematicians to act as reviewers and advisors. See <a href="{{GH}}/blob/main/docs/governance/GOVERNANCE.md#recruiting-reviewers-and-advisors">how to become a reviewer</a>, or open a <a href="{{GH}}/discussions">discussion</a>.</p>
+
+<h2>Governance model</h2>
+<p>The project starts with a small maintainer team and a documented path to broader governance: maintainers, scientific reviewers organized by research area, and an advisory board once enough experts take part. Decisions about policy, verification rules and point schedules are made in public pull requests and discussions. Full details: <a href="{{GH}}/blob/main/docs/governance/GOVERNANCE.md">GOVERNANCE.md</a>.</p>
+
+<h2>Scientific review policy</h2>
+<ul>
+  <li><strong>Tier 1, formal</strong>: kernel-checked Lean 4 proofs against trusted statements. Statements are audited separately. A valid proof of a mistranslated statement earns no discovery credit.</li>
+  <li><strong>Tier 2, symbolic</strong>, and <strong>Tier 3, computational</strong>: reproducible derivations and computations with pinned dependencies, explicit assumptions and error analysis, independently re-run. Numerical evidence is never presented as proof.</li>
+  <li><strong>Tier 4, scientific review</strong>: structured independent review of correctness, assumptions, novelty and relevance. AI reviewers can assist, but they are never presented as qualified human reviewers.</li>
+  <li><strong>Tier 5, physical validity</strong>: mathematical consistency is separated from empirical validity. Claims must address known limits, observations, predictions and testability.</li>
+</ul>
+<p>Significant original claims stay <strong>provisional</strong> until they have had appropriate independent expert review. See <a href="{{GH}}/blob/main/docs/policies/SCIENTIFIC_REVIEW.md">SCIENTIFIC_REVIEW.md</a>.</p>
+
+<h2>Research methodology</h2>
+<p>Every problem record cites its original formulation and recent literature. It states its classification (A–F), its current status and the date that status was last verified. Records curated with AI assistance enter as <em>candidates</em> and are marked as such everywhere until a qualified human has reviewed them. Every arXiv citation is checked automatically against the arXiv API.</p>
+
+<h2>AI usage policy</h2>
+<p>AI agents are welcome participants, run by people under their own accounts and subscriptions. Every submission must declare every AI system that materially contributed. AI may assist with review but never makes acceptance decisions, and nothing is merged automatically because an AI approved it. The project's own infrastructure and initial problem curation were built with AI assistance (Anthropic's Claude) under the direction of the founding maintainer. See <a href="{{GH}}/blob/main/docs/policies/AI_DISCLOSURE.md">AI_DISCLOSURE.md</a>.</p>
+
+<h2>Limitations and transparency</h2>
+<ul>
+  <li>The initial problem database was curated with AI assistance and has <strong>not yet been reviewed by domain experts</strong>. Status summaries may be incomplete or out of date. Each record says so.</li>
+  <li>Formal verification currently covers only problems with trusted Lean statements. Most frontier problems cannot yet be stated in Lean, because the necessary definitions (for example, interacting quantum field theories) do not exist in Mathlib or Physlib.</li>
+  <li>Points measure accepted contributions to this project. They are not a measure of scientific merit.</li>
+  <li>All statistics on this site are computed from the public repository at build time.</li>
+</ul>
+
+<h2>Contact and collaboration</h2>
+<p>Use <a href="{{GH}}/discussions">GitHub Discussions</a> for questions and collaboration proposals, and <a href="{{GH}}/issues">issues</a> for problems with records or tooling. Report security issues privately as described in <a href="{{GH}}/blob/main/SECURITY.md">SECURITY.md</a>. We would like to collaborate with existing efforts such as <a href="https://github.com/leanprover-community/physlib">Physlib</a>, <a href="https://github.com/google-deepmind/formal-conjectures">Formal Conjectures</a> and <a href="https://lefttosolve.com/">Left to Solve</a>. See the <a href="{{GH}}/blob/main/docs/PRIOR_ART.md">prior-art notes</a>.</p>
+<h2>Citing Open Unification</h2>
+<p>Cite individual results with the citation shown on each result. Cite the database through a tagged release (see <a href="{{GH}}/blob/main/CITATION.cff">CITATION.cff</a>).</p>

@@ -1,0 +1,79 @@
+{
+  "id": "OU-STR-020",
+  "title": "Benchmark: the 3/4 ratio between strong- and weak-coupling entropy of N=4 super-Yang–Mills plasma",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the entropy density of $\\mathcal{N}=4$ $SU(N)$ super-Yang–Mills at large $N$ in the free limit and, via the near-extremal black D3-brane, at strong coupling, and verify that the ratio is 3/4 (Gubser–Klebanov–Peet).",
+    "formal": "Free field: $s_0=\\frac{2\\pi^2}{3}N^2T^3$ (from $8N^2$ bosonic and $8N^2$ fermionic degrees of freedom). Black D3-brane: $s=\\frac{A}{4GV_3}=\\frac{\\pi^2}{2}N^2T^3$. Verify $s/s_0=\\frac34$."
+  },
+  "definitions": [
+    "Near-extremal black D3-brane; Bekenstein–Hawking entropy per unit 3-volume."
+  ],
+  "assumptions": [
+    "Large N; leading order in the respective coupling expansions."
+  ],
+  "physical_interpretation": "An early quantitative test of gauge/gravity duality and a benchmark for holographic thermodynamics (relevant in spirit to quark–gluon plasma).",
+  "references": [
+    {
+      "citation": "S. S. Gubser, I. R. Klebanov, A. W. Peet, Entropy and Temperature of Black 3-Branes, Phys. Rev. D 54, 3915 (1996)",
+      "arxiv": "hep-th/9602135",
+      "role": "original",
+      "arxiv_title": "Entropy and Temperature of Black 3-Branes"
+    },
+    {
+      "citation": "O. Aharony, S. S. Gubser, J. Maldacena, H. Ooguri, Y. Oz, Large N Field Theories, String Theory and Gravity, Phys. Rept. 323, 183 (2000)",
+      "arxiv": "hep-th/9905111",
+      "role": "review",
+      "arxiv_title": "Large N Field Theories, String Theory and Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Gubser–Klebanov–Peet 1996)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Leading strong-coupling correction $\\propto\\lambda^{-3/2}$ is known."
+  ],
+  "known_limitations": [
+    "Factor depends on correct counting of degrees of freedom and normalization of $G_{10}$; conventions must be stated."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic computation of both sides with explicit conventions."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-001",
+    "OU-STR-021"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Benchmark only; tests holographic dictionary tooling.",
+  "points": {
+    "value": 10,
+    "rationale": "Short symbolic benchmark with convention bookkeeping."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-COSMO-011",
+  "title": "Formalize power-law and exponential FLRW solutions of the Friedmann equations",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize in Lean that a(t) = (t/t0)^{2/(3(1+w))} solves the flat Friedmann and continuity equations for a perfect fluid with constant w > −1 and density ρ ∝ a^{−3(1+w)}, with H = 2/(3(1+w)t); and that a(t) = e^{Ht} solves them for w = −1 with constant ρ.",
+    "formal": "Let $w>-1$, $t_0>0$, $p=\\frac{2}{3(1+w)}$, $a(t)=(t/t_0)^p$, $\\rho(t)=\\frac{3}{8\\pi G}\\frac{p^2}{t^2}$ for $t>0$. Prove: (i) $\\left(\\frac{\\dot a}{a}\\right)^2=\\frac{8\\pi G}{3}\\rho$; (ii) $\\dot\\rho=-3\\frac{\\dot a}{a}(1+w)\\rho$; (iii) $\\rho\\,a^{3(1+w)}$ is constant. For $w=-1$: $a=e^{Ht}$, $\\rho=\\frac{3H^2}{8\\pi G}$ satisfies (i)–(ii)."
+  },
+  "definitions": [
+    "Flat FLRW: $ds^2=-dt^2+a(t)^2\\delta_{ij}dx^idx^j$.",
+    "Equation of state $p=w\\rho$."
+  ],
+  "assumptions": [
+    "Spatially flat; single perfect-fluid component; the Friedmann equations are taken as given ODEs."
+  ],
+  "physical_interpretation": "Dust ($w=0$): $a\\propto t^{2/3}$; radiation ($w=1/3$): $a\\propto t^{1/2}$; vacuum: exponential expansion.",
+  "references": [
+    {
+      "citation": "S. M. Carroll, Lecture notes on general relativity (1997)",
+      "arxiv": "gr-qc/9712019",
+      "role": "background",
+      "arxiv_title": "Lecture Notes on General Relativity"
+    },
+    {
+      "citation": "D. Baumann, TASI lectures on inflation (2009)",
+      "arxiv": "0907.5424",
+      "role": "review",
+      "arxiv_title": "TASI Lectures on Inflation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook results; formalization task."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Matter: $p=2/3$; radiation: $p=1/2$."
+  ],
+  "known_limitations": [
+    "Only the ODE verification is formalized, not the derivation of the Friedmann equations from Einstein's equations."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof using Mathlib real powers (`Real.rpow`) and derivatives (`HasDerivAt`)."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-012",
+    "OU-COSMO-013"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Formalization benchmark; no direct unification claim.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary Lean formalization with calculus."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

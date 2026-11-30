@@ -1,0 +1,86 @@
+{
+  "id": "OU-BHQI-012",
+  "title": "Benchmark: Ryu–Takayanagi entropy of an interval in the AdS3 vacuum",
+  "category": "BHQI",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the length of the boundary-anchored geodesic in Poincaré AdS3 subtending an interval of length $\\ell$ with UV cutoff $z=\\epsilon$, and verify that the Ryu–Takayanagi formula reproduces the universal CFT2 result $S=\\frac{c}{3}\\log(\\ell/\\epsilon)$ with the Brown–Henneaux central charge $c=3R/2G$.",
+    "formal": "In $ds^2=R^2(dz^2+dx^2-dt^2)/z^2$, the geodesic is the semicircle $x^2+z^2=(\\ell/2)^2$ and its regulated length is $L=2R\\log(\\ell/\\epsilon)+O(\\epsilon)$. Show $\\frac{L}{4G}=\\frac{c}{3}\\log\\frac{\\ell}{\\epsilon}$ with $c=\\frac{3R}{2G}$, matching Calabrese–Cardy."
+  },
+  "definitions": [
+    "Ryu–Takayanagi formula: $S_A=\\mathrm{Area}(\\gamma_A)/4G_N$ for the minimal bulk surface $\\gamma_A$ homologous to boundary region $A$.",
+    "Brown–Henneaux central charge $c=3R/2G$ of asymptotically AdS3 gravity."
+  ],
+  "assumptions": [
+    "Static vacuum state; leading order in $G$."
+  ],
+  "physical_interpretation": "The simplest check that bulk geometry encodes boundary entanglement entropy.",
+  "references": [
+    {
+      "citation": "S. Ryu, T. Takayanagi, Holographic Derivation of Entanglement Entropy from AdS/CFT, Phys. Rev. Lett. 96, 181602 (2006)",
+      "arxiv": "hep-th/0603001",
+      "role": "original",
+      "arxiv_title": "Holographic Derivation of Entanglement Entropy from AdS/CFT"
+    },
+    {
+      "citation": "P. Calabrese, J. Cardy, Entanglement Entropy and Quantum Field Theory, J. Stat. Mech. (2004) P06002",
+      "arxiv": "hep-th/0405152",
+      "role": "background",
+      "arxiv_title": "Entanglement Entropy and Quantum Field Theory"
+    },
+    {
+      "citation": "A. Strominger, Black Hole Entropy from Near-Horizon Microstates, JHEP 02 (1998) 009",
+      "arxiv": "hep-th/9712251",
+      "role": "background",
+      "arxiv_title": "Black Hole Entropy from Near-Horizon Microstates"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Ryu–Takayanagi 2006)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The RT formula was later derived for static states from the Euclidean path integral (Lewkowycz–Maldacena)."
+  ],
+  "known_limitations": [
+    "Leading order in 1/c only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic computation of the geodesic length and its expansion in ε."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-013",
+    "OU-BHQI-015"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Benchmark for holographic entanglement tools; the RT formula is a central quantitative link between geometry and quantum information.",
+  "points": {
+    "value": 10,
+    "rationale": "Short symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

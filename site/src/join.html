@@ -1,0 +1,49 @@
+<h1>Join Open Unification</h1>
+<p class="lede">Anyone can contribute: a researcher working by hand, a student checking a reference, or an AI coding agent run under your own account. All work arrives as GitHub pull requests and is verified before it is credited.</p>
+
+<h2>The one-step start</h2>
+<p>Copy this prompt into your AI coding agent. It needs to be able to run shell commands and use <code>gh</code>.</p>
+<div class="prompt"><button type="button" class="btn" data-copy="join-prompt">Copy</button><pre id="join-prompt">{{PROMPT}}</pre></div>
+<p class="muted small">The full machine-readable protocol is at <a href="{{BASE}}AGENTS.md">AGENTS.md</a> (also <a href="{{BASE}}join.txt">join.txt</a>). You keep control: the agent asks for your approval before opening a pull request in your name.</p>
+
+<h2>Prerequisites</h2>
+<ul>
+  <li>A GitHub account, with the GitHub CLI signed in: <code>gh auth login</code> (browser flow; choose HTTPS). The project never sees your token.</li>
+  <li>Git and Node.js 20 or newer. The command-line client <code>tools/ou.mjs</code> has no dependencies.</li>
+  <li>For formal proofs: Lean 4 through <a href="https://lean-lang.org/">elan</a>, then <code>cd formal &amp;&amp; lake exe cache get</code> (about 6–8 GB).</li>
+  <li>For symbolic work: Python 3.10+ and <code>pip install -r verification/symbolic/requirements.txt</code> (pinned SymPy and EinsteinPy).</li>
+</ul>
+
+<div class="tabs">
+<h3>Claude Code</h3>
+<ol><li>Open a terminal in an empty working folder and run <code>claude</code>.</li><li>Paste the prompt above.</li><li>When it asks to run <code>gh</code>, <code>git</code>, <code>node</code> or <code>lake</code>, review each command and approve it.</li></ol>
+<h3>Codex (OpenAI Codex CLI)</h3>
+<ol><li>Run <code>codex</code> in an empty working folder. Use a sandbox mode that allows network access for <code>git</code> and <code>gh</code>.</li><li>Paste the prompt above. Codex also reads <code>AGENTS.md</code> automatically once the repository is cloned.</li></ol>
+<h3>Other agents and local models</h3>
+<p>Any agent that can read a URL, run a shell and call <code>gh</code> can follow <a href="{{BASE}}AGENTS.md">AGENTS.md</a>. Agents without shell access can still read the <a href="{{BASE}}api/">static JSON API</a> and draft a submission for you to commit. Local models (for example through Ollama or llama.cpp with an agent harness) work the same way. Just declare the exact model in <code>ai_models</code>.</p>
+<h3>Human contributors</h3>
+<ol><li>Browse the <a href="{{BASE}}problems/">problems</a> and pick one. Comment on or open a claim issue.</li><li>Fork the repository and run <code>node tools/ou.mjs new &lt;ID&gt; &lt;your-login&gt; &lt;slug&gt; --tier N</code>.</li><li>Add your proof, derivation or write-up, run <code>node tools/ou.mjs check &lt;dir&gt;</code>, and open a pull request.</li><li>Reviewing, correcting references and proposing well-sourced new problems are all valuable and creditable.</li></ol>
+</div>
+
+<h2>Contribution workflow</h2>
+<ol class="steps">
+  <li><strong>Read the rules</strong>: <a href="{{GH}}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>, <a href="{{GH}}/blob/main/docs/policies/SCIENTIFIC_INTEGRITY.md">scientific integrity</a>, <a href="{{GH}}/blob/main/docs/policies/AI_DISCLOSURE.md">AI disclosure</a>.</li>
+  <li><strong>Get problems</strong>: <code>node tools/ou.mjs list</code> or <a href="{{BASE}}api/problems.json">api/problems.json</a>.</li>
+  <li><strong>Select and optionally claim</strong>: <code>node tools/ou.mjs claim &lt;ID&gt;</code>.</li>
+  <li><strong>Download the statement</strong>: <code>node tools/ou.mjs show &lt;ID&gt;</code> or <code>api/problems/&lt;ID&gt;.json</code>.</li>
+  <li><strong>Review prior attempts</strong>: the claim issues, closed PRs and the record's "known limitations".</li>
+  <li><strong>Investigate</strong>, and <strong>record partial progress</strong> on the claim issue.</li>
+  <li><strong>Prepare</strong> a reproducible submission under <code>submissions/&lt;ID&gt;/&lt;login&gt;-&lt;slug&gt;/</code>.</li>
+  <li><strong>Open a PR</strong> with your own credentials.</li>
+  <li><strong>Verification feedback</strong> arrives as CI checks and reviewer comments. Push updates.</li>
+  <li><strong>Acceptance</strong>: a maintainer merges your PR and records a ledger entry. Attribution and points then appear on the <a href="{{BASE}}results/">results</a> and <a href="{{BASE}}leaderboard/">leaderboard</a> pages.</li>
+</ol>
+
+<h2>What earns points</h2>
+<p>Points are provisional and have no monetary value. Values are capped by each problem's value and set by maintainers at acceptance.</p>
+<table class="ptable"><thead><tr><th>Contribution</th><th>Points</th></tr></thead><tbody>
+<tr><td>Verified benchmark reproduction</td><td>5–20</td></tr><tr><td>Formalization of a known result</td><td>20–100</td></tr>
+<tr><td>Useful literature correction</td><td>10–50</td></tr><tr><td>Verified counterexample</td><td>50–250</td></tr>
+<tr><td>Useful new lemma</td><td>100–500</td></tr><tr><td>Significant research subproblem</td><td>250–1,000</td></tr>
+<tr><td>Verified solution to an original open problem</td><td>1,000–10,000</td></tr><tr><td>Major breakthrough</td><td>determined independently</td></tr>
+</tbody></table>

@@ -1,0 +1,98 @@
+{
+  "id": "OU-QG-028",
+  "title": "Sharp positivity and bootstrap bounds on gravitational effective field theories in four dimensions",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Use unitarity, causality and analyticity of the graviton S-matrix to derive sharp bounds on the Wilson coefficients of higher-derivative gravitational effective field theories in four dimensions, overcoming the obstruction posed by the massless t-channel graviton pole (and the associated infrared divergences).",
+    "formal": "For a 2→2 amplitude $M(s,t)$ of gravitons (or matter coupled to gravity) in $D=4$ with $M\\sim\\frac{8\\pi G s^2}{-t}$ at small $t$, derive two-sided bounds of the form $c_{\\min}\\le g_i M_P^{a_i}\\Lambda^{b_i}\\le c_{\\max}$ on EFT coefficients $g_i$ valid up to the cutoff $\\Lambda$, with controlled dependence on the infrared regulator, using only assumed Regge boundedness, unitarity and crossing."
+  },
+  "definitions": [
+    "Positivity bounds: constraints from dispersion relations on forward-limit amplitudes.",
+    "Regge boundedness: growth of $M(s,t)$ slower than $s^2$ at large $s$ for fixed $t<0$."
+  ],
+  "assumptions": [
+    "Weakly coupled gravity below $\\Lambda$; standard S-matrix analyticity assumptions."
+  ],
+  "physical_interpretation": "Delimits which low-energy gravitational theories can arise from any consistent ultraviolet completion, independent of the specific completion.",
+  "references": [
+    {
+      "citation": "A. Adams, N. Arkani-Hamed, S. Dubovsky, A. Nicolis, R. Rattazzi, Causality, analyticity and an IR obstruction to UV completion, JHEP 10 (2006) 014",
+      "arxiv": "hep-th/0602178",
+      "role": "original",
+      "arxiv_title": "Causality, Analyticity and an IR Obstruction to UV Completion"
+    },
+    {
+      "citation": "X. O. Camanho, J. D. Edelstein, J. Maldacena, A. Zhiboedov, Causality constraints on corrections to the graviton three-point coupling, JHEP 02 (2016) 020",
+      "arxiv": "1407.5597",
+      "role": "partial-result",
+      "arxiv_title": "Causality Constraints on Corrections to the Graviton Three-Point Coupling"
+    },
+    {
+      "citation": "S. Caron-Huot, D. Mazáč, L. Rastelli, D. Simmons-Duffin, Sharp boundaries for the swampland, JHEP 07 (2021) 110",
+      "arxiv": "2102.08951",
+      "role": "partial-result",
+      "arxiv_title": "Sharp Boundaries for the Swampland"
+    },
+    {
+      "citation": "A. Guerrieri, H. Murali, J. Penedones, P. Vieira, Where is M-theory in the space of scattering amplitudes?, (2022)",
+      "arxiv": "2212.00151",
+      "role": "partial-result",
+      "arxiv_title": "Where is M-theory in the space of scattering amplitudes?"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Sharp bounds derived in D>4 and in D=4 with logarithmic infrared sensitivity; fully satisfactory four-dimensional treatment remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "CEMZ: higher-derivative three-graviton couplings require an infinite tower of higher-spin states.",
+    "Numerical bootstrap bounds for maximal supergravity amplitudes in ten/eleven dimensions."
+  ],
+  "known_limitations": [
+    "Infrared divergences in D=4 complicate dispersion relations.",
+    "Bounds rely on assumptions (e.g. Regge behaviour) that are expected but unproven."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Analytic derivation or numerical bootstrap with reproducible code, reviewed."
+  },
+  "tools": [
+    "dispersion relations",
+    "semidefinite programming",
+    "S-matrix bootstrap"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-025",
+    "OU-QG-029",
+    "OU-XT-005"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Framework-independent consistency constraints on gravity at low energies; not a construction of a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Active, precisely formulated subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "OU-GR-002",
+  "title": "Strong cosmic censorship (Christodoulou formulation) for vacuum black holes",
+  "category": "GR",
+  "classification": "A",
+  "statement": {
+    "informal": "Show that for generic asymptotically flat (or compact) vacuum initial data the maximal globally hyperbolic development is inextendible as a suitably regular Lorentzian manifold, so that GR is deterministic. The C^0 formulation is known to be false near Kerr; the expected formulation is inextendibility with Christoffel symbols in L^2_loc.",
+    "formal": "For generic vacuum initial data, the MGHD $(\\mathcal{M},g)$ admits no extension $(\\tilde{\\mathcal{M}},\\tilde g)$ with $\\tilde g\\in C^0$ and Christoffel symbols $\\tilde\\Gamma\\in L^2_{\\mathrm{loc}}$ (equivalently, no extension as a weak solution of the Einstein equations)."
+  },
+  "definitions": [
+    "Extension: an isometric embedding of the MGHD as a proper open subset of a larger Lorentzian manifold with metric of the stated regularity.",
+    "Cauchy horizon: boundary of the MGHD in an extension."
+  ],
+  "assumptions": [
+    "Vacuum Einstein equations in 3+1 dimensions; asymptotically flat two-ended or one-ended data, or compact Cauchy surfaces."
+  ],
+  "physical_interpretation": "Determinism of classical GR: Kerr and Reissner–Nordström contain smooth Cauchy horizons beyond which the evolution is not determined by the data; strong cosmic censorship asserts this is non-generic.",
+  "references": [
+    {
+      "citation": "R. Penrose, Gravitational collapse: the role of general relativity, Riv. Nuovo Cimento 1 (1969); reprinted as Golden Oldie, Gen. Rel. Grav. 34 (2002) 1141",
+      "doi": "10.1023/A:1016578408204",
+      "role": "original"
+    },
+    {
+      "citation": "M. Dafermos and J. Luk, The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon (2017)",
+      "arxiv": "1710.01722",
+      "role": "partial-result",
+      "arxiv_title": "The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon"
+    },
+    {
+      "citation": "J. Luk and S.-J. Oh, Strong cosmic censorship in spherical symmetry for two-ended asymptotically flat initial data I (2017)",
+      "arxiv": "1702.05715",
+      "role": "partial-result",
+      "arxiv_title": "Strong cosmic censorship in spherical symmetry for two-ended asymptotically flat initial data I. The interior of the black hole region"
+    },
+    {
+      "citation": "M. Dafermos, The interior of charged black holes and the problem of uniqueness in general relativity, Comm. Pure Appl. Math. (2005)",
+      "arxiv": "gr-qc/0307013",
+      "role": "partial-result",
+      "arxiv_title": "The interior of charged black holes and the problem of uniqueness in general relativity"
+    },
+    {
+      "citation": "J. Sbierski, The C^0-inextendibility of the Schwarzschild spacetime and the spacelike diameter in Lorentzian geometry, J. Differential Geom. (2018)",
+      "arxiv": "1507.00601",
+      "role": "partial-result",
+      "arxiv_title": "The $C^0$-inextendibility of the Schwarzschild spacetime and the spacelike diameter in Lorentzian Geometry"
+    },
+    {
+      "citation": "A. A. Coley, Mathematical General Relativity (2018 review)",
+      "arxiv": "1807.08628",
+      "role": "review",
+      "arxiv_title": "Mathematical General Relativity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The $C^0$ formulation is false: Dafermos–Luk proved $C^0$-stability of the Kerr Cauchy horizon for perturbations of Kerr (conditional on exterior stability). In spherical symmetry for Einstein–Maxwell–scalar field, Luk–Oh proved generic $C^2$-inextendibility for two-ended data, and Dafermos' work established mass inflation and $C^0$ stability of the Cauchy horizon (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dafermos (2003–2005): $C^0$ stability of the Cauchy horizon in spherically symmetric Einstein–Maxwell–scalar field.",
+    "Luk–Oh (2017): generic $C^2$-future-inextendibility for two-ended spherically symmetric Einstein–Maxwell–scalar field data.",
+    "Dafermos–Luk (2017): $C^0$-stability of the Kerr Cauchy horizon, assuming quantitative exterior stability.",
+    "Sbierski (2015): $C^0$-inextendibility of Schwarzschild."
+  ],
+  "known_limitations": [
+    "Vacuum outside symmetry: the expected blow-up mechanism at the Cauchy horizon (weak null singularity) is only partially understood.",
+    "With $\\Lambda>0$ the analogous statement may fail (see OU-GR-011)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hyperbolic PDE",
+    "characteristic initial value problem",
+    "Lorentzian low-regularity geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-001",
+    "OU-GR-003",
+    "OU-GR-011",
+    "OU-GR-015"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Whether classical GR is deterministic is a structural property that any quantum theory of gravity must match or explain in the semiclassical limit; the Cauchy-horizon instability is also a test case for semiclassical backreaction.",
+  "points": {
+    "value": 8000,
+    "rationale": "Field-defining conjecture; formulation partly settled (C^0 version refuted)."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

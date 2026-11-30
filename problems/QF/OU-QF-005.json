@@ -1,0 +1,86 @@
+{
+  "id": "OU-QF-005",
+  "title": "Peres–Mermin magic square proof of the Kochen–Specker theorem (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Peres–Mermin state-independent proof of contextuality: nine two-qubit Pauli observables arranged in a 3×3 grid, mutually commuting along rows and columns, whose row products are +1 and column products are +1, +1, −1, so that no noncontextual ±1 value assignment exists.",
+    "formal": "With rows $(X\\otimes1,1\\otimes X,X\\otimes X)$, $(1\\otimes Z,Z\\otimes1,Z\\otimes Z)$, $(X\\otimes Z,Z\\otimes X,Y\\otimes Y)$, prove: (i) observables in each row and each column pairwise commute; (ii) each row multiplies to $+1$; columns multiply to $+1,+1,-1$; (iii) there is no function $v$ from the nine observables to $\\{-1,1\\}$ with $v$ multiplicative on each row and column constraint (product of all nine values computed by rows gives $+1$ and by columns gives $-1$)."
+  },
+  "definitions": [
+    "Noncontextual value assignment: a fixed value for each observable, independent of the commuting set in which it is measured, respecting functional relations among commuting observables."
+  ],
+  "assumptions": [
+    "Quantum observables on $\\mathbb C^2\\otimes\\mathbb C^2$."
+  ],
+  "physical_interpretation": "Shows quantum theory is incompatible with noncontextual hidden variables, independently of the state.",
+  "references": [
+    {
+      "citation": "A. Peres, Incompatible results of quantum measurements, Phys. Lett. A 151 (1990) 107",
+      "doi": "10.1016/0375-9601(90)90172-K",
+      "role": "original"
+    },
+    {
+      "citation": "N. D. Mermin, Simple unified form for the major no-hidden-variables theorems, Phys. Rev. Lett. 65 (1990) 3373",
+      "doi": "10.1103/PhysRevLett.65.3373",
+      "role": "original"
+    },
+    {
+      "citation": "S. Kochen and E. P. Specker, The problem of hidden variables in quantum mechanics, J. Math. Mech. 17 (1967) 59",
+      "doi": "10.1512/iumj.1968.17.17004",
+      "role": "original"
+    },
+    {
+      "citation": "C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, J.-Å. Larsson, Kochen-Specker contextuality, Rev. Mod. Phys. 94 (2022) 045007",
+      "arxiv": "2102.13036",
+      "role": "review",
+      "arxiv_title": "Kochen-Specker Contextuality"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Peres 1990; Mermin 1990)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Related finite proofs: Cabello–Estebaranz–García-Alcaine 18-vector proof in dimension 4."
+  ],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof: (i)–(ii) by explicit 4×4 complex matrix computation; (iii) by decide/parity argument."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Matrix)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-006",
+    "OU-QF-007"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Contextuality constrains hidden-variable completions of quantum theory; no unification claim.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary, fully finite Lean task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

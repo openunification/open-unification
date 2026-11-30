@@ -1,0 +1,78 @@
+{
+  "id": "OU-QFT-020",
+  "title": "Formalize Haag's theorem on the non-existence of the interaction picture",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify Haag's theorem: if a field theory is unitarily equivalent at a fixed time to a free field theory, with both Poincaré covariant and having invariant unique vacua, then the theory is itself free (its two-point, and in d ≥ 4 also four-point, Wightman functions coincide with those of the free field).",
+    "formal": "Let $\\phi_0$ be a free scalar field of mass $m$ and $\\phi$ a Wightman field with $\\phi(0,\\mathbf{x}) = V\\phi_0(0,\\mathbf{x})V^{-1}$, $\\dot\\phi(0,\\mathbf{x}) = V\\dot\\phi_0(0,\\mathbf{x})V^{-1}$ for a unitary $V$, both theories having Euclidean-group-invariant unique vacua. Then $V\\Omega_0 = c\\,\\Omega$ and the Wightman two-point functions coincide; in $d\\ge4$ (Jost–Schroer–Pohlmeyer) $\\phi$ is a free field."
+  },
+  "definitions": [
+    "Unitary equivalence of canonical commutation relation representations; interaction picture; Jost–Schroer theorem."
+  ],
+  "assumptions": [
+    "Wightman axioms; sharp-time fields exist (an assumption that itself fails in many interacting theories)."
+  ],
+  "physical_interpretation": "Shows that the naïve interaction picture used in textbook perturbation theory does not exist for interacting relativistic theories, explaining why renormalization and inequivalent representations are unavoidable.",
+  "references": [
+    {
+      "citation": "J. Earman and D. Fraser, Haag's theorem and its implications for the foundations of quantum field theory, Erkenntnis 64 (2006) 305",
+      "doi": "10.1007/s10670-005-5814-y",
+      "role": "review"
+    },
+    {
+      "citation": "R. Haag, Local Quantum Physics: Fields, Particles, Algebras, 2nd ed., Springer (1996)",
+      "doi": "10.1007/978-3-642-61458-3",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (Haag 1955; Hall–Wightman; Jost–Schroer–Pohlmeyer). Not formalized in a proof assistant (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The first step (equality of vacua from uniqueness of Euclidean-invariant vectors) is elementary."
+  ],
+  "known_limitations": [
+    "The free-field conclusion uses the Jost–Schroer theorem, which requires analyticity arguments."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof kernel-checked against Mathlib with a reviewed statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "functional analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-017"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Clarifies a foundational obstruction to Hamiltonian formulations of interacting QFT, relevant to any canonical approach to unified theories (including canonical quantum gravity).",
+  "points": {
+    "value": 70,
+    "rationale": "Substantial formalization; analytic parts are shared with other C records."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

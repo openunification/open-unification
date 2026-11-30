@@ -1,0 +1,71 @@
+{
+  "id": "OU-QFT-021",
+  "title": "Formalize Isserlis' (Wick's) theorem for Gaussian moments",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify Isserlis' theorem: for a centred Gaussian random vector in Rⁿ with covariance matrix C, the expectation of a product of 2k coordinates equals the sum over all perfect matchings of the product of pairwise covariances, and odd moments vanish.",
+    "formal": "If $X\\sim\\mathcal{N}(0,C)$ on $\\mathbb{R}^n$ and $i_1,\\dots,i_{2k}\\in\\{1,\\dots,n\\}$, then $\\mathbb{E}[X_{i_1}\\cdots X_{i_{2k}}] = \\sum_{\\pi\\in\\mathcal{P}_2(2k)}\\prod_{\\{a,b\\}\\in\\pi} C_{i_a i_b}$, where $\\mathcal{P}_2(2k)$ is the set of perfect matchings of $\\{1,\\dots,2k\\}$, and $\\mathbb{E}[X_{i_1}\\cdots X_{i_{2k+1}}]=0$."
+  },
+  "definitions": [
+    "Multivariate Gaussian measure; perfect matching (pair partition); there are $(2k-1)!!$ of them."
+  ],
+  "assumptions": [
+    "C positive semi-definite (degenerate Gaussians allowed)."
+  ],
+  "physical_interpretation": "This is the combinatorial core of Feynman diagrams: correlation functions of free (Gaussian) fields are sums over pairings, i.e. Wick contractions.",
+  "references": [
+    {
+      "citation": "L. Isserlis, On a formula for the product-moment coefficient of any order of a normal frequency distribution in any number of variables, Biometrika 12 (1918) 134",
+      "doi": "10.1093/biomet/12.1-2.134",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Isserlis 1918; Wick 1950 in the QFT setting). A Mathlib formalization may be partial or absent (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof via differentiation of the moment generating function $\\exp(\\tfrac12 t^\\top C t)$, or via Gaussian integration by parts (Stein's lemma)."
+  ],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof kernel-checked against Mathlib (ProbabilityTheory Gaussian measures)."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "probability theory",
+    "combinatorics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-022"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "A verified Wick theorem is infrastructure for formally checking perturbative QFT computations; it has no direct bearing on unification.",
+  "points": {
+    "value": 35,
+    "rationale": "Graduate-level formalization with available Mathlib infrastructure."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

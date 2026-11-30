@@ -1,0 +1,64 @@
+# Tests the repository's own code (validator, CLI, site, verifier test suite). Read-only; no secrets.
+name: ci
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=moderate
+      - run: node tools/validate.mjs
+      - run: npm test
+      - run: node site/build.mjs
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --no-cache-dir -r verification/symbolic/requirements.txt
+      - name: Symbolic verifier fixtures
+        run: python tests/symbolic/run_fixtures.py
+
+  lean-verifier:
+    name: Lean verifier adversarial suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: formal/.lake
+          key: lake-${{ runner.os }}-${{ hashFiles('formal/lake-manifest.json', 'formal/lean-toolchain', 'formal/OpenUnification/**') }}
+          restore-keys: lake-${{ runner.os }}-
+      - working-directory: formal
+        run: |
+          lake exe cache get
+          lake build
+      - run: python3 tests/lean/run_cases.py
+      - name: Verify every accepted tier-1 submission still checks
+        run: |
+          for m in $(grep -l '"tier": 1' submissions/*/*/submission.json 2>/dev/null); do
+            python3 verification/lean/check_submission.py "$(dirname "$m")" > /dev/null && echo "ok $m" || { echo "FAIL $m"; exit 1; }
+          done

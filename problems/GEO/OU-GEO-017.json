@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-017",
+  "title": "High-precision numerical test of the volume conjecture and its asymptotic expansion",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly compute the Kashaev invariant of the figure-eight knot, ⟨4₁⟩_N = Σ_{j=0}^{N−1} Π_{k=1}^{j} |1 − ω^k|² with ω = e^{2πi/N}, and of the 5₂ knot (from a stated state-sum formula), for N up to large values with rigorous error control; confirm convergence of (2π/N) log|⟨K⟩_N| to the hyperbolic volume (Vol(4₁) = 2.029883212...) and fit the subleading asymptotic terms predicted by complex Chern–Simons perturbation theory.",
+    "formal": "Compute $\\langle 4_1\\rangle_N=\\sum_{j=0}^{N-1}\\prod_{k=1}^{j}|1-\\omega^k|^2$ for $N\\le N_{\\max}$ and fit $\\log\\langle4_1\\rangle_N=\\frac{N}{2\\pi}\\operatorname{Vol}(4_1)+\\frac32\\log N+c_0+\\sum_{m\\ge1}c_mN^{-m}$, comparing $c_m$ with published predictions."
+  },
+  "definitions": [
+    "Kashaev invariant; perturbative invariants of complex Chern–Simons theory around the geometric flat connection."
+  ],
+  "assumptions": [
+    "Arbitrary-precision arithmetic."
+  ],
+  "physical_interpretation": "Numerical companion to the volume conjecture and its refinement relating quantum invariants to the semiclassical expansion of complex Chern–Simons theory.",
+  "references": [
+    {
+      "citation": "R. M. Kashaev, The hyperbolic volume of knots from the quantum dilogarithm, Lett. Math. Phys. 39, 269 (1997)",
+      "arxiv": "q-alg/9601025",
+      "role": "original",
+      "arxiv_title": "The hyperbolic volume of knots from quantum dilogarithm"
+    },
+    {
+      "citation": "H. Murakami and J. Murakami, The colored Jones polynomials and the simplicial volume of a knot, Acta Math. 186, 85 (2001)",
+      "arxiv": "math/9905075",
+      "role": "original",
+      "arxiv_title": "The colored Jones polynomials and the simplicial volume of a knot"
+    },
+    {
+      "citation": "T. Dimofte, S. Gukov, J. Lenells and D. Zagier, Exact results for perturbative Chern–Simons theory with complex gauge group, Commun. Num. Theor. Phys. 3, 363 (2009)",
+      "arxiv": "0903.2472",
+      "role": "partial-result",
+      "arxiv_title": "Exact Results for Perturbative Chern-Simons Theory with Complex Gauge Group"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically in the literature for 4₁ and several other knots; objective is an open, reproducible high-precision benchmark."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Numerical evidence is not a proof."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code with interval or high-precision arithmetic; independent reproduction."
+  },
+  "tools": [
+    "mpmath",
+    "SnapPy (for volumes)",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-016",
+    "OU-GEO-015"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark for numerical tools connecting quantum invariants and geometry; indirect relevance.",
+  "points": {
+    "value": 60,
+    "rationale": "Straightforward but careful high-precision computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

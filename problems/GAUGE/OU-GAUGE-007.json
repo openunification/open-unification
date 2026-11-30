@@ -1,0 +1,107 @@
+{
+  "id": "OU-GAUGE-007",
+  "title": "The strong CP problem",
+  "category": "GAUGE",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain why the effective QCD vacuum angle θ̄ = θ − arg det(M_u M_d), which is allowed by the symmetries of the Standard Model to be of order one, is experimentally bounded to |θ̄| ≲ 10⁻¹⁰ by the neutron electric dipole moment. A solution is a theoretically consistent mechanism, compatible with all data, that predicts the small value (e.g. the Peccei–Quinn axion, Nelson–Barr-type spontaneous CP violation), ideally with testable consequences.",
+    "formal": "Given $\\mathcal{L}\\supset \\frac{\\theta g^2}{32\\pi^2}\\operatorname{tr}F\\tilde F$ and quark mass matrices $M_u,M_d$, the physical parameter $\\bar\\theta=\\theta-\\arg\\det(M_uM_d)$ satisfies $|\\bar\\theta|\\lesssim 10^{-10}$ (from $|d_n|<1.8\\times10^{-26}\\,e\\,\\mathrm{cm}$); exhibit a consistent extension of the Standard Model in which $\\bar\\theta_{\\rm eff}$ is dynamically or symmetry-wise driven below this bound including radiative corrections."
+  },
+  "definitions": [
+    "θ̄: the rephasing-invariant combination of the QCD θ-angle and the phase of the quark-mass determinant.",
+    "Axion: pseudo-Goldstone boson of an anomalous U(1)_PQ that relaxes θ̄ to zero."
+  ],
+  "assumptions": [
+    "Standard Model field content and CKM CP violation; the neutron EDM bound as the primary constraint."
+  ],
+  "physical_interpretation": "CP violation is observed in the weak interactions but appears absent in the strong interactions to extreme precision, a fine-tuning not explained by the Standard Model.",
+  "references": [
+    {
+      "citation": "R. D. Peccei and H. R. Quinn, CP conservation in the presence of pseudoparticles, Phys. Rev. Lett. 38, 1440 (1977)",
+      "doi": "10.1103/PhysRevLett.38.1440",
+      "role": "original"
+    },
+    {
+      "citation": "R. D. Peccei, The strong CP problem and axions, Lect. Notes Phys. 741, 3 (2008)",
+      "arxiv": "hep-ph/0607268",
+      "role": "review",
+      "arxiv_title": "The Strong CP Problem and Axions"
+    },
+    {
+      "citation": "A. Hook, TASI lectures on the strong CP problem and axions, (2018)",
+      "arxiv": "1812.02669",
+      "role": "review",
+      "arxiv_title": "TASI Lectures on the Strong CP Problem and Axions"
+    },
+    {
+      "citation": "C. Abel et al., Measurement of the permanent electric dipole moment of the neutron, Phys. Rev. Lett. 124, 081803 (2020)",
+      "arxiv": "2001.11966",
+      "role": "status",
+      "arxiv_title": "Measurement of the permanent electric dipole moment of the neutron"
+    },
+    {
+      "citation": "Y. Aoki et al. (Flavour Lattice Averaging Group), FLAG Review 2021, Eur. Phys. J. C 82, 869 (2022)",
+      "arxiv": "2111.09849",
+      "role": "partial-result",
+      "arxiv_title": "FLAG Review 2021"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The axion solution is theoretically consistent but unconfirmed; axion searches are ongoing. The massless-up-quark solution is disfavoured by lattice determinations of m_u ≠ 0. Status of experimental searches is as of the curator's knowledge and requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Peccei–Quinn mechanism and invisible-axion models.",
+    "Nelson–Barr mechanisms with spontaneous CP violation.",
+    "Lattice evidence that m_u ≠ 0 (FLAG)."
+  ],
+  "known_limitations": [
+    "Like other naturalness puzzles, resolution may ultimately be empirical (axion discovery) rather than a mathematical theorem.",
+    "Axion models face the 'axion quality problem' from Planck-suppressed operators."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Consistent model reviewed by experts and confronted with experimental bounds; ultimate confirmation is experimental."
+  },
+  "tools": [
+    "effective field theory",
+    "anomalies",
+    "lattice QCD",
+    "model building"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-006",
+    "OU-GAUGE-008",
+    "OU-GAUGE-028",
+    "OU-GEO-006"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Unified or UV-complete frameworks (GUTs, string compactifications) generically contain axion-like fields or CP structures; the strong CP problem is a consistency test for such frameworks, not evidence for any one of them.",
+  "points": {
+    "value": 2500,
+    "rationale": "Literature-recognized open problem of the Standard Model; resolution likely partly empirical."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

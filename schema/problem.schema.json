@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openunification.github.io/open-unification/schema/problem.schema.json",
+  "title": "Open Unification problem record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "category", "classification", "statement", "definitions", "assumptions", "physical_interpretation", "references", "status", "literature_verified", "partial_results", "known_limitations", "difficulty", "verification", "tools", "prerequisites", "related", "branches", "unification_relevance", "points", "formalization", "review_status", "history"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^OU-(QG|GR|QFT|GAUGE|BHQI|GEO|COSMO|STR|QF|XT)-[0-9]{3}$", "description": "Permanent identifier. Never reused or renumbered." },
+    "title": { "type": "string", "minLength": 8, "maxLength": 160 },
+    "category": { "enum": ["QG", "GR", "QFT", "GAUGE", "BHQI", "GEO", "COSMO", "STR", "QF", "XT"] },
+    "classification": { "enum": ["A", "B", "C", "D", "E", "F"] },
+    "statement": {
+      "type": "object", "additionalProperties": false, "required": ["informal", "formal"],
+      "properties": {
+        "informal": { "type": "string", "minLength": 40, "description": "Precise prose statement." },
+        "formal": { "type": ["string", "null"], "description": "Mathematical formulation in LaTeX (inline $...$), or null if no precise formulation exists (required non-null for A-E unless justified in known_limitations)." }
+      }
+    },
+    "definitions": { "type": "array", "items": { "type": "string" } },
+    "assumptions": { "type": "array", "items": { "type": "string" } },
+    "physical_interpretation": { "type": "string", "minLength": 20 },
+    "references": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["citation", "role"],
+        "properties": {
+          "citation": { "type": "string", "description": "Authors, title, venue, year." },
+          "arxiv": { "type": "string", "pattern": "^([0-9]{4}\\.[0-9]{4,5}|[a-z\\-]+(\\.[A-Z]{2})?/[0-9]{7})$" },
+          "arxiv_title": { "type": "string", "description": "Title as returned by the arXiv API; filled by tools/check-references.mjs." },
+          "doi": { "type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "role": { "enum": ["original", "review", "status", "partial-result", "background", "problem-list"] }
+        }
+      }
+    },
+    "status": {
+      "type": "object", "additionalProperties": false, "required": ["state", "summary"],
+      "properties": {
+        "state": { "enum": ["open", "partially-resolved", "resolved", "established-result", "speculative"] },
+        "summary": { "type": "string", "minLength": 20 }
+      }
+    },
+    "literature_verified": {
+      "type": ["object", "null"], "additionalProperties": false, "required": ["date", "by", "method"],
+      "properties": { "date": { "type": "string", "format": "date" }, "by": { "type": "string" }, "method": { "type": "string" } },
+      "description": "null until a maintainer or reviewer has checked current status against recent literature."
+    },
+    "partial_results": { "type": "array", "items": { "type": "string" } },
+    "known_limitations": { "type": "array", "items": { "type": "string" }, "description": "Known obstructions, failed approaches, caveats." },
+    "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "verification": {
+      "type": "object", "additionalProperties": false, "required": ["tiers", "requirements"],
+      "properties": { "tiers": { "type": "array", "items": { "enum": [1, 2, 3, 4, 5] }, "minItems": 1 }, "requirements": { "type": "string" } }
+    },
+    "tools": { "type": "array", "items": { "type": "string" } },
+    "prerequisites": { "type": "array", "items": { "type": "string" }, "description": "STRICT dependencies: problem IDs whose resolution is logically needed." },
+    "related": { "type": "array", "items": { "type": "string" }, "description": "SOFT relations: related or motivating problems." },
+    "branches": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^B-[A-Z]+$" } },
+    "unification_relevance": { "type": "string", "minLength": 20, "description": "Sober statement of how progress would bear on unification. No hype." },
+    "points": {
+      "type": "object", "additionalProperties": false, "required": ["value", "rationale"],
+      "properties": { "value": { "type": "integer", "minimum": 0 }, "rationale": { "type": "string" } }
+    },
+    "formalization": {
+      "type": "object", "additionalProperties": false, "required": ["status", "lean_decl"],
+      "properties": {
+        "status": { "enum": ["none", "definitions-needed", "statement", "partial-proof", "complete"] },
+        "lean_decl": { "type": ["string", "null"], "description": "Fully-qualified trusted Lean declaration in formal/, e.g. OpenUnification.Statements.OU_GR_001" }
+      }
+    },
+    "review_status": { "enum": ["candidate", "literature-checked", "reviewed", "confirmed"] },
+    "history": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["date", "actor", "change"],
+        "properties": { "date": { "type": "string" }, "actor": { "type": "string" }, "change": { "type": "string" }, "ai_model": { "type": "string" } }
+      }
+    }
+  }
+}

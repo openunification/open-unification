@@ -1,0 +1,88 @@
+{
+  "id": "OU-GR-015",
+  "title": "Generic H^1-blow-up at the Cauchy horizon of dynamical Kerr interiors",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Dafermos–Luk showed that the Kerr Cauchy horizon is C^0-stable. Show the complementary statement: for generic small perturbations of subextremal Kerr with a ≠ 0, the metric is not extendible across the Cauchy horizon with Christoffel symbols in L^2_loc (a weak null singularity forms).",
+    "formal": "For generic vacuum data near Kerr$(M,a)$, $0<|a|<M$, show that in the $C^0$-extension constructed by Dafermos–Luk, $\\Gamma\\notin L^2_{\\mathrm{loc}}$ near every point of the Cauchy horizon (or near a non-empty open subset of it)."
+  },
+  "definitions": [
+    "Weak null singularity: metric continuous but with non-square-integrable Christoffel symbols along a null hypersurface."
+  ],
+  "assumptions": [
+    "Assumes the exterior stability of Kerr with quantitative decay (cf. OU-GR-004)."
+  ],
+  "physical_interpretation": "Determines whether the Kerr interior is classically deterministic for generic perturbations — a vacuum version of mass inflation.",
+  "references": [
+    {
+      "citation": "M. Dafermos and J. Luk, The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon (2017)",
+      "arxiv": "1710.01722",
+      "role": "partial-result",
+      "arxiv_title": "The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon"
+    },
+    {
+      "citation": "J. Luk and S.-J. Oh, Strong cosmic censorship in spherical symmetry for two-ended asymptotically flat initial data I (2017)",
+      "arxiv": "1702.05715",
+      "role": "partial-result",
+      "arxiv_title": "Strong cosmic censorship in spherical symmetry for two-ended asymptotically flat initial data I. The interior of the black hole region"
+    },
+    {
+      "citation": "M. Dafermos, The interior of charged black holes and the problem of uniqueness in general relativity, Comm. Pure Appl. Math. (2005)",
+      "arxiv": "gr-qc/0307013",
+      "role": "partial-result",
+      "arxiv_title": "The interior of charged black holes and the problem of uniqueness in general relativity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in vacuum without symmetry. Spherically symmetric Einstein–Maxwell–scalar analogues are proven (Luk–Oh), and linear blow-up results for waves on Kerr interiors exist (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dafermos–Luk (2017): $C^0$ stability.",
+    "Luk–Oh (2017): generic blow-up in spherical symmetry."
+  ],
+  "known_limitations": [
+    "Requires sharp lower bounds on decay of the radiation tail along the event horizon (Price-law lower bounds) for Kerr perturbations."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "characteristic IVP",
+    "Price's law",
+    "weak null singularities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-002",
+    "OU-GR-004"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "A core step toward strong cosmic censorship in vacuum.",
+  "points": {
+    "value": 900,
+    "rationale": "Major subproblem of strong cosmic censorship."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

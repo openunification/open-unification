@@ -1,0 +1,58 @@
+# Protected-path guard. Uses pull_request_target so that THIS file always comes from the base branch and cannot be
+# edited by the PR it judges. It NEVER checks out or executes pull-request code: it only reads the list of changed
+# files and the author's association through the API.
+name: guard
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  protected-paths:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          ASSOC: ${{ github.event.pull_request.author_association }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          LABELS: ${{ toJSON(github.event.pull_request.labels.*.name) }}
+        run: |
+          files=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)')
+          protected=$(printf '%s\n' "$files" | grep -E '^(\.github/|formal/|verification/|ledger/|schema/|governance/|tools/|site/|graph/|tests/|package(-lock)?\.json$|AGENTS\.md$|CODEOWNERS$|SECURITY\.md$|LICENSE)' || true)
+          submissions=$(printf '%s\n' "$files" | grep -E '^submissions/' || true)
+          echo "author=$AUTHOR association=$ASSOC"
+          if [ -n "$protected" ]; then
+            if [ "$ASSOC" = "OWNER" ] || [ "$ASSOC" = "MEMBER" ]; then
+              echo "::notice::Protected paths changed by a project member; CODEOWNERS review is required."
+              printf '%s\n' "$protected"
+            else
+              echo "::error::This pull request modifies protected paths. Submission PRs may only add files under submissions/<ID>/<login>-<slug>/ (or edit scientific fields of problem records)."
+              printf '%s\n' "$protected"
+              exit 1
+            fi
+          fi
+          # Submission directories must belong to the PR author (prevents attributing work to someone else).
+          bad=$(printf '%s\n' "$submissions" | awk -F/ 'NF>=4 {print $3}' | sort -u | grep -viE "^${AUTHOR}-" || true)
+          if [ -n "$bad" ] && [ "$ASSOC" != "OWNER" ] && [ "$ASSOC" != "MEMBER" ]; then
+            echo "::error::Submission directories must start with your login ($AUTHOR-): $bad"
+            exit 1
+          fi
+          # Problem record edits from outsiders must not touch maintainer-controlled fields (checked by diff).
+          recs=$(printf '%s\n' "$files" | grep -E '^problems/.+\.json$' || true)
+          if [ -n "$recs" ] && [ "$ASSOC" != "OWNER" ] && [ "$ASSOC" != "MEMBER" ]; then
+            patch=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | select(.filename|startswith("problems/")) | .patch // ""')
+            if printf '%s\n' "$patch" | grep -E '^[+-][[:space:]]*"(points|review_status|literature_verified|id|value)"' ; then
+              echo "::error::Problem-record PRs from contributors may not change id, points, review_status or literature_verified."
+              exit 1
+            fi
+          fi
+          echo "guard passed"

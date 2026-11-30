@@ -1,0 +1,93 @@
+{
+  "id": "OU-BHQI-021",
+  "title": "Numerical solution of the large-N Sachdev–Ye–Kitaev Schwinger–Dyson equations and ground-state entropy",
+  "category": "BHQI",
+  "classification": "D",
+  "statement": {
+    "informal": "Solve numerically the large-N Schwinger–Dyson equations of the Majorana SYK model with q-body interactions at finite temperature, extract the free energy, the low-temperature entropy and the approach to the conformal solution, and reproduce the zero-temperature entropy per fermion $S_0\\approx0.2324$ for $q=4$ together with its analytic formula.",
+    "formal": "Solve $G(i\\omega_n)^{-1}=-i\\omega_n-\\Sigma(i\\omega_n)$, $\\Sigma(\\tau)=J^2G(\\tau)^{q-1}$ on the thermal circle for $\\beta J$ up to $\\gtrsim 10^3$; compute $\\log Z/N$ via the $G\\Sigma$ action, fit $S(T)/N=S_0+cT+\\dots$, and compare with the analytic $S_0$ and the specific-heat coefficient reported in the literature (Kitaev; Maldacena–Stanford)."
+  },
+  "definitions": [
+    "SYK model: $N$ Majorana fermions with random all-to-all q-body couplings of variance $\\propto J^2/N^{q-1}$.",
+    "Conformal limit: $G(\\tau)\\propto\\operatorname{sgn}(\\tau)|\\tau|^{-2/q}$ at $1\\ll J\\tau\\ll\\beta J$."
+  ],
+  "assumptions": [
+    "Leading order in 1/N (disorder-averaged saddle point)."
+  ],
+  "physical_interpretation": "SYK is a solvable quantum many-body model with an emergent approximate conformal symmetry and nearly-AdS2 gravity dual; its thermodynamics mimics near-extremal black holes.",
+  "references": [
+    {
+      "citation": "S. Sachdev, J. Ye, Gapless Spin-Fluid Ground State in a Random Quantum Heisenberg Magnet, Phys. Rev. Lett. 70, 3339 (1993)",
+      "arxiv": "cond-mat/9212030",
+      "role": "background",
+      "arxiv_title": "Gapless Spin-Fluid Ground State in a Random Quantum Heisenberg Magnet"
+    },
+    {
+      "citation": "J. Maldacena, D. Stanford, Comments on the Sachdev-Ye-Kitaev model, Phys. Rev. D 94, 106002 (2016)",
+      "arxiv": "1604.07818",
+      "role": "original",
+      "arxiv_title": "Comments on the Sachdev-Ye-Kitaev model"
+    },
+    {
+      "citation": "J. Polchinski, V. Rosenhaus, The Spectrum in the Sachdev-Ye-Kitaev Model, JHEP 04 (2016) 001",
+      "arxiv": "1601.06768",
+      "role": "background",
+      "arxiv_title": "The Spectrum in the Sachdev-Ye-Kitaev Model"
+    },
+    {
+      "citation": "A. Kitaev, S. J. Suh, The soft mode in the Sachdev-Ye-Kitaev model and its gravity dual, JHEP 05 (2018) 183",
+      "arxiv": "1711.08467",
+      "role": "partial-result",
+      "arxiv_title": "The soft mode in the Sachdev-Ye-Kitaev model and its gravity dual"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Results known in the literature; the objective is a documented, open, reproducible solver with error analysis (benchmark for many-body numerics)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic $S_0$ for general q; numerical thermodynamics in Maldacena–Stanford."
+  ],
+  "known_limitations": [
+    "Convergence at very large βJ requires careful iteration (weighted updates) and high frequency cutoffs."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open-source solver, convergence study in frequency cutoff and βJ, independent reproduction."
+  },
+  "tools": [
+    "Python/Julia",
+    "FFT",
+    "iterative solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-022"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Infrastructure for studying solvable models of holographic black holes; SYK is a model, not a description of real black holes.",
+  "points": {
+    "value": 100,
+    "rationale": "Moderate numerical task with well-defined targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

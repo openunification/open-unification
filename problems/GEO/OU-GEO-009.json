@@ -1,0 +1,93 @@
+{
+  "id": "OU-GEO-009",
+  "title": "Witten's conjecture relating Donaldson and Seiberg–Witten invariants",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove in full generality Witten's conjecture that for closed oriented smooth 4-manifolds X with b₁ = 0, odd b₊ ≥ 3 and of Seiberg–Witten simple type, the Donaldson series is determined by the Seiberg–Witten invariants via Witten's formula (and, more generally, the Moore–Witten u-plane relation for all b₊).",
+    "formal": "For $X$ as above with $\\chi,\\sigma$ its Euler characteristic and signature, $\\mathcal{D}_X=2^{2+(7\\chi+11\\sigma)/4}\\,e^{Q/2}\\sum_{s}SW_X(s)\\,e^{c_1(s)}$ (in Witten's normalization, which requires verification of conventions), where $\\mathcal{D}_X$ is the Kronheimer–Mrowka Donaldson series and $Q$ the intersection form."
+  },
+  "definitions": [
+    "Donaldson invariants from intersection theory on moduli spaces of anti-self-dual SU(2)/SO(3) connections.",
+    "Seiberg–Witten invariants from moduli of solutions of the monopole equations."
+  ],
+  "assumptions": [
+    "Simple type for both theories; b₁ = 0 for the simplest form."
+  ],
+  "physical_interpretation": "The conjecture is the mathematical shadow of the Seiberg–Witten low-energy description of N=2 super-Yang–Mills: the twisted theory computes Donaldson invariants, and its infrared dual computes SW invariants.",
+  "references": [
+    {
+      "citation": "E. Witten, Monopoles and four-manifolds, Math. Res. Lett. 1, 769 (1994)",
+      "arxiv": "hep-th/9411102",
+      "role": "original",
+      "arxiv_title": "Monopoles and Four-Manifolds"
+    },
+    {
+      "citation": "S. K. Donaldson, An application of gauge theory to four-dimensional topology, J. Differential Geom. 18, 279 (1983)",
+      "doi": "10.4310/jdg/1214437665",
+      "role": "background"
+    },
+    {
+      "citation": "G. Moore and E. Witten, Integration over the u-plane in Donaldson theory, Adv. Theor. Math. Phys. 1, 298 (1997)",
+      "arxiv": "hep-th/9709193",
+      "role": "partial-result",
+      "arxiv_title": "Integration over the u-plane in Donaldson theory"
+    },
+    {
+      "citation": "P. M. N. Feehan and T. G. Leness, Witten's conjecture for many four-manifolds of simple type (2006)",
+      "arxiv": "math/0609530",
+      "role": "partial-result",
+      "arxiv_title": "Witten's conjecture for many four-manifolds of simple type"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: proved for large classes of 4-manifolds (e.g. Feehan–Leness for many manifolds of simple type, building on the SO(3)-monopole cobordism program); a general proof is not, to the curator's knowledge, complete (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Feehan–Leness: SO(3)-monopole cobordism program establishing the conjecture for many manifolds of simple type.",
+    "Moore–Witten: u-plane integral extends the relation beyond simple type and to b₊ = 1."
+  ],
+  "known_limitations": [
+    "Analytic difficulties of the SO(3)-monopole program (gluing and compactness near reducibles)."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review."
+  },
+  "tools": [
+    "gauge theory",
+    "moduli spaces",
+    "gluing analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-010",
+    "OU-GEO-024"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "One of the clearest examples where physical duality produced precise mathematical predictions; relevance to unification is methodological.",
+  "points": {
+    "value": 800,
+    "rationale": "Hard, sharply defined subproblem with major partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

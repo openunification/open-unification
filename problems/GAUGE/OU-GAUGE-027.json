@@ -1,0 +1,80 @@
+{
+  "id": "OU-GAUGE-027",
+  "title": "Formalize 't Hooft anomaly matching for Seiberg duality of SU(N_c) SQCD",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the polynomial identities expressing 't Hooft anomaly matching between N=1 SU(N_c) SQCD with N_f flavours and its Seiberg dual SU(N_f − N_c) theory with dual quarks q, q̃ and gauge-singlet mesons M, for the global symmetry SU(N_f)_L × SU(N_f)_R × U(1)_B × U(1)_R: the anomalies SU(N_f)³, SU(N_f)²U(1)_R, SU(N_f)²U(1)_B, U(1)_R, U(1)_R³ and U(1)_B²U(1)_R agree.",
+    "formal": "With $\\tilde N=N_f-N_c$ and fermion R-charges $r_Q=-N_c/N_f$, $r_\\lambda=1$, $r_q=-\\tilde N/N_f$, $r_M=1-2N_c/N_f$, baryon charges $B_Q=1$, $B_q=N_c/\\tilde N$: $N_c=N_f-\\tilde N$; $N_c r_Q=\\tilde N r_q+N_f r_M$; $N_c B_Q=\\tilde N B_q$; $(N_c^2-1)+2N_fN_c r_Q=(\\tilde N^2-1)+2N_f\\tilde N r_q+N_f^2r_M$; $(N_c^2-1)+2N_fN_cr_Q^3=(\\tilde N^2-1)+2N_f\\tilde Nr_q^3+N_f^2r_M^3$; $2N_fN_cB_Q^2r_Q=2N_f\\tilde NB_q^2r_q$."
+  },
+  "definitions": [
+    "'t Hooft anomaly matching: anomalies of global symmetries are invariant under renormalization-group flow and must agree between dual descriptions."
+  ],
+  "assumptions": [
+    "N_f > N_c + 1 so that the dual gauge group is non-trivial; anomaly coefficients counted with Dynkin index 1/2 for fundamentals normalized consistently on both sides."
+  ],
+  "physical_interpretation": "Anomaly matching was a central consistency check of Seiberg duality, a cornerstone of non-perturbative supersymmetric gauge dynamics.",
+  "references": [
+    {
+      "citation": "N. Seiberg, Electric-magnetic duality in supersymmetric non-abelian gauge theories, Nucl. Phys. B 435, 129 (1995)",
+      "arxiv": "hep-th/9411149",
+      "role": "original",
+      "arxiv_title": "Electric-Magnetic Duality in Supersymmetric Non-Abelian Gauge Theories"
+    },
+    {
+      "citation": "K. Intriligator and N. Seiberg, Lectures on supersymmetric gauge theories and electric-magnetic duality, Nucl. Phys. Proc. Suppl. 45BC, 1 (1996)",
+      "arxiv": "hep-th/9509066",
+      "role": "review",
+      "arxiv_title": "Lectures on supersymmetric gauge theories and electric-magnetic duality"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Seiberg 1994). Identities are rational-function identities in N_c, N_f, verified symbolically by the curator with SymPy; ideal for Lean's field_simp/ring."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Formalizes the algebra only; the physical derivation of the anomaly coefficients is taken as input."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (field_simp, ring)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-026",
+    "OU-GAUGE-005"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Dualities of this type are part of the web relating gauge theories and string constructions; formal checks of their consistency conditions are infrastructure, not unification.",
+  "points": {
+    "value": 30,
+    "rationale": "Short algebraic formalization with clear physical meaning."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

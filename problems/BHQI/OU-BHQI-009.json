@@ -1,0 +1,86 @@
+{
+  "id": "OU-BHQI-009",
+  "title": "Formalization: first law, Smarr relation and negative heat capacity for Schwarzschild thermodynamics",
+  "category": "BHQI",
+  "classification": "C",
+  "statement": {
+    "informal": "In units $G=c=\\hbar=k_B=1$, the Schwarzschild black hole has entropy $S(M)=4\\pi M^2$ and temperature $T(M)=1/8\\pi M$. Formalize and prove in Lean 4 that for every $M>0$: $dS/dM=1/T$, $M=2TS$, and the heat capacity $C=dM/dT=-8\\pi M^2<0$.",
+    "formal": "For $M>0$ define $S(M)=4\\pi M^2$, $T(M)=(8\\pi M)^{-1}$. Prove (i) $S'(M)=1/T(M)$; (ii) $2\\,T(M)\\,S(M)=M$; (iii) $T'(M)=-(8\\pi M^2)^{-1}$, hence $1/T'(M)=-8\\pi M^2<0$."
+  },
+  "definitions": [
+    "Functions on the positive reals; derivatives in the sense of Mathlib's HasDerivAt."
+  ],
+  "assumptions": [
+    "Takes the Bekenstein–Hawking and Hawking formulas as definitions; does not formalize their derivation."
+  ],
+  "physical_interpretation": "Encodes the elementary thermodynamic relations of a Schwarzschild black hole, including the instability implied by negative heat capacity.",
+  "references": [
+    {
+      "citation": "J. M. Bardeen, B. Carter, S. W. Hawking, The four laws of black hole mechanics, Commun. Math. Phys. 31, 161 (1973)",
+      "doi": "10.1007/BF01645742",
+      "role": "background"
+    },
+    {
+      "citation": "J. D. Bekenstein, Black holes and entropy, Phys. Rev. D 7, 2333 (1973)",
+      "doi": "10.1103/PhysRevD.7.2333",
+      "role": "original"
+    },
+    {
+      "citation": "S. W. Hawking, Particle creation by black holes, Commun. Math. Phys. 43, 199 (1975)",
+      "doi": "10.1007/BF02345020",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; elementary real-analysis statements. Formalization pending."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Formalizes only algebra and calculus on given formulas, not any physical derivation."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked by the kernel against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real, HasDerivAt)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-007",
+    "OU-BHQI-008"
+  ],
+  "branches": [
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Infrastructure: a small, reliable formal library of black hole thermodynamic identities.",
+  "points": {
+    "value": 30,
+    "rationale": "Small Lean task (derivatives of polynomials and inverses)."
+  },
+  "formalization": {
+    "status": "statement",
+    "lean_decl": "OpenUnification.Statements.OU_BHQI_009"
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Trusted Lean statement added (formal/OpenUnification/Statements); audited by a private proof that it is provable and non-vacuous.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

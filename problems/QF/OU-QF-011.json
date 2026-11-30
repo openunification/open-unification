@@ -1,0 +1,94 @@
+{
+  "id": "OU-QF-011",
+  "title": "A relativistic, interacting objective-collapse model",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Objective collapse models (GRW, CSL) modify the Schrödinger equation to resolve the measurement problem, but relativistic versions are known only in restricted settings (e.g. Tumulka's relativistic GRW for non-interacting distinguishable particles). Construct a Lorentz-covariant collapse model for interacting quantum fields that is well-defined (no divergent energy production), reproduces standard predictions within experimental bounds, and has the non-relativistic CSL/GRW limit.",
+    "formal": "Construct a stochastic dynamics for states (or flashes / matter density) of an interacting relativistic QFT such that (i) the law of the outcome process is Poincaré-invariant; (ii) the rate of energy increase is finite for physically reasonable states; (iii) the nonrelativistic limit reproduces CSL with parameters $(\\lambda,r_C)$ in the experimentally allowed region; and (iv) the dynamics is no-signalling."
+  },
+  "definitions": [
+    "GRW: spontaneous localization at rate $\\lambda$ and width $r_C$.",
+    "CSL: continuous spontaneous localization driven by a noise field coupled to mass density."
+  ],
+  "assumptions": [
+    "Relativistic QFT in Minkowski space."
+  ],
+  "physical_interpretation": "A successful model would provide an observer-independent, empirically testable resolution of the measurement problem consistent with special relativity.",
+  "references": [
+    {
+      "citation": "G. C. Ghirardi, A. Rimini, T. Weber, Unified dynamics for microscopic and macroscopic systems, Phys. Rev. D 34 (1986) 470",
+      "doi": "10.1103/PhysRevD.34.470",
+      "role": "original"
+    },
+    {
+      "citation": "P. Pearle, Combining stochastic dynamical state-vector reduction with spontaneous localization, Phys. Rev. A 39 (1989) 2277",
+      "doi": "10.1103/PhysRevA.39.2277",
+      "role": "original"
+    },
+    {
+      "citation": "R. Tumulka, A relativistic version of the Ghirardi-Rimini-Weber model, J. Stat. Phys. 125 (2006) 821",
+      "arxiv": "quant-ph/0406094",
+      "role": "partial-result",
+      "arxiv_title": "A Relativistic Version of the Ghirardi-Rimini-Weber Model"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "review",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: relativistic models exist for non-interacting cases and in some field-theoretic proposals with known difficulties (e.g. divergent energy production). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Relativistic GRW for non-interacting distinguishable particles (Tumulka).",
+    "Experimental bounds on CSL parameters from matter-wave interferometry, optomechanics and spontaneous radiation."
+  ],
+  "known_limitations": [
+    "Point-like relativistic collapse tends to produce infinite energy increase."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Mathematical construction with proofs of (i)–(iv), reviewed; empirical bounds checked against data."
+  },
+  "tools": [
+    "stochastic processes",
+    "QFT",
+    "Tomonaga–Schwinger formalism"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-001",
+    "OU-QG-041"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Would supply a testable alternative to standard quantum dynamics compatible with relativity; no unification claim.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise open subproblem of collapse theories."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

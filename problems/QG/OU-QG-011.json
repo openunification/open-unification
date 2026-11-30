@@ -1,0 +1,93 @@
+{
+  "id": "OU-QG-011",
+  "title": "Continuum limit of four-dimensional spin foam models",
+  "category": "QG",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether four-dimensional Lorentzian spin foam models (such as the EPRL/FK model) admit a continuum limit, via refinement or coarse-graining of the underlying 2-complex, that is independent of discretization choices and reproduces general relativity at large scales.",
+    "formal": "For spin foam partition functions $Z(\\Delta)=\\sum_{j,\\iota}\\prod_f A_f\\prod_e A_e\\prod_v A_v$ on 2-complexes $\\Delta$, establish the existence of a limit of $Z$ (or of expectation values of geometric observables) under refinement or a sum over 2-complexes, characterize its renormalization-group fixed points, and show that one of them yields the Einstein–Hilbert (Regge) action in the semiclassical regime."
+  },
+  "definitions": [
+    "Spin foam: a 2-complex labelled by group representations (faces) and intertwiners (edges), providing a path integral for spin networks."
+  ],
+  "assumptions": [
+    "A choice of vertex amplitude (e.g. EPRL with Barbero–Immirzi parameter)."
+  ],
+  "physical_interpretation": "A continuum limit is required for spin foams to define a quantum theory of gravity rather than a regularized discretization.",
+  "references": [
+    {
+      "citation": "A. Perez, The spin foam approach to quantum gravity, Living Rev. Rel. 16 (2013) 3",
+      "arxiv": "1205.2019",
+      "role": "review",
+      "arxiv_title": "The Spin Foam Approach to Quantum Gravity"
+    },
+    {
+      "citation": "B. Dittrich, The continuum limit of loop quantum gravity - a framework for solving the theory, in Loop Quantum Gravity: The First 30 Years (2017)",
+      "arxiv": "1409.1450",
+      "role": "partial-result",
+      "arxiv_title": "The continuum limit of loop quantum gravity - a framework for solving the theory"
+    },
+    {
+      "citation": "J. Engle, E. Livine, R. Pereira, C. Rovelli, LQG vertex with finite Immirzi parameter, Nucl. Phys. B 799 (2008) 136",
+      "arxiv": "0711.0146",
+      "role": "background",
+      "arxiv_title": "LQG vertex with finite Immirzi parameter"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Coarse-graining studies of simplified (e.g. analogue or cuboid) models indicate rich phase structure, but no continuum limit of the full 4D model has been established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Tensor-network coarse-graining of analogue spin foam models.",
+    "Self-energy and other radiative corrections analysed (e.g. Riello)."
+  ],
+  "known_limitations": [
+    "Full amplitudes are numerically expensive; most studies use restricted configurations.",
+    "Relation between refinement limit and sum over 2-complexes is unresolved."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Analytic proof or well-controlled numerical evidence reviewed by experts; numerical evidence is never a proof."
+  },
+  "tools": [
+    "tensor networks",
+    "coarse graining",
+    "asymptotic analysis",
+    "high-performance computing"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-012",
+    "OU-QG-013",
+    "OU-QG-008",
+    "OU-QG-014"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Determines whether the covariant LQG program defines a continuum quantum gravity theory; neutral with respect to other approaches.",
+  "points": {
+    "value": 3000,
+    "rationale": "Central open problem of the spin foam program."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

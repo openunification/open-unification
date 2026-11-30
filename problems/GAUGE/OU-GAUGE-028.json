@@ -1,0 +1,85 @@
+{
+  "id": "OU-GAUGE-028",
+  "title": "Vacuum structure of four-dimensional SU(2) Yang–Mills theory at θ = π",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the infrared phase of pure four-dimensional SU(2) Yang–Mills theory at vacuum angle θ = π. A mixed 't Hooft anomaly between the Z₂ one-form (center) symmetry and time reversal forbids a trivially gapped, symmetric vacuum; decide which of the allowed options — spontaneous breaking of time reversal (two degenerate vacua), deconfinement, or a gapless or topological phase — is realized.",
+    "formal": "For $SU(2)$ Yang–Mills at $\\theta=\\pi$, decide which of the following holds in the infinite-volume theory: (i) $\\mathsf{T}$ is spontaneously broken with confinement in each vacuum, (ii) the $\\mathbb{Z}_2^{(1)}$ one-form symmetry is spontaneously broken (deconfinement), (iii) the theory is gapless or flows to a non-trivial TQFT; the mixed anomaly $\\frac{i\\pi}{2}\\int\\mathcal{P}(B)$ excludes a trivially gapped symmetric vacuum."
+  },
+  "definitions": [
+    "One-form symmetry: a symmetry acting on line operators (here the Z₂ center symmetry acting on Wilson lines).",
+    "Mixed anomaly: obstruction to coupling both symmetries to background fields simultaneously."
+  ],
+  "assumptions": [
+    "Pure gauge theory; standard normalization of θ."
+  ],
+  "physical_interpretation": "The θ-dependence of Yang–Mills is tied to the strong CP problem and to the topology of gauge fields; θ = π is a sharp, anomaly-constrained test of non-perturbative dynamics.",
+  "references": [
+    {
+      "citation": "D. Gaiotto, A. Kapustin, Z. Komargodski and N. Seiberg, Theta, time reversal, and temperature, JHEP 05 (2017) 091",
+      "arxiv": "1703.00501",
+      "role": "original",
+      "arxiv_title": "Theta, Time Reversal, and Temperature"
+    },
+    {
+      "citation": "D. Gaiotto, A. Kapustin, N. Seiberg and B. Willett, Generalized global symmetries, JHEP 02 (2015) 172",
+      "arxiv": "1412.5148",
+      "role": "background",
+      "arxiv_title": "Generalized Global Symmetries"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for SU(2). Large-N arguments and holography suggest spontaneous T-breaking for large N; for SU(2) lattice Monte Carlo is obstructed by the sign problem, and the answer is not settled (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Gaiotto–Kapustin–Komargodski–Seiberg (2017): mixed anomaly and its consequences, including for the finite-temperature transition."
+  ],
+  "known_limitations": [
+    "Sign problem prevents direct lattice simulation at θ = π."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Rigorous argument or controlled numerical evidence (e.g. via sign-problem-free reformulations or extrapolations) subject to expert review."
+  },
+  "tools": [
+    "anomalies",
+    "lattice gauge theory",
+    "semiclassics on R³ × S¹",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-007",
+    "OU-GAUGE-003",
+    "OU-GAUGE-001",
+    "OU-GEO-011"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Illustrates how generalized-symmetry anomalies constrain strongly coupled gauge dynamics; indirect relevance to unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Sharp, modern open subproblem of Yang–Mills dynamics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

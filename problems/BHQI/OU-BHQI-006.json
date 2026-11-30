@@ -1,0 +1,88 @@
+{
+  "id": "OU-BHQI-006",
+  "title": "Benchmark: Strominger–Vafa entropy of the D1–D5–P black hole from the Cardy formula",
+  "category": "BHQI",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the leading-order statistical entropy of the five-dimensional extremal three-charge (D1–D5–momentum) black hole from the Cardy formula of the dual two-dimensional superconformal field theory, and check that it equals one quarter of the horizon area in five-dimensional Planck units.",
+    "formal": "With central charge $c=6Q_1Q_5$ and momentum level $L_0=N$, the Cardy formula $S=2\\pi\\sqrt{cL_0/6}$ gives $S_{\\rm micro}=2\\pi\\sqrt{Q_1Q_5N}$; show that the macroscopic Bekenstein–Hawking entropy of the corresponding supergravity solution is $A_5/4G_5=2\\pi\\sqrt{Q_1Q_5N}$ in the conventions of Callan–Maldacena."
+  },
+  "definitions": [
+    "Cardy formula: asymptotic density of states of a unitary 2D CFT, $\\log\\rho(L_0)\\approx2\\pi\\sqrt{cL_0/6}$ for $L_0\\gg c$.",
+    "$Q_1,Q_5$: numbers of D1- and D5-branes; $N$: quantized momentum along the common circle."
+  ],
+  "assumptions": [
+    "Large charges $Q_1,Q_5,N\\gg1$.",
+    "Leading order only; subleading corrections ignored."
+  ],
+  "physical_interpretation": "The first statistical derivation of black hole entropy from microstates in string theory; a standard benchmark for computational and symbolic tooling.",
+  "references": [
+    {
+      "citation": "A. Strominger, C. Vafa, Microscopic Origin of the Bekenstein-Hawking Entropy, Phys. Lett. B 379, 99 (1996)",
+      "arxiv": "hep-th/9601029",
+      "role": "original",
+      "arxiv_title": "Microscopic Origin of the Bekenstein-Hawking Entropy"
+    },
+    {
+      "citation": "C. G. Callan, J. M. Maldacena, D-brane Approach to Black Hole Quantum Mechanics, Nucl. Phys. B 472, 591 (1996)",
+      "arxiv": "hep-th/9602043",
+      "role": "background",
+      "arxiv_title": "D-brane Approach to Black Hole Quantum Mechanics"
+    },
+    {
+      "citation": "J. R. David, G. Mandal, S. R. Wadia, Microscopic Formulation of Black Holes in String Theory, Phys. Rept. 369, 549 (2002)",
+      "arxiv": "hep-th/0203048",
+      "role": "review",
+      "arxiv_title": "Microscopic Formulation of Black Holes in String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1996). The leading-order match is textbook material; subleading corrections are also matched in many cases."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact degeneracies for 1/8-BPS states in N=8 and 1/4-BPS in N=4 string theory are known (beyond leading order)."
+  ],
+  "known_limitations": [
+    "Only supersymmetric extremal black holes; does not address astrophysical black holes."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic computation (e.g. SymPy) of both sides in a stated convention, with the harmonic-function solution written out explicitly."
+  },
+  "tools": [
+    "SymPy",
+    "supergravity solutions",
+    "Cardy formula"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-005",
+    "OU-BHQI-013"
+  ],
+  "branches": [
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Benchmark only; it is the prototype of a microscopic entropy match that any quantum-gravity framework would need to reproduce.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark requiring some convention bookkeeping for the supergravity side."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

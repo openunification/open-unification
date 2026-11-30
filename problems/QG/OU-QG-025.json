@@ -1,0 +1,122 @@
+{
+  "id": "OU-QG-025",
+  "title": "Proof of the weak gravity conjecture in controlled settings",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "The weak gravity conjecture states that any U(1) gauge theory coupled to gravity must contain a state whose charge-to-mass ratio is at least that of an extremal black hole; stronger (sub)lattice and tower versions have been proposed. Prove a form of the conjecture from general principles (unitarity, causality, black-hole thermodynamics) or within broad classes of string compactifications.",
+    "formal": "For a $U(1)$ gauge field with coupling $g$ coupled to Einstein gravity in $D$ dimensions, prove that the spectrum contains a state with $\\frac{|q|g}{m}\\ge\\left(\\frac{|Q|g}{M}\\right)_{\\rm ext}$, where the right side is the ratio for large extremal black holes; or prove the sublattice version under stated assumptions."
+  },
+  "definitions": [
+    "Extremal black hole: charged black hole saturating the BPS-like bound $M\\propto|Q|g M_P$ (convention-dependent constant).",
+    "Sublattice WGC: a superextremal state exists for every charge in some finite-index sublattice of the charge lattice."
+  ],
+  "assumptions": [
+    "Asymptotically flat or AdS backgrounds; abelian gauge group."
+  ],
+  "physical_interpretation": "Would provide a rigorous constraint linking gauge interactions and gravity, of the kind that restricts which effective theories can couple consistently to quantum gravity.",
+  "references": [
+    {
+      "citation": "N. Arkani-Hamed, L. Motl, A. Nicolis, C. Vafa, The string landscape, black holes and gravity as the weakest force, JHEP 06 (2007) 060",
+      "arxiv": "hep-th/0601001",
+      "role": "original",
+      "arxiv_title": "The String Landscape, Black Holes and Gravity as the Weakest Force"
+    },
+    {
+      "citation": "B. Heidenreich, M. Reece, T. Rudelius, Evidence for a lattice weak gravity conjecture, JHEP 02 (2017) 140",
+      "arxiv": "1606.08437",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for a Lattice Weak Gravity Conjecture"
+    },
+    {
+      "citation": "C. Cheung, J. Liu, G. N. Remmen, Proof of the weak gravity conjecture from black hole entropy, JHEP 10 (2018) 004",
+      "arxiv": "1801.08546",
+      "role": "partial-result",
+      "arxiv_title": "Proof of the Weak Gravity Conjecture from Black Hole Entropy"
+    },
+    {
+      "citation": "Y. Hamada, T. Noumi, G. Shiu, Weak gravity conjecture from unitarity and causality, Phys. Rev. Lett. 123 (2019) 051601",
+      "arxiv": "1810.03637",
+      "role": "partial-result",
+      "arxiv_title": "Weak Gravity Conjecture from Unitarity and Causality"
+    },
+    {
+      "citation": "E. Palti, The swampland: introduction and review, Fortsch. Phys. 67 (2019) 1900037",
+      "arxiv": "1903.06239",
+      "role": "review",
+      "arxiv_title": "The Swampland: Introduction and Review"
+    },
+    {
+      "citation": "D. Harlow, B. Heidenreich, M. Reece, T. Rudelius, The Weak Gravity Conjecture: A Review, Rev. Mod. Phys. 95, 035003 (2023)",
+      "arxiv": "2201.08380",
+      "role": "review",
+      "arxiv_title": "The Weak Gravity Conjecture: A Review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Strong evidence from string examples; the lattice version fails while sublattice/tower versions survive known tests; claimed proofs establish the mild form for higher-derivative-corrected black holes under extra assumptions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Counterexamples to the lattice WGC motivate the sublattice/tower versions.",
+    "Mild WGC from positivity of higher-derivative corrections under stated assumptions.",
+    "Proofs of WGC-like statements for perturbative heterotic and type II strings using modular invariance.",
+    "Counterexamples to the lattice WGC after compactification, motivating sublattice versions.",
+    "Derivations of mild forms from positivity of higher-derivative corrections under assumptions."
+  ],
+  "known_limitations": [
+    "'Proofs' rely on assumptions (e.g. sign of corrections, entropy arguments) not universally accepted.",
+    "The appropriate general formulation (which variant) is itself unsettled.",
+    "Arguments based on black hole remnants are heuristic."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous derivation with explicit assumptions, subject to expert review."
+  },
+  "tools": [
+    "black-hole thermodynamics",
+    "dispersion relations",
+    "string compactification",
+    "black hole thermodynamics",
+    "AdS/CFT",
+    "modular forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-026",
+    "OU-QG-028",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "A potential general constraint on gauge theories coupled to gravity; does not single out a unified theory.",
+  "points": {
+    "value": 800,
+    "rationale": "Literature-recognized precise subproblem with active research."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Pre-launch integration: merged duplicate record OU-STR-007 (The Weak Gravity Conjecture: proof or counterexample in quantum gravity) into this record; references, partial results and limitations combined. OU-STR-007 is retired.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

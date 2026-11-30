@@ -1,0 +1,99 @@
+{
+  "id": "OU-QG-007",
+  "title": "Anomaly-free quantization of the Hamiltonian constraint in loop quantum gravity",
+  "category": "QG",
+  "classification": "A",
+  "statement": {
+    "informal": "Construct, on the Hilbert space of loop quantum gravity, a quantum Hamiltonian (scalar) constraint whose commutator algebra with itself and with the diffeomorphism constraint reproduces the classical hypersurface-deformation algebra off shell, without anomalies and with controlled quantization ambiguities, so that the physical Hilbert space is non-trivial and has the correct classical limit.",
+    "formal": "Find densely defined operators $\\hat H[N]$ on the kinematical (or a suitable diffeomorphism-covariant) Hilbert space of LQG such that, in a precisely specified operator topology, $[\\hat H[N],\\hat H[M]]$ corresponds to $i\\hbar\\,\\hat D[\\vec{\\omega}]$ with $\\omega^a=q^{ab}(N\\partial_bM-M\\partial_bN)$, $[\\hat D[\\vec{\\xi}],\\hat H[N]]=i\\hbar\\hat H[\\mathcal{L}_{\\vec\\xi}N]$, and the classical Poisson algebra is recovered as $\\hbar\\to0$."
+  },
+  "definitions": [
+    "Hypersurface-deformation (Dirac) algebra: Poisson algebra of the Hamiltonian and diffeomorphism constraints of GR.",
+    "Ashtekar–Barbero variables: SU(2) connection and densitized triad with Barbero–Immirzi parameter $\\gamma$."
+  ],
+  "assumptions": [
+    "Kinematical Hilbert space with Ashtekar–Lewandowski measure (unique under LOST assumptions)."
+  ],
+  "physical_interpretation": "Defines quantum dynamics of LQG; without it the theory's kinematics (e.g. discrete geometry) cannot be connected to general-relativistic dynamics.",
+  "references": [
+    {
+      "citation": "T. Thiemann, Quantum spin dynamics (QSD), Class. Quant. Grav. 15 (1998) 839",
+      "arxiv": "gr-qc/9606089",
+      "role": "original",
+      "arxiv_title": "Quantum Spin Dynamics (QSD)"
+    },
+    {
+      "citation": "T. Thiemann, The Phoenix project: master constraint programme for loop quantum gravity, Class. Quant. Grav. 23 (2006) 2211",
+      "arxiv": "gr-qc/0305080",
+      "role": "partial-result",
+      "arxiv_title": "The Phoenix Project: Master Constraint Programme for Loop Quantum Gravity"
+    },
+    {
+      "citation": "A. Ashtekar and J. Lewandowski, Background independent quantum gravity: a status report, Class. Quant. Grav. 21 (2004) R53",
+      "arxiv": "gr-qc/0404018",
+      "role": "review",
+      "arxiv_title": "Background Independent Quantum Gravity: A Status Report"
+    },
+    {
+      "citation": "H. Nicolai, K. Peeters, M. Zamaklar, Loop quantum gravity: an outside view, Class. Quant. Grav. 22 (2005) R193",
+      "arxiv": "hep-th/0501114",
+      "role": "status",
+      "arxiv_title": "Loop quantum gravity: an outside view"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Thiemann's construction gives a well-defined operator with on-shell consistency, but off-shell closure in the required sense, uniqueness, and the semiclassical limit are unresolved; master-constraint and reduced-phase-space approaches are proposed alternatives. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Thiemann (1996): first densely defined Hamiltonian constraint operators with finite action on spin networks.",
+    "Master constraint programme replaces the constraint algebra by a single constraint."
+  ],
+  "known_limitations": [
+    "Large quantization ambiguities (spin of the regularizing loops, ordering).",
+    "Critics argue the algebra closes only trivially on a restricted habitat (Nicolai–Peeters–Zamaklar)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit construction with proofs of algebra closure and semiclassical correctness, subject to expert review."
+  },
+  "tools": [
+    "canonical quantization",
+    "spin-network techniques",
+    "functional analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-008",
+    "OU-QG-009",
+    "OU-QG-011",
+    "OU-QG-032",
+    "OU-QG-036"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Decides whether a background-independent canonical quantization of GR exists in the LQG framework; independent of whether the framework is correct.",
+  "points": {
+    "value": 4000,
+    "rationale": "Central open problem of a major research program."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

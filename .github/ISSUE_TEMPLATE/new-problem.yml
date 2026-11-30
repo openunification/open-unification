@@ -1,0 +1,21 @@
+name: Propose a problem
+description: Propose a new research problem with provenance.
+title: "Problem proposal: "
+labels: [problem-proposal]
+body:
+  - type: dropdown
+    id: category
+    attributes: { label: Category, options: [QG, GR, QFT, GAUGE, BHQI, GEO, COSMO, STR, QF, XT] }
+    validations: { required: true }
+  - type: dropdown
+    id: class
+    attributes: { label: Proposed classification, options: ["A open problem", "B open subproblem", "C formalization task", "D computational investigation", "E benchmark", "F speculative"] }
+    validations: { required: true }
+  - type: textarea
+    id: statement
+    attributes: { label: Precise statement }
+    validations: { required: true }
+  - type: textarea
+    id: refs
+    attributes: { label: References (original formulation + recent status), description: "arXiv IDs / DOIs required. Never invent references." }
+    validations: { required: true }

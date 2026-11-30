@@ -1,0 +1,80 @@
+{
+  "id": "OU-QFT-030",
+  "title": "Large-order behaviour of perturbation theory for the quartic anharmonic oscillator",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute, in exact rational arithmetic, the Rayleigh–Schrödinger perturbation coefficients of the ground-state energy of the quartic anharmonic oscillator to high order (several hundred terms), verify the Bender–Wu factorial growth and its constant, and demonstrate Borel–Padé resummation reproducing the exact eigenvalue at finite coupling.",
+    "formal": "For $H=\\tfrac12p^2+\\tfrac12x^2+g x^4$, write $E_0(g)=\\sum_{n\\ge0}a_n g^n$ with $a_0=\\tfrac12,\\ a_1=\\tfrac34,\\ a_2=-\\tfrac{21}{8},\\ a_3=\\tfrac{333}{16}$. Verify numerically that $a_n \\sim (-1)^{n+1}\\sqrt{6/\\pi^3}\\,3^n\\,\\Gamma(n+\\tfrac12)\\,(1+O(1/n))$ (confirm the normalization-dependent constant against Bender–Wu), and that Borel–Padé sums agree with the eigenvalue from direct diagonalization at, e.g., $g=0.1, 1$."
+  },
+  "definitions": [
+    "Rayleigh–Schrödinger perturbation theory; Borel transform; Padé approximant; Bender–Wu recursion."
+  ],
+  "assumptions": [
+    "One-dimensional quantum mechanics (QFT in 0+1 dimensions)."
+  ],
+  "physical_interpretation": "The anharmonic oscillator is the simplest model showing that perturbation series in quantum theory are divergent but Borel summable; it is the 0+1-dimensional prototype of φ⁴ theory and of resurgence.",
+  "references": [
+    {
+      "citation": "C. M. Bender and T. T. Wu, Anharmonic oscillator, Phys. Rev. 184 (1969) 1231",
+      "doi": "10.1103/PhysRev.184.1231",
+      "role": "original"
+    },
+    {
+      "citation": "D. Dorigoni, An introduction to resurgence, trans-series and alien calculus (2014)",
+      "arxiv": "1411.3585",
+      "role": "review",
+      "arxiv_title": "An Introduction to Resurgence, Trans-Series and Alien Calculus"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Bender–Wu 1969, 1973; Borel summability by Graffi–Grecchi–Simon 1970); the objective is a reproducible high-precision verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The Bender–Wu recursion gives the coefficients exactly as rationals."
+  ],
+  "known_limitations": [
+    "Numerical agreement with asymptotics is evidence, not proof; normalization conventions vary across the literature."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Public code computing coefficients exactly; documented fits of the asymptotic constant; independent re-run."
+  },
+  "tools": [
+    "Python (fractions/mpmath)",
+    "SymPy",
+    "Padé approximants"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-015",
+    "OU-QFT-033"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Benchmark for resummation methods proposed for gauge theories; no direct unification content.",
+  "points": {
+    "value": 80,
+    "rationale": "Modest, well-defined computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-COSMO-014",
+  "title": "Formalize Weinberg's no-go theorem for adjustment mechanisms of the cosmological constant",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the core of Weinberg's 1989 no-go argument: in a theory with finitely many fields whose vacuum is translation-invariant with constant fields, the residual GL(4) symmetry forces the on-shell Lagrangian density to be proportional to √(−g), so a flat-space solution requires fine-tuning; adjustment by constant fields cannot dynamically cancel the cosmological constant.",
+    "formal": "Let $\\mathcal{L}(g_{\\mu\\nu},\\psi_i)$ evaluated on constant configurations satisfy $\\mathcal{L}(A^TgA,\\,\\psi')=|\\det A|\\,\\mathcal{L}(g,\\psi)$ under $GL(4)$ acting on $g$ and linearly on $\\psi$. If the equations $\\partial\\mathcal{L}/\\partial\\psi_i=0$ admit solutions with $\\psi$ invariant up to the action, then $\\mathcal{L}=\\sqrt{-\\det g}\\,V(\\psi)$ on solutions and $\\partial\\mathcal{L}/\\partial g_{\\mu\\nu}=\\tfrac12\\sqrt{-g}\\,g^{\\mu\\nu}V$, so $\\partial\\mathcal{L}/\\partial g_{\\mu\\nu}=0$ forces $V(\\psi)=0$, a condition not enforced by the $\\psi$ equations (fine-tuning)."
+  },
+  "definitions": [
+    "Adjustment mechanism: a field whose equations of motion drive the effective cosmological constant to zero.",
+    "Residual symmetry: for constant fields, $GL(4)$ acts on the constant metric."
+  ],
+  "assumptions": [
+    "Finitely many fields; constant vacuum configuration; the precise hypotheses follow Weinberg (1989, Sec. 6) and should be fixed by the formalizer."
+  ],
+  "physical_interpretation": "Explains why simple scalar-field 'self-tuning' attempts fail and motivates attention to loopholes (non-constant fields, non-local or global constraints).",
+  "references": [
+    {
+      "citation": "S. Weinberg, The cosmological constant problem, Rev. Mod. Phys. 61 (1989) 1",
+      "doi": "10.1103/RevModPhys.61.1",
+      "role": "original"
+    },
+    {
+      "citation": "J. Martin, Everything you always wanted to know about the cosmological constant problem (but were afraid to ask), C. R. Physique 13 (2012)",
+      "arxiv": "1205.3365",
+      "role": "review",
+      "arxiv_title": "Everything You Always Wanted To Know About The Cosmological Constant Problem (But Were Afraid To Ask)"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established argument; its hypotheses are sometimes stated informally, and precise formulations differ. Formalization is a useful clarification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Loopholes: time-dependent fields, global constraints (sequestering), modified gravity."
+  ],
+  "known_limitations": [
+    "The formal statement given is a curator's reconstruction and must be checked against Weinberg's Sec. 6 before formalization."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Lean 4 statement and proof for the finite-dimensional algebraic core; expert check that hypotheses match the literature."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (matrices, determinants, derivatives)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-001",
+    "OU-COSMO-020"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Clarifies which classes of mechanisms are ruled out for the cosmological constant problem.",
+  "points": {
+    "value": 60,
+    "rationale": "Mid C value: moderate formalization with modelling choices."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

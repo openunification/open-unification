@@ -1,0 +1,75 @@
+{
+  "id": "OU-BHQI-020",
+  "title": "Formalization: the analytic core of the Maldacena–Shenker–Stanford chaos bound",
+  "category": "BHQI",
+  "classification": "C",
+  "statement": {
+    "informal": "Maldacena, Shenker and Stanford proved that, under assumptions of analyticity and boundedness of regularized out-of-time-order correlators, the Lyapunov exponent satisfies $\\lambda_L\\le2\\pi/\\beta$. The proof reduces to a Schwarz–Pick type lemma for bounded analytic functions on a half-strip. Formalize this analytic lemma and the derivation of the bound from it.",
+    "formal": "Let $f$ be analytic on the half-strip $\\{t: \\operatorname{Re}t>0,\\ |\\operatorname{Im}t|<\\beta/4\\}$, real on the real axis, with $|f|\\le1$. Prove $\\frac{1}{1-f(t)}\\left|\\frac{df}{dt}\\right|\\le\\frac{2\\pi}{\\beta}+O(e^{-4\\pi t/\\beta})$, and deduce that if $f(t)=1-\\varepsilon e^{\\lambda_L t}+O(\\varepsilon^2)$ on an intermediate time window then $\\lambda_L\\le2\\pi/\\beta$."
+  },
+  "definitions": [
+    "Out-of-time-order correlator $F(t)=\\operatorname{tr}[yVyW(t)yVyW(t)]$ with $y^4=\\rho_\\beta$.",
+    "Schwarz–Pick lemma: holomorphic self-maps of the unit disk do not increase the hyperbolic metric."
+  ],
+  "assumptions": [
+    "The analytic and boundedness properties of $F(t)$ assumed in the physics paper (taken as hypotheses)."
+  ],
+  "physical_interpretation": "The bound states that quantum chaos cannot grow faster than $e^{2\\pi t/\\beta}$; black holes in Einstein gravity saturate it.",
+  "references": [
+    {
+      "citation": "J. Maldacena, S. H. Shenker, D. Stanford, A bound on chaos, JHEP 08 (2016) 106",
+      "arxiv": "1503.01409",
+      "role": "original",
+      "arxiv_title": "A bound on chaos"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem under stated assumptions (2015). Formalization not attempted to the curator's knowledge."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mathlib contains versions of the Schwarz lemma for maps between balls."
+  ],
+  "known_limitations": [
+    "Physical assumptions (factorization at intermediate times, boundedness) are inputs, not formalized."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of the analytic lemma and the inequality, against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Complex analysis, Schwarz lemma, conformal maps)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-019",
+    "OU-BHQI-022"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Infrastructure; formal certainty about a widely used universal constraint on quantum dynamics.",
+  "points": {
+    "value": 80,
+    "rationale": "Non-trivial complex-analysis formalization requiring an explicit conformal map from strip to disk."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "OU-COSMO-002",
+  "title": "The Hubble tension: early- versus late-universe determinations of H0",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether the discrepancy between the Hubble constant inferred from the CMB under ΛCDM (about 67.4 km/s/Mpc) and from the local distance ladder with Cepheid-calibrated supernovae (about 73 km/s/Mpc) is due to unrecognized systematic errors or to physics beyond ΛCDM. This is an observational tension, not a mathematical conjecture.",
+    "formal": "Planck 2018 (TT,TE,EE+lowE+lensing, ΛCDM) gives $H_0=67.4\\pm0.5\\,\\mathrm{km\\,s^{-1}Mpc^{-1}}$; SH0ES (2022) gives $H_0=73.04\\pm1.04$. Decide, with quantified evidence, whether $\\Delta H_0\\neq0$ persists once all systematics are accounted for, and if so identify a model consistent with all cosmological data."
+  },
+  "definitions": [
+    "Distance ladder: geometric anchors → Cepheids/TRGB/JAGB → Type Ia supernovae.",
+    "Sound horizon $r_d$: calibrates BAO and CMB inferences."
+  ],
+  "assumptions": [
+    "ΛCDM as the baseline model for the early-universe inference."
+  ],
+  "physical_interpretation": "Either a sign of new physics (e.g. modified pre-recombination expansion) or a lesson about astrophysical systematics; either outcome affects precision cosmology.",
+  "references": [
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, Astron. Astrophys. 641 (2020) A6",
+      "arxiv": "1807.06209",
+      "role": "background",
+      "arxiv_title": "Planck 2018 results. VI. Cosmological parameters"
+    },
+    {
+      "citation": "A. G. Riess et al., A comprehensive measurement of the local value of the Hubble constant with 1 km/s/Mpc uncertainty from the Hubble Space Telescope and the SH0ES team, Astrophys. J. Lett. 934 (2022)",
+      "arxiv": "2112.04510",
+      "role": "status",
+      "arxiv_title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team"
+    },
+    {
+      "citation": "W. L. Freedman, Measurements of the Hubble constant: tensions in perspective, Astrophys. J. 919 (2021)",
+      "arxiv": "2106.15656",
+      "role": "status",
+      "arxiv_title": "Measurements of the Hubble Constant: Tensions in Perspective"
+    },
+    {
+      "citation": "W. L. Freedman et al., Status report on the Chicago-Carnegie Hubble Program (CCHP): measurement of the Hubble constant using the Hubble and James Webb Space Telescopes (2024)",
+      "arxiv": "2408.06153",
+      "role": "status",
+      "arxiv_title": "Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes"
+    },
+    {
+      "citation": "L. Verde, T. Treu and A. G. Riess, Tensions between the early and the late Universe, Nat. Astron. 3 (2019)",
+      "arxiv": "1907.10625",
+      "role": "review",
+      "arxiv_title": "Tensions between the Early and the Late Universe"
+    },
+    {
+      "citation": "E. Di Valentino et al., In the realm of the Hubble tension — a review of solutions, Class. Quantum Grav. 38 (2021)",
+      "arxiv": "2103.01183",
+      "role": "review",
+      "arxiv_title": "In the Realm of the Hubble tension $-$ a Review of Solutions"
+    },
+    {
+      "citation": "E. Abdalla et al., Cosmology intertwined: a review of the particle physics, astrophysics, and cosmology associated with the cosmological tensions and anomalies, JHEAp (2022)",
+      "arxiv": "2203.06142",
+      "role": "review",
+      "arxiv_title": "Cosmology Intertwined: A Review of the Particle Physics, Astrophysics, and Cosmology Associated with the Cosmological Tensions and Anomalies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open and actively debated. SH0ES reports ~5σ tension with Planck-ΛCDM; the CCHP (TRGB/JAGB with JWST) reports values closer to ~70 km/s/Mpc with larger uncertainties, consistent with both; no proposed new-physics model is generally accepted (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Many proposed resolutions (early dark energy, extra relativistic species, modified recombination) reviewed by Di Valentino et al.; most worsen other fits."
+  ],
+  "known_limitations": [
+    "Observational: may dissolve with improved calibration. Classified A because it is a literature-recognized open question, but it carries no theorem; resolution is empirical."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      5,
+      3
+    ],
+    "requirements": "Resolution requires independent data sets and analyses; theoretical models must fit the full suite of cosmological data. Numerical fits alone are not proof of new physics."
+  },
+  "tools": [
+    "Boltzmann codes",
+    "MCMC",
+    "distance-ladder analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-016",
+    "OU-COSMO-008"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "If the tension reflects new physics it would constrain extensions of ΛCDM relevant to unified models; if systematic, it removes a purported anomaly. Either way, the bearing on unification is indirect.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major empirical open question; moderate A value because resolution may be systematic rather than theoretical."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "OU-GEO-008",
+  "title": "Sen's conjecture on L² harmonic forms on monopole moduli spaces",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove Sen's conjecture, a prediction of S-duality of N=4 super-Yang–Mills theory: on the universal cover of the strongly centred moduli space of charge-k SU(2) BPS monopoles, the space of L² harmonic forms transforming under the deck group Z_k with character e^{2πi l/k} is one-dimensional and concentrated in the middle degree when gcd(k, l) = 1, and vanishes otherwise.",
+    "formal": "Let $\\widetilde{M}_k^0$ be the universal ($\\mathbb{Z}_k$-) cover of the strongly centred moduli space of charge-$k$ $SU(2)$ monopoles, of real dimension $4k-4$. Then $\\mathcal{H}^p_{L^2}(\\widetilde M_k^0)_{\\chi_l}$ is $\\mathbb{C}$ if $p=2k-2$ and $\\gcd(k,l)=1$, and $0$ otherwise."
+  },
+  "definitions": [
+    "L² harmonic forms with respect to the natural hyperkähler (L²) metric on monopole moduli space.",
+    "χ_l: the character of Z_k sending the generator to e^{2πi l/k}."
+  ],
+  "assumptions": [
+    "Hyperkähler metric on monopole moduli space as constructed by Atiyah–Hitchin and others."
+  ],
+  "physical_interpretation": "Existence of the predicted forms corresponds to dyon bound states required by SL(2,Z) electric–magnetic duality.",
+  "references": [
+    {
+      "citation": "A. Sen, Dyon–monopole bound states, self-dual harmonic forms on the multi-monopole moduli space, and SL(2,Z) invariance in string theory, Phys. Lett. B 329, 217 (1994)",
+      "arxiv": "hep-th/9402032",
+      "role": "original",
+      "arxiv_title": "Dyon - Monopole Bound States, Self-Dual Harmonic Forms on the Multi-Monopole Moduli Space, and SL(2,Z) Invariance in String Theory"
+    },
+    {
+      "citation": "T. Hausel, E. Hunsicker and R. Mazzeo, Hodge cohomology of gravitational instantons, Duke Math. J. (2004)",
+      "arxiv": "math/0207169",
+      "role": "partial-result",
+      "arxiv_title": "Hodge cohomology of gravitational instantons"
+    },
+    {
+      "citation": "C. Vafa and E. Witten, A strong coupling test of S-duality, Nucl. Phys. B 431, 3 (1994)",
+      "arxiv": "hep-th/9408074",
+      "role": "background",
+      "arxiv_title": "A Strong Coupling Test of S-Duality"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: k = 2 (Sen's explicit form on the Atiyah–Hitchin manifold); existence of compactly supported middle-dimensional cohomology classes and partial L² results are known for higher k, but the full conjecture, in particular uniqueness for general k, is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Sen (1994): explicit L² harmonic 2-form for k = 2.",
+    "Hausel–Hunsicker–Mazzeo: Hodge-theoretic tools for L² cohomology of complete hyperkähler spaces with fibred boundary metrics."
+  ],
+  "known_limitations": [
+    "The asymptotic geometry of higher-charge monopole moduli spaces is complicated, which obstructs standard L² cohomology techniques."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review."
+  },
+  "tools": [
+    "L² Hodge theory",
+    "hyperkähler geometry",
+    "geometric analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-024",
+    "OU-GEO-007"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "A test of S-duality, a non-perturbative symmetry also central to string theory; proof would confirm a duality prediction, not unify interactions.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, well-known subproblem connecting duality and geometric analysis."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-GR-036",
+  "title": "Speculative: hidden Kac–Moody (E10) structure of BKL dynamics as a window on quantum gravity",
+  "category": "GR",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established conjecture: the BKL limit of gravity (and supergravity) can be described as billiard motion in a Weyl chamber of a hyperbolic Kac–Moody algebra (E10 for 11-dimensional supergravity). Can this correspondence be made precise beyond the leading asymptotic order, and does it constrain quantum gravity?",
+    "formal": null
+  },
+  "definitions": [
+    "Cosmological billiards: asymptotic description of BKL dynamics as geodesic motion with reflections in a hyperbolic region of a Lorentzian space."
+  ],
+  "assumptions": [
+    "Near-singularity limit; leading-order BKL approximation."
+  ],
+  "physical_interpretation": "Suggests that the near-singularity limit of gravity exhibits large hidden symmetries.",
+  "references": [
+    {
+      "citation": "T. Damour, M. Henneaux and H. Nicolai, Cosmological billiards, Class. Quantum Grav. 20 (2003)",
+      "arxiv": "hep-th/0212256",
+      "role": "original",
+      "arxiv_title": "Cosmological Billiards"
+    },
+    {
+      "citation": "V. A. Belinskii, I. M. Khalatnikov and E. M. Lifshitz, Oscillatory approach to a singular point in the relativistic cosmology, Adv. Phys. 19 (1970) 525",
+      "doi": "10.1080/00018737000101171",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "The leading-order billiard correspondence is established at a formal (heuristic) level; extension to higher orders and its significance are conjectural and debated."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Damour–Henneaux–Nicolai (2003): billiard description and identification of Kac–Moody Weyl groups."
+  ],
+  "known_limitations": [
+    "Rigorous derivation of even the leading-order billiard limit for generic data is part of the BKL conjecture (OU-GR-009)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Speculative; claims require expert review."
+  },
+  "tools": [
+    "Kac–Moody algebras",
+    "Hamiltonian dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-009",
+    "OU-GR-033"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "A speculative structural link between classical singularities and symmetries proposed in M-theory contexts; sober status: unproven.",
+  "points": {
+    "value": 0,
+    "rationale": "F class: speculative direction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

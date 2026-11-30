@@ -1,0 +1,88 @@
+{
+  "id": "OU-GR-025",
+  "title": "Formalize the Kerr Smarr formula and first law",
+  "category": "GR",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize, as identities of real functions of (M, a) or (M, J), the Smarr relation M = 2Ω_H J + κA/(4π) and the first law dM = (κ/8π) dA + Ω_H dJ for the Kerr family.",
+    "formal": "With $r_+,A,\\kappa,\\Omega_H$ as in OU-GR-024 and $J=aM$, prove for $0\\le|a|\\le M$: $M=2\\Omega_HJ+\\frac{\\kappa A}{4\\pi}$. Writing $A(M,J)=8\\pi\\big(M^2+\\sqrt{M^4-J^2}\\big)$ for $|J|<M^2$, prove $\\frac{\\partial A}{\\partial M}=\\frac{8\\pi}{\\kappa}$ and $\\frac{\\partial A}{\\partial J}=-\\frac{8\\pi\\Omega_H}{\\kappa}$, i.e. $dM=\\frac{\\kappa}{8\\pi}dA+\\Omega_H\\,dJ$."
+  },
+  "definitions": [
+    "Smarr formula; first law of black-hole mechanics (Bardeen–Carter–Hawking)."
+  ],
+  "assumptions": [
+    "Strictly subextremal for the first law ($\\kappa>0$)."
+  ],
+  "physical_interpretation": "The Kerr version of the laws of black-hole mechanics, interpreted thermodynamically via Hawking radiation.",
+  "references": [
+    {
+      "citation": "M. Visser, The Kerr spacetime: a brief introduction (2007)",
+      "arxiv": "0706.0622",
+      "role": "background",
+      "arxiv_title": "The Kerr spacetime: A brief introduction"
+    },
+    {
+      "citation": "S. A. Teukolsky, The Kerr metric, Class. Quantum Grav. 32 (2015)",
+      "arxiv": "1410.2130",
+      "role": "background",
+      "arxiv_title": "The Kerr Metric"
+    },
+    {
+      "citation": "J. M. Bardeen, W. H. Press and S. A. Teukolsky, Rotating black holes: locally nonrotating frames, energy extraction, and scalar synchrotron radiation, Astrophys. J. 178 (1972) 347",
+      "doi": "10.1086/151796",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; formalization not yet done."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Smarr check: $2\\Omega_HJ=a^2/r_+=M-\\sqrt{M^2-a^2}$ and $\\kappa A/4\\pi=\\sqrt{M^2-a^2}$."
+  ],
+  "known_limitations": [
+    "Only the closed-form identities are formalized; their geometric origin (Komar integrals) is not."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (algebra plus `HasDerivAt` for the partial derivatives); SymPy cross-check."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-024",
+    "OU-GR-026",
+    "OU-BHQI-008"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Black-hole thermodynamics is a key input to quantum-gravity entropy counting; this formalizes its classical algebraic core only.",
+  "points": {
+    "value": 50,
+    "rationale": "Lean formalization with calculus component."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

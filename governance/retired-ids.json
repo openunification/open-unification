@@ -1,0 +1,59 @@
+{
+  "$comment": "IDs retired before or after launch. Never reuse. merged_into gives the surviving record.",
+  "retired": [
+    {
+      "id": "OU-QG-024",
+      "merged_into": "OU-STR-006",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-COSMO-003",
+      "merged_into": "OU-STR-006",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-STR-007",
+      "merged_into": "OU-QG-025",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-QG-027",
+      "merged_into": "OU-COSMO-021",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-GAUGE-012",
+      "merged_into": "OU-XT-006",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-XT-008",
+      "merged_into": "OU-QG-002",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-QG-023",
+      "merged_into": "OU-STR-004",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-STR-008",
+      "merged_into": "OU-QG-026",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    },
+    {
+      "id": "OU-QG-037",
+      "merged_into": "OU-XT-002",
+      "date": "2026-11-29",
+      "reason": "duplicate found in pre-launch integration pass"
+    }
+  ]
+}

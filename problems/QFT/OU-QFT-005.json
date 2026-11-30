@@ -1,0 +1,91 @@
+{
+  "id": "OU-QFT-005",
+  "title": "Mass gap of the two-dimensional O(N) nonlinear sigma model for N ≥ 3",
+  "category": "QFT",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that the lattice O(N) nonlinear sigma (classical Heisenberg-type) model on Z² with N ≥ 3 has exponentially decaying spin–spin correlations at every finite inverse temperature β, i.e. that it has a mass gap for all couplings, as predicted by asymptotic freedom (Polyakov 1975).",
+    "formal": "For the measure $d\\mu_\\beta \\propto \\exp(\\beta\\sum_{\\langle xy\\rangle} s_x\\cdot s_y)\\prod_x d s_x$ on $(S^{N-1})^{\\mathbb{Z}^2}$, $N\\ge3$, prove that for every $\\beta<\\infty$ there exist $C,m>0$ with $|\\langle s_0\\cdot s_x\\rangle_\\beta| \\le C e^{-m|x|}$ (infinite-volume limit), and ideally that $m(\\beta) \\sim c\\,\\beta^{-1/(N-2)} e^{-2\\pi\\beta/(N-2)}$ as $\\beta\\to\\infty$."
+  },
+  "definitions": [
+    "Mass gap: exponential decay rate m(β) > 0 of the two-point function; the inverse correlation length.",
+    "Asymptotic freedom: the effective coupling 1/β flows to zero at short distances (one-loop beta function coefficient proportional to N − 2)."
+  ],
+  "assumptions": [
+    "Nearest-neighbour interaction on Z²; N ≥ 3 integer."
+  ],
+  "physical_interpretation": "The 2D O(N) sigma model with N ≥ 3 is the standard toy model of four-dimensional Yang–Mills theory: asymptotically free, with a dynamically generated mass gap. For N = 2 (XY model) the model instead has a Berezinskii–Kosterlitz–Thouless transition and no gap at low temperature.",
+  "references": [
+    {
+      "citation": "A. M. Polyakov, Interaction of Goldstone particles in two dimensions. Applications to ferromagnets and massive Yang–Mills fields, Phys. Lett. B 59 (1975) 79",
+      "doi": "10.1016/0370-2693(75)90161-6",
+      "role": "original"
+    },
+    {
+      "citation": "A. Patrascioiu and E. Seiler, Phase structure of two-dimensional spin models and percolation, J. Stat. Phys. 69 (1992) 573",
+      "doi": "10.1007/BF01050426",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Mariño and T. Reis, Renormalons in integrable field theories (2019)",
+      "arxiv": "1909.12134",
+      "role": "partial-result",
+      "arxiv_title": "Renormalons in integrable field theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. A mass gap is proved at small β (high temperature). The existence of a gap at all β is supported by perturbation theory, the exact S-matrix and TBA results (which assume the gap), and extensive numerics; Patrascioiu and Seiler have argued for a possible massless (soft) phase. No proof either way (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "High-temperature expansion proves exponential decay for small β.",
+    "Exact S-matrix and thermodynamic Bethe ansatz predict the mass gap in units of Λ_MS-bar (assuming integrability and a gap).",
+    "Renormalon structure of the perturbative series has been analysed from the Bethe ansatz (Mariño–Reis 2019)."
+  ],
+  "known_limitations": [
+    "Mermin–Wagner excludes long-range order but does not imply exponential decay.",
+    "Methods successful for N = 2 (Fröhlich–Spencer) exploit vortex/Coulomb gas structure absent for N ≥ 3."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      3
+    ],
+    "requirements": "A proof subject to expert review; Monte Carlo evidence is supporting only."
+  },
+  "tools": [
+    "statistical mechanics",
+    "renormalization group",
+    "correlation inequalities",
+    "percolation methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-001",
+    "OU-QFT-015"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "A proof would provide the first rigorous instance of dimensional transmutation in an asymptotically free theory, a mechanism also central to QCD; this bears on the mathematical status of the gauge sector of any unified model but is not itself a unification result.",
+  "points": {
+    "value": 2500,
+    "rationale": "Famous open problem in mathematical physics (Polyakov conjecture); a lower-dimensional analogue of the Yang–Mills mass gap."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

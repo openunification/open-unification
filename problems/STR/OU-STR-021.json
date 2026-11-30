@@ -1,0 +1,85 @@
+{
+  "id": "OU-STR-021",
+  "title": "Benchmark: mass–dimension relation and Breitenlohner–Freedman bound in AdS/CFT",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Solve the Klein–Gordon equation for a scalar of mass $m$ in Euclidean $AdS_{d+1}$ near the boundary and derive the relation between bulk mass and boundary scaling dimension $\\Delta(\\Delta-d)=m^2L^2$, the two roots $\\Delta_\\pm$, and the Breitenlohner–Freedman condition $m^2L^2\\ge-d^2/4$ for real dimensions; check that the two-point function from the on-shell action scales as $|x|^{-2\\Delta_+}$.",
+    "formal": "In $ds^2=L^2(dz^2+dx^2)/z^2$, the ansatz $\\phi\\sim z^{\\Delta}$ gives $\\Delta(\\Delta-d)=m^2L^2$, $\\Delta_\\pm=\\frac d2\\pm\\sqrt{\\frac{d^2}{4}+m^2L^2}$, real iff $m^2L^2\\ge-\\frac{d^2}{4}$; with the bulk-to-boundary propagator $K\\propto\\frac{z^{\\Delta}}{(z^2+|x-x'|^2)^{\\Delta}}$, show $\\langle\\mathcal{O}(x)\\mathcal{O}(0)\\rangle\\propto|x|^{-2\\Delta}$, $\\Delta=\\Delta_+$."
+  },
+  "definitions": [
+    "Bulk-to-boundary propagator; Breitenlohner–Freedman bound."
+  ],
+  "assumptions": [
+    "Free scalar field in a fixed AdS background; standard quantization."
+  ],
+  "physical_interpretation": "The simplest entry of the AdS/CFT dictionary: bulk masses map to boundary operator dimensions, and AdS tolerates mildly tachyonic fields.",
+  "references": [
+    {
+      "citation": "E. Witten, Anti De Sitter Space And Holography, Adv. Theor. Math. Phys. 2, 253 (1998)",
+      "arxiv": "hep-th/9802150",
+      "role": "original",
+      "arxiv_title": "Anti De Sitter Space And Holography"
+    },
+    {
+      "citation": "S. S. Gubser, I. R. Klebanov, A. M. Polyakov, Gauge Theory Correlators from Non-Critical String Theory, Phys. Lett. B 428, 105 (1998)",
+      "arxiv": "hep-th/9802109",
+      "role": "original",
+      "arxiv_title": "Gauge Theory Correlators from Non-Critical String Theory"
+    },
+    {
+      "citation": "O. Aharony, S. S. Gubser, J. Maldacena, H. Ooguri, Y. Oz, Large N Field Theories, String Theory and Gravity, Phys. Rept. 323, 183 (2000)",
+      "arxiv": "hep-th/9905111",
+      "role": "review",
+      "arxiv_title": "Large N Field Theories, String Theory and Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Witten; Gubser–Klebanov–Polyakov 1998)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Alternative quantization with $\\Delta_-$ allowed for $-d^2/4\\le m^2L^2<-d^2/4+1$."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Symbolic derivation; the algebraic part (roots, reality criterion, $\\Delta_+\\ge d/2$) is a Lean candidate over ℝ."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4 / Mathlib (quadratic equations over ℝ)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-001",
+    "OU-STR-020"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Benchmark only; tests holographic dictionary tooling.",
+  "points": {
+    "value": 10,
+    "rationale": "Short benchmark; part of it is Lean-formalizable."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

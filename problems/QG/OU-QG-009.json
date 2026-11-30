@@ -1,0 +1,83 @@
+{
+  "id": "OU-QG-009",
+  "title": "Area spectrum in loop quantum gravity: discreteness and area gap (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the arithmetic content of the loop-quantum-gravity area spectrum for generic surfaces: the eigenvalues of the area operator are 8πγℓ_P² times finite sums of √(j(j+1)) over half-integer spins, the smallest nonzero eigenvalue occurs for a single j = 1/2 edge, and only finitely many eigenvalues lie in any bounded interval.",
+    "formal": "Let $S=\\{\\sum_{i=1}^{n}\\sqrt{j_i(j_i+1)}:\\ n\\in\\mathbb{N},\\ j_i\\in\\tfrac12\\mathbb{Z}_{>0}\\}$. Prove (i) $\\min(S\\setminus\\{0\\})=\\sqrt3/2$, attained only at $n=1,j_1=1/2$; (ii) for every $L>0$, $S\\cap[0,L]$ is finite. Physically $a=8\\pi\\gamma\\ell_P^2\\,s$ with $s\\in S$ and $\\ell_P^2=G\\hbar/c^3$, so the area gap is $4\\sqrt3\\pi\\gamma\\ell_P^2$."
+  },
+  "definitions": [
+    "Generic surface: intersected transversally by spin-network edges, with no vertices on the surface.",
+    "Barbero–Immirzi parameter $\\gamma>0$."
+  ],
+  "assumptions": [
+    "Kinematical LQG Hilbert space; generic (non-degenerate) surface intersections."
+  ],
+  "physical_interpretation": "The discreteness of geometric operators is a central kinematical prediction of LQG; this record isolates its elementary arithmetic.",
+  "references": [
+    {
+      "citation": "C. Rovelli and L. Smolin, Discreteness of area and volume in quantum gravity, Nucl. Phys. B 442 (1995) 593",
+      "arxiv": "gr-qc/9411005",
+      "role": "original",
+      "arxiv_title": "Discreteness of area and volume in quantum gravity"
+    },
+    {
+      "citation": "A. Ashtekar and J. Lewandowski, Quantum theory of geometry I: Area operators, Class. Quant. Grav. 14 (1997) A55",
+      "arxiv": "gr-qc/9602046",
+      "role": "original",
+      "arxiv_title": "Quantum Theory of Gravity I: Area Operators"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established within LQG kinematics; the arithmetic statements (i)–(ii) are elementary."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The full spectrum including vertices on the surface is given by Ashtekar–Lewandowski."
+  ],
+  "known_limitations": [
+    "Kinematical statement only: physical (Dirac-observable) status of the area operator is debated.",
+    "Formalization covers the arithmetic, not the operator construction."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of (i) and (ii) using Mathlib real analysis."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-007",
+    "OU-QG-010",
+    "OU-BHQI-005"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Clarifies a precise kinematical claim of one approach; no claim of physical correctness.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary formalization; good Lean starter task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

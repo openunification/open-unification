@@ -1,0 +1,100 @@
+{
+  "id": "OU-GAUGE-001",
+  "title": "Area law for Wilson loops in four-dimensional SU(N) Yang–Mills theory at weak coupling",
+  "category": "GAUGE",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that four-dimensional SU(N) lattice Yang–Mills theory with the Wilson action confines static fundamental charges for all values of the inverse coupling β, in the sense that rectangular Wilson loops in the fundamental representation obey an area law with a string tension σ(β) > 0, and that σ(β) scales as required for a non-zero physical string tension in the continuum limit β → ∞.",
+    "formal": "For the Wilson action on $\\mathbb{Z}^4$ with gauge group $SU(N)$ and every $\\beta>0$, show there are $\\sigma(\\beta)>0$, $c(\\beta)<\\infty$ with $\\langle W_F(C_{R\\times T})\\rangle \\le \\exp(-\\sigma(\\beta) RT + c(\\beta)(R+T))$ for all rectangles, and that $\\sigma(\\beta)/a(\\beta)^2$ converges to a positive limit along the renormalization-group trajectory $a(\\beta)\\to 0$ fixed by asymptotic freedom."
+  },
+  "definitions": [
+    "Wilson loop: $W_F(C)=\frac1N\\operatorname{tr}\\prod_{\\ell\\in C}U_\\ell$, the normalized trace of the ordered product of link variables around a closed lattice curve C.",
+    "Area law: exponential decay of the Wilson-loop expectation in the minimal area enclosed by the loop."
+  ],
+  "assumptions": [
+    "Pure gauge theory (no dynamical matter), so that the Z_N center symmetry makes the Wilson-loop criterion meaningful.",
+    "Infinite-volume Gibbs measure defined as a limit of finite-volume measures."
+  ],
+  "physical_interpretation": "Expresses quark confinement in pure Yang–Mills theory: the energy of a static quark–antiquark pair grows linearly with separation. It is the defining non-perturbative property of the strong interaction's gauge sector.",
+  "references": [
+    {
+      "citation": "K. G. Wilson, Confinement of quarks, Phys. Rev. D 10, 2445 (1974)",
+      "doi": "10.1103/PhysRevD.10.2445",
+      "role": "original"
+    },
+    {
+      "citation": "K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Ann. Phys. 110, 440 (1978)",
+      "doi": "10.1016/0003-4916(78)90039-8",
+      "role": "partial-result"
+    },
+    {
+      "citation": "J. Greensite, The confinement problem in lattice gauge theory, Prog. Part. Nucl. Phys. 51, 1 (2003)",
+      "arxiv": "hep-lat/0301023",
+      "role": "review",
+      "arxiv_title": "The Confinement Problem in Lattice Gauge Theory"
+    },
+    {
+      "citation": "S. Chatterjee, Yang–Mills for probabilists, in Probability and Analysis in Interacting Physical Systems (Springer, 2019)",
+      "arxiv": "1803.01950",
+      "role": "status",
+      "arxiv_title": "Yang-Mills for probabilists"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Area law is proved at strong coupling (small β) by cluster expansions, and for some abelian and three-dimensional models; for four-dimensional non-abelian theories at weak coupling no proof exists. Lattice Monte Carlo evidence for confinement is overwhelming but is not a proof."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Strong-coupling area law for any compact gauge group (Osterwalder–Seiler 1978; see OU-GAUGE-002).",
+    "Four-dimensional U(1) lattice gauge theory is known not to confine at weak coupling (deconfined Coulomb phase), showing that the non-abelian nature must enter any proof.",
+    "Balaban's renormalization-group analysis gives ultraviolet stability bounds for four-dimensional lattice Yang–Mills on finite tori."
+  ],
+  "known_limitations": [
+    "Cluster expansions converge only at strong coupling and cannot by themselves reach the continuum limit.",
+    "The continuum version presupposes a construction of the quantum Yang–Mills theory itself (OU-QFT-001)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review in mathematical physics."
+  },
+  "tools": [
+    "lattice gauge theory",
+    "cluster expansion",
+    "renormalization group",
+    "probability theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-001",
+    "OU-GAUGE-002",
+    "OU-GAUGE-003",
+    "OU-GAUGE-004",
+    "OU-GAUGE-020"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Confinement is part of the established low-energy structure of the Standard Model; any candidate unified framework must reproduce it, and a proof would clarify which non-perturbative mechanisms are mathematically controlled.",
+  "points": {
+    "value": 6000,
+    "rationale": "Field-defining open problem closely tied to the Yang–Mills Millennium problem; below the Millennium maximum because it is a lattice/scaling statement."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

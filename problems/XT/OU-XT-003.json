@@ -1,0 +1,96 @@
+{
+  "id": "OU-XT-003",
+  "title": "From Kontsevich–Segal complex metrics to Lorentzian algebraic quantum field theory",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Kontsevich and Segal proposed axiomatizing QFT as functors on spacetimes with 'allowable' complex metrics, interpolating between Euclidean and Lorentzian signature, so that positivity of energy is encoded in holomorphy. Prove that a theory satisfying their axioms determines, by restriction to Lorentzian metrics, a locally covariant algebraic QFT (Brunetti–Fredenhagen–Verch) satisfying Einstein causality and the time-slice axiom — and conversely identify conditions under which a locally covariant AQFT extends to allowable complex metrics.",
+    "formal": "Let $Z$ be a QFT in the sense of Kontsevich–Segal, defined on $d$-manifolds with allowable complex metrics $g\\in\\mathrm{Met}_{\\mathbb{C}}(M)$. Construct a functor $\\mathfrak{A}_Z:\\mathbf{Loc}\\to\\mathbf{C^*Alg}$ (or $\\mathbf{vN}$) on globally hyperbolic Lorentzian spacetimes arising as boundary values of allowable metrics, and prove isotony, Einstein causality, time-slice and covariance; establish a converse for theories satisfying a suitable analyticity/positivity condition."
+  },
+  "definitions": [
+    "Allowable complex metric (Kontsevich–Segal); locally covariant QFT; time-slice axiom; Einstein causality."
+  ],
+  "assumptions": [
+    "Smooth manifolds; scalar or simple field content as a first test (e.g. free fields, where both sides are understood)."
+  ],
+  "physical_interpretation": "Euclidean path integrals are the primary computational tool, while AQFT is the framework in which causality and the physical (Lorentzian) structure are most transparent; their equivalence on curved backgrounds is unproven and matters for gravitational path integrals, where the integration contour over metrics is complex.",
+  "references": [
+    {
+      "citation": "M. Kontsevich and G. Segal, Wick rotation and the positivity of energy in quantum field theory (2021)",
+      "arxiv": "2105.10161",
+      "role": "original",
+      "arxiv_title": "Wick rotation and the positivity of energy in quantum field theory"
+    },
+    {
+      "citation": "E. Witten, A note on complex spacetime metrics (2021)",
+      "arxiv": "2111.06514",
+      "role": "partial-result",
+      "arxiv_title": "A Note On Complex Spacetime Metrics"
+    },
+    {
+      "citation": "R. Brunetti, K. Fredenhagen and R. Verch, The generally covariant locality principle — a new paradigm for local quantum field theory, Commun. Math. Phys. 237 (2003) 31",
+      "arxiv": "math-ph/0112041",
+      "role": "original",
+      "arxiv_title": "The generally covariant locality principle -- A new paradigm for local quantum physics"
+    },
+    {
+      "citation": "K. Osterwalder and R. Schrader, Axioms for Euclidean Green's functions, Commun. Math. Phys. 31 (1973) 83",
+      "doi": "10.1007/BF01645738",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. In flat space the Osterwalder–Schrader theorem relates Euclidean and Lorentzian theories; on general curved backgrounds there is no Wick rotation, and the Kontsevich–Segal framework (2021) is the leading proposal for a replacement. Its precise relation to locally covariant AQFT appears unestablished beyond free fields (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Flat-space OS reconstruction (see OU-QFT-016).",
+    "Kontsevich–Segal show allowable metrics are characterized by convergence of free-field path integrals of all form degrees.",
+    "Witten discusses applications to gravitational saddles."
+  ],
+  "known_limitations": [
+    "Static or stationary spacetimes admit a Wick rotation; general globally hyperbolic spacetimes do not."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review."
+  },
+  "tools": [
+    "functorial QFT",
+    "AQFT",
+    "complex geometry",
+    "operator algebras"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-004",
+    "OU-QFT-016",
+    "OU-QFT-024"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Clarifies whether Euclidean/complex path-integral reasoning (used in black-hole thermodynamics and quantum cosmology) is equivalent to Lorentzian QFT on curved backgrounds; it is a consistency condition, not a theory of quantum gravity.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, recent and plausibly tractable subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

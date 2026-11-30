@@ -1,0 +1,115 @@
+{
+  "id": "OU-XT-006",
+  "title": "Formalize gauge, mixed gauge–gravitational and global anomaly cancellation in one Standard Model generation",
+  "category": "XT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the hypercharge assignments of one Standard Model generation (left-handed Weyl fields Q, uᶜ, dᶜ, L, eᶜ) cancel all perturbative gauge anomalies and the mixed U(1)_Y–gravitational anomaly, that the SU(3)³ anomaly cancels, and that the number of SU(2) doublets per generation is even, as required by Witten's global SU(2) anomaly.",
+    "formal": "With left-handed fields and $(SU(3),SU(2))_Y$: $Q:(3,2)_{1/6}$, $u^c:(\\bar3,1)_{-2/3}$, $d^c:(\\bar3,1)_{1/3}$, $L:(1,2)_{-1/2}$, $e^c:(1,1)_{1}$, verify over $\\mathbb{Q}$: $[SU(3)]^2U(1)$: $2\\cdot\\tfrac16-\\tfrac23+\\tfrac13=0$; $[SU(2)]^2U(1)$: $3\\cdot\\tfrac16-\\tfrac12=0$; $U(1)^3$: $6(\\tfrac16)^3+3(-\\tfrac23)^3+3(\\tfrac13)^3+2(-\\tfrac12)^3+1^3=0$; grav$^2U(1)$: $6\\cdot\\tfrac16+3(-\\tfrac23)+3\\cdot\\tfrac13+2(-\\tfrac12)+1=0$; $SU(3)^3$: $2\\cdot A(3) + A(\\bar3)+A(\\bar3) = 2-1-1=0$; number of $SU(2)$ doublets $=3+1=4$ is even."
+  },
+  "definitions": [
+    "Triangle anomaly coefficients $\\sum \\operatorname{tr}(T^aT^b Y)$ etc.; anomaly coefficient $A(\\bar3)=-A(3)$; Witten global anomaly."
+  ],
+  "assumptions": [
+    "Hypercharge normalized as $Q=T_3+Y$; no right-handed neutrino (adding one with Y = 0 does not change any condition)."
+  ],
+  "physical_interpretation": "Anomaly cancellation ties together the quark and lepton sectors: the charges of quarks and leptons, which seem unrelated, must conspire for the gauge theory to be consistent. It is one of the strongest structural hints used in grand unification.",
+  "references": [
+    {
+      "citation": "A. Bilal, Lectures on anomalies (2008)",
+      "arxiv": "0802.0634",
+      "role": "review",
+      "arxiv_title": "Lectures on Anomalies"
+    },
+    {
+      "citation": "L. Alvarez-Gaumé and E. Witten, Gravitational anomalies, Nucl. Phys. B 234 (1984) 269",
+      "doi": "10.1016/0550-3213(84)90066-X",
+      "role": "original"
+    },
+    {
+      "citation": "E. Witten, An SU(2) anomaly, Phys. Lett. B 117 (1982) 324",
+      "doi": "10.1016/0370-2693(82)90728-6",
+      "role": "original"
+    },
+    {
+      "citation": "S. L. Adler, Axial-vector vertex in spinor electrodynamics, Phys. Rev. 177 (1969) 2426",
+      "doi": "10.1103/PhysRev.177.2426",
+      "role": "background"
+    },
+    {
+      "citation": "J. Tooby-Smith, HepLean: Digitalising high energy physics, (2024)",
+      "arxiv": "2405.08863",
+      "role": "background",
+      "arxiv_title": "HepLean: Digitalising high energy physics"
+    },
+    {
+      "citation": "H. Georgi and S. L. Glashow, Unity of all elementary-particle forces, Phys. Rev. Lett. 32, 438 (1974)",
+      "doi": "10.1103/PhysRevLett.32.438",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; the arithmetic is elementary. The derivation of the anomaly conditions themselves from triangle diagrams or index theory is a separate (harder) formalization."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "All six conditions are identities over the rationals, checkable by `norm_num`.",
+    "Each condition is a rational identity verifiable by norm_num."
+  ],
+  "known_limitations": [
+    "The record formalizes the arithmetic consequences, not the derivation of the anomaly polynomial.",
+    "The derivation of the conditions from the path integral is not part of this task; the conditions are taken as definitions."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (norm_num/decide) of the six identities, with a reviewed encoding of the representation content."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy",
+    "Mathlib (norm_num)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-009",
+    "OU-QFT-022",
+    "OU-GAUGE-011",
+    "OU-GAUGE-013",
+    "OU-GAUGE-015",
+    "OU-GAUGE-016"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Anomaly cancellation is a precondition for any consistent chiral gauge theory and motivates the fitting of one generation into SU(5) or SO(10) multiplets; verifying the arithmetic is a benchmark, not evidence for unification.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary formalization; good Lean entry point."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Pre-launch integration: merged duplicate record OU-GAUGE-012 (Formalize gauge and gravitational anomaly cancellation in one Standard Model generation) into this record; references, partial results and limitations combined. OU-GAUGE-012 is retired.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

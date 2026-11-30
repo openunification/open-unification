@@ -1,0 +1,20 @@
+{
+  "name": "open-unification",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open Unification: open collaborative research on mathematical and theoretical physics problems relevant to fundamental unification.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "build": "node site/build.mjs",
+    "test": "node --test tests/js/*.test.mjs",
+    "serve": "node site/serve.mjs"
+  },
+  "dependencies": {
+    "katex": "0.19.1"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-COSMO-015",
+  "title": "Formalize the FLRW special case of the Borde–Guth–Vilenkin incompleteness bound",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the elementary flat-FLRW computation behind the Borde–Guth–Vilenkin theorem: along a timelike geodesic with peculiar momentum per unit mass u = γv ∝ 1/a, the integral of H over proper time equals arsinh(1/u_f) − arsinh(1/u_i) and is therefore bounded, so if H ≥ H_min > 0 throughout the past the geodesic has finite past proper length.",
+    "formal": "In flat FLRW with $a(t)$ increasing and $C^1$, let a timelike geodesic have $u(t)=\\gamma v=c_0/a(t)$, $c_0>0$, and proper time $d\\tau=dt/\\sqrt{1+u^2}$. Prove $\\int_{t_i}^{t_f}H\\,d\\tau=\\operatorname{arsinh}(1/u(t_f))-\\operatorname{arsinh}(1/u(t_i))\\le\\operatorname{arsinh}(1/u(t_f))$; hence if $H\\ge H_{\\min}>0$ on $(t_*,t_f]$ then the past proper time is at most $\\operatorname{arsinh}(1/u_f)/H_{\\min}$."
+  },
+  "definitions": [
+    "Peculiar momentum per unit mass $u=\\gamma v$ relative to comoving observers; $H=\\dot a/a$."
+  ],
+  "assumptions": [
+    "Flat FLRW; the geodesic decay law $u\\propto1/a$ is taken as given."
+  ],
+  "physical_interpretation": "Inflation that is eternal to the future cannot be eternal to the past in this class: past-directed timelike geodesics are incomplete.",
+  "references": [
+    {
+      "citation": "A. Borde, A. H. Guth and A. Vilenkin, Inflationary spacetimes are not past-complete, Phys. Rev. Lett. 90 (2003)",
+      "arxiv": "gr-qc/0110012",
+      "role": "original",
+      "arxiv_title": "Inflationary spacetimes are not past-complete"
+    },
+    {
+      "citation": "S. M. Carroll, Lecture notes on general relativity (1997)",
+      "arxiv": "gr-qc/9712019",
+      "role": "background",
+      "arxiv_title": "Lecture Notes on General Relativity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "The general theorem (BGV 2003) is established; this record formalizes only the FLRW special case derived here."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Antiderivative: $\\int\\frac{du}{u\\sqrt{1+u^2}}=-\\operatorname{arsinh}(1/u)$."
+  ],
+  "known_limitations": [
+    "The general BGV theorem (no symmetry assumptions) is not covered; interpretation as a 'beginning' is debated."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof using change of variables in interval integrals; SymPy cross-check."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (intervalIntegral, Real.arsinh)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-005"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Formalization benchmark related to the past completeness of inflationary cosmologies.",
+  "points": {
+    "value": 40,
+    "rationale": "Moderate Lean formalization with integration."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

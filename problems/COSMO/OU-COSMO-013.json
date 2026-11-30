@@ -1,0 +1,85 @@
+{
+  "id": "OU-COSMO-013",
+  "title": "Formalize the deceleration parameter and the redshift of the onset of acceleration in flat ΛCDM",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize: in flat matter + Λ cosmology the deceleration parameter is q(a) = (Ωm a^{−3}/2 − ΩΛ)/(Ωm a^{−3} + ΩΛ), so q0 = Ωm/2 − ΩΛ when Ωm + ΩΛ = 1, and the expansion begins to accelerate at 1 + z = (2ΩΛ/Ωm)^{1/3}.",
+    "formal": "With $H^2(a)=H_0^2(\\Omega_ma^{-3}+\\Omega_\\Lambda)$ and $q:=-\\ddot aa/\\dot a^2=-1-\\frac{a}{H}\\frac{dH}{da}$, prove $q(a)=\\frac{\\Omega_ma^{-3}/2-\\Omega_\\Lambda}{\\Omega_ma^{-3}+\\Omega_\\Lambda}$; if $\\Omega_m+\\Omega_\\Lambda=1$ then $q(1)=\\Omega_m/2-\\Omega_\\Lambda$; and $q(a)=0$ iff $a^{-3}=2\\Omega_\\Lambda/\\Omega_m$, i.e. $1+z_{\\mathrm{acc}}=(2\\Omega_\\Lambda/\\Omega_m)^{1/3}$."
+  },
+  "definitions": [
+    "Redshift $1+z=1/a$; deceleration parameter $q$."
+  ],
+  "assumptions": [
+    "Flat FLRW with dust and Λ only."
+  ],
+  "physical_interpretation": "For $\\Omega_m\\approx0.31$ acceleration began at $z\\approx0.6$; $q_0<0$ is the observed acceleration.",
+  "references": [
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, Astron. Astrophys. 641 (2020) A6",
+      "arxiv": "1807.06209",
+      "role": "background",
+      "arxiv_title": "Planck 2018 results. VI. Cosmological parameters"
+    },
+    {
+      "citation": "A. G. Riess et al., Observational evidence from supernovae for an accelerating universe and a cosmological constant, Astron. J. 116 (1998)",
+      "arxiv": "astro-ph/9805201",
+      "role": "background",
+      "arxiv_title": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant"
+    },
+    {
+      "citation": "S. M. Carroll, Lecture notes on general relativity (1997)",
+      "arxiv": "gr-qc/9712019",
+      "role": "background",
+      "arxiv_title": "Lecture Notes on General Relativity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; formalization task."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary calculus/algebra."
+  ],
+  "known_limitations": [
+    "Algebraic content only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof over $\\mathbb{R}$."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-011",
+    "OU-COSMO-012"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Formalization benchmark; no direct unification claim.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary Lean formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

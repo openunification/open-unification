@@ -1,0 +1,86 @@
+{
+  "id": "OU-QFT-013",
+  "title": "Asymptotic completeness in constructed interacting quantum field theories",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove asymptotic completeness — that every state is a superposition of incoming (equivalently outgoing) multi-particle scattering states — for a rigorously constructed interacting relativistic QFT such as weakly coupled massive P(φ)₂ or φ⁴₃, at all energies.",
+    "formal": "For a Wightman/Haag–Kastler theory with an isolated mass shell and Haag–Ruelle asymptotic Fock spaces $\\mathcal{H}^{\\mathrm{in}}, \\mathcal{H}^{\\mathrm{out}} \\subset \\mathcal{H}$, prove $\\mathcal{H}^{\\mathrm{in}} = \\mathcal{H}^{\\mathrm{out}} = \\mathcal{H}$."
+  },
+  "definitions": [
+    "Haag–Ruelle scattering theory; asymptotic completeness; mass shell isolated from the rest of the spectrum."
+  ],
+  "assumptions": [
+    "A constructed model with a mass gap and isolated one-particle shell."
+  ],
+  "physical_interpretation": "Asymptotic completeness is the statement that particle interpretation exhausts the state space; it underlies the use of S-matrices in particle physics and is unproved for any interacting relativistic model at all energies.",
+  "references": [
+    {
+      "citation": "W. Dybalski and C. Gérard, A criterion for asymptotic completeness in local relativistic QFT, Commun. Math. Phys. 332 (2014) 1167",
+      "arxiv": "1308.5187",
+      "role": "partial-result",
+      "arxiv_title": "A criterion for asymptotic completeness in local relativistic QFT"
+    },
+    {
+      "citation": "W. Dybalski, Asymptotic observables, propagation estimates and the problem of asymptotic completeness in algebraic QFT (2014)",
+      "arxiv": "1402.6549",
+      "role": "review",
+      "arxiv_title": "Asymptotic observables, propagation estimates and the problem of asymptotic completeness in algebraic QFT"
+    },
+    {
+      "citation": "R. Haag, Local Quantum Physics: Fields, Particles, Algebras, 2nd ed., Springer (1996)",
+      "doi": "10.1007/978-3-642-61458-3",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Haag–Ruelle scattering states exist in constructed massive models, and completeness is known only in restricted energy regions (e.g. below the three- or four-particle threshold for weakly coupled P(φ)₂). Dybalski–Gérard reduced asymptotic completeness to verifiable conditions in AQFT. Full asymptotic completeness for an interacting relativistic model appears open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Completeness in low-energy regions for weakly coupled P(φ)₂.",
+    "Model-independent criteria in AQFT (Dybalski–Gérard 2014).",
+    "Completeness for integrable 2D models with factorizing S-matrices."
+  ],
+  "known_limitations": [
+    "Methods from non-relativistic N-body scattering (Sigal–Soffer) do not directly transfer to relativistic QFT."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review."
+  },
+  "tools": [
+    "Haag–Ruelle theory",
+    "propagation estimates",
+    "constructive QFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-010"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Concerns the particle interpretation of QFT, which every proposed unified theory uses at low energies; relevance is foundational rather than direct.",
+  "points": {
+    "value": 700,
+    "rationale": "Well-defined, long-standing subproblem of mathematical QFT."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

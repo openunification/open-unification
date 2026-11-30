@@ -1,0 +1,102 @@
+{
+  "id": "OU-QG-022",
+  "title": "Hořava–Lifshitz gravity: renormalizability of the non-projectable theory and emergence of low-energy Lorentz invariance",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Hořava–Lifshitz gravity achieves power-counting renormalizability through anisotropic (z=3) scaling and a preferred foliation. The projectable version has been shown to be perturbatively renormalizable. Determine (i) whether the non-projectable ('healthy') extension is perturbatively renormalizable, and (ii) whether low-energy Lorentz invariance of gravity and matter emerges without unacceptable fine-tuning, consistent with observational bounds.",
+    "formal": "(i) Prove or disprove that all ultraviolet divergences of non-projectable $z=3$ Hořava gravity in $3+1$ dimensions can be absorbed into the couplings of the action compatible with foliation-preserving diffeomorphisms. (ii) Find a mechanism under which, for gravity coupled to Standard-Model-like matter, the RG flow drives all limiting speeds $c_i$ to a common value with $|c_i-c_j|$ below observational bounds (e.g. $|c_g-c_\\gamma|\\lesssim10^{-15}$ from GW170817) without tuning of order the bound."
+  },
+  "definitions": [
+    "Anisotropic scaling $t\\to b^zt$, $x\\to bx$; projectable: lapse depends on time only."
+  ],
+  "assumptions": [
+    "Preferred foliation; Lorentz invariance broken in the ultraviolet."
+  ],
+  "physical_interpretation": "Tests whether abandoning Lorentz invariance at high energies can yield a viable, renormalizable quantum theory of gravity.",
+  "references": [
+    {
+      "citation": "P. Hořava, Quantum gravity at a Lifshitz point, Phys. Rev. D 79 (2009) 084008",
+      "arxiv": "0901.3775",
+      "role": "original",
+      "arxiv_title": "Quantum Gravity at a Lifshitz Point"
+    },
+    {
+      "citation": "D. Blas, O. Pujolàs, S. Sibiryakov, Consistent extension of Hořava gravity (arXiv title: A healthy extension of Horava gravity), Phys. Rev. Lett. 104 (2010) 181302",
+      "arxiv": "0909.3525",
+      "role": "original",
+      "arxiv_title": "A healthy extension of Horava gravity"
+    },
+    {
+      "citation": "A. O. Barvinsky, D. Blas, M. Herrero-Valea, S. M. Sibiryakov, C. F. Steinwachs, Renormalization of Hořava gravity, Phys. Rev. D 93 (2016) 064022",
+      "arxiv": "1512.02250",
+      "role": "partial-result",
+      "arxiv_title": "Renormalization of Horava Gravity"
+    },
+    {
+      "citation": "J. Collins, A. Perez, D. Sudarsky, L. Urrutia, H. Vucetich, Lorentz invariance and quantum gravity: an additional fine-tuning problem?, Phys. Rev. Lett. 93 (2004) 191301",
+      "arxiv": "gr-qc/0403053",
+      "role": "background",
+      "arxiv_title": "Lorentz invariance and quantum gravity: an additional fine-tuning problem?"
+    },
+    {
+      "citation": "A. E. Gümrükçüoğlu, M. Saravani, T. P. Sotiriou, Hořava gravity after GW170817, Phys. Rev. D 97 (2018) 024032",
+      "arxiv": "1711.08845",
+      "role": "status",
+      "arxiv_title": "Hořava Gravity after GW170817"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Projectable version shown perturbatively renormalizable (Barvinsky et al.); non-projectable renormalizability and emergence of Lorentz invariance remain open; GW170817 strongly constrains parameters. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Perturbative renormalizability of projectable Hořava gravity (Barvinsky et al.).",
+    "Observational constraints on Lorentz-violating parameters after GW170817 (Gümrükçüoğlu–Saravani–Sotiriou)."
+  ],
+  "known_limitations": [
+    "Collins et al. argue Lorentz-violating radiative corrections generically percolate to low energies.",
+    "Extra scalar graviton mode must decouple or be phenomenologically acceptable."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Complete perturbative proof (i) and/or explicit RG analysis (ii) with independent reproduction."
+  },
+  "tools": [
+    "anisotropic power counting",
+    "background-field method",
+    "RG analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-017",
+    "OU-QG-005"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Clarifies whether Lorentz-violating ultraviolet completions are viable; no unification claim.",
+  "points": {
+    "value": 700,
+    "rationale": "Two closely linked precise subproblems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

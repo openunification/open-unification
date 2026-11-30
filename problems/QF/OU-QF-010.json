@@ -1,0 +1,97 @@
+{
+  "id": "OU-QF-010",
+  "title": "Unifying frameworks for quantum reference frame transformations",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Several frameworks define transformations between quantum reference frames: the operational approach of Giacomini, Castro-Ruiz and Brukner, the perspective-neutral approach (Vanrietvelde, Höhn et al.), and the quantum-information approach based on group averaging and superselection (Bartlett, Rudolph, Spekkens). Establish their precise relationship for general (including non-Abelian and non-ideal) frames, and characterize when frame changes are unitary.",
+    "formal": "For a locally compact group $G$ acting on systems $R_1,R_2,S$, construct maps $V_{1\\to2}$ between the reduced descriptions relative to $R_1$ and $R_2$ obtained from the perspective-neutral (constraint) Hilbert space $\\mathcal H_{\\rm phys}=\\{\\psi:U_g\\psi=\\psi\\ \\forall g\\}$ (suitably defined), prove that they coincide with the operational QRF transformations where the latter are defined, and give necessary and sufficient conditions (e.g. ideal frames, free action of $G$ on frame orientations) for $V_{1\\to2}$ to be unitary."
+  },
+  "definitions": [
+    "Quantum reference frame: a quantum system whose state defines a reference for describing other systems.",
+    "Ideal frame: frame whose orientation states are perfectly distinguishable."
+  ],
+  "assumptions": [
+    "Kinematical symmetry group $G$; finite-dimensional or locally compact cases."
+  ],
+  "physical_interpretation": "Quantum reference frames formalize the relational character of observables, which is central to background-independent quantum gravity.",
+  "references": [
+    {
+      "citation": "F. Giacomini, E. Castro-Ruiz, Č. Brukner, Quantum mechanics and the covariance of physical laws in quantum reference frames, Nat. Commun. 10 (2019) 494",
+      "arxiv": "1712.07207",
+      "role": "original",
+      "arxiv_title": "Quantum mechanics and the covariance of physical laws in quantum reference frames"
+    },
+    {
+      "citation": "A. Vanrietvelde, P. A. Höhn, F. Giacomini, E. Castro-Ruiz, A change of perspective: switching quantum reference frames via a perspective-neutral framework, Quantum 4 (2020) 225",
+      "arxiv": "1809.00556",
+      "role": "partial-result",
+      "arxiv_title": "A change of perspective: switching quantum reference frames via a perspective-neutral framework"
+    },
+    {
+      "citation": "S. D. Bartlett, T. Rudolph, R. W. Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79 (2007) 555",
+      "arxiv": "quant-ph/0610030",
+      "role": "review",
+      "arxiv_title": "Reference frames, superselection rules, and quantum information"
+    },
+    {
+      "citation": "A.-C. de la Hamette and T. D. Galley, Quantum reference frames for general symmetry groups, Quantum 4 (2020) 367",
+      "arxiv": "2004.14292",
+      "role": "partial-result",
+      "arxiv_title": "Quantum reference frames for general symmetry groups"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Equivalences established in special cases (ideal frames, specific groups); general relation for non-ideal frames and non-Abelian groups is under active study. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Extension of QRF transformations to general groups (de la Hamette–Galley).",
+    "Equivalence of relational quantum dynamics formalisms for ideal clocks (see OU-QG-033's references)."
+  ],
+  "known_limitations": [
+    "Non-ideal frames lead to non-unitary or non-invertible frame changes."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Proofs subject to expert review; finite-group cases are candidates for formal verification."
+  },
+  "tools": [
+    "group representation theory",
+    "constraint quantization",
+    "operator algebras"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-012",
+    "OU-QG-032",
+    "OU-QG-033"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Provides tools for relational observables in quantum gravity; no unification claim.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise mathematical subproblem with growing literature."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

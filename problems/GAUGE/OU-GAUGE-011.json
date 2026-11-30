@@ -1,0 +1,82 @@
+{
+  "id": "OU-GAUGE-011",
+  "title": "Formalize the SU(5) embedding of one Standard Model generation",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that, with hypercharge generator Y = diag(−1/3, −1/3, −1/3, 1/2, 1/2) on the fundamental 5 of SU(5), the representations 5̄ and 10 = Λ²5 decompose under SU(3) × SU(2) × U(1)_Y into exactly one Standard Model generation of left-handed Weyl fermions, that the SU(5) cubic anomaly of 5̄ ⊕ 10 vanishes, and that sin²θ_W = 3/8 at the unification scale.",
+    "formal": "With $Y=\\operatorname{diag}(-\\tfrac13,-\\tfrac13,-\\tfrac13,\\tfrac12,\\tfrac12)$: $\\bar 5=(\\bar 3,1)_{1/3}\\oplus(1,2)_{-1/2}$, $\\Lambda^2 5=(3,2)_{1/6}\\oplus(\\bar3,1)_{-2/3}\\oplus(1,1)_{1}$; $A(\\bar5)+A(10)=-1+1=0$; and $\\operatorname{tr}_5(T_3^2)/\\operatorname{tr}_5(Q^2)=3/8$ with $Q=T_3+Y$."
+  },
+  "definitions": [
+    "A(R): cubic anomaly coefficient, tr_R({T^a,T^b}T^c) = A(R) tr_5({T^a,T^b}T^c)."
+  ],
+  "assumptions": [
+    "Left-handed Weyl fermion conventions; hypercharge normalized so that Q = T_3 + Y."
+  ],
+  "physical_interpretation": "Shows that the apparently arbitrary Standard Model hypercharges follow from a simple group embedding, the basic observation of Georgi–Glashow grand unification.",
+  "references": [
+    {
+      "citation": "H. Georgi and S. L. Glashow, Unity of all elementary-particle forces, Phys. Rev. Lett. 32, 438 (1974)",
+      "doi": "10.1103/PhysRevLett.32.438",
+      "role": "original"
+    },
+    {
+      "citation": "J. C. Baez and J. Huerta, The algebra of grand unified theories, Bull. Amer. Math. Soc. 47, 483 (2010)",
+      "arxiv": "0904.1556",
+      "role": "review",
+      "arxiv_title": "The Algebra of Grand Unified Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Georgi–Glashow 1974). The weight-level statements are finite rational computations suitable for Lean."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Charge bookkeeping reduces to sums of pairs of diagonal entries of Y."
+  ],
+  "known_limitations": [
+    "A full representation-theoretic formalization (branching rules for Lie group representations) needs more infrastructure than the weight-level computation."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (weight-level formalization acceptable as a first stage) or SymPy reproduction."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-006",
+    "OU-GAUGE-010",
+    "OU-GAUGE-009",
+    "OU-GEO-021"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Formalizes the elementary algebraic fact underlying the grand-unification hypothesis.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary weight-level formalization; extra credit if done at the level of representations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

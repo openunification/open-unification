@@ -1,0 +1,90 @@
+{
+  "id": "OU-COSMO-007",
+  "title": "The trans-Planckian problem for inflationary perturbations",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Inflationary perturbations observed today originated at wavelengths shorter than the Planck length if inflation lasted somewhat longer than the minimum. Determine quantitatively how sensitive the predicted primordial power spectrum is to unknown trans-Planckian physics, and what corrections are generic.",
+    "formal": "Let $P_\\mathcal{R}(k)$ be the scalar power spectrum computed with a modified initial state or modified dispersion relation $\\omega_{\\mathrm{phys}}(k_{\\mathrm{phys}})$ deviating from linear above a scale $M_c\\gtrsim H$. Determine the size and form of corrections $\\delta P_\\mathcal{R}/P_\\mathcal{R}$ (e.g. $\\mathcal{O}(H/M_c)$ or $\\mathcal{O}(H^2/M_c^2)$, oscillatory features) for broad, physically justified classes of UV modifications."
+  },
+  "definitions": [
+    "Mukhanov–Sasaki variable $v_k$; adiabatic vacuum; Bunch–Davies initial conditions."
+  ],
+  "assumptions": [
+    "Effective field theory of perturbations in a quasi-de Sitter background."
+  ],
+  "physical_interpretation": "Inflationary observables could be windows on Planck-scale physics, or, conversely, fragile to it.",
+  "references": [
+    {
+      "citation": "J. Martin and R. H. Brandenberger, The trans-Planckian problem of inflationary cosmology, Phys. Rev. D 63 (2001)",
+      "arxiv": "hep-th/0005209",
+      "role": "original",
+      "arxiv_title": "The Trans-Planckian Problem of Inflationary Cosmology"
+    },
+    {
+      "citation": "R. Brandenberger and J. Martin, Trans-Planckian issues for inflationary cosmology, Class. Quantum Grav. 30 (2013)",
+      "arxiv": "1211.6753",
+      "role": "review",
+      "arxiv_title": "Trans-Planckian Issues for Inflationary Cosmology"
+    },
+    {
+      "citation": "A. Bedroya and C. Vafa, Trans-Planckian censorship and the swampland, JHEP (2020)",
+      "arxiv": "1909.11063",
+      "role": "original",
+      "arxiv_title": "Trans-Planckian Censorship and the Swampland"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Studied extensively: corrections are model-dependent, can be as large as $H/M_c$ for some initial-state modifications and are suppressed under adiabatic evolution; no general theorem fixes them (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Martin–Brandenberger (2001): modified dispersion relations can change the spectrum.",
+    "Review by Brandenberger–Martin (2013)."
+  ],
+  "known_limitations": [
+    "The space of UV modifications is not canonically defined."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Analytic derivations with explicit assumptions plus numerical checks; expert review."
+  },
+  "tools": [
+    "WKB",
+    "mode functions",
+    "effective field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-018",
+    "OU-COSMO-021"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Determines whether cosmological data can constrain quantum-gravity physics through inflationary perturbations.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined subproblem; partially resolved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

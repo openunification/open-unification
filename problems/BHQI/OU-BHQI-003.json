@@ -1,0 +1,104 @@
+{
+  "id": "OU-BHQI-003",
+  "title": "Replica wormholes and the factorization puzzle",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Replica-wormhole saddles in the gravitational path integral are needed to reproduce the Page curve, but such Euclidean wormholes connecting disconnected boundaries imply that partition functions on disconnected boundaries do not factorize, $Z(M_1\\sqcup M_2)\\neq Z(M_1)Z(M_2)$, in tension with a single unitary boundary dual. Determine how factorization is restored (or whether the bulk is dual to an ensemble), in a setting where the gravitational theory has a known single (non-ensemble) dual.",
+    "formal": "In a holographic pair with a single boundary theory (e.g. $AdS_5\\times S^5$/$\\mathcal{N}=4$ SYM), identify the bulk contributions that cancel the connected wormhole contribution so that $Z_{\\rm grav}(M_1\\sqcup M_2)=Z_{\\rm grav}(M_1)\\,Z_{\\rm grav}(M_2)$, while retaining the replica-wormhole contributions to Rényi entropies that produce the Page curve."
+  },
+  "definitions": [
+    "Replica wormhole: a saddle of the replicated gravitational path integral in which the replica copies are connected through the bulk.",
+    "Factorization: the property that the generating functional on a disjoint union of boundaries is the product of the individual generating functionals."
+  ],
+  "assumptions": [
+    "Gravitational path integral with sum over topologies, defined at least semiclassically."
+  ],
+  "physical_interpretation": "Clarifies whether the semiclassical gravitational path integral describes a single quantum system or a statistical ensemble of systems, and how fine-grained unitarity coexists with coarse-grained gravitational saddles.",
+  "references": [
+    {
+      "citation": "J. Maldacena, L. Maoz, Wormholes in AdS, JHEP 02 (2004) 053",
+      "arxiv": "hep-th/0401024",
+      "role": "original",
+      "arxiv_title": "Wormholes in AdS"
+    },
+    {
+      "citation": "P. Saad, S. H. Shenker, D. Stanford, JT gravity as a matrix integral (2019)",
+      "arxiv": "1903.11115",
+      "role": "partial-result",
+      "arxiv_title": "JT gravity as a matrix integral"
+    },
+    {
+      "citation": "D. Marolf, H. Maxfield, Transcending the ensemble: baby universes, spacetime wormholes, and the order and disorder of black hole information, JHEP 08 (2020) 044",
+      "arxiv": "2002.08950",
+      "role": "partial-result",
+      "arxiv_title": "Transcending the ensemble: baby universes, spacetime wormholes, and the order and disorder of black hole information"
+    },
+    {
+      "citation": "G. Penington, S. H. Shenker, D. Stanford, Z. Yang, Replica wormholes and the black hole interior, JHEP (2022)",
+      "arxiv": "1911.11977",
+      "role": "partial-result",
+      "arxiv_title": "Replica wormholes and the black hole interior"
+    },
+    {
+      "citation": "A. Almheiri, T. Hartman, J. Maldacena, E. Shaghoulian, A. Tajdini, Replica Wormholes and the Entropy of Hawking Radiation, JHEP (2020)",
+      "arxiv": "1911.12333",
+      "role": "partial-result",
+      "arxiv_title": "Replica Wormholes and the Entropy of Hawking Radiation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "In 2D JT gravity, wormholes are explained by a duality with a random-matrix ensemble (Saad–Shenker–Stanford). For theories believed to have a single dual (string theory in AdS5×S5), the mechanism restoring factorization is not established; proposals include additional non-semiclassical saddles, 'half-wormholes', and baby-universe superselection sectors (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "JT gravity is dual to a double-scaled matrix integral, i.e. an ensemble (Saad–Shenker–Stanford).",
+    "Baby-universe Hilbert space analysis: wormholes imply superselection sectors in which factorization holds (Marolf–Maxfield)."
+  ],
+  "known_limitations": [
+    "Low-dimensional models are ensemble-averaged and may not represent higher-dimensional string theory.",
+    "The full gravitational path integral is not defined non-perturbatively."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic argument in a controlled model with a known single dual, reviewed by experts."
+  },
+  "tools": [
+    "gravitational path integral",
+    "random matrix theory",
+    "JT gravity",
+    "AdS/CFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-001",
+    "OU-BHQI-002"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Bears on how a gravitational path integral can be a consistent quantum theory, a structural question for any approach to quantum gravity using sums over geometries.",
+  "points": {
+    "value": 700,
+    "rationale": "Well-defined, actively studied subproblem with no accepted resolution."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

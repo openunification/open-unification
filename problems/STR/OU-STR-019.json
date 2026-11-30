@@ -1,0 +1,78 @@
+{
+  "id": "OU-STR-019",
+  "title": "Formalization: T-duality invariance of the compact boson spectrum and partition function",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "For a free boson compactified on a circle of radius $R$, the momentum–winding spectrum and torus partition function are invariant under $R\\to\\alpha'/R$ with momentum and winding exchanged. Formalize this invariance in Lean 4 as an identity of lattice sums.",
+    "formal": "With $p_{L,R}=\\frac{n}{R}\\pm\\frac{wR}{\\alpha'}$ and $q=e^{2\\pi i\\tau}$, $\\operatorname{Im}\\tau>0$, define $Z(R,\\tau)=\\frac{1}{|\\eta(\\tau)|^2}\\sum_{(n,w)\\in\\mathbb{Z}^2}q^{\\alpha'p_L^2/4}\\bar q^{\\alpha'p_R^2/4}$. Prove $Z(R,\\tau)=Z(\\alpha'/R,\\tau)$ by the bijection $(n,w)\\mapsto(w,n)$, including absolute convergence of the sum."
+  },
+  "definitions": [
+    "Compact boson; momentum $n$ and winding $w$ quantum numbers; Dedekind eta function."
+  ],
+  "assumptions": [
+    "Closed bosonic string or compact boson CFT on a circle."
+  ],
+  "physical_interpretation": "T-duality shows that string theory does not distinguish certain geometrically different backgrounds, a signature of the minimal length scale $\\sqrt{\\alpha'}$.",
+  "references": [
+    {
+      "citation": "A. Giveon, M. Porrati, E. Rabinovici, Target Space Duality in String Theory, Phys. Rept. 244, 77 (1994)",
+      "arxiv": "hep-th/9401139",
+      "role": "review",
+      "arxiv_title": "Target Space Duality in String Theory"
+    },
+    {
+      "citation": "D. Tong, Lectures on String Theory (2009)",
+      "arxiv": "0908.0333",
+      "role": "background",
+      "arxiv_title": "Lectures on String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; the algebraic core is elementary, convergence requires standard estimates."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Modular invariance of $Z$ follows from Poisson summation."
+  ],
+  "known_limitations": [
+    "The η factor cancels between both sides; the main formal work is summability of the Gaussian lattice sum."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against a trusted statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (tsum, summability, complex exponentials)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-022"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure; formal handle on a basic stringy duality.",
+  "points": {
+    "value": 40,
+    "rationale": "Short algebra plus a summability argument."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "OU-QG-031",
+  "title": "Weinberg's soft graviton theorem and universality of gravitational coupling (benchmark)",
+  "category": "QG",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce Weinberg's leading soft graviton theorem and the argument that gauge invariance of the soft factor requires all particles to couple to gravity with the same strength (a low-energy form of the equivalence principle).",
+    "formal": "For an amplitude with an additional graviton of momentum $q\\to0$ and polarization $\\varepsilon_{\\mu\\nu}$: $M_{n+1}\\to\\frac{\\kappa}{2}\\sum_{i=1}^n\\eta_i\\frac{\\varepsilon_{\\mu\\nu}p_i^\\mu p_i^\\nu}{p_i\\cdot q}M_n$. Under $\\varepsilon_{\\mu\\nu}\\to\\varepsilon_{\\mu\\nu}+q_\\mu\\xi_\\nu+q_\\nu\\xi_\\mu$ the change is proportional to $\\xi\\cdot\\sum_i\\eta_ip_i$, which vanishes by momentum conservation only if all couplings are equal; with species-dependent couplings $\\kappa_i$ it would require $\\sum_i\\kappa_i\\eta_ip_i=0$ for generic kinematics, which fails unless $\\kappa_i=\\kappa$."
+  },
+  "definitions": [
+    "$\\eta_i=\\pm1$ for outgoing/incoming particles.",
+    "Soft factor: universal leading term as the graviton momentum vanishes."
+  ],
+  "assumptions": [
+    "Lorentz-invariant S-matrix with a massless spin-2 particle."
+  ],
+  "physical_interpretation": "Shows the universality of gravitational coupling follows from Lorentz invariance of the S-matrix of a massless spin-2 particle.",
+  "references": [
+    {
+      "citation": "S. Weinberg, Infrared photons and gravitons, Phys. Rev. 140 (1965) B516",
+      "doi": "10.1103/PhysRev.140.B516",
+      "role": "original"
+    },
+    {
+      "citation": "A. Strominger, Lectures on the infrared structure of gravity and gauge theory (2017)",
+      "arxiv": "1703.05448",
+      "role": "review",
+      "arxiv_title": "Lectures on the Infrared Structure of Gravity and Gauge Theory"
+    },
+    {
+      "citation": "F. Cachazo and A. Strominger, Evidence for a new soft graviton theorem (2014)",
+      "arxiv": "1404.4091",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for a New Soft Graviton Theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Weinberg 1965); subleading soft theorems and their relation to asymptotic symmetries were developed later."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Subleading and sub-subleading soft graviton theorems (Cachazo–Strominger).",
+    "Equivalence of soft theorems with BMS Ward identities."
+  ],
+  "known_limitations": [
+    "Loop corrections modify subleading theorems in four dimensions; the leading theorem is the benchmark."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Symbolic verification; the linear-algebra core (gauge invariance iff equal couplings for generic momenta) is Lean-formalizable."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-029",
+    "OU-QG-002",
+    "OU-STR-002",
+    "OU-BHQI-024"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Shows a structural property any quantum theory of gravity must reproduce; no unification claim.",
+  "points": {
+    "value": 10,
+    "rationale": "Elementary benchmark with a formalizable core."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

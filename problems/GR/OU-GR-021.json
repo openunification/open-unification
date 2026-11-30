@@ -1,0 +1,79 @@
+{
+  "id": "OU-GR-021",
+  "title": "Benchmark: Kerr ISCO radius formula (Bardeen–Press–Teukolsky)",
+  "category": "GR",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: reproduce symbolically the radius of the innermost stable circular equatorial orbit in Kerr as a function of spin, and check the limits 6M (Schwarzschild), M (extremal prograde) and 9M (extremal retrograde).",
+    "formal": "With $\\chi=a/M\\in[0,1]$, $Z_1=1+(1-\\chi^2)^{1/3}[(1+\\chi)^{1/3}+(1-\\chi)^{1/3}]$, $Z_2=(3\\chi^2+Z_1^2)^{1/2}$, the ISCO radius in Boyer–Lindquist coordinates is $r_{\\mathrm{ISCO}}=M\\{3+Z_2\\mp[(3-Z_1)(3+Z_1+2Z_2)]^{1/2}\\}$ (upper sign prograde). Check $r(0)=6M$, $r_{\\mathrm{pro}}(1)=M$, $r_{\\mathrm{retro}}(1)=9M$."
+  },
+  "definitions": [
+    "ISCO: marginally stable circular geodesic, where $\\partial_r^2V_{\\mathrm{eff}}=0$ at the circular orbit."
+  ],
+  "assumptions": [
+    "Equatorial timelike geodesics in Kerr; $G=c=1$."
+  ],
+  "physical_interpretation": "Sets the inner edge of thin accretion disks and the radiative efficiency of accretion onto rotating black holes.",
+  "references": [
+    {
+      "citation": "J. M. Bardeen, W. H. Press and S. A. Teukolsky, Rotating black holes: locally nonrotating frames, energy extraction, and scalar synchrotron radiation, Astrophys. J. 178 (1972) 347",
+      "doi": "10.1086/151796",
+      "role": "original"
+    },
+    {
+      "citation": "S. A. Teukolsky, The Kerr metric, Class. Quantum Grav. 32 (2015)",
+      "arxiv": "1410.2130",
+      "role": "background",
+      "arxiv_title": "The Kerr Metric"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Bardeen–Press–Teukolsky 1972)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Limits: $\\chi=0$ gives $Z_1=Z_2=3$ and $r=6M$; $\\chi=1$ gives $Z_1=1$, $Z_2=2$, $r=5M\\mp4M$."
+  ],
+  "known_limitations": [
+    "Boyer–Lindquist $r=M$ at extremality is a coordinate degeneracy; the orbit lies on the horizon only in a coordinate sense."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      1
+    ],
+    "requirements": "Symbolic derivation (SymPy) from the geodesic equations, plus checks of the limits; a Lean proof of the limiting values is a stretch goal."
+  },
+  "tools": [
+    "SymPy",
+    "EinsteinPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-023",
+    "OU-GR-024"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Mainly an infrastructure benchmark; minimal direct relevance to unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

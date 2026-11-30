@@ -1,0 +1,96 @@
+{
+  "id": "OU-GEO-012",
+  "title": "Bordism group computations for anomalies of Standard-Model-like theories",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly compute the twisted spin bordism groups relevant to global anomalies of four-dimensional gauge theories — e.g. Ω₅^{Spin}(BG) for G = SU(2), SU(3), SU(5), the Standard Model group quotients (SU(3)×SU(2)×U(1))/Z_n, and Ω₅^{Spin ×_{Z₂} Z₄} ≅ Z/16 — using the Atiyah–Hirzebruch and Adams spectral sequences, documenting all differentials and extension problems, and compare with published results.",
+    "formal": "Compute $\\Omega^{\\xi}_5$ (and $\\Omega^\\xi_d$ for $d\\le 6$) for the listed tangential structures $\\xi$, determining all differentials $d_r$ and extensions, and reproduce $\\Omega_5^{\\mathrm{Spin}\\times_{\\mathbb{Z}_2}\\mathbb{Z}_4}\\cong\\mathbb{Z}/16$."
+  },
+  "definitions": [
+    "Tangential structure ξ: spin structure possibly twisted by a gauge group.",
+    "By Freed–Hopkins, deformation classes of reflection-positive invertible field theories are classified by Anderson duals of bordism groups."
+  ],
+  "assumptions": [
+    "Freed–Hopkins classification as the link between bordism and anomalies."
+  ],
+  "physical_interpretation": "Global anomalies (e.g. Witten's SU(2) anomaly, the Z/16 anomaly) are detected by bordism invariants; computing the groups determines which consistency conditions exist.",
+  "references": [
+    {
+      "citation": "D. S. Freed and M. J. Hopkins, Reflection positivity and invertible topological phases, Geom. Topol. 25, 1165 (2021)",
+      "arxiv": "1604.06527",
+      "role": "original",
+      "arxiv_title": "Reflection positivity and invertible topological phases"
+    },
+    {
+      "citation": "A. Beaudry and J. A. Campbell, A guide for computing stable homotopy groups (2018)",
+      "arxiv": "1801.07530",
+      "role": "review",
+      "arxiv_title": "A Guide for Computing Stable Homotopy Groups"
+    },
+    {
+      "citation": "Z. Wan and J. Wang, Higher anomalies, higher symmetries, and cobordisms I (2018)",
+      "arxiv": "1812.11967",
+      "role": "partial-result",
+      "arxiv_title": "Higher Anomalies, Higher Symmetries, and Cobordisms I: Classification of Higher-Symmetry-Protected Topological States and Their Boundary Fermionic/Bosonic Anomalies via a Generalized Cobordism Theory"
+    },
+    {
+      "citation": "I. García-Etxebarria and M. Montero, Dai–Freed anomalies in particle physics, JHEP (2019)",
+      "arxiv": "1808.00009",
+      "role": "partial-result",
+      "arxiv_title": "Dai-Freed anomalies in particle physics"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Many groups have been computed in the literature; independent, reproducible (ideally machine-assisted) computations covering the Standard Model quotient groups and higher degrees remain valuable (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ω₅^{Spin-Z4} ≅ Z/16 (García-Etxebarria–Montero).",
+    "Wan–Wang: extensive tables of cobordism groups for higher symmetries."
+  ],
+  "known_limitations": [
+    "Adams spectral sequence differentials can be subtle; computer verification (e.g. minimal resolutions) is recommended."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open code or detailed computation reproduced independently; agreement with literature tables."
+  },
+  "tools": [
+    "Adams spectral sequence software",
+    "Atiyah–Hirzebruch spectral sequence",
+    "SageMath"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-011",
+    "OU-GEO-005"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Determines global consistency conditions any embedding of the Standard Model must satisfy; infrastructure for model-building constraints.",
+  "points": {
+    "value": 150,
+    "rationale": "Reproducible, technically demanding algebraic-topology computations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

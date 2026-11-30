@@ -1,0 +1,92 @@
+{
+  "id": "OU-QG-003",
+  "title": "Ultraviolet finiteness of four-dimensional N=8 supergravity",
+  "category": "QG",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether maximal (N=8) supergravity in four dimensions is perturbatively ultraviolet finite to all loop orders, or whether a divergence appears, in particular at seven loops where a candidate counterterm appears to be compatible with known symmetries.",
+    "formal": "Decide whether the four-graviton amplitude of $\\mathcal{N}=8$ supergravity in $D=4$ is finite at every loop order $L$, i.e. whether the critical dimension $D_c(L)$ at which a divergence first appears satisfies $D_c(L)>4$ for all $L$. Known: $D_c(L)=6/L+4$ for $L=2,3,4$, and $D_c(5)=24/5$."
+  },
+  "definitions": [
+    "Critical dimension $D_c(L)$: the lowest spacetime dimension in which the $L$-loop amplitude diverges."
+  ],
+  "assumptions": [
+    "Perturbation theory around flat space; dimensional regularization."
+  ],
+  "physical_interpretation": "Would decide whether a pointlike quantum field theory of gravity can be perturbatively finite in four dimensions; a divergence would strengthen the case that string-like or other completions are required.",
+  "references": [
+    {
+      "citation": "Z. Bern, L. J. Dixon, R. Roiban, Is N = 8 supergravity ultraviolet finite?, Phys. Lett. B 644 (2007) 265",
+      "arxiv": "hep-th/0611086",
+      "role": "original",
+      "arxiv_title": "Is N = 8 Supergravity Ultraviolet Finite?"
+    },
+    {
+      "citation": "Z. Bern, J. J. Carrasco, L. J. Dixon, H. Johansson, D. A. Kosower, R. Roiban, Three-loop superfiniteness of N=8 supergravity, Phys. Rev. Lett. 98 (2007) 161303",
+      "arxiv": "hep-th/0702112",
+      "role": "partial-result",
+      "arxiv_title": "Three-Loop Superfiniteness of N=8 Supergravity"
+    },
+    {
+      "citation": "Z. Bern et al., Ultraviolet properties of N = 8 supergravity at five loops, Phys. Rev. D 98 (2018) 086021",
+      "arxiv": "1804.09311",
+      "role": "status",
+      "arxiv_title": "Ultraviolet Properties of N = 8 Supergravity at Five Loops"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Finite in four dimensions through at least five loops; at five loops the critical dimension is 24/5, matching the pattern of N=4 super-Yang–Mills. The seven-loop question in D=4 is unresolved. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Four-loop and five-loop integrands constructed via generalized unitarity and (generalized) double copy.",
+    "Known symmetry arguments (supersymmetry and $E_{7(7)}$) delay possible divergences to at least seven loops."
+  ],
+  "known_limitations": [
+    "Direct seven-loop computation is currently beyond available methods.",
+    "Even finiteness would not by itself settle non-perturbative consistency (e.g. the relation to string theory)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Either a complete computation of the relevant ultraviolet divergence or a symmetry/structural proof of finiteness, checked independently."
+  },
+  "tools": [
+    "generalized unitarity",
+    "double copy",
+    "integral reduction",
+    "supersymmetry Ward identities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-001",
+    "OU-QG-030",
+    "OU-STR-004"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Clarifies whether gravity can be ultraviolet finite as a quantum field theory in four dimensions; relevant to string theory, but neither outcome would by itself specify a unified theory.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing, literature-recognized open problem; not field-defining at Millennium level."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

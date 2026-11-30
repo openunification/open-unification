@@ -1,0 +1,76 @@
+{
+  "id": "OU-GR-901",
+  "title": "Benchmark: invariance of the 1+1D Minkowski interval under Lorentz boosts",
+  "category": "GR",
+  "classification": "E",
+  "statement": {
+    "informal": "Infrastructure benchmark. Show that a Lorentz boost with velocity v (c = 1) and Lorentz factor γ satisfying γ²(1 − v²) = 1 preserves the Minkowski interval t² − x² in one space and one time dimension. This is a textbook result used to test the formal verification pipeline end to end; it carries no discovery credit.",
+    "formal": "$\\forall\\, v,\\gamma,t,x \\in \\mathbb{R},\\; \\gamma^2(1-v^2)=1 \\implies (\\gamma(t-vx))^2-(\\gamma(x-vt))^2 = t^2-x^2$"
+  },
+  "definitions": [
+    "Lorentz boost in 1+1 dimensions: $t' = \\gamma(t - v x)$, $x' = \\gamma(x - v t)$ with $c = 1$."
+  ],
+  "assumptions": [
+    "Units with c = 1.",
+    "γ is any real number with γ²(1 − v²) = 1 (so |v| < 1)."
+  ],
+  "physical_interpretation": "The spacetime interval is the same for all inertial observers; this invariance is the defining property of special-relativistic kinematics and the local structure of general relativity.",
+  "references": [
+    {
+      "citation": "A. Einstein, Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921 (1905)",
+      "doi": "10.1002/andp.19053221004",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result (1905). Used here only to test the verification pipeline."
+  },
+  "literature_verified": {
+    "date": "2026-11-29",
+    "by": "maintainer tooling (claude-opus-5-5, AI) at the direction of @mjg397; awaiting maintainer confirmation",
+    "method": "Textbook identity; algebraic verification by kernel-checked Lean proof in the demonstration submission."
+  },
+  "partial_results": [],
+  "known_limitations": [
+    "Only 1+1 dimensions and only boosts; the full Lorentz group statement is a separate formalization task."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof of OpenUnification.Statements.OU_GR_901 using only standard axioms, or a SymPy derivation."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (ring)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-024"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "None directly; Lorentz invariance is a constraint every candidate unified framework must recover in the appropriate limit. This record exists to test infrastructure.",
+  "points": {
+    "value": 5,
+    "rationale": "Minimal benchmark value; demonstration awards are excluded from rankings."
+  },
+  "formalization": {
+    "status": "statement",
+    "lean_decl": "OpenUnification.Statements.OU_GR_901"
+  },
+  "review_status": "literature-checked",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Benchmark record created for the end-to-end verification demonstration.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

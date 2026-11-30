@@ -1,0 +1,83 @@
+{
+  "id": "OU-GR-013",
+  "title": "Bartnik quasi-local mass: existence of minimizing static extensions",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Bartnik defined the quasi-local mass of a bounded region as the infimum of ADM masses of admissible asymptotically flat extensions with nonnegative scalar curvature. Bartnik conjectured that the infimum is attained by a static vacuum extension matching the boundary data. Prove (or determine the exact conditions for) existence of such minimizers.",
+    "formal": "For a compact $(\\Omega,g)$ with $R_g\\ge0$ and mean-convex boundary, define $m_B(\\Omega)=\\inf\\{m_{\\mathrm{ADM}}(M,\\hat g)\\}$ over asymptotically flat $(M,\\hat g)\\supset(\\Omega,g)$ with $R_{\\hat g}\\ge0$ and no horizons enclosing $\\Omega$. Conjecture: the infimum is attained, and the minimizer is static vacuum outside $\\Omega$ with Bartnik data (induced metric and mean curvature) matching $\\partial\\Omega$."
+  },
+  "definitions": [
+    "Static vacuum metric: $\\mathrm{Ric}(g)=N^{-1}\\nabla^2N$, $\\Delta N=0$ for a lapse $N>0$.",
+    "Bartnik data: $(\\partial\\Omega,g|_{\\partial\\Omega},H)$."
+  ],
+  "assumptions": [
+    "Time-symmetric (Riemannian) setting."
+  ],
+  "physical_interpretation": "Quasi-local mass is needed to state energy-localization results such as the hoop conjecture and the Penrose inequality.",
+  "references": [
+    {
+      "citation": "R. Bartnik, Mass and 3-metrics of non-negative scalar curvature, Proc. ICM 2002",
+      "arxiv": "math/0304259",
+      "role": "original",
+      "arxiv_title": "Mass and 3-metrics of non-negative scalar curvature"
+    },
+    {
+      "citation": "M. Mars, Present status of the Penrose inequality, Class. Quantum Grav. 26 (2009)",
+      "arxiv": "0906.5566",
+      "role": "review",
+      "arxiv_title": "Present status of the Penrose inequality"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partial results establish static extensions for Bartnik data near round spheres and analyze the minimization; there are known obstructions to existence in general, so the exact form of the conjecture is debated (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bartnik (2002 ICM): formulation and program.",
+    "Existence of static extensions for data close to Euclidean/Schwarzschild spheres (perturbative results)."
+  ],
+  "known_limitations": [
+    "The admissibility conditions (no horizons) and function spaces affect whether minimizers exist."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "geometric analysis",
+    "elliptic PDE",
+    "positive mass theorem"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-005",
+    "OU-GR-007",
+    "OU-GR-017"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Clarifies what 'mass contained in a region' means in GR, a notion that also appears in holographic and entropy-bound arguments.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem in geometric analysis of GR."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

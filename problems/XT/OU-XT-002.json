@@ -1,0 +1,129 @@
+{
+  "id": "OU-XT-002",
+  "title": "Well-posedness of the semiclassical Einstein equations beyond cosmological symmetry",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove local existence and uniqueness of solutions to the semiclassical Einstein equations, with a linear quantum scalar field in a Hadamard state as source, for initial data without spatial homogeneity and isotropy (e.g. small perturbations of FLRW or of Minkowski space), handling the higher-derivative and non-local terms in the renormalized stress tensor.",
+    "formal": "For initial data $(\\Sigma, h_{ij}, K_{ij}, \\ldots)$ and a Hadamard state $\\omega$ on a neighbourhood of $\\Sigma$, show there exists a unique (in an appropriate class, possibly after order reduction) globally hyperbolic $(M,g)$ near $\\Sigma$ and a Hadamard state $\\omega_g$ such that $G_{\\mu\\nu}[g] = 8\\pi G\\,\\langle \\hat T_{\\mu\\nu}\\rangle_{\\omega_g}[g]$ holds, with $\\omega_g$ depending causally on $g$."
+  },
+  "definitions": [
+    "Hadamard state; Wald's axioms for the renormalized stress tensor; renormalization ambiguities $\\alpha\\,{}^{(1)}H_{\\mu\\nu}+\\beta\\,{}^{(2)}H_{\\mu\\nu}$; order reduction."
+  ],
+  "assumptions": [
+    "Free (linear) scalar field with arbitrary curvature coupling as a first case."
+  ],
+  "physical_interpretation": "Before semiclassical gravity can be tested or used rigorously, one needs to know that it defines a well-posed dynamical system; this is known only under strong symmetry assumptions.",
+  "references": [
+    {
+      "citation": "N. Pinamonti, On the initial conditions and solutions of the semiclassical Einstein equations in a cosmological scenario, Commun. Math. Phys. 305 (2011) 563",
+      "arxiv": "1001.0864",
+      "role": "partial-result",
+      "arxiv_title": "On the initial conditions and solutions of the semiclassical Einstein equations in a cosmological scenario"
+    },
+    {
+      "citation": "P. Meda, N. Pinamonti and D. Siemssen, Existence and uniqueness of solutions of the semiclassical Einstein equation in cosmological models, Ann. Henri Poincaré (2021)",
+      "arxiv": "2007.14665",
+      "role": "partial-result",
+      "arxiv_title": "Existence and uniqueness of solutions of the semiclassical Einstein equation in cosmological models"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Local Wick polynomials and time ordered products of quantum fields in curved spacetime, Commun. Math. Phys. 223 (2001) 289",
+      "arxiv": "gr-qc/0103074",
+      "role": "partial-result",
+      "arxiv_title": "Local Wick Polynomials and Time Ordered Products of Quantum Fields in Curved Spacetime"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes, Rev. Math. Phys. 17 (2005) 227",
+      "arxiv": "gr-qc/0404074",
+      "role": "background",
+      "arxiv_title": "Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes"
+    },
+    {
+      "citation": "L. Parker and J. Z. Simon, Einstein equation with quantum corrections reduced to second order, Phys. Rev. D 47 (1993) 1339",
+      "arxiv": "gr-qc/9211002",
+      "role": "partial-result",
+      "arxiv_title": "Einstein Equation with Quantum Corrections Reduced to Second Order"
+    },
+    {
+      "citation": "N. Pinamonti and D. Siemssen, Global existence of solutions of the semiclassical Einstein equation for cosmological spacetimes, Commun. Math. Phys. 334 (2015) 171",
+      "arxiv": "1309.6303",
+      "role": "partial-result",
+      "arxiv_title": "Global Existence of Solutions of the Semiclassical Einstein Equation for Cosmological Spacetimes"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Axiomatic quantum field theory in curved spacetime, Commun. Math. Phys. 293 (2010) 85",
+      "arxiv": "0803.2003",
+      "role": "background",
+      "arxiv_title": "Axiomatic quantum field theory in curved spacetime"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Local existence and uniqueness are proved for flat FLRW cosmologies (Pinamonti 2011; Meda–Pinamonti–Siemssen 2020). Inhomogeneous cases appear open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Existence and uniqueness in flat cosmological spacetimes, including the non-local highest-derivative term (Meda–Pinamonti–Siemssen).",
+    "Order-reduction prescriptions (Parker–Simon 1993).",
+    "Global existence in cosmological spacetimes for massive scalar fields (Pinamonti–Siemssen).",
+    "Existence and uniqueness in cosmological models (Meda–Pinamonti–Siemssen)."
+  ],
+  "known_limitations": [
+    "The renormalized stress tensor depends non-locally on the metric and on the state; the state must be constructed simultaneously with the metric.",
+    "Fourth-order terms admit runaway solutions unless excluded by order reduction.",
+    "Higher-derivative terms produce runaway solutions unless treated by order reduction.",
+    "Semiclassical gravity may fail as a fundamental description when fluctuations are large (see OU-QG-039)."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof subject to expert review in mathematical relativity/QFT on curved spacetime."
+  },
+  "tools": [
+    "microlocal analysis",
+    "hyperbolic PDE",
+    "fixed-point methods",
+    "QFT in curved spacetime",
+    "algebraic QFT in curved spacetime"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-001",
+    "OU-XT-011",
+    "OU-QFT-024",
+    "OU-QG-038",
+    "OU-QG-039",
+    "OU-BHQI-016"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "A well-posed semiclassical theory is the minimal consistent coupling of quantum matter to classical gravity; its existence is a prerequisite for using it as a controlled approximation in any approach to quantum gravity.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise mathematical subproblem with recent partial results."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Pre-launch integration: merged duplicate record OU-QG-037 (Local well-posedness of the semiclassical Einstein equations for general spacetimes) into this record; references, partial results and limitations combined. OU-QG-037 is retired.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

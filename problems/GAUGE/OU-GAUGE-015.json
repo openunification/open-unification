@@ -1,0 +1,84 @@
+{
+  "id": "OU-GAUGE-015",
+  "title": "Benchmark: Witten's SU(2) global anomaly in the Standard Model",
+  "category": "GAUGE",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: verify that each Standard Model generation contains an even number (four) of SU(2)_L doublets of left-handed Weyl fermions — three colours of the quark doublet Q plus the lepton doublet L — so that Witten's global SU(2) anomaly cancels, and state the anomaly condition precisely.",
+    "formal": "An $SU(2)$ gauge theory with $n$ left-handed Weyl fermions in the doublet is inconsistent (the partition function changes sign under a large gauge transformation, $\\pi_4(SU(2))=\\mathbb{Z}_2$) iff $n$ is odd; for one SM generation $n=N_c\\cdot 1+1=4$."
+  },
+  "definitions": [
+    "Global (non-perturbative) anomaly: a gauge non-invariance under large gauge transformations not detected by triangle diagrams."
+  ],
+  "assumptions": [
+    "Four-dimensional spacetime with spin structure; fermions in higher SU(2) representations ignored (they are absent in the SM)."
+  ],
+  "physical_interpretation": "Witten's anomaly is an independent consistency condition linking the number of colours to the lepton content.",
+  "references": [
+    {
+      "citation": "E. Witten, An SU(2) anomaly, Phys. Lett. B 117, 324 (1982)",
+      "doi": "10.1016/0370-2693(82)90728-6",
+      "role": "original"
+    },
+    {
+      "citation": "J. Wang, X.-G. Wen and E. Witten, A new SU(2) anomaly, J. Math. Phys. (2019)",
+      "arxiv": "1810.00844",
+      "role": "partial-result",
+      "arxiv_title": "A New SU(2) Anomaly"
+    },
+    {
+      "citation": "I. García-Etxebarria and M. Montero, Dai–Freed anomalies in particle physics, JHEP (2019)",
+      "arxiv": "1808.00009",
+      "role": "background",
+      "arxiv_title": "Dai-Freed anomalies in particle physics"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Witten 1982). A further 'new SU(2) anomaly' (Wang–Wen–Witten 2018) constrains theories with fermions of isospin 4r+3/2 and is automatically satisfied by the Standard Model."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Only the counting is a benchmark; the topological derivation is a separate formalization task."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Counting reproduced symbolically or in Lean."
+  },
+  "tools": [
+    "Lean 4",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-006",
+    "OU-GAUGE-016",
+    "OU-GEO-005"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Illustrates global consistency conditions that must be preserved in any embedding of the Standard Model.",
+  "points": {
+    "value": 5,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

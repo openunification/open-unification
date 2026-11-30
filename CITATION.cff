@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the Open Unification problem database or tools, please cite the tagged release you used. Individual results should be cited by their ledger record (see the results page)."
+title: "Open Unification: an open problem database and verification infrastructure for mathematical physics"
+type: dataset
+authors:
+  - name: "Open Unification contributors"
+repository-code: "https://github.com/openunification/open-unification"
+url: "https://openunification.github.io/open-unification/"
+license: CC-BY-4.0
+version: 0.1.0
+date-released: 2026-11-29
+keywords:
+  - mathematical physics
+  - quantum gravity
+  - formal verification
+  - Lean
+  - open problems

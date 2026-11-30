@@ -1,0 +1,80 @@
+{
+  "id": "OU-BHQI-013",
+  "title": "Benchmark: BTZ black hole entropy from the Cardy formula",
+  "category": "BHQI",
+  "classification": "E",
+  "statement": {
+    "informal": "Show that the Cardy formula with the Brown–Henneaux central charge reproduces the Bekenstein–Hawking entropy of the rotating BTZ black hole exactly at leading order (Strominger 1998).",
+    "formal": "With AdS radius $\\ell$, $M=\\frac{r_+^2+r_-^2}{8G\\ell^2}$, $J=\\frac{r_+r_-}{4G\\ell}$, $c=\\bar c=\\frac{3\\ell}{2G}$, $L_0=\\frac{\\ell M+J}{2}$, $\\bar L_0=\\frac{\\ell M-J}{2}$, prove $2\\pi\\sqrt{\\frac{cL_0}{6}}+2\\pi\\sqrt{\\frac{\\bar c\\bar L_0}{6}}=\\frac{2\\pi r_+}{4G}$ for $r_+\\ge r_-\\ge0$."
+  },
+  "definitions": [
+    "BTZ black hole: the rotating black hole solution of 2+1-dimensional gravity with negative cosmological constant; horizon circumference $2\\pi r_+$."
+  ],
+  "assumptions": [
+    "Leading order in large $c$; $L_0,\\bar L_0\\gg c/24$ for applicability of Cardy."
+  ],
+  "physical_interpretation": "A universal, symmetry-based derivation of black hole entropy that applies to any consistent quantum gravity in AdS3.",
+  "references": [
+    {
+      "citation": "A. Strominger, Black Hole Entropy from Near-Horizon Microstates, JHEP 02 (1998) 009",
+      "arxiv": "hep-th/9712251",
+      "role": "original",
+      "arxiv_title": "Black Hole Entropy from Near-Horizon Microstates"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1998). The algebraic identity reduces to $\\ell M\\pm J=(r_+\\pm r_-)^2/8G\\ell$."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Applicability of the Cardy formula at the relevant energies is an additional assumption not covered by the identity."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Symbolic check, and a Lean 4 proof of the real-algebra identity (square roots of perfect squares, nonnegativity)."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4 / Mathlib (Real.sqrt)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-005",
+    "OU-BHQI-006",
+    "OU-BHQI-012"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark; illustrates how black hole entropy can follow from symmetry alone.",
+  "points": {
+    "value": 10,
+    "rationale": "Short algebraic benchmark, also a Lean candidate."
+  },
+  "formalization": {
+    "status": "statement",
+    "lean_decl": "OpenUnification.Statements.OU_BHQI_013"
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-29",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Trusted Lean statement added (formal/OpenUnification/Statements); audited by a private proof that it is provable and non-vacuous.",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

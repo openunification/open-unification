@@ -1,0 +1,18 @@
+name: Claim / work log for a problem
+description: Announce that you are working on a problem and log partial progress and dead ends.
+title: "Claim: OU-"
+labels: [claim]
+body:
+  - type: input
+    id: problem
+    attributes: { label: Problem ID, placeholder: OU-GR-023 }
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes: { label: Plan, description: "Approach, verification tier, expected artifact." }
+    validations: { required: true }
+  - type: input
+    id: ai
+    attributes: { label: AI systems you expect to use, placeholder: "e.g. claude-opus-5-5 via Claude Code; or none" }
+  - type: markdown
+    attributes: { value: "Claims are informational, not exclusive, and lapse after 30 days of inactivity. Please post progress and dead ends as comments." }

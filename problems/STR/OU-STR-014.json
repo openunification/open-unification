@@ -1,0 +1,99 @@
+{
+  "id": "OU-STR-014",
+  "title": "Existence and uniqueness of the D0-brane threshold bound state in the SU(N) BFSS matrix model",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The identification of the eleven-dimensional graviton supermultiplet with momentum $N/R$ in the BFSS matrix model requires that SU(N) maximally supersymmetric matrix quantum mechanics (16 supercharges) has exactly one normalizable zero-energy bound state for every $N\\ge2$, despite a continuous spectrum starting at zero. Prove existence and uniqueness for all $N$.",
+    "formal": "Let $H_N=\\operatorname{tr}\\left(\\frac12P_a^2-\\frac14[X_a,X_b]^2+\\frac12\\theta^T\\gamma^a[X_a,\\theta]\\right)$ on $L^2(\\mathfrak{su}(N)^9)\\otimes\\mathcal{F}$, restricted to $SU(N)$-invariant states. Show $\\dim\\ker H_N\\cap L^2=1$ for all $N\\ge2$ (equivalently, compute the $L^2$ index to be 1, requiring control of the boundary contribution)."
+  },
+  "definitions": [
+    "Witten index; $L^2$ index; threshold bound state (zero-energy normalizable state at the bottom of the continuum)."
+  ],
+  "assumptions": [
+    "Maximally supersymmetric $SU(N)$ quantum mechanics (dimensional reduction of 10D super-Yang–Mills)."
+  ],
+  "physical_interpretation": "Required for the matrix-model description of M-theory to contain the eleven-dimensional graviton; also underlies D0-brane bound states in type IIA string theory.",
+  "references": [
+    {
+      "citation": "T. Banks, W. Fischler, S. H. Shenker, L. Susskind, M Theory As A Matrix Model: A Conjecture, Phys. Rev. D 55, 5112 (1997)",
+      "arxiv": "hep-th/9610043",
+      "role": "original",
+      "arxiv_title": "M Theory As A Matrix Model: A Conjecture"
+    },
+    {
+      "citation": "S. Sethi, M. Stern, D-Brane Bound States Redux, Commun. Math. Phys. 194, 675 (1998)",
+      "arxiv": "hep-th/9705046",
+      "role": "partial-result",
+      "arxiv_title": "D-Brane Bound States Redux"
+    },
+    {
+      "citation": "P. Yi, Witten Index and Threshold Bound States of D-Branes, Nucl. Phys. B 505, 307 (1997)",
+      "arxiv": "hep-th/9704098",
+      "role": "partial-result",
+      "arxiv_title": "Witten Index and Threshold Bound States of D-Branes"
+    },
+    {
+      "citation": "G. Moore, N. Nekrasov, S. Shatashvili, D-particle bound states and generalized instantons, Commun. Math. Phys. 209, 77 (2000)",
+      "arxiv": "hep-th/9803265",
+      "role": "partial-result",
+      "arxiv_title": "D-particle bound states and generalized instantons"
+    },
+    {
+      "citation": "W. Taylor, M(atrix) Theory: Matrix Quantum Mechanics as a Fundamental Theory, Rev. Mod. Phys. 73, 419 (2001)",
+      "arxiv": "hep-th/0101126",
+      "role": "review",
+      "arxiv_title": "M(atrix) Theory: Matrix Quantum Mechanics as a Fundamental Theory"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Existence (and uniqueness) for $N=2$ was established by Sethi–Stern and Yi via index computations; the bulk contribution to the index for general $N$ is computed (Moore–Nekrasov–Shatashvili and others), but a complete rigorous proof for all $N$, including control of the boundary term and normalizability, is not available to the curator's knowledge (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "SU(2) bound state (Sethi–Stern; Yi).",
+    "Bulk index computations for general gauge groups (Moore–Nekrasov–Shatashvili; Kac–Smilga)."
+  ],
+  "known_limitations": [
+    "Continuous spectrum makes the Witten index ill-defined without careful regularization; asymptotic analysis on the flat directions is delicate."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous mathematical proof reviewed by experts in spectral theory and supersymmetric QM."
+  },
+  "tools": [
+    "spectral theory",
+    "index theory",
+    "supersymmetric quantum mechanics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-013",
+    "OU-STR-015"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "A necessary consistency check of the matrix-model definition of M-theory.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise mathematical problem; partially solved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-GR-023",
+  "title": "Formalize Schwarzschild circular-orbit facts: photon sphere 3M, ISCO 6M, ISCO energy √(8/9)",
+  "category": "GR",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize in Lean/Mathlib elementary real-analysis facts about the Schwarzschild effective potentials: null circular orbits occur only at r=3M; timelike circular orbits exist iff L^2 ≥ 12M^2, at the stated radii; the innermost stable one is at r=6M with specific energy √(8/9).",
+    "formal": "Let $M>0$. (i) $f(r)=(1-2M/r)/r^2$ on $r>2M$ has a unique critical point, a strict maximum, at $r=3M$. (ii) For $V_L(r)=(1-2M/r)(1+L^2/r^2)$, $V_L'(r)=0$ with $r>2M$ iff $Mr^2-L^2r+3ML^2=0$, i.e. $r=\\frac{L^2\\pm\\sqrt{L^4-12M^2L^2}}{2M}$, so real solutions exist iff $L^2\\ge12M^2$. (iii) At $L^2=12M^2$ the double root is $r=6M$ and $V_L(6M)=8/9$."
+  },
+  "definitions": [
+    "Effective potential from the geodesic equation $\\dot r^2+V_L(r)=E^2$ for unit-mass timelike geodesics in the equatorial plane."
+  ],
+  "assumptions": [
+    "Derivation of the effective potential from the metric is taken as given (stated as the definition of $V_L$)."
+  ],
+  "physical_interpretation": "These radii set the photon ring (black-hole shadow) and the inner edge of thin accretion disks around non-rotating black holes; $1-\\sqrt{8/9}\\approx5.7\\%$ is the binding energy released by matter spiralling to the ISCO.",
+  "references": [
+    {
+      "citation": "S. M. Carroll, Lecture notes on general relativity (1997)",
+      "arxiv": "gr-qc/9712019",
+      "role": "background",
+      "arxiv_title": "Lecture Notes on General Relativity"
+    },
+    {
+      "citation": "J. M. Bardeen, W. H. Press and S. A. Teukolsky, Rotating black holes: locally nonrotating frames, energy extraction, and scalar synchrotron radiation, Astrophys. J. 178 (1972) 347",
+      "doi": "10.1086/151796",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook results; formalization not yet done."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "$V_L'(r)=\\frac{2}{r^4}(Mr^2-L^2r+3ML^2)$."
+  ],
+  "known_limitations": [
+    "Formalizes only the one-variable calculus; the reduction from the geodesic equations is not formalized."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof checked against Mathlib, stating the three facts as theorems about real functions."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real, derivatives)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-021",
+    "OU-GR-024"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Formalization benchmark; no direct unification relevance.",
+  "points": {
+    "value": 40,
+    "rationale": "Small but complete Lean formalization task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

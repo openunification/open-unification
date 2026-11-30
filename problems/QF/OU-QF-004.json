@@ -1,0 +1,89 @@
+{
+  "id": "OU-QF-004",
+  "title": "Quantum maximum of the I3322 Bell inequality via the NPA hierarchy",
+  "category": "QF",
+  "classification": "D",
+  "statement": {
+    "informal": "Use the Navascués–Pironio–Acín semidefinite hierarchy to compute rigorous upper bounds on the maximal quantum violation of the I3322 Bell inequality, and compare with the best known lower bound from explicit (infinite-dimensional limit) strategies, aiming to narrow or close the gap; as a calibration, reproduce Tsirelson's bound for CHSH at level 1.",
+    "formal": "Compute $\\beta_Q^{(k)}=\\max\\{I_{3322}(p):p\\in Q_k\\}$ for NPA levels $k$ (including intermediate levels such as $1+AB$), with certified (rational or interval-arithmetic) dual solutions, and compare with the lower bound $\\approx0.250875$ obtained by Pál and Vértesi; report the gap $\\beta_Q^{(k)}-\\beta_{\\rm lower}$."
+  },
+  "definitions": [
+    "NPA hierarchy: sequence of SDP relaxations $Q_1\\supseteq Q_2\\supseteq\\dots$ converging to the commuting-operator quantum set.",
+    "I3322: three-setting two-outcome facet Bell inequality (Collins–Gisin form, local bound 0)."
+  ],
+  "assumptions": [
+    "Commuting-operator model of correlations."
+  ],
+  "physical_interpretation": "The I3322 inequality is a simple example where the quantum maximum is not known exactly and may require infinite-dimensional systems.",
+  "references": [
+    {
+      "citation": "M. Navascués, S. Pironio, A. Acín, A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations, New J. Phys. 10 (2008) 073013",
+      "arxiv": "0803.4290",
+      "role": "original",
+      "arxiv_title": "A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations"
+    },
+    {
+      "citation": "M. Navascués, S. Pironio, A. Acín, Bounding the set of quantum correlations, Phys. Rev. Lett. 98 (2007) 010401",
+      "arxiv": "quant-ph/0607119",
+      "role": "original",
+      "arxiv_title": "Bounding the set of quantum correlations"
+    },
+    {
+      "citation": "K. F. Pál and T. Vértesi, Maximal violation of a bipartite three-setting, two-outcome Bell inequality using infinite-dimensional quantum systems, Phys. Rev. A 82 (2010) 022116",
+      "arxiv": "1006.3032",
+      "role": "partial-result",
+      "arxiv_title": "Maximal violation of the I3322 inequality using infinite dimensional quantum systems"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Upper and lower bounds agree to several digits but the exact quantum supremum of I3322 is, to the curator's knowledge, not proven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Explicit strategies in increasing dimension approach about 0.250875 (Pál–Vértesi)."
+  ],
+  "known_limitations": [
+    "Floating-point SDP solutions must be rounded to certified bounds.",
+    "Numerical bounds are not proofs unless certified."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Published code, certified dual certificates, independent re-run."
+  },
+  "tools": [
+    "semidefinite programming",
+    "Python (cvxpy/ncpol2sdpa)",
+    "interval arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-002",
+    "OU-QF-003"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Sharpens understanding of the boundary of quantum correlations; no unification claim.",
+  "points": {
+    "value": 120,
+    "rationale": "Well-defined computational project with certification requirements."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

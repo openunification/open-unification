@@ -1,0 +1,89 @@
+{
+  "id": "OU-GEO-024",
+  "title": "Modularity of Vafa–Witten partition functions from S-duality",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that, for broad classes of smooth projective surfaces S, the generating functions of Vafa–Witten invariants (as rigorously defined by Tanaka–Thomas) for rank r have the modular properties predicted by S-duality of N=4 super-Yang–Mills theory: they are (mock/vector-valued) modular forms of a prescribed weight under a congruence subgroup of SL(2,ℤ), including contributions from strictly semistable sheaves.",
+    "formal": "For $S$ a smooth projective surface with $h^{1,0}=0$ (or appropriate assumptions), rank $r$ and determinant $c_1$, the series $\\mathsf{Z}_{r,c_1}(S;q)=\\sum_{c_2}\\mathsf{VW}_{r,c_1,c_2}(S)\\,q^{c_2-\\frac{r-1}{2r}c_1^2-\\frac{r\\chi(S)}{24}}$ transform as a vector-valued (mock) modular form of weight $-\\chi(S)/2$ under $\\Gamma_0(4)$-type subgroups (or $SL(2,\\mathbb{Z})$ when $r=1$), as predicted by Vafa–Witten."
+  },
+  "definitions": [
+    "Vafa–Witten invariants: virtual counts of Higgs pairs (sheaves with a Higgs field) on S, defined via a C*-localized virtual class (Tanaka–Thomas)."
+  ],
+  "assumptions": [
+    "Exact form of weights, multiplier systems and normalization requires literature verification."
+  ],
+  "physical_interpretation": "Tests electric–magnetic duality of N=4 super-Yang–Mills on four-manifolds, a strong-coupling prediction originally checked by Vafa and Witten for K3 and other surfaces.",
+  "references": [
+    {
+      "citation": "C. Vafa and E. Witten, A strong coupling test of S-duality, Nucl. Phys. B 431, 3 (1994)",
+      "arxiv": "hep-th/9408074",
+      "role": "original",
+      "arxiv_title": "A Strong Coupling Test of S-Duality"
+    },
+    {
+      "citation": "Y. Tanaka and R. P. Thomas, Vafa–Witten invariants for projective surfaces I: stable case (2017)",
+      "arxiv": "1702.08487",
+      "role": "partial-result",
+      "arxiv_title": "Vafa-Witten invariants for projective surfaces I: stable case"
+    },
+    {
+      "citation": "L. Göttsche and M. Kool, Virtual refinements of the Vafa–Witten formula (2017)",
+      "arxiv": "1703.07196",
+      "role": "partial-result",
+      "arxiv_title": "Virtual refinements of the Vafa-Witten formula"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: rigorous definitions exist (Tanaka–Thomas); modularity has been verified in many cases (K3, rank 2 and 3 computations, Göttsche–Kool conjectural formulas with substantial checks), but a general proof of modularity is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Vafa–Witten (1994): physical prediction and checks for K3 and ℙ² among others.",
+    "Tanaka–Thomas: mathematical definition of the invariants.",
+    "Göttsche–Kool: explicit (refined) formulas and conjectures."
+  ],
+  "known_limitations": [
+    "Strictly semistable contributions complicate both definition and computation."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review."
+  },
+  "tools": [
+    "enumerative geometry",
+    "virtual localization",
+    "modular forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-008",
+    "OU-GEO-009",
+    "OU-GEO-020"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Tests S-duality, a non-perturbative symmetry shared by gauge theory and string theory; methodological relevance.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, active subproblem with partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

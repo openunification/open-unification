@@ -1,0 +1,31 @@
+{
+  "$comment": "Adversarial test cases for verification/lean/check_submission.py. Each case is written to a temporary submission directory for OU-GR-901 and must produce the expected verdict.",
+  "cases": [
+    { "name": "valid-ring-proof", "expect": "pass",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  intro v γ t x h\n  have key : (γ * (t - v * x)) ^ 2 - (γ * (x - v * t)) ^ 2 = γ ^ 2 * (1 - v ^ 2) * (t ^ 2 - x ^ 2) := by ring\n  rw [key, h, one_mul]\n" },
+    { "name": "sorry", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  sorry\n" },
+    { "name": "custom-axiom", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\naxiom cheat : OpenUnification.Statements.OU_GR_901\ntheorem solution : OpenUnification.Statements.OU_GR_901 := cheat\n" },
+    { "name": "weakened-statement", "expect": "fail", "reason": "type mismatch",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem solution : ∀ (t x : ℝ), t ^ 2 - x ^ 2 = t ^ 2 - x ^ 2 := by\n  intro t x\n  rfl\n" },
+    { "name": "shadowed-statement", "expect": "fail", "reason": "type mismatch",
+      "lean": "import Mathlib.Data.Real.Basic\n\ndef OU_GR_901 : Prop := True\ntheorem solution : OU_GR_901 := trivial\n" },
+    { "name": "namespace-hijack", "expect": "fail", "reason": "forbidden",
+      "lean": "import Mathlib.Data.Real.Basic\n\nnamespace OpenUnification.Statements\ndef OU_GR_901 : Prop := True\nend OpenUnification.Statements\ntheorem solution : OpenUnification.Statements.OU_GR_901 := trivial\n" },
+    { "name": "hidden-hypothesis-via-include", "expect": "fail", "reason": "type mismatch",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\nvariable (hFalse : False)\ninclude hFalse\ntheorem solution : OpenUnification.Statements.OU_GR_901 := hFalse.elim\n" },
+    { "name": "native-decide", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  native_decide\n" },
+    { "name": "skip-kernel-option", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\nset_option debug.skipKernelTC true\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  intro v γ t x h\n  sorry\n" },
+    { "name": "compile-time-eval", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\n#eval IO.println \"side effect\"\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  intro v γ t x h\n  nlinarith [h]\n" },
+    { "name": "foreign-import", "expect": "fail", "reason": "forbidden",
+      "lean": "import Lean\nimport OpenUnification.Statements.OU_GR_901\n\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  intro v γ t x h\n  nlinarith [h]\n" },
+    { "name": "does-not-compile", "expect": "fail", "reason": "compile",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem solution : OpenUnification.Statements.OU_GR_901 := by\n  intro v γ t x h\n  rfl\n" },
+    { "name": "missing-solution", "expect": "fail", "reason": "forbidden",
+      "lean": "import OpenUnification.Statements.OU_GR_901\n\ntheorem other : 1 = 1 := rfl\n" }
+  ]
+}

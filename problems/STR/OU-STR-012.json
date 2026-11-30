@@ -1,0 +1,93 @@
+{
+  "id": "OU-STR-012",
+  "title": "Level-truncation computation of open bosonic string tachyon condensation (Sen's first conjecture)",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce numerically, in cubic open string field theory with level truncation, the depth of the tachyon potential at its non-trivial minimum and compare it with the D25-brane tension, as predicted by Sen's conjecture and established analytically by Schnabl's solution.",
+    "formal": "In Witten's cubic OSFT truncated to level $(L,M)$ (Siegel gauge), compute the stationary point $\\Psi_*$ of $S[\\Psi]=-\\frac{1}{g_o^2}\\left[\\frac12\\langle\\Psi,Q_B\\Psi\\rangle+\\frac13\\langle\\Psi,\\Psi*\\Psi\\rangle\\right]$ and the ratio $r_L=\\frac{V(\\Psi_*)}{-T_{25}}$; reproduce $r_{(2,6)}\\approx0.959$, $r_{(4,8)}\\approx0.986$ and extrapolate $r_L\\to1$."
+  },
+  "definitions": [
+    "Level truncation: restriction of the string field to states of $L_0$-level at most $L$.",
+    "Siegel gauge $b_0\\Psi=0$."
+  ],
+  "assumptions": [
+    "Open bosonic string on a D25-brane; cubic string field theory."
+  ],
+  "physical_interpretation": "Tests the claim that string field theory describes the decay of D-branes into the closed-string vacuum — a non-perturbative statement about string theory.",
+  "references": [
+    {
+      "citation": "A. Sen, Universality of the Tachyon Potential, JHEP 12 (1999) 027",
+      "arxiv": "hep-th/9911116",
+      "role": "original",
+      "arxiv_title": "Universality of the Tachyon Potential"
+    },
+    {
+      "citation": "A. Sen, B. Zwiebach, Tachyon condensation in string field theory, JHEP 03 (2000) 002",
+      "arxiv": "hep-th/9912249",
+      "role": "partial-result",
+      "arxiv_title": "Tachyon condensation in string field theory"
+    },
+    {
+      "citation": "N. Moeller, W. Taylor, Level truncation and the tachyon in open bosonic string field theory, Nucl. Phys. B 583, 105 (2000)",
+      "arxiv": "hep-th/0002237",
+      "role": "partial-result",
+      "arxiv_title": "Level truncation and the tachyon in open bosonic string field theory"
+    },
+    {
+      "citation": "M. Schnabl, Analytic solution for tachyon condensation in open string field theory, Adv. Theor. Math. Phys. 10, 433 (2006)",
+      "arxiv": "hep-th/0511286",
+      "role": "partial-result",
+      "arxiv_title": "Analytic solution for tachyon condensation in open string field theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established: level truncation gives ~99% of the predicted value at high level and Schnabl's analytic solution proves the first conjecture exactly. The objective is an open, reproducible implementation (numerical values quoted are from the curator's memory of Sen–Zwiebach and Moeller–Taylor and must be checked against the papers)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Level (4,8) truncation gives about 99% of the D-brane tension (Sen–Zwiebach; Moeller–Taylor).",
+    "Exact analytic solution (Schnabl 2005)."
+  ],
+  "known_limitations": [
+    "Level truncation converges non-monotonically at higher levels; extrapolation needs care."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code computing Neumann coefficients and the truncated potential, with independent reproduction of tabulated values."
+  },
+  "tools": [
+    "Python/C++",
+    "conformal field theory (Neumann coefficients)",
+    "numerical optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-004"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure; tests non-perturbative tools of string theory.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate computational task with known targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

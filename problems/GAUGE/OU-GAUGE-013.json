@@ -1,0 +1,86 @@
+{
+  "id": "OU-GAUGE-013",
+  "title": "Formalize hypercharge uniqueness from anomaly cancellation in one generation",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the classification of rational solutions of the four U(1)-dependent anomaly conditions for the five Standard Model fermion multiplets of one generation (with their SU(3) × SU(2) representations fixed): every solution is either proportional to the Standard Model hypercharge (up to exchanging the roles of u^c and d^c), or belongs to the family Y_Q = Y_L = Y_e = 0, Y_u = −Y_d.",
+    "formal": "For $(Y_Q,Y_u,Y_d,Y_L,Y_e)\\in\\mathbb{Q}^5$ satisfying $2Y_Q+Y_u+Y_d=0$, $3Y_Q+Y_L=0$, $6Y_Q+3Y_u+3Y_d+2Y_L+Y_e=0$, $6Y_Q^3+3Y_u^3+3Y_d^3+2Y_L^3+Y_e^3=0$: either $\\exists t\\in\\mathbb{Q}$ with $(Y_Q,Y_u,Y_d,Y_L,Y_e)=t(1,-4,2,-3,6)$ or $t(1,2,-4,-3,6)$, or $Y_Q=Y_L=Y_e=0$ and $Y_u=-Y_d$."
+  },
+  "definitions": [
+    "Hypercharge normalization (1,−4,2,−3,6)/6 corresponds to (1/6, −2/3, 1/3, −1/2, 1)."
+  ],
+  "assumptions": [
+    "Only the SM fermions of one generation (no right-handed neutrino); charges rational."
+  ],
+  "physical_interpretation": "Explains why, within the Standard Model's fermion content, quantum consistency nearly fixes the hypercharges and hence the ratio of quark and lepton electric charges.",
+  "references": [
+    {
+      "citation": "N. Lohitsiri and D. Tong, Hypercharge quantisation and Fermat's last theorem, SciPost Phys. (2020)",
+      "arxiv": "1907.00514",
+      "role": "partial-result",
+      "arxiv_title": "Hypercharge Quantisation and Fermat's Last Theorem"
+    },
+    {
+      "citation": "D. B. Costa, B. A. Dobrescu and P. J. Fox, General solution to the U(1) anomaly equations, Phys. Rev. Lett. (2019)",
+      "arxiv": "1905.13729",
+      "role": "background",
+      "arxiv_title": "General solution to the U(1) anomaly equations"
+    },
+    {
+      "citation": "A. Bilal, Lectures on anomalies (2008)",
+      "arxiv": "0802.0634",
+      "role": "background",
+      "arxiv_title": "Lectures on Anomalies"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; elementary algebra (linear conditions give Y_L = −3Y_Q, Y_e = 6Y_Q, Y_u + Y_d = −2Y_Q; the cubic then gives Y_uY_d = −8Y_Q² when Y_Q ≠ 0)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hand derivation reduces the cubic to a quadratic with roots 2Y_Q and −4Y_Q."
+  ],
+  "known_limitations": [
+    "Adding right-handed neutrinos or extra fields changes the solution set (cf. OU-GAUGE-014)."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (ring, nlinarith, field_simp)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-006",
+    "OU-GAUGE-014"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Charge quantization is often cited as evidence for unification; this result shows how much of it already follows from anomaly cancellation without assuming a GUT.",
+  "points": {
+    "value": 30,
+    "rationale": "Short but non-trivial algebraic classification; good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "OU-GEO-021",
+  "title": "Exceptional Lie groups as unification groups (speculative)",
+  "category": "GEO",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established, precisely formulated conjecture: can the exceptional Lie groups (E₆, E₇, E₈, or structures built from the octonions) play a fundamental role in organizing Standard Model gauge and matter content together with gravity? E₆ grand unification is a standard model-building option, but proposals embedding all fields, including three generations and gravity, into a single real form of E₈ face a no-go theorem (Distler–Garibaldi) and are not accepted.",
+    "formal": null
+  },
+  "definitions": [
+    "Exceptional Lie groups: G₂, F₄, E₆, E₇, E₈, closely related to the octonions."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "E₆ arises in heterotic string compactifications and as a GUT group; E₈ appears in heterotic string theory and M-theory boundaries.",
+  "references": [
+    {
+      "citation": "J. Distler and S. Garibaldi, There is no 'Theory of Everything' inside E8, Commun. Math. Phys. 298, 419 (2010)",
+      "arxiv": "0905.2658",
+      "role": "partial-result",
+      "arxiv_title": "There is no \"Theory of Everything\" inside E8"
+    },
+    {
+      "citation": "A. G. Lisi, An exceptionally simple theory of everything (2007)",
+      "arxiv": "0711.0770",
+      "role": "background",
+      "arxiv_title": "An Exceptionally Simple Theory of Everything"
+    },
+    {
+      "citation": "J. C. Baez, The octonions, Bull. Amer. Math. Soc. 39, 145 (2002)",
+      "arxiv": "math/0105155",
+      "role": "review",
+      "arxiv_title": "The Octonions"
+    },
+    {
+      "citation": "S. Garibaldi, E8, the most exceptional group, Bull. Amer. Math. Soc. 53, 643 (2016)",
+      "arxiv": "1605.01721",
+      "role": "review",
+      "arxiv_title": "$E_8$, the most exceptional group"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative. Distler and Garibaldi proved that no embedding of gravity and the Standard Model with three generations into a real form of E₈ of the type proposed by Lisi can produce a chiral theory; E₆ GUTs remain viable model-building options without special evidence in their favour."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Distler–Garibaldi no-go theorem for 'theory of everything inside E₈' embeddings."
+  ],
+  "known_limitations": [
+    "Chirality and generation count are severe obstructions for simple embeddings.",
+    "Not precisely formulated as a conjecture."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Arguments reviewed by experts; no formal resolution criterion."
+  },
+  "tools": [
+    "Lie theory",
+    "representation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-022"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Recorded to document the status honestly: existing proposals of this type do not constitute unified theories, and the no-go results constrain future attempts.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F: speculative, no points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

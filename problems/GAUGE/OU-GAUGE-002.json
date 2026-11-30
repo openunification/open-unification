@@ -1,0 +1,84 @@
+{
+  "id": "OU-GAUGE-002",
+  "title": "Formalize the strong-coupling area law for compact lattice gauge theories",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem that lattice gauge theory on Z^d with a compact gauge group G and Wilson action exhibits an area law for Wilson loops in representations that are non-trivial on the center, for all sufficiently small inverse coupling β (strong coupling).",
+    "formal": "For compact $G$, $d\\ge 2$, and an irreducible representation $\\rho$ non-trivial on the center of $G$, there exist $\\beta_0>0$, $\\sigma>0$, $c$ such that for $0<\\beta<\\beta_0$ and every rectangular loop $C$: $|\\langle \\chi_\\rho(U_C)\\rangle_\\beta| \\le \\exp(-\\sigma\\,\\mathrm{Area}(C) + c\\,|C|)$."
+  },
+  "definitions": [
+    "Wilson action: $S=\beta\\sum_p \\operatorname{Re}\\operatorname{tr}(1-U_p)$ summed over plaquettes.",
+    "Strong coupling: small β (large bare coupling g², β ∝ 1/g²)."
+  ],
+  "assumptions": [
+    "Finite-volume measures with free or periodic boundary conditions and limits taken along increasing boxes."
+  ],
+  "physical_interpretation": "Shows that confinement holds rigorously in the strongly coupled lattice theory, establishing that the Wilson-loop criterion is a meaningful order parameter.",
+  "references": [
+    {
+      "citation": "K. Osterwalder and E. Seiler, Gauge field theories on a lattice, Ann. Phys. 110, 440 (1978)",
+      "doi": "10.1016/0003-4916(78)90039-8",
+      "role": "original"
+    },
+    {
+      "citation": "K. G. Wilson, Confinement of quarks, Phys. Rev. D 10, 2445 (1974)",
+      "doi": "10.1103/PhysRevD.10.2445",
+      "role": "background"
+    },
+    {
+      "citation": "S. Chatterjee, Yang–Mills for probabilists, in Probability and Analysis in Interacting Physical Systems (Springer, 2019)",
+      "arxiv": "1803.01950",
+      "role": "review",
+      "arxiv_title": "Yang-Mills for probabilists"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Osterwalder–Seiler 1978 and subsequent cluster-expansion literature). Not yet formalized in a proof assistant, as far as the curator knows."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Character expansion of the plaquette weight and polymer/cluster expansion give the result with explicit constants."
+  ],
+  "known_limitations": [
+    "Requires measure theory on compact groups (Haar measure) and convergent cluster expansions; Mathlib supports Haar measure but not lattice gauge theory infrastructure."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked by the kernel against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "cluster expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-001"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formal infrastructure for lattice gauge theory is a prerequisite for machine-checked work on non-perturbative gauge dynamics; no direct bearing on unification beyond that.",
+  "points": {
+    "value": 80,
+    "rationale": "Substantial formalization requiring new definitions (lattice gauge fields, cluster expansion)."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

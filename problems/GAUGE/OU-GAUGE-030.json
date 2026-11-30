@@ -1,0 +1,88 @@
+{
+  "id": "OU-GAUGE-030",
+  "title": "Lower edge of the conformal window of SU(3) gauge theory with fundamental fermions",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the critical number of massless Dirac flavours N_f* in the fundamental representation of SU(3) such that for N_f* ≤ N_f ≤ 16 the theory flows to an infrared conformal fixed point, while for N_f < N_f* it confines and breaks chiral symmetry.",
+    "formal": "Find $N_f^*=\\min\\{N_f\\in\\mathbb{N}:\\ SU(3)\\text{ QCD with }N_f\\text{ massless fundamental Dirac fermions has an interacting IR fixed point}\\}$, or show that the transition is not sharp in $N_f$ in an appropriately defined sense."
+  },
+  "definitions": [
+    "Conformal window: the range of N_f for which the infrared theory is an interacting conformal field theory."
+  ],
+  "assumptions": [
+    "Massless fundamental Dirac fermions; standard asymptotically free UV."
+  ],
+  "physical_interpretation": "Near-conformal ('walking') dynamics at the edge of the window has been proposed for composite Higgs models; the edge also tests non-perturbative methods.",
+  "references": [
+    {
+      "citation": "D. D. Dietrich and F. Sannino, Walking in the SU(N), Phys. Rev. D (2007)",
+      "arxiv": "hep-ph/0611341",
+      "role": "partial-result",
+      "arxiv_title": "Walking in the SU(N)"
+    },
+    {
+      "citation": "T. Banks and A. Zaks, On the phase structure of vector-like gauge theories with massless fermions, Nucl. Phys. B 196, 189 (1982)",
+      "doi": "10.1016/0550-3213(82)90035-9",
+      "role": "original"
+    },
+    {
+      "citation": "D. J. Gross and F. Wilczek, Ultraviolet behavior of non-abelian gauge theories, Phys. Rev. Lett. 30, 1343 (1973)",
+      "doi": "10.1103/PhysRevLett.30.1343",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Analytic estimates (e.g. ladder Schwinger–Dyson, beta-function conjectures) and lattice studies place N_f* roughly in the range 8–13 for SU(3), with lattice results for N_f = 8–12 still debated (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Perturbative Banks–Zaks fixed point near N_f = 16 (OU-GAUGE-019).",
+    "Lattice studies of N_f = 8, 10, 12."
+  ],
+  "known_limitations": [
+    "Distinguishing conformal from slowly walking confining behaviour requires very large volumes and small masses on the lattice."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Controlled lattice or rigorous analytic evidence reviewed by experts."
+  },
+  "tools": [
+    "lattice gauge theory",
+    "finite-size scaling",
+    "Schwinger–Dyson equations",
+    "conformal bootstrap"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-019",
+    "OU-GAUGE-005"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Relevant to strongly coupled extensions of the electroweak sector; not directly a unification question.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, long-standing subproblem of non-perturbative gauge dynamics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

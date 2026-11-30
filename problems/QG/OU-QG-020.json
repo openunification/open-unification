@@ -1,0 +1,80 @@
+{
+  "id": "OU-QG-020",
+  "title": "Myrheim–Meyer ordering fraction of Poisson sprinklings (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Myrheim–Meyer dimension estimator: for a Poisson sprinkling into a causal interval of d-dimensional Minkowski space, the expected ordering fraction tends to Γ(d+1)Γ(d/2)/(2Γ(3d/2)), which equals 1/2 for d=2 and 1/10 for d=4 and is strictly decreasing in d.",
+    "formal": "Define $f(d)=\\frac{\\Gamma(d+1)\\Gamma(d/2)}{2\\,\\Gamma(3d/2)}$ for real $d\\ge1$. Prove (i) $f(2)=1/2$, $f(3)=8/35$, $f(4)=1/10$; (ii) $f$ is strictly decreasing on $[1,\\infty)$ (so $f$ is invertible and defines a dimension estimator). Physical content: for a sprinkling of density $\\rho$ into an Alexandrov interval of volume $V$, $\\langle R\\rangle=\\frac{\\Gamma(d+1)\\Gamma(d/2)}{4\\Gamma(3d/2)}\\rho^2V^2$, so the ordering fraction $2R/N^2\\to f(d)$."
+  },
+  "definitions": [
+    "Ordering fraction: number of related pairs divided by $\\binom N2$.",
+    "Alexandrov interval: intersection of the future of $p$ and past of $q$."
+  ],
+  "assumptions": [
+    "Flat Minkowski space; Poisson sprinkling."
+  ],
+  "physical_interpretation": "Shows how a purely order-theoretic quantity encodes spacetime dimension, a key element of the causal-set program.",
+  "references": [
+    {
+      "citation": "S. Surya, The causal set approach to quantum gravity, Living Rev. Rel. 22 (2019) 5",
+      "arxiv": "1903.11544",
+      "role": "review",
+      "arxiv_title": "The causal set approach to quantum gravity"
+    },
+    {
+      "citation": "L. Bombelli, J. Lee, D. Meyer, R. D. Sorkin, Space-time as a causal set, Phys. Rev. Lett. 59 (1987) 521",
+      "doi": "10.1103/PhysRevLett.59.521",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Myrheim 1978, Meyer 1988); standard in causal-set reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "The formalization of (ii) needs Gamma-function monotonicity results; the probabilistic statement requires measure theory beyond the arithmetic core."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof of (i) and (ii) using Mathlib's Gamma function."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real.Gamma)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-018",
+    "OU-QG-019",
+    "OU-QG-021"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Elementary but genuine piece of the causal-set approach; no unification claim.",
+  "points": {
+    "value": 40,
+    "rationale": "Lean formalization with nontrivial special-function content."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

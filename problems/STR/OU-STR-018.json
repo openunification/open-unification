@@ -1,0 +1,76 @@
+{
+  "id": "OU-STR-018",
+  "title": "Formalization: the Virasoro algebra as a central extension of the Witt algebra",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "Define the Virasoro algebra in Lean 4 with basis $\\{L_n\\}_{n\\in\\mathbb{Z}}\\cup\\{c\\}$ and bracket $[L_m,L_n]=(m-n)L_{m+n}+\\frac{c}{12}(m^3-m)\\delta_{m+n,0}$, prove it is a Lie algebra (antisymmetry and Jacobi identity), and prove that $\\omega(m,n)=(m^3-m)\\delta_{m+n,0}$ is a non-trivial 2-cocycle on the Witt algebra.",
+    "formal": "Over $\\mathbb{C}$, let $W$ have basis $\\ell_n$ with $[\\ell_m,\\ell_n]=(m-n)\\ell_{m+n}$. Prove $\\omega(m,n)=(m^3-m)\\delta_{m+n,0}$ satisfies $\\omega(\\ell_m,[\\ell_n,\\ell_p])+\\text{cyclic}=0$ and is not of the form $\\omega(x,y)=f([x,y])$ for a linear $f:W\\to\\mathbb{C}$; deduce that $\\mathrm{Vir}=W\\oplus\\mathbb{C}c$ with the stated bracket is a Lie algebra and a non-split central extension. (Optional extension: $H^2(W,\\mathbb{C})\\cong\\mathbb{C}$.)"
+  },
+  "definitions": [
+    "Lie algebra 2-cocycle; central extension."
+  ],
+  "assumptions": [
+    "Complex coefficients; algebraic (finite-support) Witt algebra."
+  ],
+  "physical_interpretation": "The Virasoro algebra is the symmetry algebra of the string worldsheet and of 2D CFT; its central charge controls anomalies, the critical dimension and Cardy entropy counts.",
+  "references": [
+    {
+      "citation": "D. Tong, Lectures on String Theory (2009)",
+      "arxiv": "0908.0333",
+      "role": "background",
+      "arxiv_title": "Lectures on String Theory"
+    },
+    {
+      "citation": "A. Strominger, Black Hole Entropy from Near-Horizon Microstates, JHEP 02 (1998) 009",
+      "arxiv": "hep-th/9712251",
+      "role": "background",
+      "arxiv_title": "Black Hole Entropy from Near-Horizon Microstates"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Gelfand–Fuks; Virasoro). Formalization in Mathlib not known to the curator."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires defining Lie algebras on a Finsupp basis indexed by ℤ; uniqueness of the cocycle is harder than the Jacobi identity."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against a trusted statement file."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (LieAlgebra, Finsupp)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-017"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure for formal treatment of conformal field theory.",
+  "points": {
+    "value": 40,
+    "rationale": "Moderate formalization: concrete algebra plus a non-triviality argument."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

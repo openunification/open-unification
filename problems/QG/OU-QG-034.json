@@ -1,0 +1,79 @@
+{
+  "id": "OU-QG-034",
+  "title": "Minisuperspace Wheeler–DeWitt equation for closed de Sitter cosmology (benchmark)",
+  "category": "QG",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the standard minisuperspace analysis of the Wheeler–DeWitt equation for a closed FLRW universe with positive cosmological constant: the Airy-function approximation near the classical turning point a = 1/H, and the different semiclassical weights of the no-boundary (Hartle–Hawking) and tunneling boundary conditions.",
+    "formal": "In units $\\hbar=1$ and a normalization in which the equation reads $\\left[-\\frac{d^2}{da^2}+U(a)\\right]\\psi(a)=0$ with $U(a)=\\kappa\\,a^2(1-H^2a^2)$ for a positive constant $\\kappa$ (operator-ordering terms neglected), show that near $a=1/H$, with $z$ an affine function of $1-H^2a^2$, $\\psi$ satisfies Airy's equation $\\psi''(z)=z\\psi(z)$ to leading order; identify the no-boundary solution with the real Airy-type solution and show that the semiclassical weights are $|\\psi|^2\\propto e^{\\pm3\\pi/(G\\Lambda)}=e^{\\pm\\pi/(GH^2)}$ with $\\Lambda=3H^2$ ($+$ for no-boundary, $-$ for tunneling)."
+  },
+  "definitions": [
+    "Minisuperspace: truncation of superspace to finitely many degrees of freedom.",
+    "Wheeler–DeWitt equation: quantum Hamiltonian constraint $\\hat{\\mathcal H}\\Psi=0$."
+  ],
+  "assumptions": [
+    "Homogeneous isotropic closed universe; semiclassical (WKB) approximation."
+  ],
+  "physical_interpretation": "Illustrates the timeless constraint equation and the dependence of predictions on boundary conditions for the wave function of the universe.",
+  "references": [
+    {
+      "citation": "B. S. DeWitt, Quantum theory of gravity. I. The canonical theory, Phys. Rev. 160 (1967) 1113",
+      "doi": "10.1103/PhysRev.160.1113",
+      "role": "original"
+    },
+    {
+      "citation": "J. B. Hartle and S. W. Hawking, Wave function of the Universe, Phys. Rev. D 28 (1983) 2960",
+      "doi": "10.1103/PhysRevD.28.2960",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook analysis; the de Sitter entropy appears as the semiclassical exponent of the no-boundary weight."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Operator ordering and the choice of variables alter subleading terms; the benchmark must state its conventions.",
+    "Minisuperspace truncation is not controlled as an approximation to full quantum gravity."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic derivation (SymPy) of the Airy approximation and WKB exponents with stated conventions."
+  },
+  "tools": [
+    "SymPy",
+    "WKB methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-032",
+    "OU-QG-035",
+    "OU-COSMO-004"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Standard benchmark for quantum cosmology; no unification claim.",
+  "points": {
+    "value": 10,
+    "rationale": "Graduate-level symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

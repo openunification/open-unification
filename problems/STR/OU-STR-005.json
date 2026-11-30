@@ -1,0 +1,111 @@
+{
+  "id": "OU-STR-005",
+  "title": "Finiteness and counting of flux vacua in string compactifications",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the number of flux vacua of type IIB / F-theory compactifications on a fixed Calabi–Yau threefold or fourfold, subject to the tadpole bound, is finite, and obtain asymptotic counts and distributions of their properties (e.g. small superpotential or cosmological constant), as needed for statistical approaches to the string landscape.",
+    "formal": "For an F-theory compactification on Calabi–Yau fourfold $Y$ with tadpole bound $\\frac12\\int_YG_4\\wedge G_4\\le L=\\chi(Y)/24$, show that the set of self-dual flux classes $G_4\\in H^4(Y,\\mathbb{Z})$ (up to monodromy) with $\\int G_4\\wedge G_4\\le 2L$ realized at points of complex structure moduli space is finite, and derive its asymptotic growth (schematically, Ashok–Douglas: $N_{\\rm vac}\\sim\\frac{(2\\pi L)^{K/2}}{(K/2)!}\\int\\det(-R-\\omega)$)."
+  },
+  "definitions": [
+    "Flux vacuum: critical point of the Gukov–Vafa–Witten superpotential with quantized fluxes.",
+    "Tadpole bound: D3-charge cancellation limiting the flux contribution."
+  ],
+  "assumptions": [
+    "Supersymmetric (or no-scale) flux vacua; Kähler moduli treated separately."
+  ],
+  "physical_interpretation": "Counts and distributions of vacua underlie claims about the landscape and anthropic or statistical reasoning; finiteness is a minimal consistency property.",
+  "references": [
+    {
+      "citation": "M. R. Douglas, The statistics of string/M theory vacua, JHEP 05 (2003) 046",
+      "arxiv": "hep-th/0303194",
+      "role": "original",
+      "arxiv_title": "The statistics of string/M theory vacua"
+    },
+    {
+      "citation": "S. Ashok, M. R. Douglas, Counting Flux Vacua, JHEP 01 (2004) 060",
+      "arxiv": "hep-th/0307049",
+      "role": "original",
+      "arxiv_title": "Counting Flux Vacua"
+    },
+    {
+      "citation": "B. Bakker, T. W. Grimm, C. Schnell, J. Tsimerman, Finiteness for self-dual classes in integral variations of Hodge structure (2021 preprint)",
+      "arxiv": "2112.06995",
+      "role": "partial-result",
+      "arxiv_title": "Finiteness for self-dual classes in integral variations of Hodge structure"
+    },
+    {
+      "citation": "W. Taylor, Y.-N. Wang, The F-theory geometry with most flux vacua, JHEP 12 (2015) 164",
+      "arxiv": "1511.03209",
+      "role": "partial-result",
+      "arxiv_title": "The F-theory geometry with most flux vacua"
+    },
+    {
+      "citation": "R. Bousso, J. Polchinski, Quantization of Four-form Fluxes and Dynamical Neutralization of the Cosmological Constant, JHEP 06 (2000) 006",
+      "arxiv": "hep-th/0004134",
+      "role": "background",
+      "arxiv_title": "Quantization of Four-form Fluxes and Dynamical Neutralization of the Cosmological Constant"
+    },
+    {
+      "citation": "F. Denef, M. R. Douglas, Computational complexity of the landscape I, Annals Phys. 322, 1096 (2007)",
+      "arxiv": "hep-th/0602072",
+      "role": "background",
+      "arxiv_title": "Computational complexity of the landscape I"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Finiteness of self-dual flux vacua for a fixed compactification has been proved using o-minimal geometry and Hodge theory (Bakker–Grimm–Schnell–Tsimerman), as the curator understands it; asymptotic counting formulas (Ashok–Douglas, Denef–Douglas) are established in the continuum approximation. Finiteness over all compactifications, inclusion of Kähler moduli stabilization, and reliable distributions of physical parameters remain open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Asymptotic index density formula (Ashok–Douglas).",
+    "Finiteness theorem for self-dual classes (Bakker–Grimm–Schnell–Tsimerman).",
+    "Estimate of ~$10^{272000}$ flux vacua for a particular F-theory geometry (Taylor–Wang)."
+  ],
+  "known_limitations": [
+    "The continuum approximation fails near boundaries of moduli space.",
+    "Counting supersymmetric flux vacua does not establish existence of realistic vacua with broken supersymmetry."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical proof for the finiteness component; counting claims with explicit approximations reviewed by experts."
+  },
+  "tools": [
+    "Hodge theory",
+    "o-minimal geometry",
+    "algebraic geometry",
+    "statistics of vacua"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-006",
+    "OU-STR-010"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Bears on whether string theory's predictions for low-energy physics are statistically constrained; a count does not select a vacuum.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise mathematical subproblem with substantial progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "OU-STR-001",
+  "title": "Mathematical status and derivation of the AdS/CFT correspondence",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Maldacena conjectured that type IIB string theory on $AdS_5\\times S^5$ with $N$ units of five-form flux is exactly equivalent to four-dimensional $\\mathcal{N}=4$ $SU(N)$ super-Yang–Mills theory, with analogous dualities for many other backgrounds. Give a derivation or proof of the correspondence at finite $N$ and coupling, or — since the string side lacks an independent non-perturbative definition — establish precisely in what sense the conjecture is a theorem, a definition of quantum gravity in AdS, or an equivalence between independently defined theories, and prove it in at least one non-trivial, non-topological example in more than two boundary dimensions.",
+    "formal": "With the GKPW prescription, show $Z_{\\rm CFT}[\\phi_0]=\\left\\langle e^{\\int_{\\partial}\\phi_0\\mathcal{O}}\\right\\rangle_{\\rm CFT}=Z_{\\rm string}\\left[\\phi|_{\\partial AdS}\\sim\\phi_0\\right]$ for all sources $\\phi_0$, with the dictionary $L^4/\\alpha'^2=g_{YM}^2N=\\lambda$ and $g_s\\propto g_{YM}^2$, where both sides are defined independently and non-perturbatively."
+  },
+  "definitions": [
+    "GKPW dictionary: boundary values of bulk fields act as sources for boundary operators.",
+    "'t Hooft coupling $\\lambda=g_{YM}^2N$."
+  ],
+  "assumptions": [
+    "$\\mathcal{N}=4$ SYM is assumed to exist as a 4D CFT (itself not rigorously constructed)."
+  ],
+  "physical_interpretation": "Asserts that a theory of quantum gravity in anti-de Sitter space is completely equivalent to a non-gravitational quantum field theory on its boundary — the sharpest realization of the holographic principle.",
+  "references": [
+    {
+      "citation": "J. M. Maldacena, The Large N Limit of Superconformal Field Theories and Supergravity, Adv. Theor. Math. Phys. 2, 231 (1998)",
+      "arxiv": "hep-th/9711200",
+      "role": "original",
+      "arxiv_title": "The Large N Limit of Superconformal Field Theories and Supergravity"
+    },
+    {
+      "citation": "S. S. Gubser, I. R. Klebanov, A. M. Polyakov, Gauge Theory Correlators from Non-Critical String Theory, Phys. Lett. B 428, 105 (1998)",
+      "arxiv": "hep-th/9802109",
+      "role": "original",
+      "arxiv_title": "Gauge Theory Correlators from Non-Critical String Theory"
+    },
+    {
+      "citation": "E. Witten, Anti De Sitter Space And Holography, Adv. Theor. Math. Phys. 2, 253 (1998)",
+      "arxiv": "hep-th/9802150",
+      "role": "original",
+      "arxiv_title": "Anti De Sitter Space And Holography"
+    },
+    {
+      "citation": "O. Aharony, S. S. Gubser, J. Maldacena, H. Ooguri, Y. Oz, Large N Field Theories, String Theory and Gravity, Phys. Rept. 323, 183 (2000)",
+      "arxiv": "hep-th/9905111",
+      "role": "review",
+      "arxiv_title": "Large N Field Theories, String Theory and Gravity"
+    },
+    {
+      "citation": "L. Eberhardt, M. R. Gaberdiel, R. Gopakumar, Deriving the AdS3/CFT2 Correspondence, JHEP 02 (2020) 136",
+      "arxiv": "1911.00378",
+      "role": "partial-result",
+      "arxiv_title": "Deriving the $\\text{AdS}_{3}/\\text{CFT}_{2}$ Correspondence"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Supported by an enormous body of evidence (protected quantities, integrability, localization, black hole thermodynamics, numerical tests), but unproven; the string side at finite coupling has no independent non-perturbative definition, and $\\mathcal{N}=4$ SYM has not been rigorously constructed. A worldsheet derivation exists for the tensionless $AdS_3\\times S^3\\times T^4$ case (Eberhardt–Gaberdiel–Gopakumar) (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Matching of protected spectra and correlators at all couplings.",
+    "Integrability-based spectrum of planar $\\mathcal{N}=4$ SYM matched to string theory.",
+    "Worldsheet derivation of $AdS_3/CFT_2$ at minimal flux (Eberhardt–Gaberdiel–Gopakumar)."
+  ],
+  "known_limitations": [
+    "A 'proof' requires independent definitions of both sides; the conjecture is often used as a definition of the bulk theory.",
+    "Constructive QFT does not yet provide a rigorous 4D interacting gauge theory."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review of any claimed derivation; must specify definitions of both sides."
+  },
+  "tools": [
+    "string theory",
+    "conformal field theory",
+    "integrability",
+    "supersymmetric localization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-002",
+    "OU-STR-003",
+    "OU-STR-013",
+    "OU-STR-021",
+    "OU-QFT-001"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "AdS/CFT is the best-understood non-perturbative formulation of quantum gravity in a restricted setting; it does not by itself describe our universe, which is not asymptotically AdS.",
+  "points": {
+    "value": 8000,
+    "rationale": "Field-defining conjecture; lower end of the ≥8000 band since the precise mathematical formulation is itself part of the problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

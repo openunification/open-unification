@@ -1,0 +1,17 @@
+name: Literature correction
+description: Report an error or outdated status in a problem record.
+title: "Correction: OU-"
+labels: [literature-correction]
+body:
+  - type: input
+    id: problem
+    attributes: { label: Problem ID }
+    validations: { required: true }
+  - type: textarea
+    id: issue
+    attributes: { label: What is wrong }
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes: { label: Evidence, description: "References with arXiv IDs or DOIs." }
+    validations: { required: true }
