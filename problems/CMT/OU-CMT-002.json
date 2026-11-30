@@ -1,0 +1,113 @@
+{
+  "id": "OU-CMT-002",
+  "title": "Nature and origin of the pseudogap phase in underdoped cuprates",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine what the pseudogap regime of underdoped cuprates is: a distinct thermodynamic phase with broken symmetry or topological order, a precursor regime of fluctuating superconductivity or other orders, or a crossover; and explain the change in carrier density and Fermi-surface topology at the critical doping $p^*$ where it ends.",
+    "formal": "Determine whether the boundary $T^*(p)$ is a phase-transition line, identify the order parameter (or topological/fractionalized structure) of the $T<T^*$ state if any, and explain the observed change of the Hall number from $n_H \\approx p$ to $n_H\\approx 1+p$ near $p^*$ consistently with Luttinger-count constraints."
+  },
+  "definitions": [
+    "Pseudogap: suppression of low-energy single-particle spectral weight above $T_c$, with disconnected Fermi arcs seen in photoemission.",
+    "$p^*$: critical hole doping at which the pseudogap disappears."
+  ],
+  "assumptions": [
+    "Hole-doped cuprates; the non-superconducting state is accessed by temperature or high magnetic field."
+  ],
+  "physical_interpretation": "The pseudogap dominates the phase diagram above the superconducting dome; its nature constrains any theory of high-$T_c$ superconductivity.",
+  "references": [
+    {
+      "citation": "M. R. Norman, D. Pines, C. Kallin, The pseudogap: friend or foe of high Tc?, Adv. Phys. 54 (2005) 715",
+      "arxiv": "cond-mat/0507031",
+      "role": "review",
+      "arxiv_title": "The pseudogap: friend or foe of high Tc?"
+    },
+    {
+      "citation": "T. Timusk, B. Statt, The pseudogap in high-temperature superconductors: an experimental survey, Rep. Prog. Phys. 62 (1999) 61",
+      "arxiv": "cond-mat/9905219",
+      "role": "review",
+      "arxiv_title": "The pseudogap in high-temperature superconductors: an experimental survey"
+    },
+    {
+      "citation": "C. Proust, L. Taillefer, The remarkable underlying ground states of cuprate superconductors, Annu. Rev. Condens. Matter Phys. 10 (2019) 409",
+      "arxiv": "1807.05074",
+      "role": "review",
+      "arxiv_title": "The remarkable underlying ground states of cuprate superconductors"
+    },
+    {
+      "citation": "S. Badoux et al., Change of carrier density at the pseudogap critical point of a cuprate superconductor, Nature 531 (2016) 210",
+      "arxiv": "1511.08162",
+      "role": "partial-result",
+      "arxiv_title": "Change of carrier density at the pseudogap critical point of a cuprate superconductor"
+    },
+    {
+      "citation": "B. Fauqué et al., Magnetic order in the pseudogap phase of high-Tc superconductors, Phys. Rev. Lett. 96 (2006) 197001",
+      "arxiv": "cond-mat/0509210",
+      "role": "partial-result",
+      "arxiv_title": "Magnetic order in the pseudogap phase of high-$T_C$ superconductors"
+    },
+    {
+      "citation": "J. Xia et al., Polar Kerr-effect measurements of the high-temperature YBa2Cu3O6+x superconductor: evidence for broken symmetry near the pseudogap temperature, Phys. Rev. Lett. 100 (2008) 127002",
+      "arxiv": "0711.2494",
+      "role": "partial-result",
+      "arxiv_title": "Polar Kerr Effect Measurements of YBa2Cu3O6+x: Evidence for Broken Symmetry Near the Pseudogap Temperature"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Proposals include fluctuating d-wave pairing, loop-current order, pair-density-wave order, nematic and charge orders, and fractionalized Fermi-liquid states; experiments show signatures of several broken symmetries whose relation to $T^*$ is debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Charge-density-wave order found in the underdoped regime below $T^*$.",
+    "Carrier-density change across $p^*$ observed in high-field Hall measurements.",
+    "Reports of intra-unit-cell magnetic order (neutrons) and Kerr rotation; their universality is contested."
+  ],
+  "known_limitations": [
+    "Different probes give different onset temperatures; materials-specific disorder complicates comparison.",
+    "A Fermi-surface reconstruction without long-range order requires topological order, by Luttinger-theorem arguments."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "ARPES",
+    "STM",
+    "neutron scattering",
+    "high-field transport",
+    "gauge-theory models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-001",
+    "OU-CMT-007",
+    "OU-CMT-005",
+    "OU-CMT-016"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 5000,
+    "rationale": "Central open problem in cuprate physics, intimately tied to the mechanism problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

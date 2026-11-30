@@ -1,0 +1,88 @@
+{
+  "id": "OU-GR-049",
+  "title": "Weak cosmic censorship for spherically symmetric Einstein–Vlasov (collisionless matter) collapse",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that generic regular, asymptotically flat, spherically symmetric initial data for the Einstein–Vlasov system (massive or massless collisionless particles) have maximal developments with complete future null infinity, i.e. collapse of collisionless matter does not generically produce naked singularities.",
+    "formal": "For spherically symmetric Einstein–Vlasov data $(g_0,k_0,f_0)$ with compactly supported, smooth distribution function $f_0\\ge0$, show that outside a set of data with empty interior in a suitable topology, the maximal globally hyperbolic development has complete $\\mathcal{I}^+$."
+  },
+  "definitions": [
+    "Vlasov matter: a distribution function on the mass shell transported along geodesics."
+  ],
+  "assumptions": [
+    "Spherical symmetry; no particle collisions."
+  ],
+  "physical_interpretation": "Collisionless matter is a well-behaved matter model (no shell crossing singularities as for dust), making it a natural test of whether censorship can fail for physically reasonable matter.",
+  "references": [
+    {
+      "citation": "H. Andréasson, The Einstein–Vlasov system/kinetic theory, Living Rev. Relativ. 14 (2011) 4",
+      "arxiv": "1106.1367",
+      "role": "review",
+      "arxiv_title": "The Einstein-Vlasov System/Kinetic Theory"
+    },
+    {
+      "citation": "M. Dafermos, A. D. Rendall, An extension principle for the Einstein–Vlasov system in spherical symmetry, Ann. Henri Poincaré 6 (2005) 1137",
+      "arxiv": "gr-qc/0411075",
+      "role": "partial-result",
+      "arxiv_title": "An extension principle for the Einstein-Vlasov system in spherical symmetry"
+    },
+    {
+      "citation": "S. L. Shapiro, S. A. Teukolsky, Formation of naked singularities: the violation of cosmic censorship, Phys. Rev. Lett. 66 (1991) 994",
+      "doi": "10.1103/PhysRevLett.66.994",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Dafermos–Rendall proved that first singularities in spherical symmetry can only form at the centre (an extension principle); small data disperse; the full censorship statement is not proved. Numerical work by Shapiro–Teukolsky on non-spherical prolate collapse suggested naked singularities, a claim that remains debated (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Extension principle: in spherical symmetry the first singularity must occur at the centre (Dafermos–Rendall).",
+    "Global existence for small data (Rein–Rendall) and formation of trapped surfaces for suitable large data."
+  ],
+  "known_limitations": [
+    "Outside spherical symmetry even local-in-time control of large data is limited."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "kinetic theory",
+    "double null gauge",
+    "characteristic methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-001",
+    "OU-GR-007",
+    "OU-GR-047"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: tests classical predictability of GR with a physically reasonable matter model; no direct bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with significant partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

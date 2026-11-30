@@ -1,0 +1,89 @@
+{
+  "id": "OU-BHQI-049",
+  "title": "The universal operator growth hypothesis and its relation to the chaos bound",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Parker, Cao, Avdoshkin, Scaffidi and Altman conjectured that in generic non-integrable many-body systems the Lanczos coefficients $b_n$ of the recursion method grow asymptotically linearly in $n$ (with logarithmic corrections in one dimension), with a slope $\\alpha$ that bounds the growth exponent of the Krylov complexity and, at infinite temperature, upper-bounds an OTOC Lyapunov exponent. Prove the hypothesis for a broad class of chaotic Hamiltonians, determine its finite-temperature version and its precise relation to the Maldacena–Shenker–Stanford bound $\\lambda_L\\le2\\pi/\\beta$.",
+    "formal": "For a local operator $O$ and Hamiltonian $H$ on a lattice of dimension $D\\ge2$ (or all-to-all), with Lanczos coefficients $b_n$ defined by Krylov iteration of $\\mathcal L=[H,\\cdot]$ in the infinite-temperature inner product, show $b_n=\\alpha n+\\gamma+o(1)$ for non-integrable $H$, and that $\\lambda_L\\le2\\alpha$ for the corresponding OTOC exponent; give the finite-$\\beta$ generalization and prove $2\\alpha(\\beta)\\le2\\pi/\\beta$ when the inner product is the Wightman one."
+  },
+  "definitions": [
+    "Lanczos coefficients and Krylov complexity; Liouvillian $\\mathcal L$."
+  ],
+  "assumptions": [
+    "Local or k-local Hamiltonians with bounded interaction strength."
+  ],
+  "physical_interpretation": "Gives a universal characterization of operator growth that ties quantum chaos in many-body systems to the scrambling behaviour of black holes.",
+  "references": [
+    {
+      "citation": "D. E. Parker, X. Cao, A. Avdoshkin, T. Scaffidi, E. Altman, A Universal Operator Growth Hypothesis, Phys. Rev. X 9 (2019) 041017",
+      "arxiv": "1812.08657",
+      "role": "original",
+      "arxiv_title": "A Universal Operator Growth Hypothesis"
+    },
+    {
+      "citation": "D. A. Roberts, D. Stanford, A. Streicher, Operator growth in the SYK model, JHEP 06 (2018) 122",
+      "arxiv": "1802.02633",
+      "role": "partial-result",
+      "arxiv_title": "Operator growth in the SYK model"
+    },
+    {
+      "citation": "J. Maldacena, S. H. Shenker, D. Stanford, A bound on chaos, JHEP 08 (2016) 106",
+      "arxiv": "1503.01409",
+      "role": "background",
+      "arxiv_title": "A bound on chaos"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Conjecture with substantial numerical support and proofs of upper bounds on $b_n$ growth; general proof of linear growth for chaotic systems is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear growth is the fastest possible for local systems in $D\\ge2$; logarithmic corrections in one dimension.",
+    "Explicit linear growth in large-q SYK."
+  ],
+  "known_limitations": [
+    "Linear growth of $b_n$ also occurs in some integrable or saddle-dominated systems, so it is not a sharp chaos criterion."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof under explicit assumptions or documented counterexample; numerical evidence is supportive only."
+  },
+  "tools": [
+    "recursion method",
+    "Krylov methods",
+    "SYK"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-019",
+    "OU-BHQI-048",
+    "OU-BHQI-020"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Indirect: concerns universal many-body dynamics that black holes are believed to exemplify.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-posed conjecture; partial results known."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

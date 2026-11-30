@@ -1,0 +1,85 @@
+{
+  "id": "OU-GEO-089",
+  "title": "Existence of a conformal field theory with Haagerup fusion-category symmetry",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "The Haagerup subfactor gives fusion categories H_1, H_2, H_3 not known to arise from groups or quantum groups. It is open whether there is a two-dimensional (rational or irrational) conformal field theory with Haagerup fusion-category symmetry, and whether the Drinfeld centre of a Haagerup category is the representation category of a VOA (Evans–Gannon). Lattice models and numerical conformal bootstrap suggest candidate CFTs with c ≈ 2. Construct such a CFT (as a VOA, a conformal net, or a full CFT with topological defect lines realizing H_3), or prove non-existence in a stated class.",
+    "formal": "Construct a unitary full 2D CFT (or a completely rational conformal net/VOA) whose category of topological defect lines contains a fusion subcategory equivalent to the Haagerup category $\\mathcal{H}_3$ (simple objects $1,\\alpha,\\alpha^2,\\rho,\\alpha\\rho,\\alpha^2\\rho$ with $\\rho^2=1+\\rho+\\alpha\\rho+\\alpha^2\\rho$), or, for the chiral version, a VOA $V$ with $\\mathrm{Rep}(V)\\simeq Z(\\mathcal{H}_3)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether all fusion categories (non-invertible symmetries) are realized as symmetries of QFTs, a key question for the theory of generalized symmetries.",
+  "references": [
+    {
+      "citation": "D. E. Evans and T. Gannon, The exoticness and realisability of twisted Haagerup–Izumi modular data, Commun. Math. Phys. 307, 463 (2011)",
+      "arxiv": "1006.1326",
+      "role": "original",
+      "arxiv_title": "The exoticness and realisability of twisted Haagerup-Izumi modular data"
+    },
+    {
+      "citation": "T.-C. Huang and Y.-H. Lin, Topological field theory with Haagerup symmetry, J. Math. Phys. 63, 042306 (2022)",
+      "arxiv": "2102.05664",
+      "role": "partial-result",
+      "arxiv_title": "Topological Field Theory with Haagerup Symmetry"
+    },
+    {
+      "citation": "R. Vanhove, L. Lootens, M. Van Damme, R. Wolf, T. J. Osborne, J. Haegeman and F. Verstraete, Critical lattice model for a Haagerup conformal field theory, Phys. Rev. Lett. 128, 231602 (2022)",
+      "arxiv": "2110.03532",
+      "role": "partial-result",
+      "arxiv_title": "A critical lattice model for a Haagerup conformal field theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Numerical lattice and bootstrap evidence for a Haagerup-symmetric CFT with c ≈ 2; no construction (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Haagerup-symmetric TQFTs (gapped phases) constructed.",
+    "Anyonic chain/lattice models with numerically critical behaviour."
+  ],
+  "known_limitations": [
+    "Numerical evidence for criticality is not a construction."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "subfactors",
+    "vertex operator algebras",
+    "tensor networks",
+    "conformal bootstrap"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-069",
+    "OU-GEO-011"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Realizability of generalized symmetries in QFT; indirect.",
+  "points": {
+    "value": 650,
+    "rationale": "Well-posed existence problem central to generalized symmetries."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "OU-QG-082",
+  "title": "Monte Carlo simulation of random fuzzy spectral triples (random noncommutative geometries)",
+  "category": "QG",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce and extend the Barrett–Glaser Monte Carlo study of path integrals over finite (fuzzy) spectral triples of given type (p,q), with action given by Tr D^2 and Tr D^4 terms. Locate the phase transition in the coupling, and measure spectral observables (eigenvalue density, spectral dimension, spectral variance) near criticality to test for emergent manifold-like behaviour.",
+    "formal": "For Dirac operators $D$ of type $(p,q)$ built from $N\\times N$ Hermitian/anti-Hermitian matrices, sample $e^{-g\\,\\mathrm{Tr}D^2-\\mathrm{Tr}D^4}$, determine the critical $g_c(N)$ for $(p,q)\\in\\{(1,0),(2,0),(1,3)\\}$, and compute the spectral dimension $d_s(t)=-2\\,d\\ln\\mathrm{Tr}\\,e^{-tD^2}/d\\ln t$ at $g_c$ for increasing $N$."
+  },
+  "definitions": [
+    "Fuzzy spectral triple: finite-dimensional spectral triple with matrix-algebra structure, classified by signature type $(p,q)$."
+  ],
+  "assumptions": [
+    "Barrett's classification of finite Dirac operators."
+  ],
+  "physical_interpretation": "Explores whether a non-perturbative sum over noncommutative geometries yields continuum geometry, analogous to random matrix models for 2D gravity.",
+  "references": [
+    {
+      "citation": "J. W. Barrett and L. Glaser, Monte Carlo simulations of random non-commutative geometries, J. Phys. A 49 (2016) 245001",
+      "arxiv": "1510.01377",
+      "role": "original",
+      "arxiv_title": "Monte Carlo simulations of random non-commutative geometries"
+    },
+    {
+      "citation": "J. W. Barrett, Matrix geometries and fuzzy spaces as finite spectral triples, J. Math. Phys. 56 (2015) 082301",
+      "arxiv": "1502.05383",
+      "role": "background",
+      "arxiv_title": "Matrix geometries and fuzzy spaces as finite spectral triples"
+    },
+    {
+      "citation": "L. Glaser, Scaling behaviour in random non-commutative geometries, J. Phys. A 50 (2017) 275201",
+      "arxiv": "1612.00713",
+      "role": "partial-result",
+      "arxiv_title": "Scaling behaviour in random non-commutative geometries"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Initial results show phase transitions with indications of manifold-like spectral properties; independent reproduction and large-N scaling are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Phase transitions for several types; spectral dimension estimates near criticality."
+  ],
+  "known_limitations": [
+    "Small matrix sizes; numerical evidence is never a proof."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, error analysis, independent reproduction."
+  },
+  "tools": [
+    "Python/C++",
+    "MCMC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-081",
+    "OU-QG-074"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Computational exploration within one approach; indirect bearing on unification.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible numerical project of moderate scope."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

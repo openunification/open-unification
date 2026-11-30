@@ -1,0 +1,81 @@
+{
+  "id": "OU-QG-074",
+  "title": "Planar critical coupling and string susceptibility of the quartic one-matrix model (benchmark)",
+  "category": "QG",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Brézin–Itzykson–Parisi–Zuber solution of the large-N Hermitian one-matrix model with quartic potential: compute the planar free energy, the critical coupling at which it becomes singular, and the singular exponent that defines the string susceptibility γ_str = −1/2 of pure two-dimensional quantum gravity.",
+    "formal": "For $Z=\\int dM\\,e^{-N\\mathrm{Tr}(\\frac12M^2+gM^4)}$, derive the planar eigenvalue density, show the planar free energy $E_0(g)$ is analytic for $g>g_c=-\\tfrac{1}{48}$, and that $E_0(g)=\\text{regular}+c\\,(g-g_c)^{5/2}+\\dots$, i.e. $2-\\gamma_{\\rm str}=5/2$, $\\gamma_{\\rm str}=-\\tfrac12$."
+  },
+  "definitions": [
+    "String susceptibility: exponent in the asymptotic number of random surfaces at fixed area, $Z(A)\\sim A^{\\gamma_{\\rm str}-3}e^{\\mu_cA}$."
+  ],
+  "assumptions": [
+    "Large-N (planar) limit; quartic potential normalization as stated."
+  ],
+  "physical_interpretation": "The matrix-model solution is an exact non-perturbative (in area) solution of two-dimensional Euclidean quantum gravity via dynamical triangulations.",
+  "references": [
+    {
+      "citation": "E. Brézin, C. Itzykson, G. Parisi, J.-B. Zuber, Planar diagrams, Commun. Math. Phys. 59 (1978) 35",
+      "doi": "10.1007/BF01614153",
+      "role": "original"
+    },
+    {
+      "citation": "P. Di Francesco, P. Ginsparg, J. Zinn-Justin, 2D gravity and random matrices, Phys. Rept. 254 (1995) 1",
+      "arxiv": "hep-th/9306153",
+      "role": "review",
+      "arxiv_title": "2D Gravity and Random Matrices"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical established result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed-form planar density $\\rho(\\lambda)=\\frac{1}{\\pi}(\\frac12+4ga^2+2g\\lambda^2)\\sqrt{4a^2-\\lambda^2}$ with $12ga^4+a^2=1$ in this normalization (to be checked by the solver)."
+  ],
+  "known_limitations": [
+    "Normalization conventions vary across references; the solver must state them."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "SymPy derivation of $g_c$ and the 5/2 exponent; optionally Lean verification of the algebraic steps."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4 with Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-075",
+    "OU-QG-015",
+    "OU-QG-072"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Benchmark only; no bearing on unification.",
+  "points": {
+    "value": 12,
+    "rationale": "Classic symbolic benchmark for two-dimensional quantum gravity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

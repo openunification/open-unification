@@ -1,0 +1,87 @@
+{
+  "id": "OU-ASTRO-111",
+  "title": "Solar cycle amplitude prediction and grand minima",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine how far in advance the amplitude and timing of solar cycles can be predicted, and explain grand minima (such as the Maunder minimum) and long-term modulation: whether variability arises from stochastic fluctuations in active-region emergence (tilt scatter, rogue regions), nonlinear dynamics, or both.",
+    "formal": "Quantify the predictability horizon $\\tau_{\\rm pred}$ (in cycles) of the peak sunspot number $R_{\\max}^{(n+1)}$ from polar-field precursors and data-assimilated dynamo models, with skill scores against held-out cycles; and determine the statistics of grand minima (frequency, duration) produced by Babcock–Leighton models with stochastic tilt forcing versus cosmogenic-isotope records."
+  },
+  "definitions": [
+    "Grand minimum: extended period of very low activity (e.g. Maunder minimum, 1645–1715)."
+  ],
+  "assumptions": [
+    "Sunspot and polar-field records; cosmogenic isotope reconstructions."
+  ],
+  "physical_interpretation": "Practical importance for space weather and climate; tests dynamo theory.",
+  "references": [
+    {
+      "citation": "K. Petrovay, Solar cycle prediction, Living Rev. Sol. Phys. 17 (2020) 2",
+      "arxiv": "1907.02107",
+      "role": "review",
+      "arxiv_title": "Solar cycle prediction"
+    },
+    {
+      "citation": "D. H. Hathaway, The solar cycle, Living Rev. Sol. Phys. 12 (2015) 4",
+      "arxiv": "1502.07020",
+      "role": "review",
+      "arxiv_title": "The Solar Cycle"
+    },
+    {
+      "citation": "J. A. Eddy, The Maunder minimum, Science 192 (1976) 1189",
+      "doi": "10.1126/science.192.4245.1189",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Precursor methods have skill about one cycle ahead; longer-range prediction appears limited by stochasticity. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Polar-field precursor predictions of cycle 24 were relatively successful."
+  ],
+  "known_limitations": [
+    "Short instrumental record (about 25 cycles)."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "data assimilation",
+    "flux-transport models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-110",
+    "OU-ASTRO-117"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: solar physics is plasma astrophysics with no direct bearing on unification; the Sun is, however, a calibrated laboratory for neutrino physics and stellar-structure inputs.",
+  "points": {
+    "value": 500,
+    "rationale": "Subproblem with practical relevance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

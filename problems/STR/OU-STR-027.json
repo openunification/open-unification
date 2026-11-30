@@ -1,0 +1,88 @@
+{
+  "id": "OU-STR-027",
+  "title": "Complete determination of D-instanton contributions to string amplitudes from string field theory",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "D-instanton contributions to string amplitudes suffer from worldsheet divergences (zero modes, open-string tachyons) that the worldsheet formalism cannot fix. Using string field theory, give a complete prescription — including normalization, contour for unstable modes, and multi-instanton sectors — for D-instanton effects in general backgrounds, and verify it against independent non-perturbative predictions (dualities, matrix models).",
+    "formal": "For an amplitude $A=\\sum_k e^{-kS_D/g_s}\\,\\mathcal{N}_k\\,g_s^{-\\beta_k}\\left(1+O(g_s)\\right)$, derive $\\mathcal{N}_k$ and the subleading corrections from a well-defined string field theory path integral over the D-instanton sector, for all $k$ and in general compactifications."
+  },
+  "definitions": [
+    "D-instanton: Euclidean D-brane localized in time, contributing $e^{-1/g_s}$ effects.",
+    "ZZ instanton: D-instanton of two-dimensional (c=1) string theory associated with the Zamolodchikov–Zamolodchikov boundary state."
+  ],
+  "assumptions": [
+    "Type IIB, two-dimensional bosonic/type 0B, or compactified string theories with known worldsheet descriptions."
+  ],
+  "physical_interpretation": "Non-perturbative effects determine moduli potentials, S-duality-invariant couplings and the consistency of string theory beyond perturbation theory.",
+  "references": [
+    {
+      "citation": "B. Balthazar, V. A. Rodriguez, X. Yin, ZZ instantons and the non-perturbative dual of c = 1 string theory, JHEP 05 (2023) 048",
+      "arxiv": "1907.07688",
+      "role": "partial-result",
+      "arxiv_title": "ZZ Instantons and the Non-Perturbative Dual of c = 1 String Theory"
+    },
+    {
+      "citation": "A. Sen, Normalization of type IIB D-instanton amplitudes, JHEP 12 (2021) 146",
+      "arxiv": "2104.11109",
+      "role": "partial-result",
+      "arxiv_title": "Normalization of Type IIB D-instanton Amplitudes"
+    },
+    {
+      "citation": "M. B. Green, M. Gutperle, Effects of D-instantons, Nucl. Phys. B 498 (1997) 195",
+      "arxiv": "hep-th/9701093",
+      "role": "background",
+      "arxiv_title": "Effects of D-instantons"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "In two-dimensional string theory the leading D-instanton effects were matched to the matrix model once string field theory fixed the normalization, and Sen fixed the normalization of type IIB D-instanton amplitudes consistent with S-duality. A general prescription for multi-instanton sectors and general compactifications is still being developed (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Matching of c=1 instanton effects to the matrix model (Balthazar–Rodriguez–Yin, Sen).",
+    "Normalization of type IIB D-instanton contribution consistent with S-duality predictions."
+  ],
+  "known_limitations": [
+    "Contour choices for steepest-descent integration over unstable modes involve physical input."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation reviewed by experts, with explicit checks against independent results."
+  },
+  "tools": [
+    "string field theory",
+    "boundary CFT",
+    "resurgence"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-028",
+    "OU-STR-029"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: controlled non-perturbative effects are required for any reliable statement about string vacua.",
+  "points": {
+    "value": 600,
+    "rationale": "Concrete, partially resolved programme on non-perturbative effects in string theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

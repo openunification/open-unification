@@ -1,0 +1,78 @@
+{
+  "id": "OU-PLAS-055",
+  "title": "Neoclassical tearing modes: seed-island threshold and small-island physics",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the physics of the small-island regime that sets the threshold for growth of neoclassical tearing modes (NTMs) driven by bootstrap-current loss, including transport-threshold, polarization-current and finite-orbit effects, so that NTM onset can be predicted for ITER.",
+    "formal": "In the modified Rutherford equation $\\frac{\\tau_R}{r}\\frac{dw}{dt}=r\\Delta'(w)+a_{bs}\\beta_p\\frac{L_q}{L_p}\\frac{r}{w}\\frac{w^2}{w^2+w_d^2}-\\frac{a_{pol}}{w^3}+\\cdots$, derive the small-island terms ($w_d$, polarization) from first principles and predict the critical seed width $w_{\\rm crit}$."
+  },
+  "definitions": [
+    "Bootstrap current: current driven by pressure gradients via trapped particles."
+  ],
+  "assumptions": [
+    "Toroidal tokamak plasma, moderate to high $\\beta_p$."
+  ],
+  "physical_interpretation": "NTMs limit achievable pressure and are a major disruption cause.",
+  "references": [
+    {
+      "citation": "R. J. La Haye, Neoclassical tearing modes and their control, Phys. Plasmas 13, 055501 (2006)",
+      "doi": "10.1063/1.2180747",
+      "role": "review"
+    },
+    {
+      "citation": "T. C. Hender et al., Progress in the ITER Physics Basis, Chapter 3: MHD stability, operational limits and disruptions, Nucl. Fusion 47, S128 (2007)",
+      "doi": "10.1088/0029-5515/47/6/S03",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The modified Rutherford framework works semi-empirically; first-principles small-island physics, especially the polarization current sign and magnitude, remains debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Successful ECCD stabilization based on the framework."
+  ],
+  "known_limitations": [
+    "Coefficients are typically fitted to experiment."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "drift-kinetic island theory",
+    "extended MHD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-068",
+    "OU-PLAS-011"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: fusion MHD; no bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

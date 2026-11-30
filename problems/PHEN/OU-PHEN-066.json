@@ -1,0 +1,91 @@
+{
+  "id": "OU-PHEN-066",
+  "title": "Short-baseline neutrino anomalies and eV-scale sterile neutrinos",
+  "category": "PHEN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the origin of the excesses of electron-like events observed in short-baseline accelerator experiments (LSND ν̄_e appearance, MiniBooNE low-energy excess), and decide whether eV-scale sterile neutrinos exist, given the strong tension between appearance data and the absence of ν_μ disappearance, and the MicroBooNE results.",
+    "formal": "Determine whether a 3+1 (or 3+N) model with $\\Delta m^2_{41}\\sim1$ eV$^2$ and mixings $|U_{e4}|,|U_{\\mu4}|$ fits appearance and disappearance data with acceptable parameter-goodness-of-fit, or identify the non-oscillation explanation of the LSND and MiniBooNE excesses."
+  },
+  "definitions": [
+    "Sterile neutrino: gauge-singlet fermion mixing with active neutrinos.",
+    "3+1 model: three active and one sterile neutrino."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Light sterile neutrinos would be the first fermions beyond the Standard Model, altering cosmology and oscillation interpretations.",
+  "references": [
+    {
+      "citation": "A. Aguilar et al. (LSND), Evidence for neutrino oscillations from the observation of ν̄e appearance in a ν̄μ beam, Phys. Rev. D 64 (2001) 112007",
+      "arxiv": "hep-ex/0104049",
+      "role": "original",
+      "arxiv_title": "Evidence for Neutrino Oscillations from the Observation of Electron Anti-neutrinos in a Muon Anti-Neutrino Beam"
+    },
+    {
+      "citation": "A. A. Aguilar-Arevalo et al. (MiniBooNE), Updated MiniBooNE neutrino oscillation results with increased data and new background studies, Phys. Rev. D 103 (2021) 052002",
+      "arxiv": "2006.16883",
+      "role": "status",
+      "arxiv_title": "Updated MiniBooNE Neutrino Oscillation Results with Increased Data and New Background Studies"
+    },
+    {
+      "citation": "P. Abratenko et al. (MicroBooNE), Search for an anomalous excess of inclusive charged-current νe interactions in the MicroBooNE experiment using Wire-Cell reconstruction, Phys. Rev. D 105 (2022) 112005",
+      "arxiv": "2110.13978",
+      "role": "status",
+      "arxiv_title": "Search for an anomalous excess of inclusive charged-current $ν_e$ interactions in the MicroBooNE experiment using Wire-Cell reconstruction"
+    },
+    {
+      "citation": "M. Dentler et al., Updated global analysis of neutrino oscillations in the presence of eV-scale sterile neutrinos, JHEP 08 (2018) 010",
+      "arxiv": "1803.10661",
+      "role": "partial-result",
+      "arxiv_title": "Updated global analysis of neutrino oscillations in the presence of eV-scale sterile neutrinos"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "MicroBooNE disfavours a ν_e explanation of the MiniBooNE excess for several interpretations; the LSND excess remains unexplained and global 3+1 fits show strong appearance–disappearance tension. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Cosmology strongly constrains thermalized eV sterile neutrinos."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the literature; empirical claims require independent experimental confirmation. Claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "global fits",
+    "neutrino cross-section modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-067",
+    "OU-PHEN-068",
+    "OU-PHEN-069",
+    "OU-PHEN-065"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a test of the minimal particle content of the lepton sector.",
+  "points": {
+    "value": 2000,
+    "rationale": "Long-standing open anomaly with major experimental programme."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

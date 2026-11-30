@@ -1,0 +1,93 @@
+{
+  "id": "OU-GAUGE-049",
+  "title": "Validity of the fourth-root trick for staggered fermions",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that lattice QCD with rooted staggered fermions, in which the fourth root of the staggered determinant is taken to remove taste doublers, has a continuum limit in the universality class of QCD with the intended number of flavours, i.e. that the non-local lattice theory defined by the rooted determinant becomes a local unitary theory in the continuum, with taste-breaking artifacts vanishing as powers of the lattice spacing.",
+    "formal": "Let $D_{\\rm st}$ be the staggered operator with $\\det D_{\\rm st} \\to \\det(D+m)^4$ (four tastes) in the continuum. Show that the theory with weight $(\\det D_{\\rm st})^{1/4}e^{-S_g}$ yields, as $a\\to0$, correlation functions of gauge-invariant operators equal to those of one-flavour QCD (and correspondingly for $N_f$ flavours), including at small quark mass where the chiral and continuum limits must be taken in the order $a\\to0$ before $m\\to0$."
+  },
+  "definitions": [
+    "Taste: the four-fold doubling of staggered fermions; tastes are mixed by lattice artifacts."
+  ],
+  "assumptions": [
+    "Continuum limit taken before the chiral limit."
+  ],
+  "physical_interpretation": "Many precision lattice QCD inputs to flavour physics and the anomalous magnetic moment of the muon use rooted staggered quarks; their validity underpins these results.",
+  "references": [
+    {
+      "citation": "S. R. Sharpe, Rooted staggered fermions: good, bad or ugly?, PoS LAT2006 (2006) 022",
+      "arxiv": "hep-lat/0610094",
+      "role": "review",
+      "arxiv_title": "Rooted staggered fermions: good, bad or ugly?"
+    },
+    {
+      "citation": "M. Creutz, Why rooting fails, PoS LAT2007 (2007) 007",
+      "arxiv": "0708.1295",
+      "role": "partial-result",
+      "arxiv_title": "Why rooting fails"
+    },
+    {
+      "citation": "A. S. Kronfeld, Lattice gauge theory with staggered fermions: how, where, and why (not), PoS LAT2007 (2007) 016",
+      "arxiv": "0711.0699",
+      "role": "review",
+      "arxiv_title": "Lattice gauge theory with staggered fermions: how, where, and why (not)"
+    },
+    {
+      "citation": "C. Bernard, M. Golterman, Y. Shamir, S. R. Sharpe, 't Hooft vertices, partial quenching, and rooted staggered QCD, Phys. Rev. D 77 (2008) 114504",
+      "arxiv": "0711.0696",
+      "role": "partial-result",
+      "arxiv_title": "'t Hooft vertices, partial quenching, and rooted staggered QCD"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a proof, widely accepted in practice. Renormalization-group and staggered chiral perturbation theory arguments support correctness in the continuum limit; Creutz argued rooting fails to reproduce 't Hooft-vertex physics, and responses argue the failures are lattice artifacts that vanish with a → 0. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rooted staggered chiral perturbation theory describes lattice data with taste-breaking artifacts.",
+    "Analysis of 't Hooft vertices in the rooted theory (Bernard, Golterman, Shamir, Sharpe)."
+  ],
+  "known_limitations": [
+    "The rooted lattice theory is non-local at finite spacing; standard universality arguments do not apply directly."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "renormalization group",
+    "chiral perturbation theory",
+    "lattice QCD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-046"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Concerns the reliability of Standard Model lattice inputs; indirect relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise subproblem with practical stakes for lattice phenomenology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

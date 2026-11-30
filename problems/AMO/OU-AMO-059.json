@@ -1,0 +1,85 @@
+{
+  "id": "OU-AMO-059",
+  "title": "Nature of the transition out of the period-3 ordered phase in one-dimensional Rydberg chains",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the universality class of the quantum phase transition from the Z₃ (period-3) density-wave phase to the disordered phase in Rydberg atom chains with blockade, including whether it is a chiral clock transition with a dynamical exponent z ≠ 1, an intermediate floating (incommensurate) phase, or a conformal three-state Potts point at a fine-tuned location, and measure it with Kibble–Zurek protocols.",
+    "formal": "For $H = \\sum_i \\frac{\\Omega}{2}\\sigma^x_i - \\Delta n_i + \\sum_{i<j}\\frac{V_0}{|i-j|^6}n_in_j$, map the boundary of the $\\mathbb Z_3$ phase in $(\\Delta/\\Omega, R_b)$ and determine the exponents $(\\nu, z)$ along it, identifying the Lifshitz/Potts point."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A rare experimentally accessible instance of a chiral clock transition first proposed by Huse and Fisher.",
+  "references": [
+    {
+      "citation": "H. Keesling et al., Quantum Kibble-Zurek mechanism and critical dynamics on a programmable Rydberg simulator, Nature 568, 207 (2019)",
+      "arxiv": "1809.05540",
+      "role": "original",
+      "arxiv_title": "Quantum Kibble-Zurek mechanism and critical dynamics on a programmable Rydberg simulator"
+    },
+    {
+      "citation": "R. Samajdar, S. Choi, H. Pichler, M. D. Lukin, S. Sachdev, Numerical study of the chiral Z3 quantum phase transition in one spatial dimension, Phys. Rev. A 98, 023614 (2018)",
+      "arxiv": "1806.01867",
+      "role": "partial-result",
+      "arxiv_title": "Numerical study of the chiral $\\mathbb{Z}_3$ quantum phase transition in one spatial dimension"
+    },
+    {
+      "citation": "N. Chepiga, F. Mila, Kibble-Zurek exponent and chiral transition of the period-4 phase of Rydberg chains, Nat. Commun. 12, 414 (2021)",
+      "arxiv": "2001.06698",
+      "role": "partial-result",
+      "arxiv_title": "Kibble-Zurek exponent and chiral transition of the period-4 phase of Rydberg chains"
+    },
+    {
+      "citation": "P. Fendley, K. Sengupta, S. Sachdev, Competing density-wave orders in a one-dimensional hard-boson model, Phys. Rev. B 69, 075106 (2004)",
+      "arxiv": "cond-mat/0309438",
+      "role": "background",
+      "arxiv_title": "Competing density-wave orders in a one-dimensional hard-boson model"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. DMRG supports a chiral transition near the Potts point and a floating phase away from it; precise exponents and experimental confirmation are incomplete. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "DMRG",
+    "Kibble–Zurek protocols",
+    "Rydberg tweezer arrays"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-064",
+    "OU-AMO-061"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

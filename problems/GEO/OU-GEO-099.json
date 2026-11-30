@@ -1,0 +1,71 @@
+{
+  "id": "OU-GEO-099",
+  "title": "Benchmark: Gopakumar–Vafa invariants of the resolved conifold",
+  "category": "GEO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce that the resolved conifold O(−1)⊕O(−1) → P^1 has Gopakumar–Vafa invariants n^0_1 = 1 and n^g_d = 0 otherwise, so that its all-genus Gromov–Witten free energy is Σ_{k≥1} Q^k/(k(2 sin(kλ/2))^2) (Faber–Pandharipande multiple-cover formula), and verify the genus-0, 1, 2 coefficients from the Hodge-integral formula.",
+    "formal": "Show $F(\\lambda,Q)=\\sum_{g\\ge0}\\lambda^{2g-2}F_g(Q)=\\sum_{k\\ge1}\\frac{Q^k}{k(2\\sin(k\\lambda/2))^2}$ and hence $F_0=\\sum_d Q^d/d^3$, $F_1=\\frac1{12}\\sum_d Q^d/d$, $F_2=-\\frac{1}{240}\\sum_dd\\,Q^d$ (with the conventions of Faber–Pandharipande; the constant-map terms excluded)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The resolved conifold is the large-N dual of SU(N) Chern–Simons theory on S^3 (Gopakumar–Vafa duality), and its single BPS state is the simplest instance of BPS integrality.",
+  "references": [
+    {
+      "citation": "R. Gopakumar and C. Vafa, M-theory and topological strings I (1998)",
+      "arxiv": "hep-th/9809187",
+      "role": "original",
+      "arxiv_title": "M-Theory and Topological Strings--I"
+    },
+    {
+      "citation": "C. Faber and R. Pandharipande, Hodge integrals and Gromov–Witten theory, Invent. Math. 139, 173 (2000)",
+      "arxiv": "math/9810173",
+      "role": "original",
+      "arxiv_title": "Hodge integrals and Gromov-Witten theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result with standard published proofs."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproduction of the stated values by a formal proof or a reproducible symbolic computation."
+  },
+  "tools": [
+    "SymPy series expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-030",
+    "OU-GEO-102"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark for topological string computations; no discovery credit.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary series-expansion benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

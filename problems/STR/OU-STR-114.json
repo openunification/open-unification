@@ -1,0 +1,72 @@
+{
+  "id": "OU-STR-114",
+  "title": "Benchmark: pole structure, duality and Regge behaviour of the Veneziano amplitude",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "For the Veneziano amplitude $A(s,t)=\\frac{\\Gamma(-\\alpha(s))\\Gamma(-\\alpha(t))}{\\Gamma(-\\alpha(s)-\\alpha(t))}$ with $\\alpha(x)=1+\\alpha'x$, verify symbolically: (i) $s\\leftrightarrow t$ symmetry, (ii) simple poles at $\\alpha(s)=n\\in\\mathbb{Z}_{\\ge0}$ with residues polynomial in $t$ of degree $n$, (iii) Regge behaviour $A\\sim\\Gamma(-\\alpha(t))(-\\alpha(s))^{\\alpha(t)}$ as $s\\to\\infty$ at fixed $t$.",
+    "formal": "Compute $\\mathrm{Res}_{\\alpha(s)=n}A=-\\frac{(\\alpha(t)+1)(\\alpha(t)+2)\\cdots(\\alpha(t)+n)}{n!}$ (up to sign convention) and the large-$s$ asymptotics via Stirling's formula."
+  },
+  "definitions": [
+    "Regge trajectory; duality of $s$- and $t$-channel resonances."
+  ],
+  "assumptions": [
+    "Open bosonic string conventions."
+  ],
+  "physical_interpretation": "The amplitude that started string theory; illustrates infinite towers of higher-spin states and soft high-energy behaviour.",
+  "references": [
+    {
+      "citation": "P. Di Vecchia, The birth of string theory, Lect. Notes Phys. 737 (2008) 59",
+      "arxiv": "0704.0101",
+      "role": "background",
+      "arxiv_title": "The birth of string theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Veneziano 1968)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "Benchmark only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic script printing OU-CHECK PASS for residues and asymptotics."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-115",
+    "OU-STR-116"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 10,
+    "rationale": "Classic established properties; benchmark for symbolic tools."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

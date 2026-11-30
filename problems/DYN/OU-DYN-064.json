@@ -1,0 +1,92 @@
+{
+  "id": "OU-DYN-064",
+  "title": "Critical connectivity for global synchronization of identical Kuramoto oscillators on graphs",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "For identical Kuramoto oscillators on a graph, define the critical connectivity μ_c as the smallest μ such that every graph with minimum degree ≥ μ(n − 1) is globally synchronizing (almost every initial condition converges to the in-phase state). Known bounds are 0.6838 < μ_c ≤ 0.75. Determine μ_c.",
+    "formal": "For $\\dot\\theta_i=\\sum_{j\\sim i}\\sin(\\theta_j-\\theta_i)$ on graph $G$, call $G$ globally synchronizing if the only stable equilibria are $\\theta_i\\equiv c$. Determine $\\mu_c=\\inf\\{\\mu: \\delta(G)\\ge\\mu(n-1)\\Rightarrow G$ globally synchronizing for all $n\\}$."
+  },
+  "definitions": [
+    "Minimum degree δ(G); twisted states; global synchronization."
+  ],
+  "assumptions": [
+    "Identical oscillators, unit coupling, simple undirected graphs."
+  ],
+  "physical_interpretation": "Network synchronization underlies power grids, Josephson arrays and neural populations.",
+  "references": [
+    {
+      "citation": "M. Kassabov, S. H. Strogatz, A. Townsend, Sufficiently dense Kuramoto networks are globally synchronizing, Chaos 31 (2021) 073135",
+      "arxiv": "2105.11406",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Townsend, M. Stillman, S. H. Strogatz, Dense networks that do not synchronize and sparse ones that do, Chaos 30 (2020) 083142",
+      "arxiv": "1906.10627",
+      "role": "partial-result"
+    },
+    {
+      "citation": "R. Taylor, There is no non-zero stable fixed point for dense networks in the homogeneous Kuramoto model, J. Phys. A 45 (2012) 055102",
+      "arxiv": "1109.4451",
+      "role": "partial-result"
+    },
+    {
+      "citation": "P. Abdalla, A. S. Bandeira, M. Kassabov, V. Souza, S. H. Strogatz, A. Townsend, Expander graphs are globally synchronising (2022)",
+      "arxiv": "2210.12788",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "0.6838 < μ_c ≤ 0.75 (Kassabov–Strogatz–Townsend 2021, with circulant counterexamples below); random graphs above the connectivity threshold synchronize with high probability (Abdalla et al.). Exact μ_c open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Taylor 2012: μ ≥ 0.9395 suffices.",
+    "Improvements to 0.7889 and then 0.75.",
+    "Counterexamples with stable twisted states at μ ≈ 0.6838.",
+    "Expanders and Erdős–Rényi graphs near the connectivity threshold are globally synchronizing."
+  ],
+  "known_limitations": [
+    "Spectral and energy-landscape arguments seem to stall near 3/4."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "energy landscape analysis",
+    "spectral graph theory",
+    "combinatorics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-065",
+    "OU-DYN-067"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: collective dynamics; no direct bearing on fundamental physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Sharp, well-posed open constant."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "OU-QG-094",
+  "title": "Observable consequences of Lorentz-invariant spacetime discreteness: causal-set momentum diffusion ('swerves')",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Causal-set discreteness is compatible with local Lorentz invariance in a statistical sense, so it does not predict modified dispersion relations. Lorentz invariance together with discreteness instead suggests that particle propagation on a causal set is non-deterministic, which in the continuum limit gives a Lorentz-invariant diffusion of energy-momentum on the mass shell ('swerves'). Determine whether this effect follows from a definite model of particle propagation on causal sets, compute its diffusion constant in terms of the discreteness scale, and decide whether existing astrophysical and laboratory data (e.g. CMB spectrum, cosmic-ray and neutrino propagation, heating of cold atoms or ions) already constrain it to be far below the Planck-scale expectation.",
+    "formal": "For a massive particle with momentum $p^\\mu$ on the mass shell $H_m$, the swerves model gives a diffusion equation $\\partial_\\tau\\rho=k\\,\\nabla^2_{H_m}\\rho$ (with $\\nabla^2_{H_m}$ the Laplacian on the hyperboloid) for the momentum distribution. Derive $k$ from an explicit stochastic propagation rule on Poisson sprinklings with density $\\ell^{-4}$, and determine whether data imply $k\\ll k_{\\rm natural}(\\ell\\sim\\ell_P)$."
+  },
+  "definitions": [
+    "Swerves: Lorentz-invariant stochastic changes of a particle's momentum along its worldline arising from discreteness."
+  ],
+  "assumptions": [
+    "Poisson-sprinkled causal sets as the microscopic spacetime; particle worldlines modelled as chains."
+  ],
+  "physical_interpretation": "Distinguishes Lorentz-invariant discreteness from Lorentz-violating models (contrast OU-XT-014) and gives a possible empirical handle on causal sets.",
+  "references": [
+    {
+      "citation": "F. Dowker, J. Henson, R. D. Sorkin, Quantum gravity phenomenology, Lorentz invariance and discreteness, Mod. Phys. Lett. A 19 (2004) 1829",
+      "arxiv": "gr-qc/0311055",
+      "role": "original",
+      "arxiv_title": "Quantum Gravity Phenomenology, Lorentz Invariance and Discreteness"
+    },
+    {
+      "citation": "L. Philpott, F. Dowker, R. D. Sorkin, Energy-momentum diffusion from spacetime discreteness, Phys. Rev. D 79 (2009) 124047",
+      "arxiv": "0810.5591",
+      "role": "partial-result",
+      "arxiv_title": "Energy-momentum diffusion from spacetime discreteness"
+    },
+    {
+      "citation": "S. Surya, The causal set approach to quantum gravity, Living Rev. Rel. 22 (2019) 5",
+      "arxiv": "1903.11544",
+      "role": "review",
+      "arxiv_title": "The causal set approach to quantum gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The continuum diffusion model and some constraints exist; derivation of the diffusion constant from causal-set dynamics is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lorentz-invariant momentum-space diffusion equation derived for classical particles.",
+    "Bounds on the diffusion constant from astrophysical observations in the literature."
+  ],
+  "known_limitations": [
+    "The microscopic propagation rule is not derived from a causal-set quantum dynamics (OU-QG-018, OU-QG-065)."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Explicit derivation with numerical simulation on sprinklings, confrontation with data, and review."
+  },
+  "tools": [
+    "stochastic processes",
+    "causal-set simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-018",
+    "OU-QG-065",
+    "OU-QG-097",
+    "OU-XT-014"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Provides a possible test of Lorentz-invariant discreteness; indirect bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise phenomenological subproblem of the causal set approach."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

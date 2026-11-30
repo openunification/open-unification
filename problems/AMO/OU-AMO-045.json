@@ -1,0 +1,72 @@
+{
+  "id": "OU-AMO-045",
+  "title": "Observation of an FFLO (modulated-pair) superfluid in imbalanced Fermi gases",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish the existence of a Fulde–Ferrell–Larkin–Ovchinnikov state with spatially modulated pairing in a spin-imbalanced Fermi gas in three or two dimensions (where it is predicted to occupy a narrow window), and directly observe pair-momentum or density modulation in one-dimensional gases where it is predicted to be generic.",
+    "formal": "Determine the region in the $(1/k_Fa,\\,P,\\,T)$ phase diagram, with polarization $P$, where the order parameter $\\Delta(\\mathbf r) = \\sum_{\\mathbf q}\\Delta_{\\mathbf q}e^{i\\mathbf q\\cdot\\mathbf r}$ with $|\\mathbf q|\\approx k_{F\\uparrow}-k_{F\\downarrow}$ minimizes the free energy, and detect it."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "FFLO states are sought in heavy-fermion and organic superconductors and in dense quark matter.",
+  "references": [
+    {
+      "citation": "L. Radzihovsky, D. E. Sheehy, Imbalanced Feshbach-resonant Fermi gases, Rep. Prog. Phys. 73, 076501 (2010)",
+      "arxiv": "0911.1740",
+      "role": "review",
+      "arxiv_title": "Imbalanced Feshbach-resonant Fermi gases"
+    },
+    {
+      "citation": "Y. Liao et al., Spin-imbalance in a one-dimensional Fermi gas, Nature 467, 567 (2010)",
+      "arxiv": "0912.0092",
+      "role": "partial-result",
+      "arxiv_title": "Spin-Imbalance in a One-Dimensional Fermi Gas"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. 1D density profiles agree with Bethe-ansatz predictions for an FFLO-like partially polarized phase, but no direct observation of the modulation; in 3D the window is narrow and not seen. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "Bogoliubov–de Gennes",
+    "Bethe ansatz",
+    "quantum gas microscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-042"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: related to crystalline colour superconductivity in dense quark matter; no direct unification relevance.",
+  "points": {
+    "value": 450,
+    "rationale": "Recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

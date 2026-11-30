@@ -1,0 +1,72 @@
+{
+  "id": "OU-ASTRO-084",
+  "title": "Benchmark: Bondi spherical accretion",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Bondi solution for steady spherical accretion of a polytropic gas onto a point mass: the accretion rate $\\dot M = 4\\pi\\lambda_c(GM)^2\\rho_\\infty c_\\infty^{-3}$ with $\\lambda_c(\\gamma) = \\frac14\\left(\\frac{2}{5-3\\gamma}\\right)^{(5-3\\gamma)/(2(\\gamma-1))}$, giving $\\lambda_c = e^{3/2}/4$ for $\\gamma=1$ and $1/4$ for $\\gamma=5/3$, and the sonic radius $r_s = \\frac{5-3\\gamma}{4}\\frac{GM}{c_\\infty^2}$.",
+    "formal": "From $\\dot M = 4\\pi r^2\\rho v$ and the Bernoulli equation $\\frac{v^2}{2}+\\frac{c_s^2}{\\gamma-1}-\\frac{GM}{r} = \\frac{c_\\infty^2}{\\gamma-1}$, derive the critical-point conditions $v_s = c_s(r_s)$, $r_s = GM/(2c_s^2(r_s))$, and the stated $\\lambda_c(\\gamma)$, with the $\\gamma\\to1$ limit."
+  },
+  "definitions": [
+    "Bondi radius $r_B = GM/c_\\infty^2$."
+  ],
+  "assumptions": [
+    "Steady, spherically symmetric, adiabatic, Newtonian."
+  ],
+  "physical_interpretation": "Standard estimate of accretion rates onto black holes from hot gas, used in subgrid models of galaxy simulations.",
+  "references": [
+    {
+      "citation": "H. Bondi, On spherically symmetrical accretion, Mon. Not. R. Astron. Soc. 112 (1952) 195",
+      "doi": "10.1093/mnras/112.2.195",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed-form algebra."
+  ],
+  "known_limitations": [
+    "Ignores angular momentum and radiative feedback."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-046",
+    "OU-ASTRO-116"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: benchmark.",
+  "points": {
+    "value": 10,
+    "rationale": "Standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

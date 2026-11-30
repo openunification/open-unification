@@ -1,0 +1,70 @@
+{
+  "id": "OU-QF-033",
+  "title": "No-signalling forces ensemble-level linearity of modified quantum dynamics (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the core of the Gisin–Polchinski argument: because a distant party can steer a system into different ensembles with the same density matrix, any modified dynamics that respects no-signalling must induce a well-defined map on density matrices, and well-definedness on all ensemble decompositions forces that map to be affine. Deterministic nonlinear Schrödinger equations therefore permit signalling, while collapse models must be linear at the ensemble level.",
+    "formal": "Let $g$ map unit vectors of $\\mathbb C^d$ to density matrices. Suppose that for all finite ensembles $\\{(p_i,\\psi_i)\\}$, $\\{(q_j,\\phi_j)\\}$ with $\\sum_ip_i|\\psi_i\\rangle\\langle\\psi_i|=\\sum_jq_j|\\phi_j\\rangle\\langle\\phi_j|$ one has $\\sum_ip_ig(\\psi_i)=\\sum_jq_jg(\\phi_j)$. Then there is a unique affine map $G$ on density matrices with $G(|\\psi\\rangle\\langle\\psi|)=g(\\psi)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Explains why consistent collapse models are linear (Lindblad) at the level of averages, and why deterministic nonlinear quantum mechanics conflicts with relativity.",
+  "references": [
+    {
+      "citation": "J. Polchinski, Weinberg's nonlinear quantum mechanics and the Einstein-Podolsky-Rosen paradox, Phys. Rev. Lett. 66 (1991) 397",
+      "doi": "10.1103/PhysRevLett.66.397",
+      "role": "original"
+    },
+    {
+      "citation": "C. Simon, V. Bužek, N. Gisin, No-signaling condition and quantum dynamics, Phys. Rev. Lett. 87 (2001) 170405",
+      "arxiv": "quant-ph/0102125",
+      "role": "original",
+      "arxiv_title": "The no-signaling condition and quantum dynamics"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib convexity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-032",
+    "OU-QF-011"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalizes a structural constraint linking relativity (no-signalling) and quantum dynamics; indirect relevance.",
+  "points": {
+    "value": 50,
+    "rationale": "Moderate formalization using convexity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

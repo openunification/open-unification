@@ -1,0 +1,85 @@
+{
+  "id": "OU-STAT-041",
+  "title": "Mean-field critical exponents of the jamming transition in two and three dimensions",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "The infinite-dimensional theory of jamming predicts exponents for the contact-number excess, force and gap distributions (e.g. γ ≈ 0.4127, θ ≈ 0.4231) that match simulations already in d = 2, 3. Explain why the jamming transition has upper critical dimension 2 (or lower), or derive the finite-d corrections.",
+    "formal": "For frictionless spheres at jamming, with gap distribution $g(h)\\sim h^{-\\gamma}$ and force distribution $P(f)\\sim f^{\\theta}$, show that $\\gamma,\\theta$ in $d=2,3$ equal the $d\\to\\infty$ values given by the full-RSB solution, and that the isostatic relation $z=2d$ holds with $\\delta z\\sim(\\phi-\\phi_J)^{1/2}$."
+  },
+  "definitions": [
+    "Jamming: onset of rigidity in athermal packings; isostaticity: number of contacts equal to the number of degrees of freedom."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Jamming governs rigidity of foams, emulsions, granular media and colloidal glasses.",
+  "references": [
+    {
+      "citation": "C. S. O'Hern, L. E. Silbert, A. J. Liu and S. R. Nagel, Jamming at zero temperature and zero applied stress: the epitome of disorder, Phys. Rev. E 68 (2003) 011306",
+      "arxiv": "cond-mat/0304421",
+      "arxiv_title": "Jamming at Zero Temperature and Zero Applied Stress: the Epitome of Disorder",
+      "role": "original"
+    },
+    {
+      "citation": "P. Charbonneau, J. Kurchan, G. Parisi, P. Urbani and F. Zamponi, Fractal free energy landscapes in structural glasses, Nat. Commun. 5 (2014) 3725",
+      "arxiv": "1404.6809",
+      "arxiv_title": "Fractal free energy landscapes in structural glasses",
+      "role": "partial-result"
+    },
+    {
+      "citation": "G. Parisi and F. Zamponi, Mean-field theory of hard sphere glasses and jamming, Rev. Mod. Phys. 82 (2010) 789",
+      "arxiv": "0802.2180",
+      "arxiv_title": "Mean field theory of hard sphere glasses and jamming",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: exponents derived exactly for d → ∞ and confirmed numerically in low d; the reason for the apparent absence of finite-d corrections is not established."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact infinite-d solution.",
+    "Numerical confirmation in d = 2 … 9."
+  ],
+  "known_limitations": [
+    "Localized buckler excitations complicate force statistics in low d."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "replica theory",
+    "energy minimization",
+    "marginal stability arguments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-040",
+    "OU-STAT-042"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-defined subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

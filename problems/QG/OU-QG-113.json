@@ -1,0 +1,89 @@
+{
+  "id": "OU-QG-113",
+  "title": "Continuum limit of quantum Regge calculus",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Quantum Regge calculus defines a gravitational path integral over edge lengths of a fixed triangulation. Determine whether, with a suitable choice of path-integral measure and couplings, it has a critical point with a continuum limit describing four-dimensional quantum gravity, and how the result depends on the measure (which is not fixed by first principles) and on the treatment of residual (broken) diffeomorphism symmetry.",
+    "formal": "For $Z=\\int\\prod_\\ell dl_\\ell^2\\,\\mu(l)\\,e^{-\\lambda\\sum_sV_s+k\\sum_hA_h\\delta_h}$ on a fixed 4D triangulation, determine whether there exists $(k_c,\\lambda)$ with a divergent correlation length and universal critical exponents independent of the measure $\\mu$ within a stated class, and whether the ill-defined 'spiky' configurations are suppressed."
+  },
+  "definitions": [
+    "Regge action: sum over hinges of area times deficit angle; spikes: degenerate configurations with unbounded edge lengths."
+  ],
+  "assumptions": [
+    "Fixed triangulation; Euclidean signature."
+  ],
+  "physical_interpretation": "Provides a lattice regularization of gravity complementary to dynamical triangulations and spin foams.",
+  "references": [
+    {
+      "citation": "H. W. Hamber, Quantum gravity on the lattice, Gen. Rel. Grav. 41 (2009) 817",
+      "arxiv": "0901.0964",
+      "role": "review",
+      "arxiv_title": "Quantum Gravity on the Lattice"
+    },
+    {
+      "citation": "J. Ambjørn, J. L. Nielsen, J. Rolf, G. Savvidy, Spikes in quantum Regge calculus, Class. Quant. Grav. 14 (1997) 3225",
+      "arxiv": "gr-qc/9704079",
+      "role": "partial-result",
+      "arxiv_title": "Spikes in Quantum Regge Calculus"
+    },
+    {
+      "citation": "B. Bahr and B. Dittrich, (Broken) gauge symmetries and constraints in Regge calculus, Class. Quant. Grav. 26 (2009) 225011",
+      "arxiv": "0905.1670",
+      "role": "partial-result",
+      "arxiv_title": "(Broken) Gauge Symmetries and Constraints in Regge Calculus"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Numerical studies report a critical point with specific exponents for particular measures; measure dependence and spikes remain issues. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Reported critical exponent ν ≈ 1/3 in some studies.",
+    "Perfect-action programme addresses broken diffeomorphism symmetry."
+  ],
+  "known_limitations": [
+    "Measure ambiguity; spikes."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Simulations with finite-size scaling and independent reproduction; review."
+  },
+  "tools": [
+    "Monte Carlo",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-014",
+    "OU-QG-077",
+    "OU-QG-114"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Concerns a lattice definition of quantum gravity; no claim of unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Long-standing subproblem of lattice quantum gravity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

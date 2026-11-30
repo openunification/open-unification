@@ -1,0 +1,73 @@
+{
+  "id": "OU-QIC-110",
+  "title": "Improve bounds on K_G(3) via Frank–Wolfe local models and Bell inequality search",
+  "category": "QIC",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce and extend the Frank–Wolfe approach of Designolle et al.: construct local hidden-variable models for noisy two-qubit Werner states over large finite measurement polytopes, and search for Bell inequalities with many settings, to tighten the bounds on the critical visibility and on K_G(3), with exact rational certificates for the reported bounds.",
+    "formal": "Produce certified rational bounds $L\\le K_G(3)\\le U$ improving the best published values, with verification scripts that check local-model decompositions and Bell-inequality bounds exactly."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Computational route to a long-standing constant of quantum nonlocality.",
+  "references": [
+    {
+      "citation": "S. Designolle, G. Iommazzo, M. Besançon, S. Knebel, P. Gelß, S. Pokutta, Improved local models and new Bell inequalities via Frank-Wolfe algorithms, Phys. Rev. Research 5 (2023) 043059",
+      "arxiv": "2302.04721",
+      "arxiv_title": "Improved local models and new Bell inequalities via Frank-Wolfe algorithms",
+      "role": "original"
+    },
+    {
+      "citation": "A. Acín, N. Gisin, B. Toner, Grothendieck's constant and local models for noisy entangled quantum states, Phys. Rev. A 73 (2006) 062105",
+      "arxiv": "quant-ph/0606138",
+      "arxiv_title": "Grothendieck's constant and local models for noisy entangled quantum states",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Frank–Wolfe (FrankWolfe.jl)",
+    "exact rational arithmetic",
+    "polytope methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-109",
+    "OU-QIC-108"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: computational objective; no bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial computational objective with certification."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

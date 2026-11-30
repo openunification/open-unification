@@ -1,0 +1,99 @@
+{
+  "id": "OU-COSMO-065",
+  "title": "Isotropic cosmic birefringence: is the CMB polarization rotation real, and what produces it?",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Analyses of Planck (and WMAP) polarization data that calibrate instrumental polarization angles using Galactic foreground emission report an isotropic rotation of the CMB polarization plane by $\\beta\\approx0.3^\\circ$ at about 3σ. Such a rotation would violate parity and could come from a pseudoscalar field (axion-like dark energy or dark matter) coupled to photons through $\\phi F\\tilde F$. Determine whether the signal is real (independent of foreground $EB$ modelling and instrument calibration), and which theories can produce it consistently with other constraints.",
+    "formal": "For a coupling $\\frac{g_{\\phi\\gamma}}{4}\\phi F_{\\mu\\nu}\\tilde F^{\\mu\\nu}$, the rotation angle is $\\beta=\\frac{g_{\\phi\\gamma}}{2}[\\phi(t_0)-\\phi(t_{\\rm LSS})]$. Determine the posterior on $\\beta$ from current data with calibration from sources other than foregrounds, and identify field dynamics producing $\\beta\\sim0.3^\\circ$ consistent with bounds on $g_{\\phi\\gamma}$, on dark-energy evolution and on anisotropic birefringence."
+  },
+  "definitions": [
+    "Cosmic birefringence: rotation of linear polarization during propagation."
+  ],
+  "assumptions": [
+    "Rotation is frequency-independent if due to a pseudoscalar field."
+  ],
+  "physical_interpretation": "A confirmed signal would be evidence of parity-violating physics in the dark sector.",
+  "references": [
+    {
+      "citation": "Y. Minami, E. Komatsu, New extraction of the cosmic birefringence from the Planck 2018 polarization data, Phys. Rev. Lett. 125 (2020) 221301",
+      "arxiv": "2011.11254",
+      "role": "original",
+      "arxiv_title": "New Extraction of the Cosmic Birefringence from the Planck 2018 Polarization Data"
+    },
+    {
+      "citation": "P. Diego-Palazuelos et al., Cosmic birefringence from the Planck data release 4, Phys. Rev. Lett. 128 (2022) 091302",
+      "arxiv": "2201.07682",
+      "role": "partial-result",
+      "arxiv_title": "Cosmic Birefringence from Planck Data Release 4"
+    },
+    {
+      "citation": "J. R. Eskilt, E. Komatsu, Improved constraints on cosmic birefringence from the WMAP and Planck cosmic microwave background polarization data, Phys. Rev. D 106 (2022) 063503",
+      "arxiv": "2205.13962",
+      "role": "partial-result",
+      "arxiv_title": "Improved Constraints on Cosmic Birefringence from the WMAP and Planck Cosmic Microwave Background Polarization Data"
+    },
+    {
+      "citation": "E. Komatsu, New physics from the polarized light of the cosmic microwave background, Nature Rev. Phys. 4 (2022) 452",
+      "arxiv": "2202.13919",
+      "role": "review",
+      "arxiv_title": "New physics from the polarised light of the cosmic microwave background"
+    },
+    {
+      "citation": "S. M. Carroll, G. B. Field, R. Jackiw, Limits on a Lorentz- and parity-violating modification of electrodynamics, Phys. Rev. D 41 (1990) 1231",
+      "doi": "10.1103/PhysRevD.41.1231",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The hint persists in several analyses, but the method depends on modelling intrinsic $EB$ from dust. Dedicated calibration (ground-based experiments, calibration sources) is under way. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Consistent $\\beta$ across Planck and WMAP data in the same methodology."
+  ],
+  "known_limitations": [
+    "Foreground $EB$ correlations could mimic or mask the signal."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Independent data analysis; models checked against all axion and dark-energy constraints."
+  },
+  "tools": [
+    "CMB polarization pipelines",
+    "Boltzmann codes with birefringence"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-033",
+    "OU-COSMO-057",
+    "OU-COSMO-008"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: pseudoscalar fields are generic in string compactifications; a detection would constrain them.",
+  "points": {
+    "value": 400,
+    "rationale": "Recent, well-defined observational hint with theory content."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

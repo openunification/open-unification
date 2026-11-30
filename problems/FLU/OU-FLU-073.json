@@ -1,0 +1,68 @@
+{
+  "id": "OU-FLU-073",
+  "title": "Benchmark: symbolic verification of the KdV soliton and the NLS Peregrine breather",
+  "category": "FLU",
+  "classification": "E",
+  "statement": {
+    "informal": "Symbolically verify that $u=2\\kappa^2\\operatorname{sech}^2(\\kappa(x-4\\kappa^2t))$ solves KdV $u_t+6uu_x+u_{xx x}=0$, and that the Peregrine breather $\\psi=e^{it}\\left(1-\\frac{4(1+2it)}{1+4x^2+4t^2}\\right)$ solves focusing NLS $i\\psi_t+\\tfrac12\\psi_{xx}+|\\psi|^2\\psi=0$ with maximum amplitude 3.",
+    "formal": "Verify $u_t+6uu_x+u_{xxx}=0$ for $u=2\\kappa^2\\operatorname{sech}^2(\\kappa(x-4\\kappa^2t))$ and $i\\psi_t+\\frac12\\psi_{xx}+|\\psi|^2\\psi=0$ for the Peregrine $\\psi$, with $|\\psi(0,0)|=3$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Prototype solitary and rogue-wave solutions of weakly nonlinear water-wave models.",
+  "references": [
+    {
+      "citation": "C. S. Gardner, J. M. Greene, M. D. Kruskal, R. M. Miura, Method for solving the Korteweg–de Vries equation, Phys. Rev. Lett. 19 (1967) 1095–1097",
+      "doi": "10.1103/PhysRevLett.19.1095",
+      "role": "background"
+    },
+    {
+      "citation": "J. M. Dudley, G. Genty, A. Mussot, A. Chabchoub, F. Dias, Rogue waves and analogies in optics and oceanography, Nature Rev. Phys. (2019)",
+      "arxiv": "1912.10291",
+      "role": "background",
+      "arxiv_title": "Rogue waves and analogies in optics and oceanography"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical exact solutions. Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy script verifying both identities exactly and printing OU-CHECK PASS lines."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-072"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 8,
+    "rationale": "Exact solutions as symbolic benchmarks."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

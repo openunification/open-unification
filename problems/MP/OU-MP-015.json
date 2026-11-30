@@ -1,0 +1,78 @@
+{
+  "id": "OU-MP-015",
+  "title": "The optimal constant in the Lieb–Oxford inequality",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the sharp constant in the Lieb–Oxford lower bound on the indirect Coulomb energy of a quantum state in terms of ∫ρ^{4/3}, and decide whether it is attained by the uniform electron gas in the low-density limit, as often assumed in density functional theory.",
+    "formal": "Let $C_{LO}$ be the best constant in $\\langle\\Psi,\\sum_{i<j}|x_i-x_j|^{-1}\\Psi\\rangle-\\tfrac12\\iint\\frac{\\rho(x)\\rho(y)}{|x-y|}\\,dx\\,dy\\ge -C_{LO}\\int\\rho^{4/3}$ over all $N$ and normalized $\\Psi$. Determine $C_{LO}$ (known roughly $1.44\\le C_{LO}\\le 1.58$)."
+  },
+  "definitions": [
+    "Indirect energy: Coulomb expectation minus the classical Hartree term."
+  ],
+  "assumptions": [
+    "Three dimensions; the bound holds for any statistics."
+  ],
+  "physical_interpretation": "The constant constrains exchange-correlation functionals in density functional theory.",
+  "references": [
+    {
+      "citation": "M. Lewin, E. H. Lieb, R. Seiringer, Improved Lieb–Oxford bound on the indirect and exchange energies, Lett. Math. Phys. 112 (2022) 92",
+      "arxiv": "2203.12473",
+      "role": "partial-result",
+      "arxiv_title": "Improved Lieb-Oxford bound on the indirect and exchange energies"
+    },
+    {
+      "citation": "M. Lewin, E. H. Lieb, R. Seiringer, Statistical mechanics of the uniform electron gas, J. Éc. polytech. Math. 5 (2018) 79",
+      "arxiv": "1705.10676",
+      "role": "background",
+      "arxiv_title": "Statistical Mechanics of the Uniform Electron Gas"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; the upper bound has been lowered to about 1.58 (Lewin–Lieb–Seiringer 2022), while lower bounds from jellium-type states are about 1.44. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Successive improvements of the upper bound from 1.68 to about 1.58."
+  ],
+  "known_limitations": [
+    "Lewin–Lieb–Seiringer showed subtleties in defining jellium through different limits, which complicates the conjectured optimizer."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "electrostatic inequalities",
+    "optimal transport (strictly correlated electrons)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-014"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: foundations of density functional theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Sharp-constant problem with active progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

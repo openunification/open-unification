@@ -1,0 +1,78 @@
+{
+  "id": "OU-GAUGE-096",
+  "title": "Critical point of the massive Schwinger model at θ = π by tensor networks",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly locate, using the lattice Hamiltonian (Kogut–Susskind staggered) formulation and DMRG or other tensor-network methods with continuum and infinite-volume extrapolation, the critical mass ratio (m/g)_c at which the massive one-flavour Schwinger model at θ = π undergoes its Ising-type transition from a unique vacuum to spontaneously broken charge conjugation, and confirm the 2D Ising critical exponents.",
+    "formal": "Report $(m/g)_c$ with uncertainty (published DMRG value $\\approx0.33$) and estimates of $\\nu$ and $\\beta$ compared with $\\nu=1$, $\\beta=1/8$, including the treatment of the lattice mass shift."
+  },
+  "definitions": [
+    "θ = π in the Schwinger model: a background electric field of half a unit; at large mass C is spontaneously broken."
+  ],
+  "assumptions": [
+    "One flavour; Hamiltonian lattice formulation with Gauss law imposed exactly."
+  ],
+  "physical_interpretation": "A controlled testbed for θ-dependence, CP breaking at θ = π, and for tensor-network and quantum-simulation approaches to gauge theories.",
+  "references": [
+    {
+      "citation": "T. Byrnes, P. Sriganesh, R. J. Bursill, C. J. Hamer, Density matrix renormalization group approach to the massive Schwinger model, Phys. Rev. D 66 (2002) 013002",
+      "arxiv": "hep-lat/0202014",
+      "role": "original",
+      "arxiv_title": "Density Matrix Renormalisation Group Approach to the Massive Schwinger Model"
+    },
+    {
+      "citation": "S. Coleman, More about the massive Schwinger model, Ann. Phys. 101 (1976) 239",
+      "doi": "10.1016/0003-4916(76)90280-3",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology and published results exist; this record asks for an independent reproducible computation."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented inputs, systematic error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "DMRG",
+    "matrix product states",
+    "finite-size scaling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-083",
+    "OU-GAUGE-028",
+    "OU-GAUGE-050"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Computational benchmark of gauge-theory vacuum structure; indirect relevance to unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Moderate tensor-network computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

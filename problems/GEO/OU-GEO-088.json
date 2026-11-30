@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-088",
+  "title": "Classification of fusion 2-categories and of (3+1)-dimensional bosonic topological orders",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Fusion 2-categories (Douglas–Reutter) give state-sum invariants of 4-manifolds and describe gapped boundaries and symmetries of (3+1)D topological phases. Lan, Kong and Wen argued that bosonic (3+1)D topological orders with only bosonic point-like excitations are Dijkgraaf–Witten gauge theories (with possible twists), and Johnson-Freyd classified (3+1)D topological orders in terms of fusion 2-categories with braided structure. Prove that every fusion 2-category is Morita equivalent to one built from finite groups and braided fusion categories (as conjectured/partially proven by Décoppet), and derive a complete classification of (3+1)D topological orders.",
+    "formal": "Show every (multi)fusion 2-category over $\\mathbb{C}$ is Morita equivalent to a 2-category of the form $\\mathbf{2Vect}^{\\pi}_G$-graded extension of $\\mathbf{Mod}(\\mathcal{B})$ for a finite group $G$, a 4-cocycle $\\pi$ and a braided fusion category $\\mathcal{B}$, and deduce that bosonic (3+1)D topological orders are classified by such data up to the stated equivalence."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Classifies gapped phases of matter in three spatial dimensions and finite higher-form/categorical symmetries of four-dimensional QFTs.",
+  "references": [
+    {
+      "citation": "C. L. Douglas and D. J. Reutter, Fusion 2-categories and a state-sum invariant for 4-manifolds (2018)",
+      "arxiv": "1812.11933",
+      "role": "original",
+      "arxiv_title": "Fusion 2-categories and a state-sum invariant for 4-manifolds"
+    },
+    {
+      "citation": "T. Lan, L. Kong and X.-G. Wen, Classification of (3+1)D bosonic topological orders (I): the case when pointlike excitations are all bosons, Phys. Rev. X 8, 021074 (2018)",
+      "arxiv": "1704.04221",
+      "role": "original",
+      "arxiv_title": "A classification of 3+1D bosonic topological orders (I): the case when point-like excitations are all bosons"
+    },
+    {
+      "citation": "T. Johnson-Freyd, (3+1)D topological orders with only a Z/2-charged particle (2020)",
+      "arxiv": "2011.11165",
+      "role": "partial-result",
+      "arxiv_title": "(3+1)D topological orders with only a $\\mathbb{Z}_2$-charged particle"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: Morita classification results for fusion 2-categories are claimed in recent work (Décoppet and coauthors), and the classification of (3+1)D topological orders is established modulo these and physical assumptions (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Every fusion 2-category is Morita equivalent to a connected one (Décoppet).",
+    "Classification of the bosonic case with all point excitations bosonic (Lan–Kong–Wen)."
+  ],
+  "known_limitations": [
+    "Physical classification relies on the conjectural correspondence between gapped phases and higher fusion categories."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "higher fusion categories",
+    "group cohomology",
+    "Morita theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-011",
+    "OU-GEO-071"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Classification of topological phases and generalized symmetries; indirect.",
+  "points": {
+    "value": 550,
+    "rationale": "Precise algebraic classification problem with significant recent progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

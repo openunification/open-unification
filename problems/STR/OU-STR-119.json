@@ -1,0 +1,73 @@
+{
+  "id": "OU-STR-119",
+  "title": "Benchmark: holographic Weyl anomaly a = c = N²/4 for N=4 SYM",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Using holographic renormalization of the on-shell Einstein–Hilbert action in $AdS_5$, compute the Weyl anomaly of the boundary theory and show $a=c=\\frac{\\pi L^3}{8G_5}$, which with $L^4=4\\pi g_sN\\alpha'^2$ and $G_{10}=8\\pi^6g_s^2\\alpha'^4$ gives $a=c=\\frac{N^2}{4}$, matching $SU(N)$ $\\mathcal{N}=4$ SYM at large $N$ ($a=c=\\frac{N^2-1}{4}$).",
+    "formal": "For a Fefferman–Graham expansion $g(\\rho,x)=g_{(0)}+\\rho g_{(2)}+\\rho^2g_{(4)}+\\rho^2\\log\\rho\\,h_{(4)}$, show the logarithmic divergence of the regularized action yields $\\langle T^\\mu{}_\\mu\\rangle=\\frac{c}{16\\pi^2}W^2-\\frac{a}{16\\pi^2}E_4$ with $a=c=\\frac{\\pi L^3}{8G_5}$."
+  },
+  "definitions": [
+    "Fefferman–Graham expansion; holographic renormalization; $a$ and $c$ anomaly coefficients."
+  ],
+  "assumptions": [
+    "Two-derivative Einstein gravity in $AdS_5$."
+  ],
+  "physical_interpretation": "A non-trivial check of AdS/CFT relating a gravitational computation to a field-theory anomaly.",
+  "references": [
+    {
+      "citation": "M. Henningson, K. Skenderis, The holographic Weyl anomaly, JHEP 07 (1998) 023",
+      "arxiv": "hep-th/9806087",
+      "role": "original",
+      "arxiv_title": "The Holographic Weyl anomaly"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Henningson–Skenderis, 1998)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "Benchmark only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic script printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy",
+    "EinsteinPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-021",
+    "OU-STR-020"
+  ],
+  "branches": [
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 10,
+    "rationale": "Classic established holographic computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

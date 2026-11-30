@@ -1,0 +1,76 @@
+{
+  "id": "OU-CMT-115",
+  "title": "Critical exponent of the three-dimensional Anderson transition across symmetry classes",
+  "category": "CMT",
+  "classification": "D",
+  "statement": {
+    "informal": "Determine, with transfer-matrix finite-size scaling, the localization-length exponent $\\nu$ of the three-dimensional Anderson transition in the orthogonal, unitary and symplectic classes to a precision sufficient for comparison with $\\epsilon$-expansion and bootstrap-type predictions.",
+    "formal": "Compute $\\nu$ (and the leading irrelevant exponent $y$) for the 3D Anderson model with box disorder (orthogonal), with random flux (unitary) and with SU(2) hopping (symplectic), using bar widths $L\\ge 24$, reporting results with error budgets (orthogonal-class estimates are near $\\nu\\approx1.57$)."
+  },
+  "definitions": [
+    "Anderson transition: disorder-driven metal-insulator transition of non-interacting particles."
+  ],
+  "assumptions": [
+    "Model, parameters and observables exactly as stated; all code and data released."
+  ],
+  "physical_interpretation": "Benchmarks for disordered critical points.",
+  "references": [
+    {
+      "citation": "F. Evers, A. D. Mirlin, Anderson transitions, Rev. Mod. Phys. 80 (2008) 1355",
+      "arxiv": "0707.4378",
+      "role": "review",
+      "arxiv_title": "Anderson Transitions"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Precise values exist; independent high-precision reproduction across classes is valuable. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Orthogonal-class estimates near $\\nu\\approx1.57$."
+  ],
+  "known_limitations": [
+    "Irrelevant-scaling corrections require large sizes."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "transfer-matrix methods",
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-053",
+    "OU-CMT-072",
+    "OU-CMT-102",
+    "OU-MP-051",
+    "OU-MP-040"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a reproducible computation on a many-body model that informs an open condensed-matter question; no bearing on unification.",
+  "points": {
+    "value": 120,
+    "rationale": "Computational investigation; credit for reproducible, error-controlled results, not for resolving the parent problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

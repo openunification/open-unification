@@ -1,0 +1,74 @@
+{
+  "id": "OU-QFT-085",
+  "title": "Formalize the Duistermaat–Heckman exactness of stationary phase on the two-sphere",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "The Duistermaat–Heckman theorem states that for the moment map of a torus action on a compact symplectic manifold, the stationary-phase approximation to the oscillatory (or Laplace) integral of exp(−tH) is exact. Formally verify the simplest case: on the unit two-sphere with the rotation-invariant area form and height function, the integral equals the sum of contributions from the two poles; and, as a further target, state and prove the circle-action case on compact symplectic surfaces.",
+    "formal": "For $t\\neq0$: $\\int_0^{2\\pi}\\!\\int_0^\\pi e^{-t\\cos\\theta}\\sin\\theta\\,d\\theta\\,d\\phi=\\frac{2\\pi}{t}\\left(e^{t}-e^{-t}\\right)=4\\pi\\frac{\\sinh t}{t}$, which equals $\\sum_{p\\in\\{N,S\\}}\\frac{2\\pi e^{-tH(p)}}{t\\,e(p)}$ with $H=\\cos\\theta$ and $e(N)=1$, $e(S)=-1$ the weights of the circle action at the fixed points."
+  },
+  "definitions": [
+    "Moment map: a function H with dH = −ι_X ω for the generator X of a circle action preserving the symplectic form ω."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The finite-dimensional prototype of supersymmetric localization in QFT, where path integrals reduce exactly to sums or integrals over fixed loci.",
+  "references": [
+    {
+      "citation": "J. J. Duistermaat and G. J. Heckman, On the variation in the cohomology of the symplectic form of the reduced phase space, Invent. Math. 69 (1982) 259",
+      "doi": "10.1007/BF01399506",
+      "role": "original"
+    },
+    {
+      "citation": "V. Pestun et al., Localization techniques in quantum field theories, J. Phys. A 50 (2017) 440301",
+      "arxiv": "1608.02952",
+      "role": "review",
+      "arxiv_title": "Localization techniques in quantum field theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1982). The two-sphere case is an elementary integral; the general surface case needs symplectic geometry partially available in Mathlib. Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The S² identity follows by substituting u = cos θ."
+  ],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (integration, special functions)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-081",
+    "OU-GEO-005"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: elementary formal anchor for localization techniques used throughout supersymmetric QFT and string theory.",
+  "points": {
+    "value": 25,
+    "rationale": "Low C range: elementary case with an optional harder extension."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

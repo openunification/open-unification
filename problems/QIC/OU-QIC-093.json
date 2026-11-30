@@ -1,0 +1,65 @@
+{
+  "id": "OU-QIC-093",
+  "title": "Benchmark: quantum Chernoff bound for asymptotic state discrimination",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce numerically the quantum Chernoff bound: the optimal error exponent for discriminating n copies of rho versus sigma is -log min_{0<=s<=1} tr(rho^s sigma^{1-s}), by computing exact Helstrom errors for increasing n for small qubit examples and comparing the slopes.",
+    "formal": "Verify $\\lim_n-\\frac1n\\log P_{\\rm err}^{(n)}=-\\log\\min_{0\\le s\\le1}\\mathrm{tr}(\\rho^s\\sigma^{1-s})$ numerically for explicit qubit pairs."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Gives the ultimate asymptotic rate for distinguishing quantum states.",
+  "references": [
+    {
+      "citation": "K. M. R. Audenaert, J. Calsamiglia, R. Muñoz-Tapia, E. Bagan, Ll. Masanes, A. Acín, F. Verstraete, Discriminating states: the quantum Chernoff bound, Phys. Rev. Lett. 98 (2007) 160501",
+      "arxiv": "quant-ph/0610027",
+      "arxiv_title": "The Quantum Chernoff Bound",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2007)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "NumPy",
+    "SciPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-092"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum Shannon theory sets operational limits on information in quantum systems; it bears on fundamental physics mainly through entropy inequalities that are also used in black-hole and holographic arguments, not as a route to unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

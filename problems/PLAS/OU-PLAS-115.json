@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-115",
+  "title": "Physics basis of alternative ignition schemes: fast, shock and magnetized-liner ignition",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish whether alternative inertial fusion schemes that separate compression from ignition—fast ignition by relativistic electrons or ions, shock ignition, and magnetized liner inertial fusion (MagLIF)—can reach ignition with lower driver energy, identifying the critical unresolved physics in each (e.g. relativistic electron transport, laser–plasma coupling at high intensity, magnetized hot-spot transport).",
+    "formal": "For each scheme, derive the minimal driver energy for ignition $E_{\\rm ign}$ including the physics losses (beam divergence, LPI, magnetized conduction and Nernst effects) and compare with central hot-spot ignition."
+  },
+  "definitions": [
+    "Fast ignition: separate ultra-intense pulse ignites precompressed fuel.",
+    "MagLIF: pulsed-power liner implosion of preheated, magnetized fuel."
+  ],
+  "assumptions": [
+    "Specific driver concepts."
+  ],
+  "physical_interpretation": "Could make inertial fusion energy more efficient.",
+  "references": [
+    {
+      "citation": "M. Tabak et al., Ignition and high gain with ultrapowerful lasers, Phys. Plasmas 1, 1626 (1994)",
+      "doi": "10.1063/1.870664",
+      "role": "original"
+    },
+    {
+      "citation": "R. Betti et al., Shock ignition of thermonuclear fuel with high areal density, Phys. Rev. Lett. 98, 155001 (2007)",
+      "doi": "10.1103/PhysRevLett.98.155001",
+      "role": "original"
+    },
+    {
+      "citation": "S. A. Slutz et al., Pulsed-power-driven cylindrical liner implosions of laser preheated fuel magnetized with an axial field, Phys. Plasmas 17, 056303 (2010)",
+      "doi": "10.1063/1.3333505",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Each scheme has achieved partial milestones; none has demonstrated ignition. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Integrated experiments on several facilities."
+  ],
+  "known_limitations": [
+    "Key physics (e.g. relativistic electron divergence) poorly controlled."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "radiation-MHD",
+    "PIC",
+    "experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-110"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: applied plasma physics; no bearing on unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Open subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

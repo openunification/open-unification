@@ -1,0 +1,75 @@
+{
+  "id": "OU-QFT-052",
+  "title": "Formalize the algebraic core of Zamolodchikov's c-theorem",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "In a unitary, rotation-invariant two-dimensional QFT with a conserved stress tensor, write F = z⁴⟨T(z,z̄)T(0)⟩, G = 4z³z̄⟨T(z,z̄)Θ(0)⟩, H = 16z²z̄²⟨Θ(z,z̄)Θ(0)⟩ as functions of the scale. Conservation of the stress tensor gives two linear differential relations among F, G, H, and reflection positivity gives H ≥ 0. Formally verify that C = 2F − G − (3/8)H then satisfies Ċ = −(3/4)H ≤ 0 and that C equals the central charge (in suitable normalization) at fixed points.",
+    "formal": "Let $F,G,H:\\mathbb{R}\\to\\mathbb{R}$ be differentiable functions of $\\tau=\\log(z\\bar z)$ with $\\dot F+\\tfrac14(\\dot G-3G)=0$ and $\\dot G-G+\\tfrac14(\\dot H-2H)=0$, and $H\\ge0$. Then $C:=2F-G-\\tfrac38H$ satisfies $\\dot C=-\\tfrac34H\\le0$; at a scale-invariant point with $G=H=0$, $C=2F$, which is proportional to the Virasoro central charge."
+  },
+  "definitions": [
+    "Θ: the trace of the stress tensor, T^μ_μ (up to normalization)."
+  ],
+  "assumptions": [
+    "Unitarity (reflection positivity), rotation invariance, conservation of a symmetric stress tensor.",
+    "Normalizations as in Zamolodchikov (1986); other conventions rescale the coefficients."
+  ],
+  "physical_interpretation": "Irreversibility of the renormalization group in two dimensions: the number of effective degrees of freedom, measured by c, decreases from the UV to the IR.",
+  "references": [
+    {
+      "citation": "Z. Komargodski, The constraints of conformal symmetry on RG flows, JHEP 07 (2012) 069",
+      "arxiv": "1112.4538",
+      "role": "review",
+      "arxiv_title": "The Constraints of Conformal Symmetry on RG Flows"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Zamolodchikov 1986). The algebraic core is an identity between derivatives; deriving the two differential relations from stress-tensor conservation is a further, slightly longer formalization step. Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The identity Ċ = −(3/4)H follows by substituting the two relations; it is a one-line ring computation."
+  ],
+  "known_limitations": [
+    "A complete formalization would require defining a 2D QFT with a stress tensor, which is not in Mathlib; the record targets the derivation from the stated correlator relations."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-051",
+    "OU-QFT-047",
+    "OU-QFT-011"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: canonical example of RG irreversibility, a structural constraint on any family of QFTs including those arising from unified frameworks.",
+  "points": {
+    "value": 40,
+    "rationale": "Low-middle C range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

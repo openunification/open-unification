@@ -1,0 +1,83 @@
+{
+  "id": "OU-NUC-011",
+  "title": "Nuclear-structure and radiative corrections to superallowed 0⁺→0⁺ β decays",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Compute from first principles, with reliable uncertainties, the isospin-symmetry-breaking correction δ_C and the nuclear-structure-dependent radiative correction δ_NS for superallowed Fermi β decays, which together limit the extraction of V_ud and the test of first-row CKM unitarity.",
+    "formal": "Determine $\\delta_C$ and $\\delta_{NS}$ entering $\\mathcal{F}t = ft(1+\\delta_R')(1+\\delta_{NS}-\\delta_C)$ for the 15 best-measured transitions with uncertainties below $10^{-4}$, using ab initio nuclear methods with consistent electroweak currents."
+  },
+  "definitions": [
+    "ft value: product of the statistical rate function and the partial half-life."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Superallowed decays provide the most precise value of V_ud; a deficit in |V_ud|²+|V_us|²+|V_ub|² (the Cabibbo-angle anomaly) depends on these nuclear corrections.",
+  "references": [
+    {
+      "citation": "I. S. Towner and J. C. Hardy, Improved calculation of the isospin-symmetry-breaking corrections to superallowed Fermi β decay, Phys. Rev. C 77, 025501 (2008)",
+      "arxiv": "0710.3181",
+      "role": "partial-result",
+      "arxiv_title": "An improved calculation of the isospin-symmetry-breaking corrections to superallowed Fermi beta decay"
+    },
+    {
+      "citation": "C.-Y. Seng, M. Gorchtein, H. H. Patel and M. J. Ramsey-Musolf, Reduced hadronic uncertainty in the determination of V_ud, Phys. Rev. Lett. 121, 241804 (2018)",
+      "arxiv": "1807.10197",
+      "role": "partial-result",
+      "arxiv_title": "Reduced hadronic uncertainty in the determination of $V_{ud}$"
+    },
+    {
+      "citation": "J. C. Hardy and I. S. Towner, Superallowed 0+→0+ nuclear β decays: 2020 critical survey, with implications for V_ud and CKM unitarity, Phys. Rev. C 102, 045501 (2020)",
+      "doi": "10.1103/PhysRevC.102.045501",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: δ_C values are model dependent (shell model with Woods–Saxon vs Hartree–Fock radial functions, density-functional approaches), and δ_NS was recently revised with increased uncertainty; ab initio calculations are beginning. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Shell-model calculations of δ_C depend on phenomenological radial wavefunctions."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "shell model",
+    "ab initio many-body methods",
+    "dispersion relations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-110",
+    "OU-NUC-037"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: limits a precision test of electroweak universality (CKM unitarity).",
+  "points": {
+    "value": 600,
+    "rationale": "Precisely posed nuclear-theory subproblem with direct impact on a Standard Model test."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "OU-STR-023",
+  "title": "Background independence of closed string field theory beyond infinitesimal deformations",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Closed string field theory (CSFT) is formulated around a chosen two-dimensional worldsheet conformal field theory, i.e. a chosen classical background. Show that CSFTs built on different conformal backgrounds — including backgrounds not connected by exactly marginal deformations, and at the full quantum level — are related by field redefinitions, so that the theory is one theory with many classical solutions rather than a family of theories, or else identify precisely what obstructs such a statement.",
+    "formal": "Let $S_{\\mathcal{C}}[\\Psi]$ be the quantum Batalin–Vilkovisky master action of CSFT built on a $c=26$ (or super-) CFT $\\mathcal{C}$, satisfying $\\tfrac12\\{S,S\\}+\\hbar\\Delta S=0$. For two CFTs $\\mathcal{C},\\mathcal{C}'$ where $\\mathcal{C}'$ corresponds to a classical solution $\\Psi_0$ of $S_{\\mathcal{C}}$, show there is a (possibly non-local) canonical transformation $\\Psi\\mapsto\\Psi'(\\Psi)$ with $S_{\\mathcal{C}}[\\Psi_0+\\Psi]=S_{\\mathcal{C}'}[\\Psi'(\\Psi)]+\\text{const}$, for finite (not only infinitesimal) separations in the space of 2D field theories."
+  },
+  "definitions": [
+    "Closed string field theory: a gauge-invariant field theory of closed strings whose action is built from string vertices — sections of the moduli spaces of punctured Riemann surfaces with local coordinates — satisfying the BV master equation.",
+    "Background independence (here): equivalence, by field redefinition, of string field theories formulated around different solutions."
+  ],
+  "assumptions": [
+    "Bosonic, heterotic or type II CSFT with vertices satisfying the geometric master equation.",
+    "The target backgrounds are described by worldsheet CFTs (compact or non-compact)."
+  ],
+  "physical_interpretation": "If string theory is a single theory with a landscape of vacua, its field-theoretic formulation should not depend on which vacuum is used to write it. Establishing this is a precondition for regarding CSFT as a non-perturbative definition, and for studying transitions between vacua.",
+  "references": [
+    {
+      "citation": "B. Zwiebach, Closed string field theory: Quantum action and the BV master equation, Nucl. Phys. B 390 (1993) 33",
+      "arxiv": "hep-th/9206084",
+      "role": "original",
+      "arxiv_title": "Closed String Field Theory: Quantum Action and the BV Master Equation"
+    },
+    {
+      "citation": "A. Sen, B. Zwiebach, A proof of local background independence of classical closed string field theory, Nucl. Phys. B 414 (1994) 649",
+      "arxiv": "hep-th/9307088",
+      "role": "partial-result",
+      "arxiv_title": "A Proof of Local Background Independence of Classical Closed String Field Theory"
+    },
+    {
+      "citation": "A. Sen, B. Zwiebach, Quantum background independence of closed string field theory, Nucl. Phys. B 423 (1994) 580",
+      "arxiv": "hep-th/9311009",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Background Independence of Closed String Field Theory"
+    },
+    {
+      "citation": "C. de Lacroix, H. Erbin, S. P. Kashyap, A. Sen, M. Verma, Closed superstring field theory and its applications, Int. J. Mod. Phys. A 32 (2017) 1730021",
+      "arxiv": "1703.06410",
+      "role": "review",
+      "arxiv_title": "Closed Superstring Field Theory and its Applications"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Local background independence (for backgrounds related by marginal deformations, at the classical and then quantum level) was proved by Sen and Zwiebach in the 1990s. A general statement for finitely separated backgrounds, and a clear understanding of whether CSFT can describe backgrounds with different asymptotics, is not available (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Local (infinitesimal) background independence of classical and quantum CSFT (Sen–Zwiebach).",
+    "Complete BV formulation of heterotic and type II superstring field theory (Sen and collaborators), making the question well posed for superstrings."
+  ],
+  "known_limitations": [
+    "CSFT vertices are only explicitly known in limited forms; finite deformations require control of the full non-polynomial action.",
+    "Backgrounds with different asymptotic structure (e.g. different dimensions or cosmological constant) may not be reachable in a fixed field space.",
+    "Convergence of the string field theory action and of field redefinitions is not established."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical proof (or precise counterexample) reviewed by string field theory experts."
+  },
+  "tools": [
+    "BV formalism",
+    "homotopy algebras (L-infinity)",
+    "moduli spaces of Riemann surfaces",
+    "conformal field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-013",
+    "OU-QG-036",
+    "OU-STR-024"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "String theory's claim to be a unified quantum theory of gravity relies on its being a single theory; a background-independent formulation is one of the main missing foundations. Resolution would not by itself select a vacuum.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing structural problem in the foundations of string theory; partial (local) results exist."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

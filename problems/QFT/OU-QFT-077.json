@@ -1,0 +1,88 @@
+{
+  "id": "OU-QFT-077",
+  "title": "Renormalized ⟨φ²⟩ and stress tensor of a scalar field on Schwarzschild via mode-sum regularization",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the renormalized vacuum polarization ⟨φ²⟩_ren and the renormalized stress-energy tensor ⟨T_μν⟩_ren of a massless, minimally or conformally coupled scalar field on the Schwarzschild exterior in the Hartle–Hawking and Boulware states, using a point-splitting mode-sum method (e.g. the pragmatic mode-sum regularization of Levi and Ori), and reproduce Candelas's horizon value for ⟨φ²⟩ in the Hartle–Hawking state together with the expected asymptotic behaviour.",
+    "formal": "For the conformally coupled massless scalar on Schwarzschild with mass $M$, compute $\\langle\\phi^2\\rangle_{HH}(r)$ for $2M\\le r\\le 20M$ with stated accuracy and verify $\\langle\\phi^2\\rangle_{HH}(2M)=\\frac{1}{192\\pi^2M^2}$ and $\\langle\\phi^2\\rangle_{HH}(r)\\to\\frac{1}{768\\pi^2M^2}$ as $r\\to\\infty$; compute $\\langle T^\\mu{}_\\nu\\rangle$ and verify conservation and the trace anomaly numerically."
+  },
+  "definitions": [
+    "Hartle–Hawking state: the state regular on both horizons, thermal at the Hawking temperature 1/(8πM).",
+    "Boulware state: the state empty at past and future null infinity relative to static observers, singular on the horizon."
+  ],
+  "assumptions": [
+    "Hadamard point-splitting renormalization with standard conventions for finite renormalization ambiguities."
+  ],
+  "physical_interpretation": "The renormalized stress tensor sources the semiclassical back-reaction on black hole geometries and quantifies vacuum polarization near horizons.",
+  "references": [
+    {
+      "citation": "P. Candelas, Vacuum polarization in Schwarzschild spacetime, Phys. Rev. D 21 (1980) 2185",
+      "doi": "10.1103/PhysRevD.21.2185",
+      "role": "original"
+    },
+    {
+      "citation": "A. Levi and A. Ori, Pragmatic mode-sum regularization method for semiclassical black-hole spacetimes, Phys. Rev. D 91 (2015) 104028",
+      "arxiv": "1503.02810",
+      "role": "original",
+      "arxiv_title": "Pragmatic mode-sum regularization method for semiclassical black-hole spacetimes"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Quantum fields in curved spacetime, Phys. Rept. 574 (2015) 1",
+      "arxiv": "1401.2026",
+      "role": "background",
+      "arxiv_title": "Quantum fields in curved spacetime"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results; objective is an independent reproducible computation with error control."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic horizon and asymptotic values provide checks; the Page approximation gives a closed-form comparison for the conformal field."
+  ],
+  "known_limitations": [
+    "Mode sums converge slowly near the horizon; numerical errors must be quantified."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "ODE solvers",
+    "mode-sum regularization",
+    "high-precision arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-024",
+    "OU-XT-001",
+    "OU-BHQI-007"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Directly relevant to semiclassical gravity: the computed stress tensor is the source term in the semiclassical Einstein equations near black holes.",
+  "points": {
+    "value": 150,
+    "rationale": "Mid D range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

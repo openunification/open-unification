@@ -1,0 +1,74 @@
+{
+  "id": "OU-STR-096",
+  "title": "Integrability beyond the planar limit in N=4 super-Yang–Mills",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Integrability of $\\mathcal{N}=4$ SYM is a planar phenomenon. Determine whether $1/N$ corrections to the spectrum and correlators can be computed by integrability methods (e.g. by gluing hexagons on higher-genus surfaces), and whether any integrable structure survives at finite $N$.",
+    "formal": "Develop a systematic method computing $\\Delta(g,N)=\\sum_{k\\ge0}N^{-2k}\\Delta_k(g)$ or genus-$k$ correlators from integrable building blocks, verified against perturbative non-planar data, and determine whether the procedure terminates or converges."
+  },
+  "definitions": [
+    "Non-planar corrections; handles on the string worldsheet; hexagonalization."
+  ],
+  "assumptions": [
+    "$SU(N)$ $\\mathcal{N}=4$ SYM."
+  ],
+  "physical_interpretation": "Finite-$N$ physics includes quantum gravity effects in the bulk; integrability there would be remarkable.",
+  "references": [
+    {
+      "citation": "T. Bargheer, J. Caetano, T. Fleury, S. Komatsu, P. Vieira, Handling handles: nonplanar integrability in N=4 supersymmetric Yang-Mills theory, Phys. Rev. Lett. 121 (2018) 231602",
+      "arxiv": "1711.05326",
+      "role": "original",
+      "arxiv_title": "Handling Handles: Nonplanar Integrability in $\\mathcal{N}=4$ Supersymmetric Yang-Mills Theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Torus-level correlators have been reproduced in some cases by gluing hexagons, with subtleties from moduli-space integration; the general status is unclear (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Genus-one checks via hexagonalization."
+  ],
+  "known_limitations": [
+    "Integrability may genuinely fail at finite $N$ (level crossing between multi-trace states)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Results checked against perturbation theory, expert review."
+  },
+  "tools": [
+    "integrability",
+    "moduli spaces of Riemann surfaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-094",
+    "OU-STR-090"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Open programme on whether integrability extends to finite N."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

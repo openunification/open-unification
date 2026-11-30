@@ -1,0 +1,83 @@
+{
+  "id": "OU-QF-050",
+  "title": "Assumption-minimal tests of generalized (Spekkens) contextuality",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Spekkens' generalized noncontextuality applies to preparations, transformations and unsharp measurements and is equivalent to the existence of a nonnegative quasi-probability representation. Experimental tests must deal with the fact that real procedures never exactly satisfy the required operational equivalences, and rely on assumptions such as tomographic completeness of the procedures used. Open: develop tests that remove or minimize the tomographic-completeness assumption, characterize exactly which prepare-and-measure scenarios admit contextuality proofs, and relate this to simplex-embeddability of generalized probabilistic theories.",
+    "formal": "For a prepare-and-measure scenario with operational equivalences $\\mathcal O$, characterize the set of data tables that admit a noncontextual model, and find a test whose conclusion is robust to an unknown deviation of the fitted GPT from the true one, with explicit error bounds."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Makes contextuality claims experimentally sound beyond idealizations.",
+  "references": [
+    {
+      "citation": "R. W. Spekkens, Contextuality for preparations, transformations, and unsharp measurements, Phys. Rev. A 71 (2005) 052108",
+      "arxiv": "quant-ph/0406166",
+      "role": "original",
+      "arxiv_title": "Contextuality for preparations, transformations, and unsharp measurements"
+    },
+    {
+      "citation": "R. W. Spekkens, Negativity and contextuality are equivalent notions of nonclassicality, Phys. Rev. Lett. 101 (2008) 020401",
+      "arxiv": "0710.5549",
+      "role": "original",
+      "arxiv_title": "Negativity and contextuality are equivalent notions of nonclassicality"
+    },
+    {
+      "citation": "M. D. Mazurek, M. F. Pusey, R. Kunjwal, K. J. Resch, R. W. Spekkens, An experimental test of noncontextuality without unphysical idealizations, Nat. Commun. 7 (2016) ncomms11780",
+      "arxiv": "1505.06244",
+      "role": "partial-result",
+      "arxiv_title": "An experimental test of noncontextuality without unwarranted idealizations"
+    },
+    {
+      "citation": "D. Schmid, J. H. Selby, E. Wolfe, R. Kunjwal, R. W. Spekkens, Characterization of noncontextuality in the framework of generalized probabilistic theories, PRX Quantum 2 (2021) 010331",
+      "arxiv": "1911.10386",
+      "role": "partial-result",
+      "arxiv_title": "The Characterization of Noncontextuality in the Framework of Generalized Probabilistic Theories"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: noncontextuality is characterized via simplex embedding and experiments with secondary procedures exist; assumption-minimal tests remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "linear programming",
+    "GPT fitting"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-046",
+    "OU-QF-051"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: a structural question in quantum foundations with no direct bearing on unifying the interactions.",
+  "points": {
+    "value": 450,
+    "rationale": "Concrete methodological subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

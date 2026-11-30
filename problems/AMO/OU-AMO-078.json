@@ -1,0 +1,79 @@
+{
+  "id": "OU-AMO-078",
+  "title": "Mechanism of modified chemical reactivity under vibrational strong coupling in optical cavities",
+  "category": "AMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Establish whether and by what mechanism collective vibrational strong coupling of molecules to an infrared cavity mode, without external driving, changes thermally activated chemical reaction rates and selectivities as reported experimentally, reconciling the experiments with theoretical arguments that collective coupling of N ~ 10⁶–10¹⁰ molecules should leave single-molecule reaction rates essentially unchanged in the thermodynamic limit.",
+    "formal": "For $N$ molecules each with reaction coordinate coupled to one cavity mode with collective Rabi splitting $\\Omega_R = g\\sqrt N$ fixed, determine whether the rate $k(N,\\omega_c)$ satisfies $\\lim_{N\\to\\infty}[k(N,\\omega_c)-k_0] \\ne 0$ at resonance $\\omega_c \\approx \\omega_{\\rm vib}$, within transition-state or quantum rate theory including dark states and dissipation."
+  },
+  "definitions": [
+    "Vibrational strong coupling: Rabi splitting exceeding the linewidths of the cavity and molecular vibration."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "If confirmed, cavity vacuum fields would be a new knob on chemistry; if not, the experimental reports need reassessment.",
+  "references": [
+    {
+      "citation": "A. Thomas et al., Tilting a ground-state reactivity landscape by vibrational strong coupling, Science 363, 615 (2019)",
+      "doi": "10.1126/science.aau7742",
+      "role": "original"
+    },
+    {
+      "citation": "F. J. Garcia-Vidal, C. Ciuti, T. W. Ebbesen, Manipulating matter by strong coupling to vacuum fields, Science 373, eabd0336 (2021)",
+      "doi": "10.1126/science.abd0336",
+      "role": "review"
+    },
+    {
+      "citation": "J. Galego, C. Climent, F. J. Garcia-Vidal, J. Feist, Cavity Casimir-Polder forces and their effects in ground-state chemical reactivity, Phys. Rev. X 9, 021057 (2019)",
+      "arxiv": "1807.10846",
+      "role": "partial-result",
+      "arxiv_title": "Cavity Casimir-Polder forces and their effects in ground state chemical reactivity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several reported rate changes have not been reproduced by independent groups; no theory has an accepted collective mechanism. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Experimental reproducibility is contested."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the full experimental and theoretical literature; claims remain provisional until independent expert acceptance and, where relevant, independent experimental confirmation."
+  },
+  "tools": [
+    "cavity QED",
+    "quantum rate theory",
+    "molecular dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-073"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect at most: a question about collective light–matter coupling, with no direct bearing on fundamental physics.",
+  "points": {
+    "value": 1200,
+    "rationale": "Prominent contested open problem at the AMO–chemistry interface."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

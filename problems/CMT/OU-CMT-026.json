@@ -1,0 +1,89 @@
+{
+  "id": "OU-CMT-026",
+  "title": "Continuous Mott metal-insulator transition from a Fermi liquid to a spin liquid",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish whether a bandwidth-controlled Mott transition at fixed electron density can be continuous in two dimensions, connecting a Fermi liquid to a quantum spin liquid with a spinon Fermi surface, and determine its universal transport signatures such as a universal resistivity jump.",
+    "formal": "For a half-filled two-dimensional Hubbard-type model on a frustrated lattice, determine whether the transition at $U=U_c$ from a metal with quasiparticle residue $Z$ to a Mott insulator is continuous with $Z\\to 0$ and a spinon Fermi surface persisting across it, and compute the predicted universal resistivity at criticality."
+  },
+  "definitions": [
+    "Bandwidth-tuned Mott transition: transition driven by $U/W$ at fixed filling.",
+    "Spinon Fermi surface: gapless neutral fermionic excitations of a spin liquid."
+  ],
+  "assumptions": [
+    "Two dimensions; strong geometric frustration suppressing magnetism."
+  ],
+  "physical_interpretation": "A transition at which a Fermi surface persists while charge localizes; recently probed in moiré semiconductors.",
+  "references": [
+    {
+      "citation": "T. Senthil, Theory of a continuous Mott transition in two dimensions, Phys. Rev. B 78 (2008) 045109",
+      "arxiv": "0804.1555",
+      "role": "original",
+      "arxiv_title": "Theory of a continuous Mott transition in two dimensions"
+    },
+    {
+      "citation": "T. Li et al., Continuous Mott transition in semiconductor moiré superlattices, Nature 597 (2021) 350",
+      "arxiv": "2103.09779",
+      "role": "partial-result",
+      "arxiv_title": "Continuous Mott transition in semiconductor moiré superlattices"
+    },
+    {
+      "citation": "F. Wu, T. Lovorn, E. Tutuc, A. H. MacDonald, Hubbard model physics in transition metal dichalcogenide moiré bands, Phys. Rev. Lett. 121 (2018) 026402",
+      "arxiv": "1804.03151",
+      "role": "background",
+      "arxiv_title": "Hubbard model physics in transition metal dichalcogenide moiré bands"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; moiré experiments report continuous transitions, but their identification with the spinon-Fermi-surface scenario is unconfirmed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Parton gauge theory predicting a universal resistivity jump."
+  ],
+  "known_limitations": [
+    "Disorder and magnetic order at the lowest temperatures complicate experiments."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "parton gauge theory",
+    "DMFT",
+    "moiré transport"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-024",
+    "OU-CMT-032",
+    "OU-CMT-033"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem with experimental tests."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

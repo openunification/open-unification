@@ -1,0 +1,86 @@
+{
+  "id": "OU-GEO-041",
+  "title": "Boundedness of Calabi–Yau threefolds: finiteness of topological types",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Is the number of topological (or deformation) types of compact Calabi–Yau threefolds finite? Hundreds of millions of examples are known from toric hypersurfaces (Kreuzer–Skarke) and complete intersections, with Hodge numbers in a bounded range, but no general finiteness theorem is known. Gross proved finiteness for elliptically fibred Calabi–Yau threefolds up to birational equivalence. Prove or disprove boundedness for all Calabi–Yau threefolds.",
+    "formal": "Show that there exists $N$ such that the set of diffeomorphism (or deformation) classes of simply connected compact Kähler threefolds $X$ with $K_X\\cong\\mathcal{O}_X$ and $h^{1,0}=h^{2,0}=0$ is finite, or that the families of such threefolds are bounded (parametrized by finitely many algebraic families); equivalently in the algebraic category, prove boundedness of the corresponding moduli up to deformation."
+  },
+  "definitions": [
+    "Bounded: all members appear as fibres of finitely many flat families over schemes of finite type."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Each Calabi–Yau threefold gives a family of four-dimensional string vacua; finiteness bears on whether the geometric part of the string landscape is finite.",
+  "references": [
+    {
+      "citation": "M. Kreuzer and H. Skarke, Complete classification of reflexive polyhedra in four dimensions, Adv. Theor. Math. Phys. 4, 1209 (2000)",
+      "arxiv": "hep-th/0002240",
+      "role": "original",
+      "arxiv_title": "Complete classification of reflexive polyhedra in four dimensions"
+    },
+    {
+      "citation": "M. Gross, A finiteness theorem for elliptic Calabi–Yau threefolds, Duke Math. J. 74, 271 (1994)",
+      "arxiv": "alg-geom/9305002",
+      "role": "partial-result",
+      "arxiv_title": "A Finiteness Theorem for Elliptic Calabi-Yau Threefolds"
+    },
+    {
+      "citation": "V. V. Batyrev, Dual polyhedra and mirror symmetry for Calabi–Yau hypersurfaces in toric varieties, J. Algebraic Geom. 3, 493 (1994)",
+      "arxiv": "alg-geom/9310003",
+      "role": "original",
+      "arxiv_title": "Dual Polyhedra and Mirror Symmetry for Calabi-Yau Hypersurfaces in Toric Varieties"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Finiteness is known for elliptic Calabi–Yau threefolds up to birational equivalence (Gross), and for toric hypersurfaces by construction; the general question is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Boundedness of elliptically fibred Calabi–Yau threefolds (Gross; later refinements including Birkar–Di Cerbo–Svaldi).",
+    "All known examples satisfy h^{1,1}+h^{2,1} ≤ 502."
+  ],
+  "known_limitations": [
+    "Unlike Fano varieties, Calabi–Yau varieties have no natural ample bundle to bound degree."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "birational geometry",
+    "minimal model program",
+    "toric geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-005",
+    "OU-GEO-042"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Bears on the size and structure of the space of string compactifications; finiteness would not single out a vacuum.",
+  "points": {
+    "value": 2500,
+    "rationale": "Field-recognized open question in algebraic geometry with string-landscape significance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

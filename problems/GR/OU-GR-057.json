@@ -1,0 +1,86 @@
+{
+  "id": "OU-GR-057",
+  "title": "Existence of a regular asymptotically flat vacuum black lens in five dimensions",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether there exists a regular (free of conical singularities, closed timelike curves and naked singularities) asymptotically flat, stationary vacuum black hole in five dimensions whose horizon cross-section is a lens space L(p,q) with p ≥ 2. Such solutions exist in supergravity with Maxwell fields, but known vacuum constructions have pathologies.",
+    "formal": "Determine whether there is a stationary, asymptotically flat solution of $R_{\\mu\\nu}=0$ on a five-manifold with isometry group containing $\\mathbb{R}\\times U(1)^2$, with smooth non-degenerate horizon $H\\cong L(p,q)$, $p\\ge2$, and globally regular domain of outer communication."
+  },
+  "definitions": [
+    "Lens space L(p,q): the quotient of $S^3$ by a free $\\mathbb{Z}_p$ action."
+  ],
+  "assumptions": [
+    "Five-dimensional vacuum; biaxisymmetry may be assumed."
+  ],
+  "physical_interpretation": "Would show that horizon topology in five dimensions is genuinely richer than $S^3$ and $S^1\\times S^2$ even without matter.",
+  "references": [
+    {
+      "citation": "H. K. Kunduri, J. Lucietti, A supersymmetric black lens, Phys. Rev. Lett. 113 (2014) 211101",
+      "arxiv": "1408.6083",
+      "role": "partial-result",
+      "arxiv_title": "A supersymmetric black lens"
+    },
+    {
+      "citation": "Y. Chen, E. Teo, A rotating black lens solution in five dimensions, Phys. Rev. D 78 (2008) 064062",
+      "arxiv": "0808.0587",
+      "role": "partial-result",
+      "arxiv_title": "A rotating black lens solution in five dimensions"
+    },
+    {
+      "citation": "S. Hollands, S. Yazadjiev, Uniqueness theorem for 5-dimensional black holes with two axial Killing fields, Commun. Math. Phys. 283 (2008) 749",
+      "arxiv": "0707.2775",
+      "role": "background",
+      "arxiv_title": "Uniqueness theorem for 5-dimensional black holes with two axial Killing fields"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Supersymmetric black lenses exist in five-dimensional minimal supergravity (Kunduri–Lucietti); vacuum candidates obtained by inverse scattering (Chen–Teo and later work) have conical singularities or closed timelike curves for all parameter values examined (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Supersymmetric black lens (Kunduri–Lucietti 2014).",
+    "Vacuum rotating black lens with unavoidable pathologies in its parameter family (Chen–Teo 2008)."
+  ],
+  "known_limitations": [
+    "Existence or non-existence may require a global analysis of the regularity conditions of inverse-scattering solutions."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "Belinski–Zakharov inverse scattering",
+    "rod structure analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-056",
+    "OU-GR-081"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: probes the topology of higher-dimensional black holes relevant to string-theoretic constructions; no direct bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Sharp existence question in a well-studied setting."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

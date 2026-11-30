@@ -1,0 +1,65 @@
+{
+  "id": "OU-AMO-101",
+  "title": "Benchmark: Thomas–Fermi chemical potential of a harmonically trapped condensate",
+  "category": "AMO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce from the Gross–Pitaevskii energy functional in the Thomas–Fermi limit (kinetic energy neglected) that the chemical potential of N bosons with scattering length a in an isotropic harmonic trap of frequency ω is μ = (ħω/2)(15Na/a_ho)^{2/5}, with a_ho = √(ħ/mω), and the corresponding Thomas–Fermi radius and energy per particle E/N = 5μ/7.",
+    "formal": "With $n(\\mathbf r) = \\max\\{0, [\\mu - \\tfrac12 m\\omega^2r^2]/g\\}$, $g = 4\\pi\\hbar^2a/m$ and $\\int n = N$, show $\\mu = \\frac{\\hbar\\omega}{2}\\left(\\frac{15Na}{a_{ho}}\\right)^{2/5}$ and $E/N = \\frac57\\mu$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The Thomas–Fermi profile describes large condensates and is the standard check of GPE codes.",
+  "references": [
+    {
+      "citation": "F. Dalfovo, S. Giorgini, L. P. Pitaevskii, S. Stringari, Theory of Bose-Einstein condensation in trapped gases, Rev. Mod. Phys. 71, 463 (1999)",
+      "arxiv": "cond-mat/9806038",
+      "role": "review",
+      "arxiv_title": "Theory of Bose-Einstein condensation in trapped gases"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic or numerical reproduction of the stated established result with explicit assumptions; reproducing it is not a discovery."
+  },
+  "tools": [
+    "SymPy",
+    "GPE solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-053",
+    "OU-AMO-048"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: elementary cold-atom benchmark.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

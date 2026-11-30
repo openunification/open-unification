@@ -1,0 +1,79 @@
+{
+  "id": "OU-QF-081",
+  "title": "Classical limit of chaotic quantum systems and the role of decoherence",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "For classically chaotic systems, quantum expectation values follow classical trajectories only up to the Ehrenfest time, which grows only logarithmically in $1/\\hbar$; Zurek and Paz argued that, without decoherence, macroscopic chaotic bodies would quickly show non-classical behaviour, and that weak environmental coupling restores the classical (Liouville) description. Open: prove uniform-in-time quantum–classical correspondence for chaotic systems under weak decoherence, with explicit dependence on $\\hbar$, coupling strength and Lyapunov exponents, and clarify the order of the limits $\\hbar\\to0$, $t\\to\\infty$ and vanishing coupling.",
+    "formal": "For a quantized chaotic map or flow with Lyapunov exponent $\\lambda$ and Lindbladian decoherence of strength $D$, show $\\sup_{t\\ge0}\\|W_t^{\\hbar,D}-\\rho^{\\rm cl}_t*G_{\\hbar,D}\\|\\to0$ as $\\hbar\\to0$ for fixed $D>0$ in a suitable norm on Wigner functions $W$, with explicit rates, and characterize the regime $D\\to0$ jointly with $\\hbar\\to0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether decoherence is needed for classical behaviour of chaotic macroscopic systems.",
+  "references": [
+    {
+      "citation": "W. H. Zurek, J. P. Paz, Decoherence, chaos, and the second law, Phys. Rev. Lett. 72 (1994) 2508",
+      "arxiv": "gr-qc/9402006",
+      "role": "original",
+      "arxiv_title": "Decoherence, Chaos, and the Second Law"
+    },
+    {
+      "citation": "S. Habib, K. Shizume, W. H. Zurek, Decoherence, chaos, and the correspondence principle, Phys. Rev. Lett. 80 (1998) 4361",
+      "arxiv": "quant-ph/9803042",
+      "role": "partial-result",
+      "arxiv_title": "Decoherence, Chaos, and the Correspondence Principle"
+    },
+    {
+      "citation": "W. H. Zurek, Decoherence, einselection, and the quantum origins of the classical, Rev. Mod. Phys. 75 (2003) 715",
+      "arxiv": "quant-ph/0105127",
+      "role": "review",
+      "arxiv_title": "Decoherence, einselection, and the quantum origins of the classical"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: numerical and heuristic evidence plus rigorous results for specific maps; no general theorem. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "semiclassical analysis",
+    "open quantum systems",
+    "ergodic theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-078",
+    "OU-QF-082"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: recovery of classical dynamics from quantum theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Mathematically precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

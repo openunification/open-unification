@@ -1,0 +1,62 @@
+{
+  "id": "OU-QIC-086",
+  "title": "Two-way assisted quantum capacity of the thermal-loss channel",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the two-way (LOCC-assisted) quantum and secret-key capacities of the bosonic thermal-loss channel with transmissivity eta and thermal noise n_bar. For the pure-loss channel the capacity is -log2(1 - eta) (Pirandola–Laurenza–Ottaviani–Banchi), but for thermal noise the known upper and lower bounds do not coincide.",
+    "formal": "Compute $Q_2(\\mathcal L_{\\eta,\\bar n})=K(\\mathcal L_{\\eta,\\bar n})$; known: $-\\log_2[(1-\\eta)\\eta^{\\bar n}]-h(\\bar n)\\ge K\\ge -\\log_2(1-\\eta)-h(\\bar n)$, $h(x)=(x+1)\\log_2(x+1)-x\\log_2x$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Sets the ultimate rate of quantum key distribution and entanglement distribution over realistic optical fibers without repeaters.",
+  "references": [
+    {
+      "citation": "S. Pirandola, R. Laurenza, C. Ottaviani, L. Banchi, Fundamental limits of repeaterless quantum communications, Nat. Commun. 8 (2017) 15043",
+      "arxiv": "1510.08863",
+      "arxiv_title": "Fundamental Limits of Repeaterless Quantum Communications",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Bounds have been refined but do not coincide for nonzero thermal noise. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-084",
+    "OU-QIC-085"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum Shannon theory sets operational limits on information in quantum systems; it bears on fundamental physics mainly through entropy inequalities that are also used in black-hole and holographic arguments, not as a route to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Concrete, well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

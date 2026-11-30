@@ -1,0 +1,99 @@
+{
+  "id": "OU-DYN-023",
+  "title": "Long-term stability of the Solar System",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine, with mathematical rigour, whether the planets of the Solar System (Newtonian model, possibly with general-relativistic corrections) remain on bounded, collision-free and non-crossing orbits for the remaining lifetime of the Sun (about 5 Gyr) for initial data compatible with observations, and quantify the probability of instability.",
+    "formal": "For the Newtonian $(1+8)$-body Hamiltonian $H=H_{\\rm Kep}+\\epsilon H_1$ with observed masses and initial data in an observational uncertainty set $\\mathcal{O}$, determine the measure of the subset of $\\mathcal{O}$ whose orbits keep all eccentricities below orbit-crossing values and no close encounters occur for $|t|\\le 5\\,\\mathrm{Gyr}$ (or for all time)."
+  },
+  "definitions": [
+    "Stability in the sense of Laplace–Lagrange (bounded semi-major axes, small eccentricities and inclinations); Lyapunov time of the inner planets ≈ 5 Myr."
+  ],
+  "assumptions": [
+    "Point-mass Newtonian model with secular relativistic precession; neglect of solar mass loss and tides at leading order."
+  ],
+  "physical_interpretation": "The oldest problem of dynamical astronomy: whether our planetary system is stable is a question about the limits of determinism in classical mechanics.",
+  "references": [
+    {
+      "citation": "J. Laskar, Is the Solar System stable?, Progress in Mathematical Physics 66 (2013) 239–270 (Séminaire Poincaré)",
+      "arxiv": "1209.5996",
+      "role": "review"
+    },
+    {
+      "citation": "J. Laskar, M. Gastineau, Existence of collisional trajectories of Mercury, Mars and Venus with the Earth, Nature 459 (2009) 817–819",
+      "doi": "10.1038/nature08096",
+      "role": "partial-result"
+    },
+    {
+      "citation": "K. Batygin, G. Laughlin, On the dynamical stability of the solar system, Astrophys. J. 683 (2008) 1207–1216",
+      "arxiv": "0804.1946",
+      "role": "partial-result"
+    },
+    {
+      "citation": "R. E. Zeebe, Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System, Astrophys. J. 811 (2015) 9",
+      "arxiv": "1508.04518",
+      "role": "partial-result"
+    },
+    {
+      "citation": "D. S. Abbot, D. M. Hernandez, S. Hadden, R. J. Webber, G. P. Afentakis, J. Weare, Simple physics and integrators accurately reproduce Mercury instability statistics, Astrophys. J. 944 (2023) 190",
+      "arxiv": "2212.14844",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Numerical integrations show the inner Solar System is chaotic with Lyapunov time ~5 Myr and about a 1% probability of Mercury's destabilization within 5 Gyr; no rigorous result covers realistic masses and times. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Arnold's theorem (Herman–Féjoz, Chierchia–Pinzari): positive-measure invariant tori for sufficiently small planetary masses.",
+    "Large ensembles: ~1% Mercury instability probability (Laskar–Gastineau 2009; Abbot et al. 2023).",
+    "Identification of the g1–g5 secular resonance as the main destabilization route."
+  ],
+  "known_limitations": [
+    "Rigorous KAM thresholds are far below actual planetary masses; the system is not in a KAM regime for the inner planets."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "KAM theory",
+    "Nekhoroshev theory",
+    "symplectic integrators",
+    "secular perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-024",
+    "OU-DYN-025",
+    "OU-DYN-026",
+    "OU-DYN-027"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: a classical-mechanics problem; general relativity enters only as a small correction that substantially affects Mercury's instability probability.",
+  "points": {
+    "value": 6000,
+    "rationale": "Field-defining historical problem of celestial mechanics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

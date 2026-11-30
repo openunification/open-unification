@@ -1,0 +1,95 @@
+{
+  "id": "OU-ASTRO-103",
+  "title": "Origin of magnetar magnetic fields",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine how magnetars acquire surface dipole fields of $10^{14}$–$10^{15}$ G (and possibly stronger internal toroidal fields): by dynamo action in rapidly rotating or convective protoneutron stars, by the magnetorotational instability, by flux conservation from strongly magnetized progenitors (fossil fields, possibly from stellar mergers), or otherwise, consistent with magnetar birth rates, spin periods and supernova-remnant energetics.",
+    "formal": "Identify the amplification mechanism and its parameter space (protoneutron-star rotation period $P_0$, convective Rossby number $\\mathrm{Ro}$, progenitor flux $\\Phi_\\star$) yielding dipole fields $B_{\\rm d}\\gtrsim10^{14}$ G at a rate compatible with magnetars being $\\sim10\\%$ or more of neutron-star births, and consistent with the absence of excess kinetic energy ($\\lesssim10^{51}$ erg) in magnetar-hosting supernova remnants."
+  },
+  "definitions": [
+    "Magnetar: neutron star whose emission is powered by magnetic-field decay."
+  ],
+  "assumptions": [
+    "Flux freezing; convective dynamo theory."
+  ],
+  "physical_interpretation": "Magnetars are the most magnetic objects known and candidate engines of FRBs, superluminous supernovae and GRBs.",
+  "references": [
+    {
+      "citation": "R. C. Duncan and C. Thompson, Formation of very strongly magnetized neutron stars: implications for gamma-ray bursts, Astrophys. J. Lett. 392 (1992) L9",
+      "doi": "10.1086/186413",
+      "role": "original"
+    },
+    {
+      "citation": "V. M. Kaspi and A. M. Beloborodov, Magnetars, Ann. Rev. Astron. Astrophys. 55 (2017) 261",
+      "arxiv": "1703.00068",
+      "role": "review",
+      "arxiv_title": "Magnetars"
+    },
+    {
+      "citation": "R. Raynaud, J. Guilet, H.-T. Janka, T. Gastine, Magnetar formation through a convective dynamo in protoneutron stars, Sci. Adv. 6 (2020) eaay2732",
+      "arxiv": "2003.06662",
+      "role": "partial-result",
+      "arxiv_title": "Magnetar formation through a convective dynamo in protoneutron stars"
+    },
+    {
+      "citation": "R. Turolla, S. Zane, A. L. Watts, Magnetars: the physics behind observations, Rep. Prog. Phys. 78 (2015) 116901",
+      "arxiv": "1507.02924",
+      "role": "review",
+      "arxiv_title": "Magnetars: the physics behind observations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; dynamo simulations reach magnetar-strength fields for fast rotation, but the fossil-field channel is not excluded. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Convective dynamo simulations producing $10^{15}$ G fields."
+  ],
+  "known_limitations": [
+    "Supernova remnant energetics argue against millisecond initial periods for many magnetars."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "MHD dynamo simulations",
+    "population studies"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-007",
+    "OU-ASTRO-035",
+    "OU-ASTRO-104",
+    "OU-ASTRO-105"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: extreme-field astrophysics; magnetar fields exceed the QED critical field and so test QED in strong fields, a modest link to fundamental physics.",
+  "points": {
+    "value": 2000,
+    "rationale": "Recognized major open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-047",
+  "title": "Existence of compact G2-holonomy manifolds with isolated conical singularities",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Realistic M-theory compactifications need singular G2 spaces: codimension-four ADE singularities give non-abelian gauge fields and isolated conical singularities (e.g. cones over CP^3 or SU(3)/T^2) give chiral fermions (Atiyah–Witten, Acharya–Witten). Construct compact G2-holonomy spaces with isolated conical singularities modelled on such cones, and develop their deformation theory.",
+    "formal": "Construct a compact metric space $X$ such that $X\\setminus\\{x_1,\\dots,x_k\\}$ carries a torsion-free $G_2$-structure with full holonomy, asymptotic near each $x_i$ (at polynomial rate) to a $G_2$ cone $C(\\Sigma_i)$ over a nearly Kähler 6-manifold $\\Sigma_i$ that is not the round $S^6$, for instance $\\Sigma_i\\in\\{\\mathbb{CP}^3,SU(3)/T^2\\}$."
+  },
+  "definitions": [
+    "G2 cone: the metric cone $dr^2+r^2g_\\Sigma$, which has holonomy in G2 iff Σ is nearly Kähler."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Conical singularities of G2 spaces localize chiral matter in M-theory, needed for any Standard-Model-like M-theory vacuum.",
+  "references": [
+    {
+      "citation": "M. Atiyah and E. Witten, M-theory dynamics on a manifold of G2 holonomy, Adv. Theor. Math. Phys. 6, 1 (2003)",
+      "arxiv": "hep-th/0107177",
+      "role": "original",
+      "arxiv_title": "M-Theory Dynamics On A Manifold Of G_2 Holonomy"
+    },
+    {
+      "citation": "B. Acharya and E. Witten, Chiral fermions from manifolds of G2 holonomy (2001)",
+      "arxiv": "hep-th/0109152",
+      "role": "original",
+      "arxiv_title": "Chiral Fermions from Manifolds of $G_2$ Holonomy"
+    },
+    {
+      "citation": "D. D. Joyce, Compact Riemannian 7-manifolds with holonomy G2. I, J. Differential Geom. 43, 291 (1996)",
+      "doi": "10.4310/jdg/1214458109",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: no compact example with such isolated conical singularities is known; Karigiannis and Lotay developed deformation theory for conically singular G2 manifolds, and non-compact asymptotically conical examples exist (Bryant–Salamon) (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bryant–Salamon complete asymptotically conical G2 metrics on bundles over S^3, CP^2 and S^4.",
+    "Deformation theory of conically singular G2 manifolds (Karigiannis; Karigiannis–Lotay)."
+  ],
+  "known_limitations": [
+    "Gluing a cone into a compact manifold requires obstructions to vanish that are not understood."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "conically singular analysis",
+    "gluing",
+    "nearly Kähler geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-046"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Necessary geometric input for chiral four-dimensional M-theory vacua; does not by itself yield a unified model.",
+  "points": {
+    "value": 900,
+    "rationale": "Sharply posed and widely cited open existence problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

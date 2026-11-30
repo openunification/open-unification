@@ -1,0 +1,81 @@
+{
+  "id": "OU-MP-089",
+  "title": "Néel order in the ground state of the two-dimensional spin-1/2 Heisenberg antiferromagnet",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that the ground state of the spin-1/2 nearest-neighbour Heisenberg antiferromagnet on the square lattice has long-range Néel order (non-zero staggered magnetization in the thermodynamic limit). Reflection positivity proves Néel order for S ≥ 1 in two dimensions (ground state) and for S ≥ 1/2 in three dimensions at low temperature in suitable cases, but the 2D spin-1/2 case escapes these methods.",
+    "formal": "For $H_L=\\sum_{\\langle xy\\rangle}\\vec S_x\\cdot\\vec S_y$ on the $L\\times L$ torus with spin $1/2$ and ground state $\\psi_L$, show $\\liminf_{L\\to\\infty}\\frac{1}{L^4}\\langle\\psi_L,(\\sum_x(-1)^{|x|}S^3_x)^2\\psi_L\\rangle>0$."
+  },
+  "definitions": [
+    "Staggered magnetization; reflection positivity and infrared bounds."
+  ],
+  "assumptions": [
+    "Square lattice, nearest-neighbour coupling, spin 1/2."
+  ],
+  "physical_interpretation": "The parent compounds of cuprate superconductors are 2D spin-1/2 Heisenberg antiferromagnets with Néel order; quantum Monte Carlo gives staggered magnetization ≈ 0.307 per site.",
+  "references": [
+    {
+      "citation": "A. W. Sandvik, Finite-size scaling of the ground-state parameters of the two-dimensional Heisenberg model, Phys. Rev. B 56 (1997) 11678",
+      "arxiv": "cond-mat/9707123",
+      "role": "background",
+      "arxiv_title": "Finite-Size Scaling of the Ground State Parameters of the Two-Dimensional Heisenberg Model"
+    },
+    {
+      "citation": "D. Ueltschi, Random loop representations for quantum spin systems, J. Math. Phys. 54 (2013) 083301",
+      "arxiv": "1301.0811",
+      "role": "background",
+      "arxiv_title": "Random loop representations for quantum spin systems"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Proved for S ≥ 1 on the square lattice ground state (Neves–Perez; Kennedy–Lieb–Shastry) and for spin 1/2 in 3D (and in 2D for XY-type anisotropy); the isotropic spin-1/2 square lattice case remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Reflection-positivity proofs for S ≥ 1 in 2D ground states and for S ≥ 1/2 in 3D."
+  ],
+  "known_limitations": [
+    "Infrared bounds are too weak for S = 1/2 in 2D because the relevant numerical inequality fails by a small margin."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "reflection positivity",
+    "infrared bounds",
+    "random loop representations",
+    "computer-assisted bounds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-068",
+    "OU-CMT-090"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: rigorous continuous symmetry breaking in a quantum ground state.",
+  "points": {
+    "value": 3500,
+    "rationale": "Long-standing open problem of quantum spin systems."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

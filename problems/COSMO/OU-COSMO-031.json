@@ -1,0 +1,107 @@
+{
+  "id": "OU-COSMO-031",
+  "title": "Ultraviolet embedding of inflation in quantum gravity",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Inflationary predictions are sensitive to Planck-suppressed operators: the flatness of the potential over the field range needed is not protected unless a symmetry or mechanism holds in the UV theory. Construct inflationary models within a consistent ultraviolet completion of gravity (e.g. string compactifications with stabilized moduli) that control all corrections relevant to the slow-roll parameters and reproduce the observed $n_s$, $A_s$ and current tensor bounds. Alternatively, establish general constraints (e.g. swampland bounds) showing which classes of inflation are incompatible with quantum gravity.",
+    "formal": "Find a UV-complete construction yielding a 4D effective theory $\\mathcal L=\\frac{M_{\\rm Pl}^2}{2}R-\\frac12(\\partial\\phi)^2-V(\\phi)+\\sum_i c_i\\mathcal O_i/\\Lambda^{\\Delta_i-4}$ in which the coefficients $c_i$ of all operators contributing $\\delta\\eta\\gtrsim10^{-2}$ are computed or bounded, moduli are stabilized above the inflationary Hubble scale, and $n_s\\approx0.965$, $A_s\\approx2.1\\times10^{-9}$, $r<0.036$ are obtained with controlled approximations (weak coupling, large volume)."
+  },
+  "definitions": [
+    "Eta problem: generic Planck-suppressed corrections give $\\Delta\\eta=O(1)$ (OU-COSMO-043).",
+    "Swampland: effective theories that cannot be completed into quantum gravity."
+  ],
+  "assumptions": [
+    "Inflation is the correct description of the primordial universe."
+  ],
+  "physical_interpretation": "Inflation operates at energies that may be only a few orders of magnitude below the Planck scale. Its embedding is one of the few places where quantum gravity could leave observable signatures (tensor modes, non-Gaussianity).",
+  "references": [
+    {
+      "citation": "D. Baumann, L. McAllister, Inflation and string theory, Cambridge University Press (2015)",
+      "arxiv": "1404.2601",
+      "role": "review",
+      "arxiv_title": "Inflation and String Theory"
+    },
+    {
+      "citation": "S. Kachru, R. Kallosh, A. Linde, J. Maldacena, L. McAllister, S. P. Trivedi, Towards inflation in string theory, JCAP 10 (2003) 013",
+      "arxiv": "hep-th/0308055",
+      "role": "original",
+      "arxiv_title": "Towards Inflation in String Theory"
+    },
+    {
+      "citation": "E. Silverstein, A. Westphal, Monodromy in the CMB: gravity waves and string inflation, Phys. Rev. D 78 (2008) 106003",
+      "arxiv": "0803.3085",
+      "role": "partial-result",
+      "arxiv_title": "Monodromy in the CMB: Gravity Waves and String Inflation"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. X. Constraints on inflation, Astron. Astrophys. 641 (2020) A10",
+      "arxiv": "1807.06211",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. X. Constraints on inflation"
+    },
+    {
+      "citation": "BICEP/Keck Collaboration, Improved constraints on primordial gravitational waves using Planck, WMAP, and BICEP/Keck observations through the 2018 observing season, Phys. Rev. Lett. 127 (2021) 151301",
+      "arxiv": "2110.00483",
+      "role": "status",
+      "arxiv_title": "BICEP / Keck XIII: Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Many string-inspired scenarios exist (brane inflation, Kähler moduli inflation, axion monodromy, fibre inflation), but full control over moduli stabilization and corrections is debated. Swampland conjectures, which are themselves contested, would constrain or exclude some classes. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Explicit mechanisms for protecting flatness: shift symmetries, monodromy, no-scale structures.",
+    "Catalogues of string inflation models with predicted $r$ ranges."
+  ],
+  "known_limitations": [
+    "Control of de Sitter-like vacua and moduli stabilization in string theory is itself disputed (OU-STR-006).",
+    "Predictions often depend on unknown compactification data."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Explicit construction with all approximations stated and controlled, expert review, and comparison with CMB data."
+  },
+  "tools": [
+    "string compactifications",
+    "supergravity",
+    "effective field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-043",
+    "OU-COSMO-044",
+    "OU-STR-006",
+    "OU-STR-009",
+    "OU-COSMO-021"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Connects candidate unified frameworks to the most precise cosmological data. A controlled embedding would test such frameworks, but would not establish them.",
+  "points": {
+    "value": 3500,
+    "rationale": "A major long-standing open problem at the cosmology–string theory interface."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

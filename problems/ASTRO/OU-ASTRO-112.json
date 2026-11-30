@@ -1,0 +1,81 @@
+{
+  "id": "OU-ASTRO-112",
+  "title": "The convective conundrum: amplitude of large-scale solar convection",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve the discrepancy between the strong large-scale convective velocities produced by global simulations of the solar convection zone and the weak large-scale flows inferred from some helioseismic analyses, and explain why simulations at solar luminosity tend to produce anti-solar differential rotation unless parameters are adjusted.",
+    "formal": "Determine the convective velocity spectrum $E(\\ell)$ at depths $0.92$–$0.96R_\\odot$ from helioseismology with reliable error bars, and identify the physical ingredient (e.g. low effective Prandtl number, entropy-rain driven convection, rotational constraint) that makes simulations reproduce both this spectrum and the solar-like differential rotation with fast equator."
+  },
+  "definitions": [
+    "Rossby number $\\mathrm{Ro}$: ratio of rotation period to convective turnover time."
+  ],
+  "assumptions": [
+    "Anelastic convection models."
+  ],
+  "physical_interpretation": "Convection drives both differential rotation and the dynamo; getting its amplitude right is a prerequisite for dynamo models.",
+  "references": [
+    {
+      "citation": "S. M. Hanasoge, T. L. Duvall Jr., K. R. Sreenivasan, Anomalously weak solar convection, Proc. Natl. Acad. Sci. 109 (2012) 11928",
+      "arxiv": "1206.3173",
+      "role": "original",
+      "arxiv_title": "Anomalously Weak Solar Convection"
+    },
+    {
+      "citation": "A. Brandenburg and K. Subramanian, Astrophysical magnetic fields and nonlinear dynamo theory, Phys. Rep. 417 (2005) 1",
+      "arxiv": "astro-ph/0405052",
+      "role": "review",
+      "arxiv_title": "Astrophysical magnetic fields and nonlinear dynamo theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; helioseismic estimates disagree with one another as well as with simulations. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Some helioseismic analyses find much weaker flows than simulations; others do not."
+  ],
+  "known_limitations": [
+    "Time–distance helioseismology systematics."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "helioseismology",
+    "global convection simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-109",
+    "OU-ASTRO-110"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: solar physics is plasma astrophysics with no direct bearing on unification; the Sun is, however, a calibrated laboratory for neutrino physics and stellar-structure inputs.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

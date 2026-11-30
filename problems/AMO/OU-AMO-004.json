@@ -1,0 +1,89 @@
+{
+  "id": "OU-AMO-004",
+  "title": "Detection or exclusion of ultralight scalar dark matter through oscillating atomic frequency ratios",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Search for oscillations or transients in ratios of atomic, molecular, nuclear and cavity frequencies produced by an ultralight scalar field (dark matter with mass 10⁻²²–10⁻¹⁰ eV, or topological defects) coupling linearly or quadratically to photons, electrons or gluons, and either detect such a signal or exclude the couplings predicted by natural dilaton-like models.",
+    "formal": "For $\\phi(t) = \\phi_0\\cos(m_\\phi t)$ with $\\rho_{\\rm DM} = m_\\phi^2\\phi_0^2/2$ and coupling $\\mathcal L \\supset -\\frac{d_e\\,\\kappa\\phi}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ ($\\kappa=\\sqrt{4\\pi G}$), the ratio $\\nu_1/\\nu_2$ oscillates with amplitude $(K_1-K_2)\\,d_e\\,\\kappa\\,\\phi_0$; bound $d_e(m_\\phi)$ or detect a coherent line."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A positive signal would identify dark matter as a light scalar coupled to Standard-Model fields.",
+  "references": [
+    {
+      "citation": "A. Arvanitaki, J. Huang, K. Van Tilburg, Searching for dilaton dark matter with atomic clocks, Phys. Rev. D 91, 015015 (2015)",
+      "arxiv": "1405.2925",
+      "role": "original",
+      "arxiv_title": "Searching for dilaton dark matter with atomic clocks"
+    },
+    {
+      "citation": "A. Derevianko, M. Pospelov, Hunting for topological dark matter with atomic clocks, Nature Phys. 10, 933 (2014)",
+      "arxiv": "1311.1244",
+      "role": "original",
+      "arxiv_title": "Hunting for topological dark matter with atomic clocks"
+    },
+    {
+      "citation": "C. J. Kennedy, E. Oelker, J. M. Robinson, T. Bothwell, D. Kedar, W. R. Milner, G. E. Marti, A. Derevianko, J. Ye, Precision metrology meets cosmology: improved constraints on ultralight dark matter from atom-cavity frequency comparisons, Phys. Rev. Lett. 125, 201302 (2020)",
+      "arxiv": "2008.08773",
+      "role": "partial-result",
+      "arxiv_title": "Precision Metrology Meets Cosmology: Improved Constraints on Ultralight Dark Matter from Atom-Cavity Frequency Comparisons"
+    },
+    {
+      "citation": "M. S. Safronova, D. Budker, D. DeMille, D. F. Jackson Kimball, A. Derevianko, C. W. Clark, Search for new physics with atoms and molecules, Rev. Mod. Phys. 90, 025008 (2018)",
+      "arxiv": "1710.01833",
+      "role": "review",
+      "arxiv_title": "Search for New Physics with Atoms and Molecules"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. No signal; clock-comparison bounds on d_e exceed equivalence-principle bounds over part of the low-mass range. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Sensitivity at high mass limited by clock interrogation time and at low mass by campaign length.",
+    "Quadratic couplings and screening effects make the bound model dependent."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "clock networks",
+    "spectral analysis",
+    "atom-cavity comparisons"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-001",
+    "OU-AMO-003",
+    "OU-AMO-032"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: bears on dark-sector models and light moduli; does not by itself discriminate unification frameworks.",
+  "points": {
+    "value": 500,
+    "rationale": "Active experimental subproblem with clear figures of merit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

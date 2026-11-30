@@ -1,0 +1,81 @@
+{
+  "id": "OU-GEO-067",
+  "title": "Formalize the equivalence between 2D oriented TQFTs and commutative Frobenius algebras",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem that symmetric monoidal functors from the two-dimensional oriented cobordism category to vector spaces over a field are equivalent to commutative Frobenius algebras, via generators-and-relations of 2Cob. As a corollary, compute partition functions of closed surfaces for semisimple Frobenius algebras: Z(Σ_g) = Σ_i λ_i^{g−1}.",
+    "formal": "Prove an equivalence of groupoids $\\mathrm{Fun}^{\\otimes}(\\mathbf{2Cob},\\mathbf{Vect}_k)^{\\simeq}\\simeq\\mathbf{cFrob}_k^{\\simeq}$. For $A=\\bigoplus_i k e_i$ with counit $\\epsilon(e_i)=\\lambda_i^{-1}$, show $Z(\\Sigma_g)=\\sum_i\\lambda_i^{g-1}$."
+  },
+  "definitions": [
+    "Frobenius algebra: a finite-dimensional algebra with a linear form ε whose induced pairing (a,b) ↦ ε(ab) is non-degenerate."
+  ],
+  "assumptions": [
+    "A combinatorial presentation of 2Cob (generators and relations) may be taken as the definition, stating this choice explicitly."
+  ],
+  "physical_interpretation": "This is the prototype of the Atiyah–Segal axiomatization of topological quantum field theory and of the cobordism hypothesis in dimension two.",
+  "references": [
+    {
+      "citation": "M. F. Atiyah, Topological quantum field theories, Publ. Math. IHÉS 68, 175 (1988)",
+      "doi": "10.1007/BF02698547",
+      "role": "original"
+    },
+    {
+      "citation": "L. Abrams, Two-dimensional topological quantum field theories and Frobenius algebras, J. Knot Theory Ramif. 5, 569 (1996)",
+      "doi": "10.1142/S0218216596000333",
+      "role": "original"
+    },
+    {
+      "citation": "J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008, 129 (2009)",
+      "arxiv": "0905.0465",
+      "role": "background",
+      "arxiv_title": "On the Classification of Topological Field Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (folklore; Dijkgraaf; Abrams 1996; Kock's monograph)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Formalizing the cobordism category itself is substantial; the combinatorial presentation is the realistic route."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file, using only permitted axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (CategoryTheory.Monoidal, Frobenius algebras)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-013",
+    "OU-GEO-068"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Formal verification of the foundational example of axiomatic TQFT; no discovery credit.",
+  "points": {
+    "value": 80,
+    "rationale": "Substantial categorical formalization; strong Lean candidate."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

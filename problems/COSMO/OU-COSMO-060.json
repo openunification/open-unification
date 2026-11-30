@@ -1,0 +1,104 @@
+{
+  "id": "OU-COSMO-060",
+  "title": "Thermalization after preheating: from non-perturbative particle production to the hot big bang",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "After inflation the inflaton decays, often non-perturbatively through parametric resonance (preheating), into a far-from-equilibrium state of highly occupied modes. Lattice simulations follow the subsequent turbulent cascade only for limited times. Determine from first principles how and when the universe reaches kinetic and chemical equilibrium for realistic couplings (including gauge fields and fermions), what the resulting reheating temperature is, and which relics of the non-thermal stage (gravitational waves, non-thermal dark matter, baryon asymmetry) survive.",
+    "formal": "For an inflaton with potential $V(\\phi)$ and couplings to Standard-Model-like gauge and fermion sectors, compute the time $t_{\\rm th}$ and temperature $T_{\\rm rh}$ at which the distribution functions approach Bose–Einstein/Fermi–Dirac with an accuracy of 10%, by matching classical-statistical lattice simulations to kinetic theory with controlled errors."
+  },
+  "definitions": [
+    "Preheating: explosive particle production from coherent oscillations through parametric resonance.",
+    "Turbulent thermalization: self-similar cascade of occupation numbers toward equilibrium."
+  ],
+  "assumptions": [
+    "Classical-statistical approximation valid at high occupation numbers."
+  ],
+  "physical_interpretation": "Reheating connects inflation to the hot big bang. Its history affects the mapping from CMB scales to inflationary e-folds and the production of relics.",
+  "references": [
+    {
+      "citation": "L. Kofman, A. Linde, A. A. Starobinsky, Towards the theory of reheating after inflation, Phys. Rev. D 56 (1997) 3258",
+      "arxiv": "hep-ph/9704452",
+      "role": "original"
+    },
+    {
+      "citation": "R. Micha, I. I. Tkachev, Turbulent thermalization, Phys. Rev. D 70 (2004) 043538",
+      "arxiv": "hep-ph/0403101",
+      "role": "partial-result",
+      "arxiv_title": "Turbulent Thermalization"
+    },
+    {
+      "citation": "M. A. Amin, M. P. Hertzberg, D. I. Kaiser, J. Karouby, Nonperturbative dynamics of reheating after inflation: a review, Int. J. Mod. Phys. D 24 (2015) 1530003",
+      "arxiv": "1410.3808",
+      "role": "review",
+      "arxiv_title": "Nonperturbative Dynamics Of Reheating After Inflation: A Review"
+    },
+    {
+      "citation": "K. Harigaya, K. Mukaida, Thermalization after/during reheating, JHEP 05 (2014) 006",
+      "arxiv": "1312.3097",
+      "role": "partial-result",
+      "arxiv_title": "Thermalization after/during Reheating"
+    },
+    {
+      "citation": "K. D. Lozanov, Lectures on reheating after inflation (2019)",
+      "arxiv": "1907.04402",
+      "role": "review",
+      "arxiv_title": "Lectures on Reheating after Inflation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Turbulent scaling regimes are identified, and kinetic theory describes late stages, but no complete first-principles thermalization history exists for realistic models. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Self-similar turbulent cascades in scalar and gauge theories.",
+    "Estimates of thermalization time scales in perturbative regimes."
+  ],
+  "known_limitations": [
+    "Fermions and quantum effects are not captured by classical lattice simulations."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Lattice simulations and kinetic theory with error analysis and independent reproduction."
+  },
+  "tools": [
+    "CosmoLattice",
+    "kinetic theory",
+    "2PI effective action"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-061",
+    "OU-COSMO-098",
+    "OU-COSMO-093",
+    "OU-COSMO-074"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: connects the inflaton sector to Standard Model fields, which a complete theory must specify.",
+  "points": {
+    "value": 500,
+    "rationale": "Recognized subproblem of early-universe cosmology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

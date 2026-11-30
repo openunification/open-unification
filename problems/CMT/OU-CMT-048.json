@@ -1,0 +1,99 @@
+{
+  "id": "OU-CMT-048",
+  "title": "Unambiguous demonstration of topological superconductivity and Majorana zero modes in hybrid devices",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Establish experimentally, with signatures that exclude trivial Andreev bound states and disorder effects, the existence of a topological superconducting phase hosting Majorana zero modes in a semiconductor-superconductor hybrid or another platform, and demonstrate their non-Abelian exchange properties.",
+    "formal": "Show in a single device: (i) a bulk gap closing and reopening consistent with a topological transition, (ii) correlated zero-bias conductance features at both ends with quantized $2e^2/h$ peak height, and (iii) a parity or fusion measurement consistent with non-Abelian Ising statistics, with control experiments excluding trivial explanations."
+  },
+  "definitions": [
+    "Majorana zero mode: zero-energy, self-conjugate quasiparticle bound state at a defect or boundary of a topological superconductor."
+  ],
+  "assumptions": [
+    "Proximitized one-dimensional semiconductor nanowires with strong spin-orbit coupling in a Zeeman field, or analogous platforms."
+  ],
+  "physical_interpretation": "Would realize the simplest non-Abelian quasiparticles, relevant to topological quantum computing.",
+  "references": [
+    {
+      "citation": "R. M. Lutchyn, J. D. Sau, S. Das Sarma, Majorana fermions and a topological phase transition in semiconductor-superconductor heterostructures, Phys. Rev. Lett. 105 (2010) 077001",
+      "arxiv": "1002.4033",
+      "role": "original",
+      "arxiv_title": "Majorana Fermions and a Topological Phase Transition in Semiconductor-Superconductor Heterostructures"
+    },
+    {
+      "citation": "Y. Oreg, G. Refael, F. von Oppen, Helical liquids and Majorana bound states in quantum wires, Phys. Rev. Lett. 105 (2010) 177002",
+      "arxiv": "1003.1145",
+      "role": "original",
+      "arxiv_title": "Helical liquids and Majorana bound states in quantum wires"
+    },
+    {
+      "citation": "V. Mourik et al., Signatures of Majorana fermions in hybrid superconductor-semiconductor nanowire devices, Science 336 (2012) 1003",
+      "arxiv": "1204.2792",
+      "role": "partial-result",
+      "arxiv_title": "Signatures of Majorana fermions in hybrid superconductor-semiconductor nanowire devices"
+    },
+    {
+      "citation": "E. Prada et al., From Andreev to Majorana bound states in hybrid superconductor-semiconductor nanowires, Nat. Rev. Phys. 2 (2020) 575",
+      "arxiv": "1911.04512",
+      "role": "review",
+      "arxiv_title": "From Andreev to Majorana bound states in hybrid superconductor-semiconductor nanowires"
+    },
+    {
+      "citation": "M. Aghaee et al. (Microsoft Quantum), InAs-Al hybrid devices passing the topological gap protocol, Phys. Rev. B 107 (2023) 245423",
+      "arxiv": "2207.02472",
+      "role": "partial-result",
+      "arxiv_title": "InAs-Al Hybrid Devices Passing the Topological Gap Protocol"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; zero-bias peaks have been widely observed but can arise from trivial states, and claims of topological phases remain contested. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Topological gap protocol devised and claimed passed in some devices.",
+    "Kitaev-chain analogues in quantum-dot arrays."
+  ],
+  "known_limitations": [
+    "Disorder in the semiconductor and interface is the main obstacle."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      5
+    ],
+    "requirements": "Experimental demonstration with independent reproduction and expert review."
+  },
+  "tools": [
+    "mesoscopic transport",
+    "BdG simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-049",
+    "OU-CMT-077"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major experimental open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

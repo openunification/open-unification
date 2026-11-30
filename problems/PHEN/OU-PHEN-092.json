@@ -1,0 +1,92 @@
+{
+  "id": "OU-PHEN-092",
+  "title": "Lattice versus data-driven determinations of the leading hadronic vacuum polarization",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve the discrepancy (of order 2–4σ, depending on inputs and Euclidean time window) between lattice-QCD determinations of the leading-order hadronic vacuum polarization contribution to a_μ and dispersive evaluations based on e⁺e⁻→hadrons cross sections, by identifying the source in lattice systematics, in the experimental data, or in radiative corrections, and cross-checking with τ-decay data with isospin-breaking corrections.",
+    "formal": "Compare $a_\\mu^{\\rm HVP,LO}=\\frac{\\alpha^2}{3\\pi^2}\\int_{m_\\pi^2}^\\infty\\frac{ds}{s}K(s)R(s)$ with the lattice time-momentum representation $a_\\mu^{\\rm HVP,LO}=\\int_0^\\infty dt\\,\\tilde K(t)G(t)$, window by window (short, intermediate, long distance), with total uncertainties $\\lesssim0.5\\%$, and identify the origin of any difference."
+  },
+  "definitions": [
+    "R(s): ratio σ(e⁺e⁻→hadrons)/σ(e⁺e⁻→μ⁺μ⁻).",
+    "Euclidean windows: smooth restrictions of the time integral used to compare methods."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether the Standard Model prediction for g−2 is under control and whether hadronic cross-section data are reliable.",
+  "references": [
+    {
+      "citation": "Sz. Borsanyi et al., Leading hadronic contribution to the muon magnetic moment from lattice QCD, Nature 593 (2021) 51",
+      "arxiv": "2002.12347",
+      "role": "original",
+      "arxiv_title": "Leading hadronic contribution to the muon magnetic moment from lattice QCD"
+    },
+    {
+      "citation": "F. V. Ignatov et al. (CMD-3), Measurement of the e+e−→π+π− cross section from threshold to 1.2 GeV with the CMD-3 detector, Phys. Rev. D 109 (2024) 112002",
+      "arxiv": "2302.08834",
+      "role": "partial-result",
+      "arxiv_title": "Measurement of the $e^+e^-\\toπ^+π^-$ cross section from threshold to 1.2 GeV with the CMD-3 detector"
+    },
+    {
+      "citation": "T. Aoyama et al., The anomalous magnetic moment of the muon in the Standard Model, Phys. Rept. 887 (2020) 1",
+      "arxiv": "2006.04822",
+      "role": "review",
+      "arxiv_title": "The anomalous magnetic moment of the muon in the Standard Model"
+    },
+    {
+      "citation": "M. Davier, A. Hoecker, B. Malaescu, Z. Zhang, A new evaluation of the hadronic vacuum polarisation contributions to the muon anomalous magnetic moment and to α(m_Z²), Eur. Phys. J. C 80 (2020) 241",
+      "arxiv": "1908.00921",
+      "role": "partial-result",
+      "arxiv_title": "A new evaluation of the hadronic vacuum polarisation contributions to the muon anomalous magnetic moment and to $\\mathbf{\\boldsymbolα(m_Z^2)}$"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Lattice results from several groups agree with each other in the intermediate window; dispersive results depend strongly on which ππ dataset is used. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Isospin-breaking and QED corrections on the lattice; radiative corrections in experimental analyses."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "lattice QCD",
+    "dispersion relations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-091",
+    "OU-PHEN-093",
+    "OU-PHEN-099",
+    "OU-PHEN-095"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: precision control of nonperturbative QCD in a key Standard Model test.",
+  "points": {
+    "value": 800,
+    "rationale": "Central subproblem of the g−2 problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

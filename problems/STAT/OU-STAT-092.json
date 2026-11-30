@@ -1,0 +1,76 @@
+{
+  "id": "OU-STAT-092",
+  "title": "Speculative: is there a maximum-entropy-production principle selecting nonequilibrium steady states?",
+  "category": "STAT",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: it has been proposed that, among dynamically allowed nonequilibrium steady states, real systems select the one maximizing entropy production (MaxEP), with claimed applications to climate and turbulence. Whether any precise version of this principle holds for a well-defined class of microscopic models, and under what conditions, is unclear; known exact NESS (e.g. exclusion processes) do not obviously satisfy it.",
+    "formal": null
+  },
+  "definitions": [
+    "Entropy production rate: rate of entropy increase of system plus environment in a steady state."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "A valid principle would supply the missing analogue of the Gibbs variational principle out of equilibrium.",
+  "references": [
+    {
+      "citation": "R. Dewar, Information theory explanation of the fluctuation theorem, maximum entropy production and self-organized criticality in non-equilibrium stationary states, J. Phys. A 36 (2003) 631",
+      "arxiv": "cond-mat/0005382",
+      "arxiv_title": "Information theory explanation of the fluctuation theorem, maximum entropy production and self-organized criticality in non-equilibrium stationary states",
+      "role": "original"
+    },
+    {
+      "citation": "B. Derrida, Non-equilibrium steady states: fluctuations and large deviations of the density and of the current, J. Stat. Mech. (2007) P07023",
+      "arxiv": "cond-mat/0703762",
+      "arxiv_title": "Non equilibrium steady states: fluctuations and large deviations of the density and of the current",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative; no precise, generally accepted formulation. Prigogine's minimum entropy production holds only near equilibrium for linear systems."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Minimum entropy production theorem in the linear-response regime."
+  ],
+  "known_limitations": [
+    "Proposed derivations have been criticized; the principle's domain of validity is unclear."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written analysis reviewed by experts; must state clearly that the direction is speculative and not an established conjecture."
+  },
+  "tools": [
+    "stochastic thermodynamics",
+    "large deviations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-063"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: speculative; would bear on foundations of nonequilibrium statistical mechanics only.",
+  "points": {
+    "value": 0,
+    "rationale": "Speculative direction (class F, 0 points)."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

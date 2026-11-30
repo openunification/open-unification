@@ -1,0 +1,98 @@
+{
+  "id": "OU-COSMO-067",
+  "title": "Consistency of interacting quantum field theory in de Sitter α-vacua",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Free fields in de Sitter space admit a one-parameter family of de Sitter-invariant vacua (α-vacua, or Mottola–Allen vacua), of which the Bunch–Davies state is the only Hadamard one. Non-Bunch–Davies initial states are often invoked as signatures of trans-Planckian physics. Determine whether interacting theories can be consistently defined in α-vacua (renormalizability, absence of non-local divergences, causality), and settle which non-Bunch–Davies initial states are physically admissible for inflationary predictions.",
+    "formal": "For $\\lambda\\phi^4$ in dS with Wightman function $G_\\alpha$ built from the α-vacuum, determine whether the perturbative series can be renormalized by local counterterms, or prove that non-local (antipodal) divergences require non-local counterterms, and characterize the class of initial states (e.g. Hadamard states with finite energy density) that yield consistent interacting theories."
+  },
+  "definitions": [
+    "α-vacua: de Sitter-invariant states related to Bunch–Davies by a Bogoliubov transformation with constant coefficients."
+  ],
+  "assumptions": [
+    "Fixed de Sitter background."
+  ],
+  "physical_interpretation": "Determines whether modified initial states for inflation are a consistent option and how trans-Planckian effects could appear.",
+  "references": [
+    {
+      "citation": "B. Allen, Vacuum states in de Sitter space, Phys. Rev. D 32 (1985) 3136",
+      "doi": "10.1103/PhysRevD.32.3136",
+      "role": "original"
+    },
+    {
+      "citation": "M. B. Einhorn, F. Larsen, Interacting quantum field theory in de Sitter vacua, Phys. Rev. D 67 (2003) 024001",
+      "arxiv": "hep-th/0209159",
+      "role": "partial-result",
+      "arxiv_title": "Interacting Quantum Field Theory in de Sitter Vacua"
+    },
+    {
+      "citation": "T. Banks, L. Mannelli, De Sitter vacua, renormalization and locality, Phys. Rev. D 67 (2003) 065009",
+      "arxiv": "hep-th/0209113",
+      "role": "partial-result",
+      "arxiv_title": "de Sitter Vacua, Renormalization and Locality"
+    },
+    {
+      "citation": "K. Goldstein, D. A. Lowe, A note on α-vacua and interacting field theory in de Sitter space, Nucl. Phys. B 669 (2003) 325",
+      "arxiv": "hep-th/0302050",
+      "role": "partial-result",
+      "arxiv_title": "A note on alpha-vacua and interacting field theory in de Sitter space"
+    },
+    {
+      "citation": "N. Kaloper, M. Kleban, A. Lawrence, S. Shenker, L. Susskind, Initial conditions for inflation, JHEP 11 (2002) 037",
+      "arxiv": "hep-th/0209231",
+      "role": "partial-result",
+      "arxiv_title": "Initial Conditions for Inflation"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Non-Hadamard α-vacua lead to non-local divergences and are widely regarded as inconsistent for interacting fields. Modified prescriptions exist but are not universally accepted. The physical class of non-Bunch–Davies initial states for inflation is not settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Identification of non-local antipodal divergences."
+  ],
+  "known_limitations": [
+    "Arguments differ in their prescriptions for the time-ordered products."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit perturbative analysis with review."
+  },
+  "tools": [
+    "QFT in curved spacetime",
+    "microlocal analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-007",
+    "OU-QFT-024",
+    "OU-COSMO-082"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: concerns which vacuum states are consistent in quantum field theory in curved spacetime.",
+  "points": {
+    "value": 300,
+    "rationale": "Narrow but well-defined subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-PHEN-011",
+  "title": "Measurement of second-generation Yukawa couplings and the universality of Higgs-fermion couplings",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish whether the Higgs boson couples to second-generation fermions (charm quark, muon, and potentially strange quark) with the Standard Model strength proportional to mass, i.e. whether the Higgs mechanism is the origin of all charged fermion masses, and quantify the reach of LHC, HL-LHC and future colliders for κ_c and κ_μ.",
+    "formal": "Determine $\\kappa_f=y_f/y_f^{\\rm SM}$ with $y_f^{\\rm SM}=\\sqrt2 m_f/v$ for $f=c,\\mu$ (and $s$) at the level $\\delta\\kappa_f\\lesssim 0.1$, or establish $\\kappa_f$ outside $[0.5,1.5]$ at high significance."
+  },
+  "definitions": [
+    "κ framework: coupling modifiers relative to SM predictions."
+  ],
+  "assumptions": [
+    "No large exotic Higgs width beyond what is stated."
+  ],
+  "physical_interpretation": "Tests whether the light fermion masses originate from the same Higgs mechanism as the third-generation masses.",
+  "references": [
+    {
+      "citation": "ATLAS Collaboration, A detailed map of Higgs boson interactions by the ATLAS experiment ten years after the discovery, Nature 607 (2022) 52",
+      "arxiv": "2207.00092",
+      "role": "status",
+      "arxiv_title": "A detailed map of Higgs boson interactions by the ATLAS experiment ten years after the discovery"
+    },
+    {
+      "citation": "CMS Collaboration, A portrait of the Higgs boson by the CMS experiment ten years after the discovery, Nature 607 (2022) 60",
+      "arxiv": "2207.00043",
+      "role": "status",
+      "arxiv_title": "A portrait of the Higgs boson by the CMS experiment ten years after the discovery"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Evidence for H→μμ at about 3σ exists; charm Yukawa is only weakly bounded (κ_c of order a few). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Third-generation couplings (t, b, τ) measured at the 10–20% level."
+  ],
+  "known_limitations": [
+    "Charm tagging and backgrounds limit LHC sensitivity."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "collider phenomenology",
+    "flavour tagging"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-007",
+    "OU-GAUGE-024"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: probes whether the Standard Model's mass-generation mechanism is universal, a structural input to flavour model-building.",
+  "points": {
+    "value": 300,
+    "rationale": "Precise experimental-theory subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

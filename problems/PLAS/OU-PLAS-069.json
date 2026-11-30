@@ -1,0 +1,87 @@
+{
+  "id": "OU-PLAS-069",
+  "title": "Runaway-electron avalanche generation and mitigation in reactor-scale disruptions",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Predict the runaway-electron current generated during ITER-class disruptions, which grows exponentially through knock-on (avalanche) collisions with a gain that depends exponentially on the plasma current, including the effects of partially ionized impurities, magnetic perturbations and kinetic instabilities, and identify reliable mitigation strategies.",
+    "formal": "Using the avalanche growth rate $\\Gamma_{av}\\simeq\\frac{E/E_c-1}{2\\tau_c\\ln\\Lambda}\\sqrt{\\frac{\\pi}{3(Z+5)}}$ (Rosenbluth–Putvinski, fully ionized plasma, $\\tau_c$ the relativistic collision time) plus seed sources, compute $I_{RE}(t)$ for ITER disruption scenarios with impurity injection and quantify uncertainties in partial-screening and loss models."
+  },
+  "definitions": [
+    "Connor–Hastie critical field $E_c$.",
+    "Avalanche: secondary runaway generation by close collisions."
+  ],
+  "assumptions": [
+    "Post-thermal-quench plasma with strong induced electric field."
+  ],
+  "physical_interpretation": "Multi-MA runaway beams could damage first-wall components.",
+  "references": [
+    {
+      "citation": "M. N. Rosenbluth, S. V. Putvinski, Theory for avalanche of runaway electrons in tokamaks, Nucl. Fusion 37, 1355 (1997)",
+      "doi": "10.1088/0029-5515/37/10/I03",
+      "role": "original"
+    },
+    {
+      "citation": "B. N. Breizman, P. Aleynikov, E. M. Hollmann, M. Lehnen, Physics of runaway electrons in tokamaks, Nucl. Fusion 59, 083001 (2019)",
+      "doi": "10.1088/1741-4326/ab1822",
+      "role": "review"
+    },
+    {
+      "citation": "J. W. Connor, R. J. Hastie, Relativistic limitations on runaway electrons, Nucl. Fusion 15, 415 (1975)",
+      "doi": "10.1088/0029-5515/15/3/007",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Avalanche theory is established in fully ionized plasma; quantitative predictions with partial screening, 3D losses and wave instabilities, and the efficacy of mitigation, remain uncertain. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rosenbluth–Putvinski avalanche theory.",
+    "Kinetic models with partially ionized impurities."
+  ],
+  "known_limitations": [
+    "Experimental validation at ITER-like currents impossible before ITER."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Fokker–Planck codes",
+    "fluid runaway models",
+    "3D MHD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-068",
+    "OU-PLAS-070",
+    "OU-PLAS-044"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: relativistic kinetic plasma physics; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Major subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

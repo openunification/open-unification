@@ -1,0 +1,71 @@
+{
+  "id": "OU-DYN-039",
+  "title": "Formalize the Poincaré–Birkhoff fixed point theorem",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Poincaré's last geometric theorem, proved by Birkhoff: an area-preserving homeomorphism of the closed annulus that rotates the two boundary circles in opposite directions has at least two fixed points.",
+    "formal": "Let $f: A\\to A$, $A=\\mathbb{S}^1\\times[0,1]$, be an area-preserving homeomorphism isotopic to the identity with a lift $\\tilde f(x,y)=(x+g(x,y),\\ldots)$ satisfying $g(x,0)<0<g(x,1)$. Then $f$ has at least two fixed points."
+  },
+  "definitions": [
+    "Twist condition on the boundary; lift to the strip."
+  ],
+  "assumptions": [
+    "Area-preserving homeomorphisms of the annulus."
+  ],
+  "physical_interpretation": "Source of periodic orbits in twist maps and billiards; basis of Aubry–Mather theory and of the existence of periodic orbits in the restricted three-body problem (Birkhoff).",
+  "references": [
+    {
+      "citation": "G. D. Birkhoff, Proof of Poincaré's geometric theorem, Trans. Amer. Math. Soc. 14 (1913) 14–22",
+      "doi": "10.1090/S0002-9947-1913-1500933-9",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical theorem; no open question remains, the task is reproduction or formalization."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Topological proof (Brown–Neumann, or Franks' free-disc lemma) requires plane-topology infrastructure partly missing in Mathlib."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "plane topology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-016",
+    "OU-DYN-045"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: formal verification only.",
+  "points": {
+    "value": 80,
+    "rationale": "Substantial topological formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

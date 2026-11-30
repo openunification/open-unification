@@ -1,0 +1,99 @@
+{
+  "id": "OU-COSMO-073",
+  "title": "Origin of cosmic magnetic fields: primordial magnetogenesis",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Galaxies and clusters host microgauss fields, and gamma-ray observations of blazars suggest lower bounds of order $10^{-16}$ G on fields in intergalactic voids. Determine whether these fields require a primordial origin, and if so construct a consistent generation mechanism. In inflationary magnetogenesis the conformal invariance of electromagnetism must be broken, which typically causes strong coupling or backreaction problems. Phase-transition mechanisms produce fields with small coherence lengths.",
+    "formal": "For inflationary models with $\\mathcal L=-\\frac14f^2(\\phi)F_{\\mu\\nu}F^{\\mu\\nu}$, find $f(\\phi)$ such that the present-day field on Mpc scales satisfies $B_0\\gtrsim10^{-16}$ G while the gauge coupling $e/f$ remains perturbative throughout and the electric-field energy never exceeds $\\epsilon\\rho_{\\rm inf}$; or prove a no-go under stated assumptions."
+  },
+  "definitions": [
+    "Strong coupling problem: $f\\to0$ in the past implies infinite effective gauge coupling."
+  ],
+  "assumptions": [
+    "Standard Model electromagnetism after reheating; MHD evolution afterwards."
+  ],
+  "physical_interpretation": "Primordial fields would be a relic of early-universe physics and would affect CMB anisotropies and the formation of first structures.",
+  "references": [
+    {
+      "citation": "M. S. Turner, L. M. Widrow, Inflation-produced, large-scale magnetic fields, Phys. Rev. D 37 (1988) 2743",
+      "doi": "10.1103/PhysRevD.37.2743",
+      "role": "original"
+    },
+    {
+      "citation": "V. Demozzi, V. Mukhanov, H. Rubinstein, Magnetic fields from inflation?, JCAP 08 (2009) 025",
+      "arxiv": "0907.1030",
+      "role": "partial-result",
+      "arxiv_title": "Magnetic fields from inflation?"
+    },
+    {
+      "citation": "R. Durrer, A. Neronov, Cosmological magnetic fields: their generation, evolution and observation, Astron. Astrophys. Rev. 21 (2013) 62",
+      "arxiv": "1303.7121",
+      "role": "review",
+      "arxiv_title": "Cosmological Magnetic Fields: Their Generation, Evolution and Observation"
+    },
+    {
+      "citation": "A. Neronov, I. Vovk, Evidence for strong extragalactic magnetic fields from Fermi observations of TeV blazars, Science 328 (2010) 73",
+      "arxiv": "1006.3504",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for strong extragalactic magnetic fields from Fermi observations of TeV blazars"
+    },
+    {
+      "citation": "K. Subramanian, The origin, evolution and signatures of primordial magnetic fields, Rept. Prog. Phys. 79 (2016) 076901",
+      "arxiv": "1504.02311",
+      "role": "review",
+      "arxiv_title": "The origin, evolution and signatures of primordial magnetic fields"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Low-scale inflation or specially designed couplings avoid the strong-coupling problem in some models, but there is no generally accepted mechanism, and the void-field lower bounds depend on plasma-instability assumptions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "No-go theorems for simple $f^2F^2$ models with high-scale inflation.",
+    "Helical fields from axion couplings with inverse cascade."
+  ],
+  "known_limitations": [
+    "Astrophysical dynamo seeding remains an alternative."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Explicit model with backreaction and MHD evolution; comparison with observational bounds."
+  },
+  "tools": [
+    "MHD simulations",
+    "inflationary perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-038",
+    "OU-COSMO-058"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: a primordial origin would constrain couplings of gauge fields in the early universe.",
+  "points": {
+    "value": 600,
+    "rationale": "Long-standing recognized problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

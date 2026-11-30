@@ -1,0 +1,88 @@
+{
+  "id": "OU-QG-085",
+  "title": "Renormalization-group flow of projectable Hořava gravity in 3+1 dimensions and the approach to general relativity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Projectable Hořava gravity is perturbatively renormalizable. Determine its one-loop (and higher) renormalization-group flow in 3+1 dimensions, whether it has asymptotically free fixed points, and whether there are RG trajectories that connect such fixed points to the infrared region with λ → 1 in a manner compatible with general relativity at low energies.",
+    "formal": "Compute the beta functions of all marginal couplings $(\\lambda,\\nu_1,\\dots,\\nu_5,G)$ of projectable $z=3$ Hořava gravity, find fixed points with asymptotic freedom, and determine whether trajectories flow to $\\lambda\\to1$ with weak coupling, or whether $\\lambda$ runs to values incompatible with observation."
+  },
+  "definitions": [
+    "$z=3$ anisotropic scaling: $[t]=-3$, $[x]=-1$ in momentum units."
+  ],
+  "assumptions": [
+    "Projectable version; perturbative background-field computation."
+  ],
+  "physical_interpretation": "Determines whether Hořava gravity is a UV-complete theory of gravity reducing to GR.",
+  "references": [
+    {
+      "citation": "A. O. Barvinsky, D. Blas, M. Herrero-Valea, S. M. Sibiryakov, C. F. Steinwachs, Renormalization of Hořava gravity, Phys. Rev. D 93 (2016) 064022",
+      "arxiv": "1512.02250",
+      "role": "original",
+      "arxiv_title": "Renormalization of Horava Gravity"
+    },
+    {
+      "citation": "A. O. Barvinsky, A. V. Kurov, S. M. Sibiryakov, Beta functions of (3+1)-dimensional projectable Hořava gravity, Phys. Rev. D 105 (2022) 044009",
+      "arxiv": "2110.14688",
+      "role": "partial-result",
+      "arxiv_title": "Beta functions of (3+1)-dimensional projectable Horava gravity"
+    },
+    {
+      "citation": "P. Hořava, Quantum gravity at a Lifshitz point, Phys. Rev. D 79 (2009) 084008",
+      "arxiv": "0901.3775",
+      "role": "original",
+      "arxiv_title": "Quantum Gravity at a Lifshitz Point"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: one-loop beta functions have been computed and asymptotically free fixed points identified; the IR connection to GR is not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof of perturbative renormalizability of the projectable theory.",
+    "One-loop beta functions in 3+1 dimensions."
+  ],
+  "known_limitations": [
+    "Projectable theory has an extra mode with known IR issues (OU-QG-084)."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Independent reproduction of beta functions with symbolic computation; review of the RG analysis."
+  },
+  "tools": [
+    "heat kernel for anisotropic operators",
+    "computer algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-022",
+    "OU-QG-084",
+    "OU-QG-086"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "UV completion question for one approach; indirect bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with recent computations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

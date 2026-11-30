@@ -1,0 +1,78 @@
+{
+  "id": "OU-NUC-096",
+  "title": "Cross-method benchmark of the ⁴⁸Ca neutrinoless double-beta matrix element",
+  "category": "NUC",
+  "classification": "D",
+  "statement": {
+    "informal": "Using a single, publicly specified chiral Hamiltonian and transition operator (light Majorana exchange with standard form factors, with and without the contact term), compute the ⁴⁸Ca→⁴⁸Ti 0νββ NME with at least two independent many-body methods (e.g. shell model in an fp space with consistently evolved operators, IMSRG, coupled cluster) and document the source of residual differences.",
+    "formal": "Report $M^{0\\nu}_{GT}$, $M^{0\\nu}_F$, $M^{0\\nu}_T$ and $M_{\\rm ct}$ for $^{48}$Ca with each method, with convergence studies in model-space size, and quantify the spread."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Benchmarking is required before NME uncertainties can be trusted.",
+  "references": [
+    {
+      "citation": "J. M. Yao, B. Bally, J. Engel, R. Wirth, T. R. Rodríguez and H. Hergert, Ab initio treatment of collective correlations and the neutrinoless double beta decay of 48Ca, Phys. Rev. Lett. 124, 232501 (2020)",
+      "arxiv": "1908.05424",
+      "role": "original",
+      "arxiv_title": "Ab Initio Treatment of Collective Correlations and the Neutrinoless Double Beta Decay of $^{48}$Ca"
+    },
+    {
+      "citation": "A. Belley, C. G. Payne, S. R. Stroberg, T. Miyagi and J. D. Holt, Ab initio neutrinoless double-beta decay matrix elements for 48Ca, 76Ge, and 82Se, Phys. Rev. Lett. 126, 042502 (2021)",
+      "arxiv": "2008.06588",
+      "role": "original",
+      "arxiv_title": "Ab initio neutrinoless double-beta decay matrix elements for 48Ca, 76Ge, and 82Se"
+    },
+    {
+      "citation": "J. Engel and J. Menéndez, Status and future of nuclear matrix elements for neutrinoless double-beta decay: a review, Rep. Prog. Phys. 80, 046301 (2017)",
+      "arxiv": "1610.06548",
+      "role": "review",
+      "arxiv_title": "Status and Future of Nuclear Matrix Elements for Neutrinoless Double-Beta Decay: A Review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partial comparisons exist; a fully specified public benchmark is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with precision and error analysis and stated limitations; results must be independently reproducible. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "IMSRG",
+    "coupled cluster",
+    "shell-model codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-093",
+    "OU-NUC-094"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect but significant: observation of neutrinoless double-beta decay would establish lepton-number violation and the Majorana nature of neutrinos; nuclear matrix elements are needed to translate half-life limits into constraints on the underlying lepton-number-violating physics (whose origin belongs to PHEN/GAUGE).",
+  "points": {
+    "value": 250,
+    "rationale": "Demanding computational objective at the top of D."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

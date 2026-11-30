@@ -1,0 +1,86 @@
+{
+  "id": "OU-CMT-093",
+  "title": "Benchmark: Z2 invariant and quantum spin Hall transition in the BHZ model",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the quantum spin Hall transition of the Bernevig-Hughes-Zhang (BHZ) model of HgTe quantum wells: compute the $\\mathbb{Z}_2$ invariant (e.g. by the Fukui-Hatsugai method or Wilson loops) and helical edge states as a function of the mass parameter, confirming the inverted regime $0<M/B<8$ (lattice regularization) is topological.",
+    "formal": "For the lattice BHZ Hamiltonian $h(\\mathbf k)=\\epsilon(\\mathbf k)+\\begin{pmatrix}H(\\mathbf k)&0\\\\0&H^*(-\\mathbf k)\\end{pmatrix}$, $H=A\\sin k_x\\sigma_x+A\\sin k_y\\sigma_y+[M-2B(2-\\cos k_x-\\cos k_y)]\\sigma_z$, compute $\\nu\\in\\mathbb{Z}_2$ versus $M/B$ and the ribbon spectrum."
+  },
+  "definitions": [
+    "Quantum spin Hall insulator: time-reversal-invariant insulator with helical edge states."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "The first experimentally realized two-dimensional topological insulator.",
+  "references": [
+    {
+      "citation": "B. A. Bernevig, T. L. Hughes, S.-C. Zhang, Quantum spin Hall effect and topological phase transition in HgTe quantum wells, Science 314 (2006) 1757",
+      "arxiv": "cond-mat/0611399",
+      "role": "original",
+      "arxiv_title": "Quantum Spin Hall Effect and Topological Phase Transition in HgTe Quantum Wells"
+    },
+    {
+      "citation": "C. L. Kane, E. J. Mele, Quantum spin Hall effect in graphene, Phys. Rev. Lett. 95 (2005) 226801",
+      "arxiv": "cond-mat/0411737",
+      "role": "original",
+      "arxiv_title": "Quantum Spin Hall Effect in Graphene"
+    },
+    {
+      "citation": "X.-L. Qi, S.-C. Zhang, Topological insulators and superconductors, Rev. Mod. Phys. 83 (2011) 1057",
+      "arxiv": "1008.2026",
+      "role": "review",
+      "arxiv_title": "Topological insulators and superconductors"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Phase boundaries depend on the lattice regularization chosen."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "band structure",
+    "Wilson loops"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-085",
+    "OU-CMT-086"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

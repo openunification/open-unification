@@ -1,0 +1,89 @@
+{
+  "id": "OU-STR-079",
+  "title": "Integrability-based spectrum of AdS3 × S3 × T4 strings with RR flux",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The Green–Schwarz superstring on $AdS_3\\times S^3\\times T^4$ with RR (or mixed) flux is classically integrable. Determine its exact planar spectrum at all values of the coupling, including the contributions of massless worldsheet modes, the correct dressing phases and the wrapping corrections, and compare with the dual CFT (deformed symmetric orbifold).",
+    "formal": "Establish the exact S-matrix (including dressing phases for massive and massless sectors), a complete set of mirror TBA equations or a quantum spectral curve, and use it to compute the energy of non-protected states as a function of $h$ (string tension), verifying weak- and strong-coupling limits."
+  },
+  "definitions": [
+    "Quantum spectral curve (QSC); dressing phase; mirror thermodynamic Bethe ansatz."
+  ],
+  "assumptions": [
+    "Planar limit; RR or mixed RR/NS-NS flux."
+  ],
+  "physical_interpretation": "Integrability could provide exact spectra in a holographic duality with less supersymmetry and with massless modes.",
+  "references": [
+    {
+      "citation": "A. Sfondrini, Towards integrability for AdS3/CFT2, J. Phys. A 48 (2015) 023001",
+      "arxiv": "1406.2971",
+      "role": "review",
+      "arxiv_title": "Towards integrability for AdS3/CFT2"
+    },
+    {
+      "citation": "A. Cavaglià, N. Gromov, B. Stefański Jr., A. Torrielli, Quantum spectral curve for AdS3/CFT2: a proposal, JHEP 12 (2021) 048",
+      "arxiv": "2109.05500",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Spectral Curve for AdS$_3$/CFT$_2$: a proposal"
+    },
+    {
+      "citation": "S. Ekhammar, D. Volin, Monodromy bootstrap for SU(2|2) quantum spectral curves: from Hubbard model to AdS3/CFT2, JHEP 03 (2022) 192",
+      "arxiv": "2109.06164",
+      "role": "partial-result",
+      "arxiv_title": "Monodromy Bootstrap for SU(2|2) Quantum Spectral Curves: From Hubbard model to AdS3/CFT2"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "QSC proposals and mirror TBA equations exist; the dressing phases and treatment of massless modes have been revised in recent years and the full spectrum has not been checked against an independent CFT computation (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Massive and massless S-matrices from symmetry (Borsato, Ohlsson Sax, Sfondrini, Stefański, Torrielli).",
+    "QSC proposals (2021)."
+  ],
+  "known_limitations": [
+    "The dual CFT at the RR point is not independently solvable."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Consistent derivation with checks at weak and strong coupling, expert review."
+  },
+  "tools": [
+    "integrability",
+    "Bethe ansatz",
+    "QSC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-078",
+    "OU-STR-090",
+    "OU-STR-091"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Active programme with a proposed quantum spectral curve; key subtleties open."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "OU-STR-124",
+  "title": "Formalization: genus expansion of Gaussian matrix moments and the Harer–Zagier recursion",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "For the Gaussian Unitary Ensemble, $\\langle\\frac1N\\mathrm{tr}M^{2n}\\rangle=\\sum_{g\\ge0}\\varepsilon_g(n)N^{-2g}$, where $\\varepsilon_g(n)$ counts gluings of a $2n$-gon into a genus-$g$ surface; the planar term is the Catalan number $C_n$. Harer and Zagier proved the recursion $(n+1)\\varepsilon_g(n)=2(2n-1)\\varepsilon_g(n-1)+(n-1)(2n-1)(2n-3)\\varepsilon_{g-1}(n-2)$. Formalize the definition of $\\varepsilon_g(n)$ via pairings of $2n$ half-edges and the Euler characteristic, prove the planar count $\\varepsilon_0(n)=C_n$, and (harder) the Harer–Zagier recursion.",
+    "formal": "Let $\\varepsilon_g(n)=\\#\\{\\text{fixed-point-free involutions }\\sigma\\text{ of }[2n] : \\#\\text{cycles}(\\gamma\\sigma)=n+1-2g\\}$ with $\\gamma=(1\\,2\\,\\cdots\\,2n)$. Prove $\\varepsilon_0(n)=\\frac{1}{n+1}\\binom{2n}{n}$ and $(n+1)\\varepsilon_g(n)=2(2n-1)\\varepsilon_g(n-1)+(n-1)(2n-1)(2n-3)\\varepsilon_{g-1}(n-2)$."
+  },
+  "definitions": [
+    "Wick pairings; ribbon graphs; Euler characteristic $V-E+F=2-2g$."
+  ],
+  "assumptions": [
+    "Combinatorial definition via permutations; no analysis required."
+  ],
+  "physical_interpretation": "The genus expansion of matrix integrals is the prototype of the 't Hooft expansion relating gauge theory to string worldsheets.",
+  "references": [
+    {
+      "citation": "M. Mariño, Les Houches lectures on matrix models and topological strings",
+      "arxiv": "hep-th/0410165",
+      "role": "background",
+      "arxiv_title": "Les Houches lectures on matrix models and topological strings"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical result (Harer–Zagier 1986); formalization task."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mathlib has Catalan numbers and permutation cycle types (check pinned version)."
+  ],
+  "known_limitations": [
+    "The recursion's proof uses generating-function identities that may require substantial infrastructure."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof compiling against the pinned Mathlib."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib combinatorics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-028",
+    "OU-STR-123"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "No discovery credit: formal verification of an established ingredient of string-theoretic arguments.",
+  "points": {
+    "value": 80,
+    "rationale": "Established combinatorial identity underlying the 't Hooft expansion; good Lean target."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

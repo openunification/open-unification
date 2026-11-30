@@ -1,0 +1,75 @@
+{
+  "id": "OU-AMO-068",
+  "title": "Collisional losses of ultracold non-reactive molecules: the sticky-collision problem",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Explain the near-universal two-body loss rates observed for chemically non-reactive bialkali molecules (e.g. RbCs, NaK, NaRb), whose four-atom collision complexes were predicted to be long-lived by RRKM-type density-of-states arguments, by determining the true complex lifetimes and loss mechanisms (photo-excitation by trap light, three-body collisions, or other), and find general methods to stabilize molecular quantum gases.",
+    "formal": "Compute the density of states $\\rho$ and RRKM lifetime $\\tau = 2\\pi\\hbar\\rho/N_o$ of the four-body complex and compare with measured lifetimes in dark traps; determine the loss coefficient $\\beta(T)$ from first principles."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Molecular quantum gases with strong dipolar interactions depend on suppressing these losses.",
+  "references": [
+    {
+      "citation": "M. Mayle, G. Quéméner, B. P. Ruzic, J. L. Bohn, Scattering of ultracold molecules in the highly resonant regime, Phys. Rev. A 87, 012709 (2013)",
+      "doi": "10.1103/PhysRevA.87.012709",
+      "role": "original"
+    },
+    {
+      "citation": "Z. Idziaszek, P. S. Julienne, Universal rate constants for reactive collisions of ultracold molecules, Phys. Rev. Lett. 104, 113202 (2010)",
+      "arxiv": "0912.0370",
+      "role": "background",
+      "arxiv_title": "Universal rate constants for reactive collisions of ultracold molecules"
+    },
+    {
+      "citation": "L. De Marco et al., A degenerate Fermi gas of polar molecules, Science 363, 853 (2019)",
+      "arxiv": "1808.00028",
+      "role": "partial-result",
+      "arxiv_title": "A Fermi Degenerate Gas of Polar Molecules"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Photo-excitation of complexes by trap light explains losses in several systems; measured lifetimes disagree with RRKM in others, and microwave shielding now enables degenerate molecular gases. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "statistical scattering theory",
+    "potential energy surfaces",
+    "microwave shielding"
+  ],
+  "prerequisites": [],
+  "related": [],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

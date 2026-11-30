@@ -1,0 +1,69 @@
+{
+  "id": "OU-MP-045",
+  "title": "Benchmark: absolutely continuous spectrum and mobility edges for the Anderson model on regular trees",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the results that the Anderson model on the Bethe lattice (regular tree) has absolutely continuous spectrum at weak disorder (Klein), and that a.c. spectrum persists by resonant delocalization at energies beyond the spectrum of the free Laplacian at weak disorder (Aizenman–Warzel), with a criterion for the mobility edge in terms of a Lyapunov-type exponent.",
+    "formal": "For $H=A_{\\mathbb{T}_K}+\\lambda V_\\omega$ on the rooted $K+1$-regular tree, $K\\ge2$, show $\\sigma_{ac}(H)\\ne\\emptyset$ for small $\\lambda$, and that for unbounded potentials a.c. spectrum extends to energies outside $[-2\\sqrt K,2\\sqrt K]$."
+  },
+  "definitions": [
+    "Bethe lattice: infinite regular tree."
+  ],
+  "assumptions": [
+    "i.i.d. potential with suitable distribution."
+  ],
+  "physical_interpretation": "Trees are the only setting where the localization–delocalization transition is rigorously understood; they mimic infinite dimensions.",
+  "references": [
+    {
+      "citation": "M. Aizenman, S. Warzel, Resonant delocalization for random Schrödinger operators on tree graphs, J. Eur. Math. Soc. 15 (2013) 1167",
+      "arxiv": "1104.0969",
+      "role": "partial-result",
+      "arxiv_title": "Resonant delocalization for random Schrödinger operators on tree graphs"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (Klein 1998; Aizenman–Sims–Warzel; Aizenman–Warzel 2013). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "recursion relations for Green functions",
+    "large deviations",
+    "fractional moments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-040"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for delocalization methods.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

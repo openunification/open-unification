@@ -1,0 +1,81 @@
+{
+  "id": "OU-STR-080",
+  "title": "Benchmark: Brown–Henneaux central charge c = 3ℓ/2G from asymptotic symmetries of AdS3",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the algebra of asymptotic symmetry charges of three-dimensional Einstein gravity with $\\Lambda=-1/\\ell^2$ under Brown–Henneaux boundary conditions and show it is two copies of the Virasoro algebra with central charges $c=\\bar c=\\frac{3\\ell}{2G}$; use it with the Cardy formula to reproduce the BTZ entropy as a consistency check.",
+    "formal": "For metrics $ds^2=\\ell^2\\frac{dr^2}{r^2}-\\left(r\\,dx^+-\\frac{\\ell^2L(x^+)}{r}dx^-\\right)\\left(r\\,dx^--\\frac{\\ell^2\\bar L(x^-)}{r}dx^+\\right)$ (Bañados form), show the charges $L_n$ satisfy $[L_m,L_n]=(m-n)L_{m+n}+\\frac{c}{12}m(m^2-1)\\delta_{m+n,0}$ with $c=\\frac{3\\ell}{2G}$."
+  },
+  "definitions": [
+    "Asymptotic symmetries; Bañados metrics; Brown–Henneaux boundary conditions."
+  ],
+  "assumptions": [
+    "Classical Einstein gravity in 3D with negative cosmological constant."
+  ],
+  "physical_interpretation": "The first example of holography: the Virasoro symmetry of a 2D CFT emerges from 3D gravity.",
+  "references": [
+    {
+      "citation": "A. Strominger, Black hole entropy from near-horizon microstates, JHEP 02 (1998) 009",
+      "arxiv": "hep-th/9712251",
+      "role": "background",
+      "arxiv_title": "Black Hole Entropy from Near-Horizon Microstates"
+    },
+    {
+      "citation": "M. Bañados, Three-dimensional quantum geometry and black holes",
+      "arxiv": "hep-th/9901148",
+      "role": "background",
+      "arxiv_title": "Three-dimensional quantum geometry and black holes"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Brown–Henneaux 1986)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "Benchmark only; the Cardy step assumes a unitary dual CFT."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic computation (e.g. transformation law of $L(x^+)$ under asymptotic diffeomorphisms) printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy",
+    "asymptotic symmetry methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-068",
+    "OU-BHQI-013",
+    "OU-STR-018"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 10,
+    "rationale": "Classic established derivation, a standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

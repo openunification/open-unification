@@ -1,0 +1,80 @@
+{
+  "id": "OU-DYN-033",
+  "title": "Rigorous enclosure of the critical parameter for the golden-mean invariant circle of the standard map",
+  "category": "DYN",
+  "classification": "D",
+  "statement": {
+    "informal": "Numerically, the golden-mean invariant circle of the Chirikov standard map breaks at K_c ≈ 0.971635406. Produce rigorous computer-assisted bounds K_- ≤ K_c ≤ K_+ with K_+ − K_- as small as possible, improving known lower bounds from computer-assisted KAM and upper bounds from converse KAM.",
+    "formal": "Let $K_c(\\omega_*)=\\sup\\{K: T_K$ has an invariant circle with rotation number $\\omega_*=(\\sqrt5-1)/2\\}$. Certify $K_-\\le K_c\\le K_+$ with interval-arithmetic proofs of existence (a-posteriori KAM) at $K_-$ and of non-existence (converse KAM / cone crossing) at $K_+$."
+  },
+  "definitions": [
+    "Converse KAM: criteria for non-existence of invariant circles (MacKay–Percival, Jungreis)."
+  ],
+  "assumptions": [
+    "Standard map with the normalization in the Greene criterion record."
+  ],
+  "physical_interpretation": "Gives a sharp, certified value for the most-studied transition to global chaos.",
+  "references": [
+    {
+      "citation": "J. M. Greene, A method for determining a stochastic transition, J. Math. Phys. 20 (1979) 1183–1201",
+      "doi": "10.1063/1.524170",
+      "role": "original"
+    },
+    {
+      "citation": "B. V. Chirikov, A universal instability of many-dimensional oscillator systems, Phys. Rep. 52 (1979) 263–379",
+      "doi": "10.1016/0370-1573(79)90023-1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Computer-assisted lower bounds approach the numerical value (reported validations up to K ≈ 0.9716 in a-posteriori KAM work by Figueras, Haro and Luque) and non-existence of all invariant circles is proved for K > 63/64 (MacKay–Percival); a tight two-sided certified enclosure of K_c for the golden circle has, to the curator's knowledge, not been published. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous non-existence of rotational invariant circles for K > 63/64 ≈ 0.984.",
+    "Computer-assisted KAM existence close to the conjectured threshold."
+  ],
+  "known_limitations": [
+    "Near K_c the circle becomes non-smooth and KAM validation requires extremely high Fourier resolution."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis and independent rerun; numerical evidence is never a proof."
+  },
+  "tools": [
+    "a-posteriori KAM",
+    "interval arithmetic",
+    "FFT",
+    "converse KAM"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-032",
+    "OU-DYN-034"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: computational Hamiltonian dynamics.",
+  "points": {
+    "value": 200,
+    "rationale": "Demanding rigorous computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

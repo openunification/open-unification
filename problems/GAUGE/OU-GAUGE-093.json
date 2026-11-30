@@ -1,0 +1,75 @@
+{
+  "id": "OU-GAUGE-093",
+  "title": "Center projection and vortex removal in four-dimensional SU(3) lattice gauge theory",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly compute, in four-dimensional SU(3) lattice Yang–Mills theory at three or more lattice spacings, (i) the string tension from center-projected Z₃ links after direct maximal center gauge fixing, (ii) the string tension after vortex removal (U → Z⁻¹U), and (iii) the vortex density in physical units, quantifying Gribov-copy dependence by repeated gauge fixings, and compare with the full string tension.",
+    "formal": "Report $\\sigma_{\\rm P}/\\sigma$, $\\sigma_{\\rm removed}/\\sigma$ and $\\rho_{\\rm vortex}/\\sigma$ with continuum extrapolation in $a^2\\sigma$, and the spread over $\\ge10$ gauge copies per configuration."
+  },
+  "definitions": [
+    "Direct maximal center gauge: gauge maximizing Σ_ℓ |tr U_ℓ|² (adjoint-trace maximization)."
+  ],
+  "assumptions": [
+    "Wilson action; volumes ≥ (2 fm)⁴."
+  ],
+  "physical_interpretation": "Quantifies the center-vortex mechanism for the physical gauge group SU(3), where agreement has been less clean than for SU(2).",
+  "references": [
+    {
+      "citation": "L. Del Debbio, M. Faber, J. Greensite, Š. Olejník, Center dominance and Z2 vortices in SU(2) lattice gauge theory, Phys. Rev. D 55 (1997) 2298",
+      "arxiv": "hep-lat/9610005",
+      "role": "original"
+    },
+    {
+      "citation": "J. Greensite, The confinement problem in lattice gauge theory, Prog. Part. Nucl. Phys. 51 (2003) 1",
+      "arxiv": "hep-lat/0301023",
+      "role": "review",
+      "arxiv_title": "The Confinement Problem in Lattice Gauge Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology and published results exist; this record asks for an independent reproducible computation."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented inputs, systematic error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "lattice Monte Carlo",
+    "gauge fixing (simulated annealing, over-relaxation)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-031",
+    "OU-GAUGE-001"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Computational study of confinement; indirect relevance to unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial lattice computation with gauge-fixing systematics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

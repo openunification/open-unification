@@ -1,0 +1,101 @@
+{
+  "id": "OU-ASTRO-086",
+  "title": "Origin of ultra-high-energy cosmic rays",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Identify the sources and acceleration mechanisms of cosmic rays with energies above $10^{18}$ eV, up to beyond $10^{20}$ eV, reconciling the measured energy spectrum, mass composition and arrival-direction anisotropies with candidate accelerators (active galactic nuclei and their jets, starburst galaxies, gamma-ray bursts, tidal disruption events, magnetars) and with propagation through extragalactic magnetic fields and photon backgrounds.",
+    "formal": "Find source classes with emissivity $\\mathcal{L}(E, Z, z)$ satisfying the Hillas condition $E_{\\max}\\lesssim Z e B R \\beta c$ such that propagation (photopion production, photodisintegration and pair production on CMB/EBL, deflection in fields $B_{\\rm EGMF}$, $B_{\\rm Gal}$) reproduces the Auger/TA spectrum $J(E)$, the $X_{\\max}$ moments, the dipole amplitude $d\\approx6.5\\%$ above 8 EeV and intermediate-scale anisotropies."
+  },
+  "definitions": [
+    "UHECR: cosmic ray with $E\\gtrsim10^{18}$ eV.",
+    "$X_{\\max}$: atmospheric depth of shower maximum, sensitive to primary mass."
+  ],
+  "assumptions": [
+    "Standard Model particle interactions; hadronic interaction models extrapolated beyond LHC energies."
+  ],
+  "physical_interpretation": "UHECRs are the most energetic particles known; their sources are the most extreme accelerators in the universe.",
+  "references": [
+    {
+      "citation": "K. Kotera and A. V. Olinto, The astrophysics of ultrahigh-energy cosmic rays, Ann. Rev. Astron. Astrophys. 49 (2011) 119",
+      "arxiv": "1101.4256",
+      "role": "review",
+      "arxiv_title": "The Astrophysics of Ultrahigh Energy Cosmic Rays"
+    },
+    {
+      "citation": "R. Alves Batista et al., Open questions in cosmic-ray research at ultrahigh energies, Front. Astron. Space Sci. 6 (2019) 23",
+      "arxiv": "1903.06714",
+      "role": "problem-list",
+      "arxiv_title": "Open Questions in Cosmic-Ray Research at Ultrahigh Energies"
+    },
+    {
+      "citation": "Pierre Auger Collaboration, Observation of a large-scale anisotropy in the arrival directions of cosmic rays above 8×10^18 eV, Science 357 (2017) 1266",
+      "arxiv": "1709.07321",
+      "role": "partial-result",
+      "arxiv_title": "Observation of a Large-scale Anisotropy in the Arrival Directions of Cosmic Rays above $8 \\times 10^{18}$ eV"
+    },
+    {
+      "citation": "A. M. Hillas, The origin of ultra-high-energy cosmic rays, Ann. Rev. Astron. Astrophys. 22 (1984) 425",
+      "doi": "10.1146/annurev.aa.22.090184.002233",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. A large-scale dipole establishes an extragalactic origin above 8 EeV; the sources are unidentified. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Flux suppression above $\\sim4\\times10^{19}$ eV observed.",
+    "Composition becomes heavier above a few EeV (if hadronic models are reliable).",
+    "Dipole anisotropy pointing away from the Galactic centre."
+  ],
+  "known_limitations": [
+    "Magnetic deflections obscure source positions.",
+    "Composition inference depends on hadronic interaction models."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "air-shower simulation",
+    "propagation codes",
+    "anisotropy statistics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-087",
+    "OU-ASTRO-088",
+    "OU-ASTRO-089",
+    "OU-ASTRO-093",
+    "OU-ASTRO-094",
+    "OU-ASTRO-097"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: cosmic accelerators reach energies far above terrestrial colliders, so cosmic-ray observations probe hadronic interactions and possible new physics at extreme energies; the source-identification problem itself is astrophysical.",
+  "points": {
+    "value": 4000,
+    "rationale": "Field-defining open problem of high-energy astrophysics since the 1960s."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "OU-ASTRO-074",
+  "title": "Launching mechanism of relativistic jets and the radio-loud/radio-quiet dichotomy",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine how relativistic jets from accreting black holes are launched and powered: by extraction of black-hole spin energy (Blandford–Znajek), by magnetocentrifugal acceleration from the disk (Blandford–Payne), or both; establish the roles of black-hole spin and accumulated magnetic flux (magnetically arrested disks), and explain why only a minority of AGN are radio-loud.",
+    "formal": "Establish observationally and theoretically whether jet power obeys $P_{\\rm jet} = \\frac{\\kappa}{4\\pi c}\\Phi_{\\rm BH}^2\\Omega_H^2 f(\\Omega_H)$ with $\\Omega_H = \\frac{ac}{2r_H}$ and $\\Phi_{\\rm BH}\\lesssim\\phi_{\\max}\\sqrt{\\dot Mr_g^2c}$ (MAD saturation), and identify which parameter distributions ($a$, $\\Phi$, $\\dot M$) produce the observed bimodality in radio loudness $R = L_{5\\,\\rm GHz}/L_B$."
+  },
+  "definitions": [
+    "Magnetically arrested disk (MAD): accretion flow in which magnetic flux on the horizon saturates and regulates accretion.",
+    "$\\Omega_H$: horizon angular velocity."
+  ],
+  "assumptions": [
+    "Kerr black holes; ideal MHD."
+  ],
+  "physical_interpretation": "Jets carry energy from black holes to galactic and cluster scales, shaping galaxy evolution; their launching is a direct consequence of black-hole electrodynamics.",
+  "references": [
+    {
+      "citation": "R. D. Blandford and R. L. Znajek, Electromagnetic extraction of energy from Kerr black holes, Mon. Not. R. Astron. Soc. 179 (1977) 433",
+      "doi": "10.1093/mnras/179.3.433",
+      "role": "original"
+    },
+    {
+      "citation": "R. D. Blandford and D. G. Payne, Hydromagnetic flows from accretion discs and the production of radio jets, Mon. Not. R. Astron. Soc. 199 (1982) 883",
+      "doi": "10.1093/mnras/199.4.883",
+      "role": "original"
+    },
+    {
+      "citation": "A. Tchekhovskoy, R. Narayan, J. C. McKinney, Efficient generation of jets from magnetically arrested accretion on a rapidly spinning black hole, Mon. Not. R. Astron. Soc. 418 (2011) L79",
+      "arxiv": "1108.0412",
+      "role": "partial-result",
+      "arxiv_title": "Efficient Generation of Jets from Magnetically Arrested Accretion on a Rapidly Spinning Black Hole"
+    },
+    {
+      "citation": "R. Blandford, D. Meier, A. Readhead, Relativistic jets from active galactic nuclei, Ann. Rev. Astron. Astrophys. 57 (2019) 467",
+      "arxiv": "1812.06025",
+      "role": "review",
+      "arxiv_title": "Relativistic Jets in Active Galactic Nuclei"
+    },
+    {
+      "citation": "Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole, Astrophys. J. Lett. 875 (2019) L1",
+      "arxiv": "1906.11238",
+      "role": "partial-result",
+      "arxiv_title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. GRMHD simulations show efficient spin-powered jets in the MAD state, and EHT results are consistent with MAD-like flows in M87, but the observational link between spin, flux and jet power is not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Simulated jet efficiencies exceeding 100\\% of $\\dot Mc^2$ for rapidly spinning black holes in MAD state."
+  ],
+  "known_limitations": [
+    "Black-hole spins and magnetic fluxes are hard to measure.",
+    "Mass loading and dissipation are not captured by ideal MHD."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "GRMHD",
+    "VLBI",
+    "polarimetry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-075",
+    "OU-ASTRO-076",
+    "OU-ASTRO-077",
+    "OU-ASTRO-079",
+    "OU-ASTRO-080"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: jets probe the extraction of rotational energy from Kerr black holes, a strong-field general-relativistic effect, but the open questions are magnetohydrodynamic and plasma-physical.",
+  "points": {
+    "value": 3000,
+    "rationale": "Major open problem in high-energy astrophysics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "OU-DYN-034",
+  "title": "Is the golden-mean circle the last rotational invariant circle of the standard map to break?",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Greene conjectured, from numerics, that among all rotational invariant circles of the standard map the one with golden-mean rotation number (and its symmetric images) is the last to be destroyed as K increases, at K_c ≈ 0.9716. Prove that no rotational invariant circle exists for K > K_c(golden) and that the golden circle exists up to K_c.",
+    "formal": "Show $K_{\\rm crit}:=\\sup\\{K: T_K$ has some rotational invariant circle$\\}$ equals $K_c((\\sqrt5-1)/2)$."
+  },
+  "definitions": [
+    "Rotational invariant circle: homotopically non-trivial invariant curve, a graph over the x-circle (Birkhoff)."
+  ],
+  "assumptions": [
+    "Chirikov standard map."
+  ],
+  "physical_interpretation": "Marks the onset of unbounded momentum diffusion (global chaos) in the standard map, relevant to kicked rotors and charged-particle dynamics.",
+  "references": [
+    {
+      "citation": "J. M. Greene, A method for determining a stochastic transition, J. Math. Phys. 20 (1979) 1183–1201",
+      "doi": "10.1063/1.524170",
+      "role": "original"
+    },
+    {
+      "citation": "B. V. Chirikov, A universal instability of many-dimensional oscillator systems, Phys. Rep. 52 (1979) 263–379",
+      "doi": "10.1016/0370-1573(79)90023-1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Supported by extensive numerics and renormalization theory; not proved. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous bounds 0.9716-ish ≤ K_crit ≤ 63/64 from computer-assisted KAM and converse KAM."
+  ],
+  "known_limitations": [
+    "Requires comparing all rotation numbers, including non-Diophantine ones."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "renormalization",
+    "converse KAM",
+    "computer-assisted proof"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-032",
+    "OU-DYN-033"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical Hamiltonian chaos.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-known conjecture with a precise statement."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

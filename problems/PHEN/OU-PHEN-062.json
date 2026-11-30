@@ -1,0 +1,72 @@
+{
+  "id": "OU-PHEN-062",
+  "title": "Lepton-number violation at colliders and the left–right symmetric origin of neutrino mass",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the left–right symmetric model with TeV-scale W_R and heavy Majorana neutrinos, which predicts same-sign dilepton plus jets signals (Keung–Senjanović process) and correlated contributions to neutrinoless double-beta decay, can be tested or excluded across its natural parameter space by the LHC and future colliders, given vacuum-stability and perturbativity constraints.",
+    "formal": "Determine the excluded and discoverable regions in $(M_{W_R},M_N)$ from $pp\\to W_R\\to \\ell N\\to\\ell\\ell jj$ including same-sign channels, and the induced short-range 0νββ rate, with theoretical constraints on $M_{W_R}/M_{\\Delta}$."
+  },
+  "definitions": [
+    "Keung–Senjanović process: production of W_R decaying to a lepton and a heavy Majorana neutrino."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Probes parity restoration at high energy and the Majorana nature of heavy neutrinos.",
+  "references": [
+    {
+      "citation": "W.-Y. Keung, G. Senjanović, Majorana Neutrinos and the Production of the Right-handed Charged Gauge Boson, Phys. Rev. Lett. 50 (1983) 1427",
+      "doi": "10.1103/PhysRevLett.50.1427",
+      "role": "original"
+    },
+    {
+      "citation": "R. N. Mohapatra, G. Senjanović, Neutrino Mass and Spontaneous Parity Nonconservation, Phys. Rev. Lett. 44 (1980) 912",
+      "doi": "10.1103/PhysRevLett.44.912",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "LHC excludes M_WR up to about 5–6 TeV for a range of M_N; the model remains viable at higher scales. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "collider simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-060",
+    "OU-PHEN-053"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Tests a parity-restoring extension that also embeds in SO(10) grand unification.",
+  "points": {
+    "value": 350,
+    "rationale": "Precise model-testing subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

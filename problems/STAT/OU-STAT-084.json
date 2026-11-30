@@ -1,0 +1,70 @@
+{
+  "id": "OU-STAT-084",
+  "title": "Formalization: Curie–Weiss mean-field model, critical temperature β_c = 1 and exponent β = 1/2",
+  "category": "STAT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the solution of the Curie–Weiss model: the free energy is given by a one-dimensional variational problem, the spontaneous magnetization m*(β) is the largest solution of m = tanh(βm), it vanishes for β ≤ 1, is positive for β > 1, and m*(β) ~ √(3(β − 1)) as β ↓ 1.",
+    "formal": "For $H_N(\\sigma)=-\\frac{1}{2N}(\\sum_i\\sigma_i)^2-h\\sum_i\\sigma_i$, show $\\lim_N\\frac1N\\log Z_N=\\sup_{m\\in[-1,1]}\\big(\\frac{\\beta m^2}{2}+\\beta hm-I(m)\\big)$ with $I(m)=\\frac{1+m}{2}\\log(1+m)+\\frac{1-m}{2}\\log(1-m)$, and that $m^*(\\beta)=\\max\\{m:m=\\tanh\\beta m\\}$ satisfies $m^*(\\beta)=0$ for $\\beta\\le1$ and $m^*(\\beta)/\\sqrt{3(\\beta-1)}\\to1$ as $\\beta\\downarrow1$."
+  },
+  "definitions": [
+    "Mean-field model: all spins interact equally with all others."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The simplest model with a phase transition; its exponents are the mean-field values valid above the upper critical dimension.",
+  "references": [
+    {
+      "citation": "H. Duminil-Copin, Lectures on the Ising and Potts models on the hypercubic lattice (2017)",
+      "arxiv": "1707.00520",
+      "arxiv_title": "Lectures on the Ising and Potts models on the hypercubic lattice",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; the fixed-point and asymptotic parts are elementary real analysis, a good Lean candidate."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "The large-deviation (Stirling) step is the main formalization effort."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; any new definitions must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "real analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-032",
+    "OU-QFT-035"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: mean-field theory parallels tree-level (Landau) analysis in field theory.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary-to-moderate formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-STAT-009",
+  "title": "Critical exponents of the Yang–Lee edge singularity in three dimensions",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine with controlled error the exponent σ of the Yang–Lee edge singularity (the density of Lee–Yang zeros near the edge, governed by the non-unitary iφ³ field theory) in d = 3, 4 and 5, reconciling ε-expansion, strong-coupling, bootstrap and lattice estimates.",
+    "formal": "For the Ising model in imaginary field $h=i\\theta$, the zero density near the edge behaves as $g(\\theta)\\sim(\\theta-\\theta_{YL})^{\\sigma}$; with $\\mathcal{L}=\\tfrac12(\\partial\\phi)^2+\\tfrac{ig}{3!}\\phi^3$ in $d=6-\\epsilon$, determine $\\sigma(d)=\\frac{d-2+\\eta}{d+2-\\eta}$ at $d=3$ to absolute accuracy $10^{-3}$."
+  },
+  "definitions": [
+    "Lee–Yang zeros: zeros of the partition function in the complex magnetic field plane.",
+    "Yang–Lee edge: the endpoint of the arc of zeros above T_c."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The simplest non-unitary critical point; it controls the analytic structure of the Ising equation of state and appears in branched polymers and lattice animals.",
+  "references": [
+    {
+      "citation": "M. E. Fisher, Yang–Lee edge singularity and φ³ field theory, Phys. Rev. Lett. 40 (1978) 1610",
+      "doi": "10.1103/PhysRevLett.40.1610",
+      "role": "original"
+    },
+    {
+      "citation": "J. A. Gracey, Four loop renormalization of φ³ theory in six dimensions, Phys. Rev. D 92 (2015) 025012",
+      "arxiv": "1506.03357",
+      "arxiv_title": "Four loop renormalization of phi^3 theory in six dimensions",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open at the precision level. Exact in d = 1, 2 (σ = −1/2, −1/6); in d = 3 estimates cluster near σ ≈ 0.08–0.09 but with method-dependent uncertainties. As of the curator's knowledge; requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact values in d = 1, 2 and mean-field value σ = 1/2 for d ≥ 6.",
+    "Four-loop ε-expansion around d = 6."
+  ],
+  "known_limitations": [
+    "Non-unitarity prevents standard positive bootstrap methods."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "ε-expansion",
+    "truncated bootstrap",
+    "series expansions",
+    "transfer matrices"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-079",
+    "OU-STAT-005"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a laboratory for non-unitary QFT; no direct link to fundamental interactions.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-posed precision subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

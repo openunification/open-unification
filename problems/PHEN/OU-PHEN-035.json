@@ -1,0 +1,85 @@
+{
+  "id": "OU-PHEN-035",
+  "title": "The Cabibbo-angle anomaly and first-row CKM unitarity",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the apparent deficit in first-row CKM unitarity, |V_ud|² + |V_us|² + |V_ub|² < 1 at roughly 2–3σ, together with the disagreement between |V_us| from K_ℓ3 and K_μ2/π_μ2 decays, reflects underestimated hadronic and nuclear corrections (γW box diagrams, nuclear structure in superallowed β decays) or new physics.",
+    "formal": "Determine $\\Delta_{\\rm CKM}=|V_{ud}|^2+|V_{us}|^2+|V_{ub}|^2-1$ with total uncertainty $\\lesssim 3\\times10^{-4}$ using lattice/dispersive γW-box corrections and ab initio nuclear corrections, and test $\\Delta_{\\rm CKM}=0$."
+  },
+  "definitions": [
+    "Superallowed 0⁺→0⁺ decays: pure Fermi transitions used to extract V_ud."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Tests the unitarity of quark mixing at the 10⁻⁴ level, sensitive to new physics at tens of TeV.",
+  "references": [
+    {
+      "citation": "C.-Y. Seng, M. Gorchtein, H. H. Patel, M. J. Ramsey-Musolf, Reduced Hadronic Uncertainty in the Determination of V_ud, Phys. Rev. Lett. 121 (2018) 241804",
+      "arxiv": "1807.10197",
+      "role": "partial-result",
+      "arxiv_title": "Reduced hadronic uncertainty in the determination of $V_{ud}$"
+    },
+    {
+      "citation": "Y. Grossman, E. Passemar, S. Schacht, On the Statistical Treatment of the Cabibbo Angle Anomaly, JHEP 07 (2020) 068",
+      "arxiv": "1911.07821",
+      "role": "partial-result",
+      "arxiv_title": "On the Statistical Treatment of the Cabibbo Angle Anomaly"
+    },
+    {
+      "citation": "B. Belfatto, R. Beradze, Z. Berezhiani, The CKM unitarity problem: A trace of new physics at the TeV scale?, Eur. Phys. J. C 80 (2020) 149",
+      "arxiv": "1906.02714",
+      "role": "background",
+      "arxiv_title": "The CKM unitarity problem: A trace of new physics at the TeV scale?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Deficit at the ~2–3σ level depending on inputs; nuclear-structure corrections are under active scrutiny. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dispersive evaluation of the γW box shifted V_ud and increased the tension."
+  ],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "dispersion relations",
+    "lattice QCD",
+    "ab initio nuclear theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-034",
+    "OU-NUC-009",
+    "OU-NUC-012",
+    "OU-PHEN-046"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: precision test of the electroweak sector.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, data-driven subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

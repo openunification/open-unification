@@ -1,0 +1,77 @@
+{
+  "id": "OU-QF-018",
+  "title": "A causally consistent measurement theory for relativistic quantum field theory",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Sorkin showed that naively applying ideal (Lüders) state-update rules to local observables in quantum field theory can enable superluminal signalling between spacelike-separated regions. Fewster and Verch introduced a framework in which measurements are modelled by coupling the system field to probe fields, which yields causally consistent update rules. The open problem is to characterize which local observables of a QFT are measurable in a causally consistent way, to relate abstract update rules to explicit detector models, and to extend the framework to interacting theories and curved spacetimes.",
+    "formal": "For a local net $\\mathcal O\\mapsto\\mathfrak A(\\mathcal O)$ on a globally hyperbolic spacetime, characterize the set of (instruments for) observables $A\\in\\mathfrak A(\\mathcal O)$ induced by probe couplings in the sense of Fewster–Verch, show which state-update rules for successive measurements in regions $\\mathcal O_1,\\mathcal O_2,\\mathcal O_3$ forbid Sorkin-type signalling, and determine whether every causally consistent instrument arises from some probe model."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Measurement is the interface between quantum field theory and experiment; a consistent account is needed for local tests of relativistic quantum theory.",
+  "references": [
+    {
+      "citation": "R. D. Sorkin, Impossible measurements on quantum fields, in Directions in General Relativity vol. 2 (1993)",
+      "arxiv": "gr-qc/9302018",
+      "role": "original",
+      "arxiv_title": "Impossible Measurements on Quantum Fields"
+    },
+    {
+      "citation": "C. J. Fewster, R. Verch, Quantum fields and local measurements, Commun. Math. Phys. 378 (2020) 851",
+      "arxiv": "1810.06512",
+      "role": "partial-result",
+      "arxiv_title": "Quantum fields and local measurements"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: probe-based frameworks give causally consistent measurement schemes; the class of measurable observables, the link to realistic detectors and extensions to interacting theories are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Probe-induced instruments in the Fewster–Verch framework do not permit Sorkin-type signalling."
+  ],
+  "known_limitations": [
+    "Most explicit results are for free probe and system fields."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "algebraic quantum field theory",
+    "operator algebras",
+    "detector models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-001",
+    "OU-QF-011"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Connects the measurement postulates with relativistic quantum field theory, a prerequisite for consistent foundations of any relativistic quantum theory; not a unification claim.",
+  "points": {
+    "value": 800,
+    "rationale": "Important structural subproblem with a precise operator-algebraic formulation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

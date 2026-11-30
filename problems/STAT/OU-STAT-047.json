@@ -1,0 +1,74 @@
+{
+  "id": "OU-STAT-047",
+  "title": "Benchmark: banded travelling states and the discontinuous onset of order in the Vicsek model",
+  "category": "STAT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce, in the standard metric-interaction Vicsek model with vectorial or angular noise, that the onset of collective motion is discontinuous, with a coexistence region of travelling high-density bands, as established numerically by Chaté and collaborators, and that the transition is best described as a liquid–gas-type phase separation.",
+    "formal": "Simulate $N\\ge10^5$ particles with $\\theta_i(t+1)=\\mathrm{Arg}\\sum_{j\\sim i}e^{i\\theta_j(t)}+\\eta\\xi_i$ at density $\\rho$ and speed $v_0$, and show bimodality of the polar order parameter near $\\eta_c(\\rho)$ and band formation for system sizes beyond the crossover length."
+  },
+  "definitions": [
+    "Vicsek model: discrete-time model of self-propelled particles aligning with neighbours under noise."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Clarifies the nature of the flocking transition and the role of nonequilibrium fluctuations.",
+  "references": [
+    {
+      "citation": "H. Chaté, F. Ginelli, G. Grégoire and F. Raynaud, Collective motion of self-propelled particles interacting without cohesion, Phys. Rev. E 77 (2008) 046113",
+      "arxiv": "0712.2062",
+      "arxiv_title": "Collective motion of self-propelled particles interacting without cohesion",
+      "role": "original"
+    },
+    {
+      "citation": "A. P. Solon, H. Chaté and J. Tailleur, From phase to microphase separation in flocking models: the essential role of nonequilibrium fluctuations, Phys. Rev. Lett. 114 (2015) 068101",
+      "arxiv": "1406.6088",
+      "arxiv_title": "From Phase to Micro-Phase Separation in Flocking Models: The Essential Role of Non-Equilibrium Fluctuations",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically (benchmark)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Crossover lengths can be large at small noise; numerical result."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible derivation or computation matching the established value within a stated tolerance."
+  },
+  "tools": [
+    "agent-based simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-046"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

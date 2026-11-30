@@ -1,0 +1,77 @@
+{
+  "id": "OU-GEO-105",
+  "title": "Formalize the equality of theta series of E8⊕E8 and D16⁺ (the two heterotic lattices)",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "The two even unimodular lattices of rank 16, E8⊕E8 and D16⁺ (the Spin(32)/Z2 lattice), are not isometric but have the same theta series, E_4(τ)^2 = E_8(τ). Formalize that both lattices are even unimodular, that they have 480 roots each, that they are not isometric (e.g. their root systems differ), and that their theta series coincide, using the fact that the space of modular forms of weight 8 for SL(2,Z) is one-dimensional.",
+    "formal": "Let $L_1=E_8\\oplus E_8$ and $L_2=D_{16}^+$. Prove $L_i$ even unimodular of rank 16, $\\#\\{v\\in L_i:v\\cdot v=2\\}=480$, $L_1\\not\\cong L_2$, and $\\Theta_{L_1}(\\tau)=\\Theta_{L_2}(\\tau)=E_8(\\tau)=1+480\\sum_{n\\ge1}\\sigma_7(n)q^n$."
+  },
+  "definitions": [
+    "Theta series: $\\Theta_L(\\tau)=\\sum_{v\\in L}q^{v\\cdot v/2}$, $q=e^{2\\pi i\\tau}$."
+  ],
+  "assumptions": [
+    "Modularity of theta series of even unimodular lattices (via Poisson summation) may be assumed if not yet in Mathlib, stated as an explicit hypothesis."
+  ],
+  "physical_interpretation": "These lattices define the gauge groups E8×E8 and Spin(32)/Z2 of the two ten-dimensional heterotic string theories; equality of theta series underlies equality of their one-loop partition functions on the gauge sector and Milnor's observation of isospectral non-isometric tori.",
+  "references": [
+    {
+      "citation": "D. J. Gross, J. A. Harvey, E. Martinec and R. Rohm, Heterotic string, Phys. Rev. Lett. 54, 502 (1985)",
+      "doi": "10.1103/PhysRevLett.54.502",
+      "role": "background"
+    },
+    {
+      "citation": "S. Garibaldi, E8, the most exceptional group, Bull. Amer. Math. Soc. 53, 643 (2016)",
+      "arxiv": "1605.01721",
+      "role": "background",
+      "arxiv_title": "$E_8$, the most exceptional group"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Witt; Milnor 1964; standard via dimension of M_8(SL(2,Z)))."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires Mathlib's modular forms library and lattice infrastructure; the modularity step is the main effort."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file, using only permitted axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (ModularForm, EisensteinSeries, CartanMatrix)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-022",
+    "OU-GEO-096"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formal verification of lattice facts behind heterotic string gauge groups; no discovery credit.",
+  "points": {
+    "value": 80,
+    "rationale": "Substantial formalization using modular forms; good Lean candidate."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

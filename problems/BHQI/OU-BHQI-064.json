@@ -1,0 +1,97 @@
+{
+  "id": "OU-BHQI-064",
+  "title": "The endpoint of black-hole evaporation",
+  "category": "BHQI",
+  "classification": "A",
+  "statement": {
+    "informal": "Semiclassical gravity predicts that a black hole radiates until its mass approaches the Planck scale, where the approximation fails. What happens next — complete evaporation leaving flat space plus radiation, a stable or long-lived remnant, a transition to a white hole or baby universe, or a horizon-scale modification long before the Planck regime — is not determined by any established theory. Determine, within a consistent quantum theory of gravity, the final stage of evaporation and the causal structure of the full evaporating spacetime, including whether a Cauchy horizon or a \"thunderbolt\" singularity forms at the endpoint.",
+    "formal": "For a quantum-gravity description of gravitational collapse of a pure state of mass $M_0\\gg M_{\\rm Pl}$, determine the asymptotic final state at late retarded times (e.g. the reduced state on $\\mathscr I^+$ and any remaining localized object) and the effective causal structure, deciding among: (i) complete evaporation with pure final radiation, (ii) a remnant of mass $O(M_{\\rm Pl})$, (iii) topology change (baby universe), (iv) a white-hole transition; in semiclassical 2D models, characterize the endpoint singularity and boundary conditions required for a regular future."
+  },
+  "definitions": [
+    "Thunderbolt: a singularity that propagates out to infinity along a null line at the end of evaporation in some semiclassical 2D models."
+  ],
+  "assumptions": [
+    "A specified quantum-gravity framework (string theory, holography, LQG, or controlled lower-dimensional models)."
+  ],
+  "physical_interpretation": "The endpoint determines how and whether information is returned, and what the global spacetime of an evaporating black hole looks like.",
+  "references": [
+    {
+      "citation": "S. W. Hawking, Breakdown of predictability in gravitational collapse, Phys. Rev. D 14 (1976) 2460",
+      "doi": "10.1103/PhysRevD.14.2460",
+      "role": "original"
+    },
+    {
+      "citation": "A. Ashtekar, M. Bojowald, Black hole evaporation: A paradigm, Class. Quant. Grav. 22 (2005) 3349",
+      "arxiv": "gr-qc/0504029",
+      "role": "partial-result",
+      "arxiv_title": "Black hole evaporation: A paradigm"
+    },
+    {
+      "citation": "J. G. Russo, L. Susskind, L. Thorlacius, The endpoint of Hawking radiation, Phys. Rev. D 46 (1992) 3444",
+      "arxiv": "hep-th/9206070",
+      "role": "partial-result",
+      "arxiv_title": "The Endpoint of Hawking Evaporation"
+    },
+    {
+      "citation": "P. Chen, Y. C. Ong, D.-h. Yeom, Black Hole Remnants and the Information Loss Paradox, Phys. Rept. 603 (2015) 1",
+      "arxiv": "1412.8366",
+      "role": "review",
+      "arxiv_title": "Black Hole Remnants and the Information Loss Paradox"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Holographic arguments favour complete unitary evaporation, but the geometry of the last stage is not derived in any realistic model. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Two-dimensional dilaton-gravity models (CGHS/RST) solved semiclassically to near the endpoint.",
+    "Island computations indicate unitary information return without resolving the Planckian stage."
+  ],
+  "known_limitations": [
+    "Requires full quantum gravity at the Planck scale."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation within a stated framework with explicit control of approximations; expert review."
+  },
+  "tools": [
+    "quantum gravity",
+    "dilaton gravity",
+    "numerical semiclassical gravity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-001",
+    "OU-BHQI-062",
+    "OU-BHQI-063",
+    "OU-BHQI-066",
+    "OU-BHQI-065"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Any consistent quantum theory of gravity must answer this question; progress would discriminate between approaches but would not by itself unify interactions.",
+  "points": {
+    "value": 4000,
+    "rationale": "Fundamental open question closely tied to the information problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

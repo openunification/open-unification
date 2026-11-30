@@ -1,0 +1,94 @@
+{
+  "id": "OU-DYN-045",
+  "title": "Birkhoff conjecture: the only integrable convex billiards are ellipses",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Birkhoff (and Poritsky) conjectured that if a strictly convex smooth planar billiard table is integrable — e.g. a neighbourhood of its boundary in phase space is foliated by caustics (invariant curves) — then the table is an ellipse (or a disc). Prove the conjecture in full.",
+    "formal": "Let $\\Omega\\subset\\mathbb{R}^2$ be strictly convex with $C^\\infty$ (or analytic) boundary. If the billiard map has a neighbourhood of the boundary foliated by rotational invariant curves (equivalently, $\\Omega$ has a smooth family of convex caustics accumulating on $\\partial\\Omega$), then $\\partial\\Omega$ is an ellipse."
+  },
+  "definitions": [
+    "Caustic: a curve such that a trajectory tangent to it stays tangent after reflection.",
+    "Rational integrability: caustics for all rational rotation numbers near the boundary."
+  ],
+  "assumptions": [
+    "Strictly convex smooth tables."
+  ],
+  "physical_interpretation": "Integrable billiards are the classical counterpart of separable quantum billiards; the conjecture is linked to spectral rigidity of the Laplacian (MP).",
+  "references": [
+    {
+      "citation": "A. Avila, J. De Simoi, V. Kaloshin, An integrable deformation of an ellipse of small eccentricity is an ellipse, Ann. of Math. 184 (2016) 527–558",
+      "arxiv": "1412.2853",
+      "role": "partial-result"
+    },
+    {
+      "citation": "V. Kaloshin, A. Sorrentino, On the local Birkhoff conjecture for convex billiards, Ann. of Math. 188 (2018) 315–380",
+      "arxiv": "1612.09194",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Bialy, A. E. Mironov, The Birkhoff–Poritsky conjecture for centrally-symmetric billiard tables, Ann. of Math. 196 (2022) 389–413",
+      "arxiv": "2008.03566",
+      "role": "partial-result"
+    },
+    {
+      "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
+      "arxiv": "1301.2547",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Local versions proved near ellipses of small eccentricity (Avila–De Simoi–Kaloshin 2016) and near all ellipses (Kaloshin–Sorrentino 2018); global version proved for centrally symmetric tables (Bialy–Mironov 2022) and for tables with total integrability (Bialy 1993: discs). Full conjecture open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bialy 1993: total integrability implies disc.",
+    "Local Birkhoff conjecture (ADK, Kaloshin–Sorrentino).",
+    "Centrally-symmetric case (Bialy–Mironov 2022).",
+    "Algebraic version: polynomially integrable billiards (Bialy–Mironov, Glutsyuk)."
+  ],
+  "known_limitations": [
+    "Global perturbative arguments fail far from ellipses."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Aubry–Mather theory",
+    "Mather's β-function",
+    "spectral rigidity",
+    "integral geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-046",
+    "OU-DYN-052"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical integrability classification; connects to inverse spectral problems (MP) only through the classical limit.",
+  "points": {
+    "value": 4000,
+    "rationale": "Major conjecture, partially resolved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

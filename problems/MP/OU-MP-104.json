@@ -1,0 +1,79 @@
+{
+  "id": "OU-MP-104",
+  "title": "Exhaustive numerical enumeration of Bethe-equation solutions for small XXZ chains",
+  "category": "MP",
+  "classification": "D",
+  "statement": {
+    "informal": "For periodic XXZ chains up to length L ≈ 14–16 and several anisotropies (including roots of unity), compute all solutions of the Bethe equations (e.g. by homotopy continuation or Q-system/QQ-relation methods), classify them (regular, singular, physical, string-deviating), and verify completeness against exact diagonalization, quantifying the role of singular solutions and descendants.",
+    "formal": "For each $(L,M,\\Delta)$ compute the solution set of the Bethe equations (or of the polynomial QQ-system), count physical solutions $\\mathcal{N}(L,M,\\Delta)$, and compare with $\\binom{L}{M}-\\binom{L}{M-1}$ and with the multiplicities of exact-diagonalization eigenvalues."
+  },
+  "definitions": [
+    "Physical solution: distinct finite roots giving a non-zero Bethe vector, with singular solutions treated by regularization criteria."
+  ],
+  "assumptions": [
+    "Exact arithmetic or certified numerics where possible."
+  ],
+  "physical_interpretation": "Provides data for the completeness problem OU-MP-097 and for string-hypothesis violations.",
+  "references": [
+    {
+      "citation": "W. Hao, R. I. Nepomechie, A. J. Sommese, On the completeness of solutions of Bethe's equations, Phys. Rev. E 88 (2013) 052113",
+      "arxiv": "1308.4645",
+      "role": "original",
+      "arxiv_title": "On the completeness of solutions of Bethe's equations"
+    },
+    {
+      "citation": "E. Mukhin, V. Tarasov, A. Varchenko, Bethe algebra of homogeneous XXX Heisenberg model has simple spectrum, Commun. Math. Phys. 288 (2009) 1",
+      "arxiv": "0706.0688",
+      "role": "partial-result",
+      "arxiv_title": "Bethe Algebra of Homogeneous XXX Heisenberg Model Has Simple Spectrum"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially done for XXX (Hao–Nepomechie–Sommese; Marboe–Volin rational Q-system); systematic XXZ studies at roots of unity are less complete. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Finite-size data cannot prove completeness for all L."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis, independently reproduced; numerical evidence is never a proof."
+  },
+  "tools": [
+    "homotopy continuation (Bertini, HomotopyContinuation.jl)",
+    "Gröbner bases",
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-097",
+    "OU-MP-098"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: computational support for integrability theory.",
+  "points": {
+    "value": 120,
+    "rationale": "Substantial reproducible symbolic/numerical computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "OU-GEO-100",
+  "title": "Benchmark: the elliptic genus of K3 and its N=4 character decomposition",
+  "category": "GEO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce that the elliptic genus of a K3 surface (of any N=(4,4) K3 sigma model) equals 2φ_{0,1}(τ,z), with φ_{0,1} the weak Jacobi form of weight 0 and index 1, that its z = 0 value is the Euler characteristic 24, and that its decomposition into N=4 superconformal characters has massive multiplicities 90, 462, 1540, …, whose relation to M24 representations was observed by Eguchi–Ooguri–Tachikawa (Mathieu moonshine).",
+    "formal": "Show $Z_{K3}(\\tau,z)=8\\sum_{i=2}^4\\left(\\frac{\\theta_i(\\tau,z)}{\\theta_i(\\tau,0)}\\right)^2=2\\phi_{0,1}(\\tau,z)$, $Z_{K3}(\\tau,0)=24$, and compute the first massive N=4 character multiplicities $A_1=90$, $A_2=462$, $A_3=1540$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The elliptic genus counts BPS states of string theory on K3 and is a basic protected quantity in K3 compactifications and in five-dimensional black-hole microstate counting.",
+  "references": [
+    {
+      "citation": "T. Eguchi, H. Ooguri and Y. Tachikawa, Notes on the K3 surface and the Mathieu group M24, Exp. Math. 20, 91 (2011)",
+      "arxiv": "1004.0956",
+      "role": "original",
+      "arxiv_title": "Notes on the K3 Surface and the Mathieu group M_24"
+    },
+    {
+      "citation": "T. Kawai, Y. Yamada and S.-K. Yang, Elliptic genera and N=2 superconformal field theory, Nucl. Phys. B 414, 191 (1994)",
+      "arxiv": "hep-th/9306096",
+      "role": "background",
+      "arxiv_title": "Elliptic Genera and N=2 Superconformal Field Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established. (The physical origin of the M24 structure—no K3 sigma model has M24 symmetry—remains an open question and is not part of this benchmark.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproduction of the stated values by a formal proof or a reproducible symbolic computation."
+  },
+  "tools": [
+    "SymPy / PARI q-series",
+    "Jacobi forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-055",
+    "OU-GEO-094"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark for protected quantities of string compactifications; no discovery credit.",
+  "points": {
+    "value": 12,
+    "rationale": "Standard q-series computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

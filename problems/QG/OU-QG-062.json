@@ -1,0 +1,96 @@
+{
+  "id": "OU-QG-062",
+  "title": "Asymptotically safe gravity coupled to Standard Model matter: existence of a joint fixed point and predictivity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether gravity coupled to the matter content of the Standard Model (and minimal extensions) admits a non-Gaussian fixed point of the joint RG flow with finitely many relevant directions, and whether irrelevance of some matter couplings at that fixed point yields robust predictions (e.g. for the Higgs mass, the top-quark mass, or the absence of a Landau pole in the U(1) hypercharge coupling) that survive extension of the truncation.",
+    "formal": "For $\\Gamma_k=\\Gamma_k^{\\rm grav}[g]+\\Gamma_k^{\\rm SM}[g,\\phi,\\psi,A]$ determine fixed points $(g^*,\\lambda^*,y_t^*,g_Y^*,\\lambda_H^*,\\dots)$ of $\\partial_t\\Gamma_k$ and the number of relevant directions; identify which low-energy SM parameters are fixed by the requirement of lying on a UV-complete trajectory, with truncation error estimates."
+  },
+  "definitions": [
+    "Relevant direction: eigen-perturbation with positive critical exponent."
+  ],
+  "assumptions": [
+    "Existence of gravitational fixed point (OU-QG-005); Euclidean FRG."
+  ],
+  "physical_interpretation": "If successful, would make low-energy Standard Model parameters partially calculable from the requirement of UV completion with gravity.",
+  "references": [
+    {
+      "citation": "M. Shaposhnikov and C. Wetterich, Asymptotic safety of gravity and the Higgs boson mass, Phys. Lett. B 683 (2010) 196",
+      "arxiv": "0912.0208",
+      "role": "original",
+      "arxiv_title": "Asymptotic safety of gravity and the Higgs boson mass"
+    },
+    {
+      "citation": "A. Eichhorn and A. Held, Top mass from asymptotic safety, Phys. Lett. B 777 (2018) 217",
+      "arxiv": "1707.01107",
+      "role": "partial-result",
+      "arxiv_title": "Top mass from asymptotic safety"
+    },
+    {
+      "citation": "P. Donà, A. Eichhorn, R. Percacci, Matter matters in asymptotically safe quantum gravity, Phys. Rev. D 89 (2014) 084035",
+      "arxiv": "1311.2898",
+      "role": "partial-result",
+      "arxiv_title": "Matter matters in asymptotically safe quantum gravity"
+    },
+    {
+      "citation": "A. Eichhorn, An asymptotically safe guide to quantum gravity and matter, Front. Astron. Space Sci. 5 (2019) 47",
+      "arxiv": "1810.07615",
+      "role": "review",
+      "arxiv_title": "An asymptotically safe guide to quantum gravity and matter"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Truncated computations suggest compatibility and give predictions in the right range for some parameters; robustness is not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Pre-discovery Higgs mass estimate near 126 GeV under stated assumptions.",
+    "Bounds on the number of matter fields compatible with a fixed point in truncations."
+  ],
+  "known_limitations": [
+    "Strong regulator and truncation dependence.",
+    "Euclidean signature."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Reproducible flow equations and fixed-point analysis with truncation and regulator studies, subject to review."
+  },
+  "tools": [
+    "functional RG",
+    "computer algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-005",
+    "OU-QG-059",
+    "OU-QFT-014"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Directly addresses whether a gravitational UV completion constrains Standard Model parameters; it would not unify the interactions in a single gauge structure.",
+  "points": {
+    "value": 700,
+    "rationale": "Recognized subproblem with phenomenological consequences."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

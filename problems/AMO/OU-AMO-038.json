@@ -1,0 +1,87 @@
+{
+  "id": "OU-AMO-038",
+  "title": "Transport near the quantum limit in the unitary Fermi gas: shear viscosity, spin diffusion and the minimum η/s",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the shear viscosity to entropy density ratio η/s and the spin diffusion constant of the unitary Fermi gas as functions of temperature, including their minima near T_c, from experiments in uniform traps and from controlled theory, and test how close they come to the holographic value 1/4π and to proposed universal bounds.",
+    "formal": "Compute and measure $\\eta/s\\,(T/T_F)$ and $D_s\\,(T/T_F)$ at unitarity, establishing $\\min_T \\eta/s$ in units of $\\hbar/k_B$ to $\\pm 20\\%$ and comparing with $1/(4\\pi)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Unitary gases, quark–gluon plasma and strange metals are candidate nearly perfect fluids.",
+  "references": [
+    {
+      "citation": "C. Cao, E. Elliott, J. Joseph, H. Wu, J. Petricka, T. Schäfer, J. E. Thomas, Universal quantum viscosity in a unitary Fermi gas, Science 331, 58 (2011)",
+      "arxiv": "1007.2625",
+      "role": "original",
+      "arxiv_title": "Universal Quantum Viscosity in a Unitary Fermi Gas"
+    },
+    {
+      "citation": "T. Schäfer, D. Teaney, Nearly perfect fluidity: from cold atomic gases to hot quark gluon plasmas, Rep. Prog. Phys. 72, 126001 (2009)",
+      "arxiv": "0904.3107",
+      "role": "review",
+      "arxiv_title": "Nearly Perfect Fluidity: From Cold Atomic Gases to Hot Quark Gluon Plasmas"
+    },
+    {
+      "citation": "P. K. Kovtun, D. T. Son, A. O. Starinets, Viscosity in strongly interacting quantum field theories from black hole physics, Phys. Rev. Lett. 94, 111601 (2005)",
+      "arxiv": "hep-th/0405231",
+      "role": "background",
+      "arxiv_title": "Viscosity in Strongly Interacting Quantum Field Theories from Black Hole Physics"
+    },
+    {
+      "citation": "A. Sommer, M. Ku, G. Roati, M. W. Zwierlein, Universal spin transport in a strongly interacting Fermi gas, Nature 472, 201 (2011)",
+      "arxiv": "1101.0780",
+      "role": "partial-result",
+      "arxiv_title": "Universal Spin Transport in a Strongly Interacting Fermi Gas"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Measured minima of η/s are a few times 1/4π; extraction near T_c depends on hydrodynamic modelling of trapped clouds and on finite-frequency effects. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "kinetic theory",
+    "hydrodynamics",
+    "Kubo formulae"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-036",
+    "OU-AMO-039",
+    "OU-STR-121"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: provides an empirical test of transport conjectures that originated in gauge–gravity duality; agreement or disagreement does not test holography itself.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise transport subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

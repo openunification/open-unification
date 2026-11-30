@@ -1,0 +1,74 @@
+{
+  "id": "OU-FLU-038",
+  "title": "Benchmark: shock formation time and Cole–Hopf solution of the Burgers equation",
+  "category": "FLU",
+  "classification": "E",
+  "statement": {
+    "informal": "Verify (i) that the inviscid Burgers equation with smooth data $u_0$ having a negative minimum slope forms a shock exactly at $t_*=-1/\\min u_0'$, and (ii) that the Cole–Hopf transform $u=-2\\nu\\partial_x\\log\\phi$ maps the viscous Burgers equation to the heat equation.",
+    "formal": "(i) For $u_t+uu_x=0$ with $u_0\\in C^1$ bounded and $m=\\min u_0'<0$, classical solutions exist exactly on $[0,-1/m)$. (ii) If $\\phi_t=\\nu\\phi_{xx}$, $\\phi>0$, then $u=-2\\nu\\phi_x/\\phi$ solves $u_t+uu_x=\\nu u_{xx}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Simplest model of shock formation and of dissipation surviving the zero-viscosity limit.",
+  "references": [
+    {
+      "citation": "J. Bec, K. Khanin, Burgers turbulence, Phys. Rep. (2007)",
+      "arxiv": "0704.1611",
+      "role": "review",
+      "arxiv_title": "Burgers Turbulence"
+    },
+    {
+      "citation": "G. L. Eyink, T. D. Drivas, Spontaneous stochasticity and anomalous dissipation for Burgers equation, J. Stat. Phys. (2015)",
+      "arxiv": "1401.5541",
+      "role": "background",
+      "arxiv_title": "Spontaneous Stochasticity and Anomalous Dissipation for Burgers Equation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical. Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Part (i) is a good Lean target (characteristics); part (ii) is a SymPy check."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean proof of part (i) or SymPy verification of part (ii) printing OU-CHECK PASS lines."
+  },
+  "tools": [
+    "Lean 4",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-039",
+    "OU-FLU-098"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 10,
+    "rationale": "Elementary established facts; Lean and symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

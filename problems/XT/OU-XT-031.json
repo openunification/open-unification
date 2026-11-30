@@ -1,0 +1,91 @@
+{
+  "id": "OU-XT-031",
+  "title": "The Cohen–Kaplan–Nelson UV/IR bound: is local effective field theory limited by black-hole formation?",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Cohen, Kaplan and Nelson argued that a local effective field theory with ultraviolet cutoff Λ, used in a region of size L, should not describe states whose energy would collapse the region into a black hole, giving L³Λ⁴ ≲ L M_P² and hence a correlation between UV and IR cutoffs; with L the Hubble radius this yields a vacuum-energy estimate of the observed order. Determine whether this bound is a genuine consistency condition following from quantum gravity (and in what precise form), how it should be implemented in a Hilbert-space or path-integral framework, and whether it actually reduces the predicted gravitating vacuum energy rather than only the number of states counted.",
+    "formal": "Formulate a modified effective field theory in which states in a box of size $L$ are restricted to those with energy $E\\lesssim LM_{\\rm P}^2$ (equivalently $\\Lambda\\lesssim(M_{\\rm P}/L)^{1/2}$), show that it is consistent with locality, unitarity and Lorentz invariance at low energies, and compute its prediction for (i) the vacuum energy density, (ii) precision observables such as $(g-2)_\\mu$ and (iii) the entropy scaling $S\\lesssim (LM_{\\rm P})^{3/2}$; or show that no such consistent implementation exists."
+  },
+  "definitions": [
+    "UV/IR mixing; holographic entropy bounds; Hubble-scale infrared cutoff."
+  ],
+  "assumptions": [
+    "Semiclassical gravity applied to field-theoretic states in a finite region; Planck-scale physics unspecified."
+  ],
+  "physical_interpretation": "If valid, the bound means ordinary local QFT overcounts degrees of freedom when gravity is included, a direct inter-theory constraint bearing on the cosmological-constant problem and on holography.",
+  "references": [
+    {
+      "citation": "A. G. Cohen, D. B. Kaplan, A. E. Nelson, Effective field theory, black holes, and the cosmological constant, Phys. Rev. Lett. 82 (1999) 4971",
+      "arxiv": "hep-th/9803132",
+      "role": "original",
+      "arxiv_title": "Effective Field Theory, Black Holes, and the Cosmological Constant"
+    },
+    {
+      "citation": "T. Banks, P. Draper, Comments on the CKN bound (2019)",
+      "arxiv": "1911.05778",
+      "role": "partial-result",
+      "arxiv_title": "Comments on the CKN Bound"
+    },
+    {
+      "citation": "J. Martin, Everything you always wanted to know about the cosmological constant problem (but were afraid to ask), C. R. Physique 13 (2012) 566",
+      "arxiv": "1205.3365",
+      "role": "background",
+      "arxiv_title": "Everything You Always Wanted To Know About The Cosmological Constant Problem (But Were Afraid To Ask)"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The bound is widely cited and motivates holographic dark-energy models, but there is no accepted derivation or consistent EFT implementation, and its implications for the gravitating vacuum energy are disputed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Heuristic agreement with holographic entropy bounds; small predicted corrections to precision observables in some implementations."
+  ],
+  "known_limitations": [
+    "Holographic dark-energy models built on the bound have their own observational and theoretical problems; the bound itself is not a theorem."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Explicit framework with stated assumptions and computed consequences; expert review."
+  },
+  "tools": [
+    "effective field theory",
+    "black-hole thermodynamics",
+    "holographic entropy bounds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-001",
+    "OU-XT-033",
+    "OU-XT-050",
+    "OU-BHQI-017"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Concerns the precise domain in which QFT and gravity can be combined as an EFT; progress constrains, but does not construct, a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Recognized cross-theory consistency question with a precise formulation target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "OU-MP-032",
+  "title": "Absolute continuity of the spectrum of general periodic elliptic operators",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that periodic Schrödinger operators with general periodic magnetic potentials and variable periodic metric (or coefficients) in dimension d ≥ 3 have purely absolutely continuous spectrum, extending Thomas's theorem for scalar potentials; identify the minimal regularity needed in light of known counterexamples with non-smooth coefficients.",
+    "formal": "For $H=\\sum_{jk}(D_j-A_j)g^{jk}(D_k-A_k)+V$ with $\\mathbb{Z}^d$-periodic smooth $g,A,V$, show $H$ has no eigenvalues (no flat bands) in $L^2(\\mathbb{R}^d)$."
+  },
+  "definitions": [
+    "Flat band: a band function constant in quasi-momentum, giving an infinitely degenerate eigenvalue."
+  ],
+  "assumptions": [
+    "Smooth periodic coefficients; d ≥ 3 open case."
+  ],
+  "physical_interpretation": "Absence of flat bands means electrons in perfect crystals conduct ballistically; flat bands appear in graphs and some lattice models.",
+  "references": [
+    {
+      "citation": "P. Kuchment, An overview of periodic elliptic operators, Bull. Amer. Math. Soc. 53 (2016) 343",
+      "arxiv": "1510.00971",
+      "role": "review",
+      "arxiv_title": "An overview of periodic elliptic operators"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: known for scalar periodic potentials (Thomas), for magnetic operators in d = 2 and in various special cases (Birman–Suslina, Sobolev, Shen); open for general variable metrics in d ≥ 3. Filonov constructed counterexamples with non-smooth metrics. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Thomas (1973) for −Δ + V.",
+    "Birman–Suslina, Sobolev, Shen and others for magnetic cases."
+  ],
+  "known_limitations": [
+    "Thomas's complex quasi-momentum argument fails for variable metrics."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "Floquet–Bloch theory",
+    "analytic Fredholm theory",
+    "unique continuation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-031",
+    "OU-MP-033"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: spectral theory of crystals.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise open subproblem identified in Kuchment's survey."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

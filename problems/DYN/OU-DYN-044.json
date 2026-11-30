@@ -1,0 +1,75 @@
+{
+  "id": "OU-DYN-044",
+  "title": "Formalize ergodicity of the Sinai billiard (one dispersing scatterer on the torus)",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Sinai's theorem that the billiard flow on the two-torus with one strictly convex scatterer with smooth boundary (equivalently, two hard discs on T^2 after reduction) is ergodic, e.g. following Chernov–Markarian's presentation via the Hopf argument and the fundamental theorem for dispersing billiards.",
+    "formal": "Let $D=\\mathbb{T}^2\\setminus B$ with $B$ a closed convex domain with $C^3$ boundary of positive curvature. The billiard flow on the unit tangent bundle of $D$ is ergodic (indeed K-mixing) with respect to Liouville measure."
+  },
+  "definitions": [
+    "Dispersing billiard; Hopf argument; local ergodic theorem."
+  ],
+  "assumptions": [
+    "Single strictly convex scatterer with C^3 boundary."
+  ],
+  "physical_interpretation": "The prototype of a rigorously chaotic mechanical system (Lorentz gas cell, two hard discs).",
+  "references": [
+    {
+      "citation": "N. Simányi, Further developments of Sinai's ideas: the Boltzmann–Sinai hypothesis (survey, 2015)",
+      "arxiv": "1512.08272",
+      "role": "review"
+    },
+    {
+      "citation": "N. Chernov, R. Markarian, Chaotic Billiards, Mathematical Surveys and Monographs 127, AMS (2006)",
+      "doi": "10.1090/surv/127",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical theorem (Sinai 1970)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Very heavy: singularities, stable manifolds of non-smooth maps, absolute continuity."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "hyperbolic dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-043"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: formal verification of a foundational result.",
+  "points": {
+    "value": 100,
+    "rationale": "Very large formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

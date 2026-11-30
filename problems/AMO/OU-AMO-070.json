@@ -1,0 +1,73 @@
+{
+  "id": "OU-AMO-070",
+  "title": "Formalize the Doppler cooling limit k_B T_D = ħΓ/2",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "In the standard one-dimensional low-intensity model of an atom in counter-propagating red-detuned beams, the steady-state temperature is the ratio of the momentum-diffusion coefficient to the friction coefficient. Prove that as a function of detuning this temperature is minimized at δ = −Γ/2 with minimum value ħΓ/2.",
+    "formal": "Let $T(\\delta) = \\frac{\\hbar\\Gamma}{4k_B}\\,\\frac{1+(2\\delta/\\Gamma)^2}{-2\\delta/\\Gamma}$ for $\\delta<0$. Prove $\\min_{\\delta<0}T(\\delta) = \\hbar\\Gamma/(2k_B)$, attained uniquely at $\\delta = -\\Gamma/2$; equivalently $\\forall x>0,\\ (1+x^2)/(2x)\\ge1$ with equality iff $x=1$."
+  },
+  "definitions": [
+    "Doppler temperature: steady state of the Fokker–Planck equation with friction α ∝ −δ/(1+4δ²/Γ²)² and diffusion D ∝ 1/(1+4δ²/Γ²) at low saturation."
+  ],
+  "assumptions": [
+    "Two-level atom, low saturation parameter, 1D, recoil energy ≪ ħΓ."
+  ],
+  "physical_interpretation": "The Doppler limit is the temperature floor of the simplest laser-cooling scheme; sub-Doppler mechanisms beat it.",
+  "references": [
+    {
+      "citation": "W. D. Phillips, Nobel Lecture: Laser cooling and trapping of neutral atoms, Rev. Mod. Phys. 70, 721 (1998)",
+      "doi": "10.1103/RevModPhys.70.721",
+      "role": "review"
+    },
+    {
+      "citation": "J. Dalibard, C. Cohen-Tannoudji, Laser cooling below the Doppler limit by polarization gradients: simple theoretical models, J. Opt. Soc. Am. B 6, 2023 (1989)",
+      "doi": "10.1364/JOSAB.6.002023",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib real inequalities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-069",
+    "OU-AMO-071"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: formal check of an elementary result underlying precision AMO experiments.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary Lean candidate (AM–GM-type inequality)."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

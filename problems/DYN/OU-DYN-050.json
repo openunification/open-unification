@@ -1,0 +1,85 @@
+{
+  "id": "OU-DYN-050",
+  "title": "Fermi acceleration in time-dependent chaotic billiards",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Loskutov, Ryabov and Akinshin conjectured that chaotic (ergodic, hyperbolic) billiards with periodically moving boundaries generically exhibit Fermi acceleration (unbounded energy growth). Gelfreich, Rom-Kedar and Turaev give an adiabatic stochastic description predicting averaged quadratic energy growth for ergodic tables. Prove existence of accelerating orbits of positive measure, or the predicted growth law, for an explicit class of time-dependent dispersing billiards.",
+    "formal": "For a billiard $\\Omega(t)$ with smooth $T$-periodic boundary motion such that each frozen table is dispersing, show that the set of initial conditions with $|v(t)|\\to\\infty$ has positive measure, and/or that $\\mathbb{E}|v(t)|^2\\sim c\\,t^{2}$ for large initial speeds in a rescaled time."
+  },
+  "definitions": [
+    "Fermi acceleration: unbounded growth of particle energy in a time-dependent container.",
+    "Anosov–Kasuga adiabatic averaging."
+  ],
+  "assumptions": [
+    "Smooth periodic boundary motion; elastic reflection in the moving frame."
+  ],
+  "physical_interpretation": "Model for cosmic-ray acceleration (Fermi's original mechanism) and heating of particles in oscillating traps.",
+  "references": [
+    {
+      "citation": "V. Gelfreich, V. Rom-Kedar, D. Turaev, Fermi acceleration and adiabatic invariants for non-autonomous billiards, Chaos 22 (2012) 033116 (authors' copy)",
+      "url": "https://www.ma.imperial.ac.uk/~dturaev/mypapers/chaos12Gelfreich.pdf",
+      "role": "partial-result"
+    },
+    {
+      "citation": "V. Gelfreich, V. Rom-Kedar, D. Turaev, Oscillating mushrooms: adiabatic theory for a non-ergodic system (2013)",
+      "arxiv": "1305.2624",
+      "role": "partial-result"
+    },
+    {
+      "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
+      "arxiv": "1301.2547",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Existence of exponentially accelerating orbits in non-integrable breathing billiards and a stochastic theory are established; positive-measure acceleration in time-periodic dispersing billiards is not rigorously proven. For smooth one-dimensional Fermi–Ulam models energy is bounded (KAM: Laederich–Levi, Pustylnikov). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Fermi–Ulam (1D): bounded energy for smooth wall motion.",
+    "Gelfreich–Turaev: accelerating orbits in non-autonomous billiards with ergodic frozen tables."
+  ],
+  "known_limitations": [
+    "Infinite-energy limit is singular; controlling correlations of the frozen billiards uniformly is hard."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "adiabatic averaging",
+    "hyperbolic billiards",
+    "stochastic approximation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-043"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: classical acceleration mechanisms relevant to astrophysical plasmas; no direct unification relevance.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

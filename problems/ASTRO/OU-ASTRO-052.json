@@ -1,0 +1,80 @@
+{
+  "id": "OU-ASTRO-052",
+  "title": "Benchmark: seed mass required for a z = 7.5 quasar under Eddington-limited growth",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute, for flat $\\Lambda$CDM with Planck 2018 parameters, the cosmic time available between seed formation at $z_s = 30$ and $z = 7.54$, and the minimum seed mass needed to reach $8\\times10^8$ solar masses by $z = 7.54$ for continuous Eddington-limited accretion with $\\epsilon = 0.1$ (and for $\\epsilon=0.06$), reproducing the widely quoted conclusion that stellar-mass seeds require nearly uninterrupted Eddington growth.",
+    "formal": "Compute $\\Delta t = \\int_{7.54}^{30}\\frac{dz}{(1+z)H(z)}$ with $H(z) = H_0\\sqrt{\\Omega_m(1+z)^3 + \\Omega_r(1+z)^4+\\Omega_\\Lambda}$ and $M_{\\rm seed} = M\\exp\\left(-\\frac{1-\\epsilon}{\\epsilon}\\frac{\\Delta t}{t_{\\rm Edd}}\\right)$; report both to three significant figures."
+  },
+  "definitions": [
+    "Planck 2018 parameters $H_0\\approx67.4$, $\\Omega_m\\approx0.315$."
+  ],
+  "assumptions": [
+    "Continuous accretion at $\\lambda=1$; no mergers."
+  ],
+  "physical_interpretation": "Quantifies the timing tension behind the black-hole seed problem.",
+  "references": [
+    {
+      "citation": "E. Bañados et al., An 800-million-solar-mass black hole in a significantly neutral Universe at a redshift of 7.5, Nature 553 (2018) 473",
+      "arxiv": "1712.01860",
+      "role": "partial-result",
+      "arxiv_title": "An 800-million-solar-mass black hole in a significantly neutral Universe at redshift 7.5"
+    },
+    {
+      "citation": "K. Inayoshi, E. Visbal, Z. Haiman, The assembly of the first massive black holes, Ann. Rev. Astron. Astrophys. 58 (2020) 27",
+      "arxiv": "1911.05791",
+      "role": "review",
+      "arxiv_title": "The Assembly of the First Massive Black Holes"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established calculation; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Order of magnitude: about 100 solar-mass seeds suffice only for uninterrupted growth with $\\epsilon\\approx0.1$."
+  ],
+  "known_limitations": [
+    "Highly sensitive to $\\epsilon$ and duty cycle."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "numerical integration",
+    "astropy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-046",
+    "OU-ASTRO-051"
+  ],
+  "branches": [
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: benchmark calculation.",
+  "points": {
+    "value": 8,
+    "rationale": "Simple benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

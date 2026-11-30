@@ -1,0 +1,100 @@
+{
+  "id": "OU-PHEN-001",
+  "title": "Viability of natural weak-scale supersymmetry after the LHC",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether any supersymmetric extension of the Standard Model with light higgsinos, stops and gluino (as required for a percent-level or better cancellation in the electroweak scale) remains consistent with LHC searches, the 125 GeV Higgs mass and flavour/EDM bounds, or whether all viable spectra require fine-tuning worse than a stated threshold.",
+    "formal": "For MSSM-like spectra with soft parameters $\\{m_{\\tilde t},M_3,\\mu,\\dots\\}$ at messenger scale $\\Lambda$, determine $\\min \\Delta$ over the parameter region allowed by data, where $\\Delta=\\max_i |\\partial \\ln m_Z^2/\\partial \\ln p_i|$, and decide whether $\\min\\Delta \\lesssim 10$–$100$ is attainable."
+  },
+  "definitions": [
+    "Natural SUSY: spectra in which only the states coupling strongly to the Higgs (higgsinos, stops, sbottom_L, gluino) are light.",
+    "Barbieri–Giudice measure: logarithmic sensitivity of m_Z^2 to fundamental parameters."
+  ],
+  "assumptions": [
+    "R-parity conserving or violating variants are both in scope, with the assumption stated.",
+    "Tuning measures are conventions; results must quote the measure used."
+  ],
+  "physical_interpretation": "Tests whether supersymmetry can still be the mechanism stabilizing the electroweak scale, or whether it survives only as a tuned or high-scale framework.",
+  "references": [
+    {
+      "citation": "S. P. Martin, A Supersymmetry Primer (1997, updated)",
+      "arxiv": "hep-ph/9709356",
+      "role": "background",
+      "arxiv_title": "A Supersymmetry Primer"
+    },
+    {
+      "citation": "M. Papucci, J. T. Ruderman, A. Weiler, Natural SUSY endures, JHEP 09 (2012) 035",
+      "arxiv": "1110.6926",
+      "role": "original",
+      "arxiv_title": "Natural SUSY Endures"
+    },
+    {
+      "citation": "N. Craig, The State of Supersymmetry after Run I of the LHC (2013)",
+      "arxiv": "1309.0528",
+      "role": "review",
+      "arxiv_title": "The State of Supersymmetry after Run I of the LHC"
+    },
+    {
+      "citation": "R. Barbieri, G. F. Giudice, Upper bounds on supersymmetric particle masses, Nucl. Phys. B 306 (1988) 63",
+      "doi": "10.1016/0550-3213(88)90171-X",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "No superpartner has been observed; gluino and stop limits from LHC Run 2 imply that minimal natural spectra are tuned at the percent level or worse, while compressed, stealth or R-parity-violating spectra retain lower tuning. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Stop and gluino exclusions reach roughly 1.2–1.3 TeV and 2.2–2.4 TeV respectively in simplified models.",
+    "A 125 GeV Higgs in the MSSM requires heavy or strongly mixed stops, increasing tuning."
+  ],
+  "known_limitations": [
+    "Fine-tuning measures are not unique and depend on which parameters are considered fundamental.",
+    "Simplified-model limits can be evaded by non-minimal spectra."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "SUSY spectrum generators",
+    "LHC recasting tools",
+    "renormalization group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-008",
+    "OU-PHEN-002",
+    "OU-PHEN-003",
+    "OU-PHEN-006",
+    "OU-PHEN-014"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Supersymmetry is a common ingredient of string-derived and grand-unified models; knowing whether it is realized near the weak scale constrains, but does not settle, those frameworks.",
+  "points": {
+    "value": 600,
+    "rationale": "Central, well-posed subproblem of the hierarchy problem with substantial experimental input."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

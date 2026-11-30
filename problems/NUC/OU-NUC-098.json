@@ -1,0 +1,67 @@
+{
+  "id": "OU-NUC-098",
+  "title": "The ¹²C(α,γ)¹⁶O reaction rate at stellar helium-burning energies",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the astrophysical S-factor of ¹²C(α,γ)¹⁶O at E_cm ≈ 300 keV to an uncertainty of about 10% or better, given that direct measurements are only possible above ≈1 MeV and the extrapolation involves interfering E1 and E2 contributions from subthreshold states and resonances.",
+    "formal": "Determine $S_{E1}(300\\,\\mathrm{keV})$ and $S_{E2}(300\\,\\mathrm{keV})$ via a global $R$-matrix analysis of capture, elastic scattering, $\\beta$-delayed $\\alpha$ emission of $^{16}$N and transfer data, with total uncertainty $\\le10\\%$ on $S_{\\rm tot}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Sets the carbon-to-oxygen ratio after helium burning, which affects massive-star evolution, supernova yields and the black-hole mass gap.",
+  "references": [
+    {
+      "citation": "R. J. deBoer et al., The 12C(α,γ)16O reaction and its implications for stellar helium burning, Rev. Mod. Phys. 89, 035007 (2017)",
+      "arxiv": "1709.03144",
+      "role": "review",
+      "arxiv_title": "The 12C(a,g)16O reaction and its implications for stellar helium burning"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: the best R-matrix analyses quote ≈20% uncertainty; underground and inverse-kinematics measurements aim to reduce it. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "R-matrix theory",
+    "low-background experiments",
+    "ab initio reaction theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-089"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a nuclear input to stellar astrophysics.",
+  "points": {
+    "value": 400,
+    "rationale": "Recognized key nuclear-astrophysics rate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

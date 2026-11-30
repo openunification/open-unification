@@ -1,0 +1,115 @@
+{
+  "id": "OU-COSMO-025",
+  "title": "A viable alternative to inflation: bouncing cosmologies with a controlled bounce and the observed spectrum",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Construct a cosmology in which a contracting phase is followed by a bounce into the standard hot big bang (matter bounce, ekpyrotic or cyclic, or other non-inflationary scenario) such that (i) the bounce is described by a stable, ghost-free and controlled theory, (ii) the scenario generates nearly scale-invariant, adiabatic, nearly Gaussian curvature perturbations with $n_s\\approx0.965$, small tensors and no excess non-Gaussianity, and (iii) the contracting phase is an attractor that removes anisotropy and inhomogeneity. Alternatively, show that no such construction exists under stated assumptions.",
+    "formal": "Find a 4D theory (metric plus matter, possibly with higher-derivative operators) admitting solutions with $H<0$ for $t<t_b$, $H(t_b)=0$, $\\dot H(t_b)>0$, and $H>0$ thereafter, free of ghost and gradient instabilities for scalar and tensor perturbations at all times, with curvature $|R|\\ll M_{\\rm cutoff}^2$ throughout. The resulting $\\mathcal P_\\zeta(k)\\propto k^{n_s-1}$ must satisfy $|n_s-0.965|\\lesssim0.004$, $r<0.036$ and $|f_{\\rm NL}^{\\rm local}|\\lesssim5$."
+  },
+  "definitions": [
+    "Null energy condition (NEC): $T_{\\mu\\nu}k^\\mu k^\\nu\\ge0$ for null $k$; a classical bounce in GR requires its violation.",
+    "Ekpyrosis: slow contraction with equation of state $w\\gg1$."
+  ],
+  "assumptions": [
+    "Observational targets from Planck 2018 and BICEP/Keck 2018."
+  ],
+  "physical_interpretation": "Inflation is not the only conceivable way to produce the observed primordial perturbations. A complete, controlled alternative would make cosmology's main prediction a question of model comparison rather than of the uniqueness of inflation.",
+  "references": [
+    {
+      "citation": "D. Battefeld, P. Peter, A critical review of classical bouncing cosmologies, Phys. Rept. 571 (2015) 1",
+      "arxiv": "1406.2790",
+      "role": "review",
+      "arxiv_title": "A Critical Review of Classical Bouncing Cosmologies"
+    },
+    {
+      "citation": "R. Brandenberger, P. Peter, Bouncing cosmologies: progress and problems, Found. Phys. 47 (2017) 797",
+      "arxiv": "1603.05834",
+      "role": "review",
+      "arxiv_title": "Bouncing Cosmologies: Progress and Problems"
+    },
+    {
+      "citation": "A. Ijjas, P. J. Steinhardt, Bouncing cosmology made simple, Class. Quant. Grav. 35 (2018) 135004",
+      "arxiv": "1803.01961",
+      "role": "review",
+      "arxiv_title": "Bouncing Cosmology made simple"
+    },
+    {
+      "citation": "J. Khoury, B. A. Ovrut, P. J. Steinhardt, N. Turok, The ekpyrotic universe: colliding branes and the origin of the hot big bang, Phys. Rev. D 64 (2001) 123522",
+      "arxiv": "hep-th/0103239",
+      "role": "original",
+      "arxiv_title": "The Ekpyrotic Universe: Colliding Branes and the Origin of the Hot Big Bang"
+    },
+    {
+      "citation": "F. Finelli, R. Brandenberger, On the generation of a scale-invariant spectrum of adiabatic fluctuations in cosmological models with a contracting phase, Phys. Rev. D 65 (2002) 103522",
+      "arxiv": "hep-th/0112249",
+      "role": "original",
+      "arxiv_title": "On the Generation of a Scale-Invariant Spectrum of Adiabatic Fluctuations in Cosmological Models with a Contracting Phase"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. X. Constraints on inflation, Astron. Astrophys. 641 (2020) A10",
+      "arxiv": "1807.06211",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. X. Constraints on inflation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Stable non-singular bounces exist in beyond-Horndeski and related theories with careful constructions, and ekpyrotic contraction is a robust smoother. No scenario is generally accepted as being as complete and predictive as inflation. Matter bounces tend to overproduce tensors or non-Gaussianity unless extra fields are added. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ekpyrotic contraction suppresses anisotropy and Mixmaster chaos.",
+    "Entropic (two-field) mechanisms produce nearly scale-invariant curvature perturbations in ekpyrotic models (OU-COSMO-050).",
+    "Fully stable classical bounces in cubic beyond-Horndeski theories (Ijjas–Steinhardt 2016)."
+  ],
+  "known_limitations": [
+    "No-go theorems for stable bounces in Horndeski theory (OU-COSMO-049).",
+    "Matter bounces are unstable to anisotropy growth in the contracting phase.",
+    "Control of the effective theory at the bounce (strong coupling) is often unclear."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Explicit model with a stability analysis of all perturbations, numerical evolution through the bounce, and comparison with CMB and LSS constraints; expert review."
+  },
+  "tools": [
+    "cosmological perturbation theory",
+    "effective field theory of cosmological perturbations",
+    "numerical relativity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-049",
+    "OU-COSMO-050",
+    "OU-COSMO-024",
+    "OU-COSMO-109",
+    "OU-QG-010"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Tells us which early-universe dynamics a fundamental theory must provide. Many bounce models assume quantum-gravity or string input at the bounce.",
+  "points": {
+    "value": 3000,
+    "rationale": "A long-standing, well-recognized open question in early-universe cosmology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-NUC-007",
+  "title": "Model-independent re-extraction of the proton charge radius from electron-scattering data",
+  "category": "NUC",
+  "classification": "D",
+  "statement": {
+    "informal": "Re-analyze published low-Q² electron–proton cross-section data (Mainz A1 and PRad) using several functional forms (conformal-mapping z-expansion, rational, dispersively constrained) and quantify the dependence of the extracted proton charge radius on the fit form, Q² range and normalization treatment.",
+    "formal": "Fit $G_E^p(Q^2)=\\sum_{k=0}^{k_{\\max}}a_k z(Q^2)^k$ with $z=\\frac{\\sqrt{t_c+Q^2}-\\sqrt{t_c}}{\\sqrt{t_c+Q^2}+\\sqrt{t_c}}$, $t_c=4m_\\pi^2$, with priors bounding $|a_k|$, and report $r_p=\\sqrt{-6\\,G_E'(0)}$ with statistical and systematic uncertainty as a function of $k_{\\max}$ and $Q^2_{\\max}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Clarifies how much of the historic radius discrepancy is attributable to extrapolation in scattering analyses.",
+  "references": [
+    {
+      "citation": "G. Lee, J. R. Arrington and R. J. Hill, Extraction of the proton radius from electron-proton scattering data, Phys. Rev. D 92, 013013 (2015)",
+      "arxiv": "1505.01489",
+      "role": "partial-result",
+      "arxiv_title": "Extraction of the proton radius from electron-proton scattering data"
+    },
+    {
+      "citation": "J. C. Bernauer et al. (A1), High-precision determination of the electric and magnetic form factors of the proton, Phys. Rev. Lett. 105, 242001 (2010)",
+      "arxiv": "1007.5076",
+      "role": "background",
+      "arxiv_title": "High-precision determination of the electric and magnetic form factors of the proton"
+    },
+    {
+      "citation": "H. Gao and M. Vanderhaeghen, The proton charge radius, Rev. Mod. Phys. 94, 015002 (2022)",
+      "arxiv": "2105.00571",
+      "role": "review",
+      "arxiv_title": "The proton charge radius"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Ongoing: published re-analyses obtain values ranging from the small to the large radius depending on assumptions; a systematic, reproducible comparison remains useful. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Normalization parameters of the A1 data set are correlated with the radius."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with precision and error analysis and stated limitations; results must be independently reproducible. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "nonlinear least squares",
+    "Bayesian model comparison",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-005"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: improves a hadronic input to precision QED tests.",
+  "points": {
+    "value": 120,
+    "rationale": "Well-defined reproducible data-analysis objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

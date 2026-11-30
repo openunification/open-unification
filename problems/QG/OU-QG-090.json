@@ -1,0 +1,80 @@
+{
+  "id": "OU-QG-090",
+  "title": "Dittrich's power-series formula for complete observables with a single constraint (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the construction of complete (Dirac) observables from partial observables for a finite-dimensional Hamiltonian system with one first-class constraint: the value of a function f when a clock function T takes value τ is given by a power series in iterated Poisson brackets with the constraint, and the resulting function commutes with the constraint.",
+    "formal": "Let $(M,\\omega)$ be symplectic, $C\\in C^\\infty(M)$ with Hamiltonian flow $\\alpha_t$, and $T$ with $\\{T,C\\}\\ne0$ on an open set $U$. Define $F_{[f;T]}(\\tau)(x)=f(\\alpha_{t(x)}(x))$ where $T(\\alpha_{t(x)}(x))=\\tau$. Prove $\\{F_{[f;T]}(\\tau),C\\}=0$ on $U$, and for analytic data $F_{[f;T]}(\\tau)=\\sum_{k\\ge0}\\frac{(\\tau-T)^k}{k!}\\{f,C\\}_k\\,/\\{T,C\\}^k$ in the case $\\{T,C\\}$ constant along orbits (with $\\{f,C\\}_k$ iterated brackets), stating the precise general formula."
+  },
+  "definitions": [
+    "Partial observable: phase-space function; complete observable: gauge-invariant function giving correlations of partial observables."
+  ],
+  "assumptions": [
+    "Single constraint; local existence of the time solving $T=\\tau$."
+  ],
+  "physical_interpretation": "The mathematical basis of relational observables used in the problem-of-time literature.",
+  "references": [
+    {
+      "citation": "B. Dittrich, Partial and complete observables for canonical general relativity, Class. Quant. Grav. 23 (2006) 6155",
+      "arxiv": "gr-qc/0507106",
+      "role": "original",
+      "arxiv_title": "Partial and Complete Observables for Canonical General Relativity"
+    },
+    {
+      "citation": "C. Rovelli, Partial observables, Phys. Rev. D 65 (2002) 124013",
+      "arxiv": "gr-qc/0110035",
+      "role": "original",
+      "arxiv_title": "Partial observables"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established, standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Explicit formulas given by Dittrich for several constraints."
+  ],
+  "known_limitations": [
+    "Mathlib's symplectic geometry is limited; a coordinate (ℝ^{2n}) version may be needed first."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of gauge invariance and of the series formula in the stated setting."
+  },
+  "tools": [
+    "Lean 4 with Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-032",
+    "OU-QG-033",
+    "OU-QG-089"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization infrastructure; no bearing on unification.",
+  "points": {
+    "value": 40,
+    "rationale": "Clean formalization of an established construction."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

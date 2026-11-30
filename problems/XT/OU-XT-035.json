@@ -1,0 +1,78 @@
+{
+  "id": "OU-XT-035",
+  "title": "Benchmark: van Dam–Veltman–Zakharov discontinuity in light bending",
+  "category": "XT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the van Dam–Veltman–Zakharov result: in linearized Fierz–Pauli massive gravity, the limit of vanishing graviton mass does not recover linearized GR, because the extra scalar polarization couples to the trace of the stress tensor. Show that, for fixed Newtonian attraction between non-relativistic masses, the deflection of light in the massless limit of the massive theory is 3/4 of the GR value.",
+    "formal": "The one-graviton exchange amplitude between sources is $\\mathcal A\\propto T'^{\\mu\\nu}T_{\\mu\\nu}-\\frac12T'T$ (massless) and $\\mathcal A\\propto T'^{\\mu\\nu}T_{\\mu\\nu}-\\frac13T'T$ (massive, $m\\to0$). Matching the static non-relativistic amplitude fixes $G_{\\rm massive}=\\frac34G$; for a light ray ($T'=0$) the ratio of deflection angles is then $\\theta_{\\rm massive}/\\theta_{\\rm GR}=3/4$."
+  },
+  "definitions": [
+    "Fierz–Pauli mass term; massive and massless spin-2 propagator numerators."
+  ],
+  "assumptions": [
+    "Linearized theory, tree-level exchange; no Vainshtein screening."
+  ],
+  "physical_interpretation": "A classic example of an inter-theory limit that fails to commute: the massless limit of massive gravity is not GR at linear order, resolved non-linearly by the Vainshtein mechanism.",
+  "references": [
+    {
+      "citation": "K. Hinterbichler, Theoretical aspects of massive gravity, Rev. Mod. Phys. 84 (2012) 671",
+      "arxiv": "1105.3735",
+      "role": "review",
+      "arxiv_title": "Theoretical Aspects of Massive Gravity"
+    },
+    {
+      "citation": "C. de Rham, Massive gravity, Living Rev. Relativ. 17 (2014) 7",
+      "arxiv": "1401.4173",
+      "role": "review",
+      "arxiv_title": "Massive Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (van Dam and Veltman 1970; Zakharov 1970). Benchmark for symbolic verification."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Linear-order result; nonlinear Vainshtein screening restores agreement within the Vainshtein radius."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      1
+    ],
+    "requirements": "SymPy script contracting the two propagator numerators with point-mass and null-fluid sources and printing OU-CHECK PASS for the 3/4 ratio; optional Lean statement of the rational-number arithmetic."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-034"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark of a failure of naive limit recovery; illustrates the care needed when a candidate theory claims to reduce to GR.",
+  "points": {
+    "value": 8,
+    "rationale": "Short benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

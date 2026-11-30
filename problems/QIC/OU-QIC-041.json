@@ -1,0 +1,65 @@
+{
+  "id": "OU-QIC-041",
+  "title": "Benchmark: efficient classical simulation of matchgate (free-fermion) circuits",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Implement and verify the Terhal–DiVincenzo/Valiant simulation of nearest-neighbour matchgate circuits: map the circuit to a free-fermion (quadratic) evolution via the Jordan–Wigner transformation, propagate the 2n x 2n covariance matrix, and compute single-qubit marginal probabilities via Pfaffians, checking against brute-force state-vector simulation for small n.",
+    "formal": "For a circuit of nearest-neighbour matchgates $G(A,B)$ with $\\det A=\\det B$, verify that $\\Pr[\\text{qubit }j=0]$ equals the value computed from the evolved Majorana covariance matrix $M\\mapsto RMR^T$, $R\\in SO(2n)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Free-fermion dynamics is classically simulable; this marks one boundary of quantum advantage.",
+  "references": [
+    {
+      "citation": "B. M. Terhal, D. P. DiVincenzo, Classical simulation of noninteracting-fermion quantum circuits, Phys. Rev. A 65 (2002) 032325",
+      "arxiv": "quant-ph/0108010",
+      "arxiv_title": "Classical simulation of noninteracting-fermion quantum circuits",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Valiant 2001; Terhal–DiVincenzo 2002)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "NumPy",
+    "Pfaffian routines"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-040"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: benchmark; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark implementation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

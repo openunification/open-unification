@@ -1,0 +1,88 @@
+{
+  "id": "OU-MP-080",
+  "title": "Benchmark: linear light cones for long-range interactions decaying faster than r^{-(2d+1)}",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the results establishing that quantum lattice systems with two-body interactions decaying as r^{−α} with α > 2d + 1 have a strictly linear light cone (Kuwahara–Saito; Tran et al.), together with the hierarchy of light-cone shapes for smaller α and the matching protocols showing optimality.",
+    "formal": "For $\\|h_{xy}\\|\\le|x-y|^{-\\alpha}$, $\\alpha>2d+1$: $\\|[\\tau_t(A_x),B_y]\\|\\le C\\big(\\frac{t}{r}\\big)^{\\alpha-2d}$-type bounds hold for $r\\ge vt$ with finite $v$."
+  },
+  "definitions": [
+    "Power-law interactions; light cone."
+  ],
+  "assumptions": [
+    "Two-body interactions; bounded local dimension."
+  ],
+  "physical_interpretation": "Trapped-ion and Rydberg simulators realize long-range interactions; light-cone structure limits their information spreading.",
+  "references": [
+    {
+      "citation": "T. Kuwahara, K. Saito, Strictly linear light cones in long-range interacting systems of arbitrary dimensions, Phys. Rev. X 10 (2020) 031010",
+      "arxiv": "1910.14477",
+      "role": "original",
+      "arxiv_title": "Strictly linear light cones in long-range interacting systems of arbitrary dimensions"
+    },
+    {
+      "citation": "M. C. Tran, A. Y. Guo, C. L. Baldwin, A. Ehrenberg, A. V. Gorshkov, A. Lucas, The Lieb–Robinson light cone for power-law interactions, Phys. Rev. Lett. 127 (2021) 160401",
+      "arxiv": "2103.15828",
+      "role": "original",
+      "arxiv_title": "The Lieb-Robinson light cone for power-law interactions"
+    },
+    {
+      "citation": "M. C. Tran, A. Y. Guo, A. Deshpande, A. Lucas, A. V. Gorshkov, Optimal state transfer and entanglement generation in power-law interacting systems, Phys. Rev. X 11 (2021) 031016",
+      "arxiv": "2010.02930",
+      "role": "background",
+      "arxiv_title": "Optimal State Transfer and Entanglement Generation in Power-law Interacting Systems"
+    },
+    {
+      "citation": "C.-F. Chen, A. Lucas, Finite speed of quantum scrambling with long range interactions, Phys. Rev. Lett. 123 (2019) 250605",
+      "arxiv": "1907.07637",
+      "role": "background",
+      "arxiv_title": "Finite speed of quantum scrambling with long range interactions"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (2019–2021). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "Lieb–Robinson bounds",
+    "interaction-picture decompositions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-078",
+    "OU-MP-079"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: benchmark for locality bounds.",
+  "points": {
+    "value": 12,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

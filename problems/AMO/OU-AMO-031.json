@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-031",
+  "title": "Strong-field QED beyond the perturbative regime: the Ritus–Narozhny conjecture",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the behaviour of QED processes in intense plane-wave or laser backgrounds when the quantum nonlinearity parameter χ is so large that αχ^{2/3} ≳ 1, where the loop expansion in the background field was conjectured to break down, and decide whether resummation yields a well-defined theory and what experimental signatures arise.",
+    "formal": "For the one-loop mass operator $\\Delta m \\sim \\alpha m\\,\\chi^{2/3}$ at $\\chi\\gg1$ in a constant crossed field, determine the all-order behaviour of radiative corrections in the regime $\\alpha\\chi^{2/3}\\gtrsim1$ (with $\\chi = e\\hbar\\sqrt{(F_{\\mu\\nu}p^\\nu)^2}/(m^3c^4)$)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Relevant to future laser–electron-beam experiments and to the structure of QED in extreme external fields.",
+  "references": [
+    {
+      "citation": "A. Fedotov et al., Advances in QED with intense background fields, Phys. Rep. 1010, 1 (2023)",
+      "arxiv": "2203.00019",
+      "role": "review",
+      "arxiv_title": "Advances in QED with intense background fields"
+    },
+    {
+      "citation": "T. Podszus, A. Di Piazza, High-energy behavior of strong-field QED in an intense plane wave, Phys. Rev. D 99, 076004 (2019)",
+      "arxiv": "1812.08673",
+      "role": "partial-result",
+      "arxiv_title": "High-energy behavior of strong-field QED in an intense plane wave"
+    },
+    {
+      "citation": "A. Ilderton, Note on the conjectured breakdown of QED perturbation theory in strong fields, Phys. Rev. D 99, 085002 (2019)",
+      "arxiv": "1901.00317",
+      "role": "partial-result",
+      "arxiv_title": "Note on the conjectured breakdown of QED perturbation theory in strong fields"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Analyses suggest the breakdown is tied to the constant-crossed-field idealization and may not occur for realistic pulsed fields at high energy, but no complete resolution exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "Furry picture",
+    "Volkov states",
+    "resummation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-030",
+    "OU-QFT-003"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: concerns the non-perturbative structure of QED in background fields.",
+  "points": {
+    "value": 600,
+    "rationale": "Hard theoretical subproblem straddling AMO and QFT."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "OU-QFT-074",
+  "title": "Existence of Hadamard states for linearized gravity on general globally hyperbolic vacuum spacetimes",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "For the quantized linearized Einstein equations on a curved background, the observable algebra must be built from gauge-invariant (or BRST-invariant) quantities, and the physically acceptable states are Hadamard states. Existence of Hadamard states is known for scalar, Dirac and Maxwell/Yang–Mills linearized fields on general globally hyperbolic spacetimes, but for linearized gravity only on special classes of backgrounds. Prove existence of Hadamard states for linearized gravity on every globally hyperbolic Ricci-flat (or Einstein) spacetime.",
+    "formal": "For every globally hyperbolic $(M,g)$ with $\\mathrm{Ric}(g)=\\Lambda g$, construct a state $\\omega$ on the algebra of gauge-invariant linearized-gravity observables (e.g. via the BRST-extended algebra with gauge-fixed hyperbolic operator) whose two-point function satisfies the microlocal spectrum condition and positivity on the physical (BRST-cohomology) subspace."
+  },
+  "definitions": [
+    "Linearized gravity observables: smeared metric perturbations ∫h_{μν}f^{μν} with f divergence-free, so that they are gauge invariant."
+  ],
+  "assumptions": [
+    "Background satisfies the vacuum Einstein equations (with possible cosmological constant) so that the linearized theory is gauge-consistent."
+  ],
+  "physical_interpretation": "A rigorous quantization of gravitational perturbations on curved backgrounds is the starting point for perturbative quantum gravity, inflationary tensor modes and graviton contributions to black-hole radiation.",
+  "references": [
+    {
+      "citation": "C. Gérard and M. Wrochna, Construction of Hadamard states by pseudo-differential calculus, Commun. Math. Phys. 325 (2014) 713",
+      "arxiv": "1209.2604",
+      "role": "background",
+      "arxiv_title": "Construction of Hadamard states by pseudo-differential calculus"
+    },
+    {
+      "citation": "C. Gérard and M. Wrochna, Hadamard states for the linearized Yang–Mills equation on curved spacetime, Commun. Math. Phys. 337 (2015) 253",
+      "arxiv": "1403.7153",
+      "role": "partial-result",
+      "arxiv_title": "Hadamard states for the linearized Yang-Mills equation on curved spacetime"
+    },
+    {
+      "citation": "C. J. Fewster and D. S. Hunt, Quantization of linearized gravity in cosmological vacuum spacetimes, Rev. Math. Phys. 25 (2013) 1330003",
+      "arxiv": "1203.0261",
+      "role": "partial-result",
+      "arxiv_title": "Quantization of linearized gravity in cosmological vacuum spacetimes"
+    },
+    {
+      "citation": "C. Gérard, S. Murro and M. Wrochna, Wick rotation of linearized gravity in Gaussian time and Calderón projectors (2022)",
+      "arxiv": "2204.01094",
+      "role": "partial-result",
+      "arxiv_title": "Wick rotation of linearized gravity in Gaussian time and Calderón projectors"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Quantum fields in curved spacetime, Phys. Rept. 574 (2015) 1",
+      "arxiv": "1401.2026",
+      "role": "review",
+      "arxiv_title": "Quantum fields in curved spacetime"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: Hadamard states exist for linearized gravity on cosmological vacuum spacetimes and on further classes (e.g. analytic backgrounds via Wick rotation methods). The general smooth case appears open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Scalar, Dirac and Yang–Mills linearized fields: general existence (pseudo-differential methods).",
+    "Linearized gravity on special backgrounds (2013 and later)."
+  ],
+  "known_limitations": [
+    "Gauge invariance and positivity on the physical subspace must be maintained simultaneously, which is harder than for scalar fields."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "microlocal analysis",
+    "BRST methods",
+    "pseudo-differential calculus"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-024",
+    "OU-QFT-073",
+    "OU-XT-001"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Directly relevant: the quantum theory of gravitons on curved backgrounds is the perturbative interface between quantum field theory and general relativity.",
+  "points": {
+    "value": 450,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

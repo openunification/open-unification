@@ -1,0 +1,71 @@
+{
+  "id": "OU-QF-061",
+  "title": "Bell's 1966 hidden-variable model for projective measurements on a qubit (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the fact that single-qubit projective measurement statistics admit a deterministic hidden-variable model. In Bell's 1966 construction, a hidden variable $\\lambda$ uniform on $[-1/2,1/2]$ and the outcome rule $A=\\mathrm{sgn}(p\\cdot a)\\,\\mathrm{sgn}(\\lambda+|p\\cdot a|/2)$, for state Bloch vector $p$ and measurement direction $a$, reproduce the Born probability $(1+p\\cdot a)/2$ of outcome $+1$. This shows that the Kochen–Specker and Bell theorems require dimension at least 3 or composite systems.",
+    "formal": "For unit $p,a\\in\\mathbb R^3$ and $\\lambda\\sim U[-\\tfrac12,\\tfrac12]$, with $A(\\lambda)=\\mathrm{sgn}(p\\cdot a)\\,\\mathrm{sgn}(\\lambda+\\tfrac12|p\\cdot a|)$ (any fixed convention on measure-zero ties), $\\Pr[A=+1]=\\tfrac12(1+p\\cdot a)=\\mathrm{Tr}\\big(\\tfrac{1+p\\cdot\\sigma}{2}\\cdot\\tfrac{1+a\\cdot\\sigma}{2}\\big)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Hidden-variable models are possible for a single qubit; no-go theorems need more structure.",
+  "references": [
+    {
+      "citation": "J. S. Bell, On the problem of hidden variables in quantum mechanics, Rev. Mod. Phys. 38 (1966) 447",
+      "doi": "10.1103/RevModPhys.38.447",
+      "role": "original"
+    },
+    {
+      "citation": "N. Harrigan, R. W. Spekkens, Einstein, incompleteness, and the epistemic view of quantum states, Found. Phys. 40 (2010) 125",
+      "arxiv": "0706.2661",
+      "role": "background",
+      "arxiv_title": "Einstein, incompleteness, and the epistemic view of quantum states"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib measure theory (uniform distribution)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-005",
+    "OU-QF-008",
+    "OU-QF-093"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 30,
+    "rationale": "Short measure-theoretic computation; good Lean target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

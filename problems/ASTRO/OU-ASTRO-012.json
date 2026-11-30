@@ -1,0 +1,75 @@
+{
+  "id": "OU-ASTRO-012",
+  "title": "Benchmark: the Chandrasekhar mass from the n = 3 Lane–Emden polytrope",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Chandrasekhar limiting mass of a cold, fully relativistic degenerate electron gas, $M_{\\rm Ch} = \\frac{\\sqrt{3\\pi}}{2}\\,\\omega_3\\,(\\hbar c/G)^{3/2}\\,(\\mu_e m_u)^{-2} \\approx 5.83\\,\\mu_e^{-2}\\,M_\\odot$, by numerically integrating the $n=3$ Lane–Emden equation to the first zero $\\xi_1\\approx 6.89685$ and computing $\\omega_3 = -\\xi_1^2\\theta'(\\xi_1)\\approx 2.01824$.",
+    "formal": "Integrate $\\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\frac{d\\theta}{d\\xi}\\right) = -\\theta^3$, $\\theta(0)=1,\\ \\theta'(0)=0$; find $\\xi_1$ with $\\theta(\\xi_1)=0$ and $\\omega_3=-\\xi_1^2\\theta'(\\xi_1)$; evaluate $M_{\\rm Ch}=4\\pi\\left(\\frac{K}{\\pi G}\\right)^{3/2}\\omega_3$ with $K=\\frac{(3\\pi^2)^{1/3}}{4}\\frac{\\hbar c}{(\\mu_e m_u)^{4/3}}$ and check $M_{\\rm Ch}\\approx 1.457\\,M_\\odot$ for $\\mu_e=2$."
+  },
+  "definitions": [
+    "Polytrope: $P = K\\rho^{1+1/n}$.",
+    "$\\mu_e$: mean molecular weight per electron."
+  ],
+  "assumptions": [
+    "Zero temperature, ideal ultra-relativistic electrons, Newtonian gravity, no Coulomb or inverse-beta corrections."
+  ],
+  "physical_interpretation": "The Chandrasekhar mass sets the maximum mass of white dwarfs and the mass of the collapsing iron core in massive stars.",
+  "references": [
+    {
+      "citation": "S. Chandrasekhar, The maximum mass of ideal white dwarfs, Astrophys. J. 74 (1931) 81",
+      "doi": "10.1086/143324",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Chandrasekhar 1931–1935)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Corrections from Coulomb interactions, general relativity and neutronization lower the limit slightly."
+  ],
+  "known_limitations": [
+    "Idealized equation of state."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks. Values of $\\xi_1$ and $\\omega_3$ to at least five significant figures."
+  },
+  "tools": [
+    "ODE integration",
+    "SymPy/SciPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-011",
+    "OU-ASTRO-013"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: a textbook example in which quantum statistics ($\\hbar$), relativity ($c$) and gravity ($G$) combine in one macroscopic scale; it is a benchmark, not new physics.",
+  "points": {
+    "value": 10,
+    "rationale": "Standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

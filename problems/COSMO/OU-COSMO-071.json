@@ -1,0 +1,100 @@
+{
+  "id": "OU-COSMO-071",
+  "title": "Interpretation of the global 21-cm absorption signal at cosmic dawn",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "EDGES reported a sky-averaged 21-cm absorption trough at 78 MHz about twice as deep as allowed by standard cosmology and astrophysics, which would require colder gas (e.g. dark matter–baryon scattering) or an excess radio background. SARAS 3 did not confirm the profile. Determine from the theory side which physical mechanisms could produce such a signal consistently with CMB, BBN and structure-formation constraints, and which observables (frequency dependence, power spectrum) would discriminate them if a deep absorption is eventually confirmed.",
+    "formal": "The brightness temperature $\\delta T_b\\approx27\\,x_{\\rm HI}(1-T_{\\rm R}/T_S)\\left(\\frac{1+z}{10}\\right)^{1/2}$ mK in standard units. Determine the minimum $\\delta T_b$ at $z\\approx17$ in ΛCDM with standard radio background ($\\approx-0.2$ K), and classify models achieving $\\approx-0.5$ K that satisfy all other constraints (millicharged DM fraction bounds, $N_{\\rm eff}$, CMB spectral distortions)."
+  },
+  "definitions": [
+    "Spin temperature $T_S$; radio background temperature $T_{\\rm R}$."
+  ],
+  "assumptions": [
+    "Standard recombination history and Wouthuysen–Field coupling at cosmic dawn."
+  ],
+  "physical_interpretation": "The 21-cm signal probes the thermal state of the universe at cosmic dawn and potentially dark matter–baryon interactions.",
+  "references": [
+    {
+      "citation": "J. D. Bowman, A. E. E. Rogers, R. A. Monsalve, T. J. Mozdzen, N. Mahesh, An absorption profile centred at 78 megahertz in the sky-averaged spectrum, Nature 555 (2018) 67",
+      "arxiv": "1810.05912",
+      "role": "original",
+      "arxiv_title": "An absorption profile centred at 78 megahertz in the sky-averaged spectrum"
+    },
+    {
+      "citation": "R. Barkana, Possible interaction between baryons and dark-matter particles revealed by the first stars, Nature 555 (2018) 71",
+      "arxiv": "1803.06698",
+      "role": "partial-result",
+      "arxiv_title": "Possible interaction between baryons and dark-matter particles revealed by the first stars"
+    },
+    {
+      "citation": "S. Singh et al., On the detection of a cosmic dawn signal in the radio background, Nature Astron. 6 (2022) 607",
+      "arxiv": "2112.06778",
+      "role": "status",
+      "arxiv_title": "On the detection of a cosmic dawn signal in the radio background"
+    },
+    {
+      "citation": "R. Hills, G. Kulkarni, P. D. Meerburg, E. Puchwein, Concerns about modelling of the EDGES data, Nature 564 (2018) E32",
+      "arxiv": "1805.01421",
+      "role": "partial-result",
+      "arxiv_title": "Concerns about Modelling of the EDGES Data"
+    },
+    {
+      "citation": "C. Feng, G. Holder, Enhanced global signal of neutral hydrogen due to excess radiation at cosmic dawn, Astrophys. J. Lett. 858 (2018) L17",
+      "arxiv": "1802.07432",
+      "role": "partial-result",
+      "arxiv_title": "Enhanced global signal of neutral hydrogen due to excess radiation at cosmic dawn"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; the observational status is unclear because SARAS 3 disfavours the EDGES profile. Theory proposals are constrained but not excluded. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Millicharged DM fraction models; excess-radio-background models."
+  ],
+  "known_limitations": [
+    "Observational confirmation is the key prerequisite."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Semi-numerical 21-cm modelling and consistency checks against CMB and BBN."
+  },
+  "tools": [
+    "21cmFAST",
+    "Boltzmann codes with DM–baryon scattering"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-069",
+    "OU-COSMO-002"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: could reveal interactions of dark matter with ordinary matter.",
+  "points": {
+    "value": 400,
+    "rationale": "Specific subproblem; status depends on observations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

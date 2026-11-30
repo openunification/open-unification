@@ -1,0 +1,94 @@
+{
+  "id": "OU-CMT-066",
+  "title": "Existence of an ideal glass transition in supercooled liquids",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether supercooled liquids possess a genuine thermodynamic glass transition at a finite temperature (the Kauzmann or ideal-glass temperature $T_K$) at which the configurational entropy vanishes and a static correlation length diverges, or whether the slowdown of dynamics is a crossover without an underlying thermodynamic singularity.",
+    "formal": "For a generic glass-forming liquid (e.g. a polydisperse soft-sphere or Kob-Andersen mixture) in $d=3$, decide whether there is $T_K>0$ with configurational entropy $s_c(T)\\to 0$ as $T\\to T_K^+$ and a diverging point-to-set length $\\xi_{PTS}(T)$, or whether $s_c$ and $\\xi_{PTS}$ remain finite at all $T>0$."
+  },
+  "definitions": [
+    "Configurational entropy: entropy of the number of distinct amorphous metastable states.",
+    "Point-to-set length: length over which a frozen amorphous boundary influences the interior."
+  ],
+  "assumptions": [
+    "Equilibrium supercooled liquid, crystallization avoided."
+  ],
+  "physical_interpretation": "The glass transition is a long-standing unsolved problem of condensed-matter physics with consequences for materials science.",
+  "references": [
+    {
+      "citation": "L. Berthier, G. Biroli, Theoretical perspective on the glass transition and amorphous materials, Rev. Mod. Phys. 83 (2011) 587",
+      "arxiv": "1011.2578",
+      "role": "review",
+      "arxiv_title": "Theoretical perspective on the glass transition and amorphous materials"
+    },
+    {
+      "citation": "W. Kauzmann, The nature of the glassy state and the behavior of liquids at low temperatures, Chem. Rev. 43 (1948) 219",
+      "doi": "10.1021/cr60135a002",
+      "role": "original"
+    },
+    {
+      "citation": "T. R. Kirkpatrick, D. Thirumalai, P. G. Wolynes, Scaling concepts for the dynamics of viscous liquids near an ideal glassy state, Phys. Rev. A 40 (1989) 1045",
+      "doi": "10.1103/PhysRevA.40.1045",
+      "role": "original"
+    },
+    {
+      "citation": "A. Ninarello, L. Berthier, D. Coslovich, Models and algorithms for the next generation of glass transition studies, Phys. Rev. X 7 (2017) 021039",
+      "arxiv": "1704.08864",
+      "role": "partial-result",
+      "arxiv_title": "Models and algorithms for the next generation of glass transition studies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; swap Monte Carlo now equilibrates liquids below the laboratory glass temperature, showing small but nonzero configurational entropy; whether it vanishes at finite $T$ is unresolved. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact mean-field theory in infinite dimensions has an ideal glass transition.",
+    "Growing point-to-set lengths measured numerically."
+  ],
+  "known_limitations": [
+    "Equilibration is limited near $T_K$; finite-dimensional fluctuations may destroy the mean-field transition."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "swap Monte Carlo",
+    "replica theory",
+    "molecular dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-067",
+    "OU-CMT-069",
+    "OU-CMT-111"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: glassy physics concerns emergent rigidity and slow dynamics in classical and quantum many-body systems; its bearing on fundamental physics is limited to shared statistical-physics methods (replicas, random landscapes).",
+  "points": {
+    "value": 4000,
+    "rationale": "Field-defining problem of glass physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

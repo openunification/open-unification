@@ -1,0 +1,105 @@
+{
+  "id": "OU-COSMO-030",
+  "title": "A well-defined measure on cosmological initial conditions and the probability of inflation",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Statements such as \"inflation is generic\" or \"the flatness problem is a fine-tuning\" require a probability measure on the space of cosmological initial conditions. The natural Liouville (Gibbons–Hawking–Stewart) measure on homogeneous FLRW-plus-scalar solutions has infinite total volume, so it gives conflicting answers (strong preference for, or against, long inflation) depending on how it is regularized. Construct a physically justified measure on initial data, including inhomogeneous data, and use it to assess the probability of sufficient inflation. Alternatively, show that no such measure is canonical.",
+    "formal": "On the constraint surface $\\Gamma$ of FLRW cosmologies with scalar field $\\phi$ and potential $V$, the GHS measure $\\Omega=\\sum_i dp_i\\wedge dq_i$ restricted to a constant-$H$ slice has $\\int_{\\Gamma_H}\\Omega=\\infty$, concentrated at small curvature. Find a regularization or physical principle (e.g. a quantum state, a cutoff motivated by dynamics) that gives a finite normalized measure $\\mu$ and compute $\\mu(N_{\\rm e\\text{-}folds}\\ge60)$; or prove that $\\mu$ depends non-trivially on arbitrary regularization choices."
+  },
+  "definitions": [
+    "Gibbons–Hawking–Stewart measure: the canonical Liouville measure induced on the space of FLRW solutions.",
+    "Flatness problem: the instability of $\\Omega=1$ under decelerating expansion."
+  ],
+  "assumptions": [
+    "Classical (or semiclassical) gravity with minimally coupled scalar fields."
+  ],
+  "physical_interpretation": "Arguments about the naturalness of the hot big bang and of inflation are only as good as the measure behind them. This is the classical counterpart of the eternal-inflation measure problem.",
+  "references": [
+    {
+      "citation": "G. W. Gibbons, N. Turok, The measure problem in cosmology, Phys. Rev. D 77 (2008) 063516",
+      "arxiv": "hep-th/0609095",
+      "role": "original",
+      "arxiv_title": "The Measure Problem in Cosmology"
+    },
+    {
+      "citation": "S. M. Carroll, H. Tam, Unitary evolution and cosmological fine-tuning (2010)",
+      "arxiv": "1007.1417",
+      "role": "partial-result",
+      "arxiv_title": "Unitary Evolution and Cosmological Fine-Tuning"
+    },
+    {
+      "citation": "S. D. Schiffrin, R. M. Wald, Measure and probability in cosmology, Phys. Rev. D 86 (2012) 023521",
+      "arxiv": "1202.1818",
+      "role": "partial-result",
+      "arxiv_title": "Measure and Probability in Cosmology"
+    },
+    {
+      "citation": "G. N. Remmen, S. M. Carroll, Attractor solutions in scalar-field cosmology, Phys. Rev. D 88 (2013) 083518",
+      "arxiv": "1309.2611",
+      "role": "partial-result",
+      "arxiv_title": "Attractor Solutions in Scalar-Field Cosmology"
+    },
+    {
+      "citation": "L. Kofman, A. Linde, V. Mukhanov, Inflationary theory and alternative cosmology, JHEP 10 (2002) 057",
+      "arxiv": "hep-th/0206088",
+      "role": "partial-result",
+      "arxiv_title": "Inflationary Theory and Alternative Cosmology"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Different regularizations of the GHS measure give opposite conclusions about the likelihood of inflation. Schiffrin and Wald argue that the measure has no robust predictive content without further input. Inhomogeneous initial data are studied numerically (OU-COSMO-006, OU-COSMO-017) without a measure. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The divergence of the GHS measure is understood to come from nearly flat universes.",
+    "Attractor behaviour of slow roll explained in terms of phase-space volume (Remmen–Carroll)."
+  ],
+  "known_limitations": [
+    "Liouville's theorem means attractors cannot concentrate a conserved measure, which complicates naive arguments.",
+    "Quantum-cosmology proposals for the state (OU-QG-035, OU-COSMO-052) are not established."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Precise definition of the measure and regularization with proofs or careful numerical evaluation; expert review of physical justification."
+  },
+  "tools": [
+    "symplectic geometry",
+    "dynamical systems",
+    "quantum cosmology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-005",
+    "OU-COSMO-006",
+    "OU-COSMO-023",
+    "OU-COSMO-106",
+    "OU-COSMO-052"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Bears on whether inflation is an explanation or an assumption, which is a criterion used to judge early-universe sectors of candidate fundamental theories.",
+  "points": {
+    "value": 2000,
+    "rationale": "A recognized foundational problem, related to but distinct from the eternal-inflation measure problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "OU-QF-024",
+  "title": "Envariance-based derivation of the Born rule: explicit assumptions and closing the gaps",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Zurek argues that environment-assisted invariance (envariance) of entangled system–environment states implies equal probabilities for equal Schmidt coefficients, and, by fine-graining the environment, Born-rule probabilities for rational squared amplitudes. Critics (e.g. Schlosshauer and Fine) note that the argument requires assumptions such as that probabilities depend only on the global state and are local to the system, and must also be extended to irrational ratios by continuity. Open: state a minimal explicit set of assumptions under which the derivation is a theorem, establish that none presupposes the Born rule, and extend it to continuous spectra and mixed states.",
+    "formal": "Let $|\\Psi\\rangle=\\sum_{k=1}^n a_k|s_k\\rangle|e_k\\rangle$. Identify assumptions (A1) $p(s_k)$ is a function of $|\\Psi\\rangle$ invariant under envariant transformations $U_S\\otimes U_E$ with $(U_S\\otimes U_E)|\\Psi\\rangle=|\\Psi\\rangle$, (A2) fine-graining consistency, (A3) a continuity condition, prove $p(s_k)=|a_k|^2$, and show that each assumption is independent and satisfied by at least one non-Born measure when the others are dropped."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would ground quantum probabilities in symmetries of entanglement rather than in a postulate.",
+  "references": [
+    {
+      "citation": "W. H. Zurek, Environment-assisted invariance, entanglement, and probabilities in quantum physics, Phys. Rev. Lett. 90 (2003) 120404",
+      "arxiv": "quant-ph/0211037",
+      "role": "original",
+      "arxiv_title": "Environment - Assisted Invariance, Causality, and Probabilities in Quantum Physics"
+    },
+    {
+      "citation": "W. H. Zurek, Probabilities from entanglement, Born's rule p_k=|ψ_k|^2 from envariance, Phys. Rev. A 71 (2005) 052105",
+      "arxiv": "quant-ph/0405161",
+      "role": "original",
+      "arxiv_title": "Probabilities from Entanglement, Born's Rule from Envariance"
+    },
+    {
+      "citation": "M. Schlosshauer, A. Fine, On Zurek's derivation of the Born rule, Found. Phys. 35 (2005) 197",
+      "arxiv": "quant-ph/0312058",
+      "role": "status",
+      "arxiv_title": "On Zurek's derivation of the Born rule"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the derivation is established under explicit assumptions; whether those assumptions are independent of the Born rule is contested. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Equal-amplitude case and rational fine-graining are rigorous given the stated premises."
+  ],
+  "known_limitations": [
+    "Extension to irrational amplitudes requires a continuity assumption."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "quantum information theory",
+    "symmetry arguments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-023",
+    "OU-QF-025",
+    "OU-QF-007"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: clarifies the origin of quantum probabilities; no unification claim.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem within the Born-rule program."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-058",
+  "title": "Large-spin spectrum of the 3D Ising CFT from the Lorentzian inversion formula",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Using the Lorentzian inversion formula with only a few low-lying operators (σ, ε, the stress tensor) as input, compute the dimensions and OPE coefficients of the leading double-twist families [σσ]₀, [σε]₀ and [εε]₀ as functions of spin in the 3D Ising CFT, and compare with the numerical bootstrap spectrum of Simmons-Duffin (2016) and Kos et al. (2016) with quantified truncation errors.",
+    "formal": "Compute $c(\\Delta,J)=\\frac{1+(-1)^J}{2}\\kappa_{\\Delta+J}\\int_0^1\\! dz\\,d\\bar z\\,\\mu(z,\\bar z)\\,G_{J+d-1,\\Delta+1-d}(z,\\bar z)\\,\\mathrm{dDisc}[g(z,\\bar z)]$ with $\\mathrm{dDisc}$ evaluated from crossed-channel exchanges of $\\{1,\\epsilon,T,\\dots\\}$, locate the poles in $\\Delta$ at each $J\\ge2$, and compare the extracted $\\tau_{[\\sigma\\sigma]_0}(J)$ with numerical data to stated precision."
+  },
+  "definitions": [
+    "Double-twist operators [𝒪𝒪]_{n,J}: operators with twist approaching 2Δ_𝒪 + 2n at large spin J.",
+    "dDisc: the double discontinuity of a four-point function, which is controlled by crossed-channel operators."
+  ],
+  "assumptions": [
+    "Input data from published bootstrap results; analyticity in spin down to J = 2."
+  ],
+  "physical_interpretation": "Shows quantitatively how the spectrum at large spin is determined by a few light operators, a key structural property of CFTs and of holographic locality.",
+  "references": [
+    {
+      "citation": "S. Caron-Huot, Analyticity in spin in conformal theories, JHEP 09 (2017) 078",
+      "arxiv": "1703.00278",
+      "role": "original",
+      "arxiv_title": "Analyticity in Spin in Conformal Theories"
+    },
+    {
+      "citation": "D. Simmons-Duffin, The lightcone bootstrap and the spectrum of the 3d Ising CFT, JHEP 03 (2017) 086",
+      "arxiv": "1612.08471",
+      "role": "original",
+      "arxiv_title": "The Lightcone Bootstrap and the Spectrum of the 3d Ising CFT"
+    },
+    {
+      "citation": "Z. Komargodski and A. Zhiboedov, Convexity and liberation at large spin, JHEP 11 (2013) 140",
+      "arxiv": "1212.4103",
+      "role": "background",
+      "arxiv_title": "Convexity and Liberation at Large Spin"
+    },
+    {
+      "citation": "F. Kos, D. Poland, D. Simmons-Duffin and A. Vichi, Precision islands in the Ising and O(N) models, JHEP 08 (2016) 036",
+      "arxiv": "1603.04436",
+      "role": "status",
+      "arxiv_title": "Precision Islands in the Ising and $O(N)$ Models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology with published comparisons; the objective is an independent, documented reproduction."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Leading large-spin asymptotics follow from the lightcone bootstrap (Fitzpatrick–Kaplan–Poland–Simmons-Duffin; Komargodski–Zhiboedov)."
+  ],
+  "known_limitations": [
+    "Truncating the crossed-channel sum introduces errors that must be estimated."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "conformal blocks",
+    "numerical integration",
+    "computer algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-028",
+    "OU-QFT-054"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: tests analytic structures of CFT that also underlie bulk locality in holography.",
+  "points": {
+    "value": 120,
+    "rationale": "Mid D range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

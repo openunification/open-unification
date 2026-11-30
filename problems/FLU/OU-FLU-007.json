@@ -1,0 +1,78 @@
+{
+  "id": "OU-FLU-007",
+  "title": "Improve quantitative regularity bounds for critically bounded Navier–Stokes solutions",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Tao showed that solutions bounded in $L^\\infty_tL^3_x$ by $A$ obey explicit bounds on higher norms, triply exponential in $A$, and deduced a slightly supercritical blow-up criterion. Improve these bounds (e.g. to single exponential or polynomial in $A$), or show they cannot be improved by such methods.",
+    "formal": "If $\\|u\\|_{L^\\infty_tL^3_x(\\mathbb{R}^3\\times[0,T])}\\le A$, Tao proved $\\|\\nabla^j u(t)\\|_{L^\\infty}\\le\\exp\\exp\\exp(A^{O(1)})t^{-(j+1)/2}$. Find the optimal dependence on $A$."
+  },
+  "definitions": [
+    "Critical norm: a norm invariant under NS scaling."
+  ],
+  "assumptions": [
+    "Classical solutions on $\\mathbb{R}^3$."
+  ],
+  "physical_interpretation": "Quantitative control in critical norms indicates how close the theory is to excluding blow-up.",
+  "references": [
+    {
+      "citation": "T. Tao, Quantitative bounds for critically bounded solutions to the Navier–Stokes equations (2019)",
+      "arxiv": "1908.04958",
+      "role": "original",
+      "arxiv_title": "Quantitative bounds for critically bounded solutions to the Navier-Stokes equations"
+    },
+    {
+      "citation": "L. Escauriaza, G. Seregin, V. Šverák, L_{3,∞}-solutions of the Navier–Stokes equations and backward uniqueness, Russian Math. Surveys 58 (2003) 211–250",
+      "doi": "10.1070/RM2003v058n02ABEH000609",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open beyond Tao's bound and subsequent refinements in special settings. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Triple-exponential bounds and the blow-up rate $\\limsup\\|u(t)\\|_{L^3}/(\\log\\log\\log\\frac{1}{T-t})^c=\\infty$."
+  ],
+  "known_limitations": [
+    "Relies on backward uniqueness and Carleman estimates, which are inherently lossy."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "Carleman inequalities",
+    "harmonic analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-002",
+    "OU-FLU-001"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: technical progress on classical fluid PDE.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise quantitative subproblem with a known baseline (Tao 2019)."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

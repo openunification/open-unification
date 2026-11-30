@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-081",
+  "title": "Amplituhedron: triangulations and the canonical form for planar N=4 super-Yang–Mills amplitudes",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Arkani-Hamed and Trnka conjectured that the tree-level (and loop-integrand) amplitudes of planar N=4 super-Yang–Mills theory are the canonical differential forms of the amplituhedron A_{n,k,m} (m=4), and that BCFW recursion corresponds to triangulations of it. Prove that the amplituhedron is a positive geometry with a well-defined canonical form equal to the amplitude, and establish the triangulation conjectures for loop amplituhedra.",
+    "formal": "For $Z\\in\\mathrm{Mat}_{>0}(n,k+m)$ let $\\mathcal{A}_{n,k,m}(Z)$ be the image of $\\mathrm{Gr}_{\\ge0}(k,n)$ under $C\\mapsto CZ$. Prove that for $m=4$ the BCFW cells give a triangulation of $\\mathcal{A}_{n,k,4}$, that $\\mathcal{A}_{n,k,4}$ is a positive geometry, and that its canonical form equals the tree-level N$^k$MHV superamplitude; formulate and prove the analogue for the $L$-loop amplituhedron and planar loop integrands."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would establish a geometric reformulation of perturbative scattering amplitudes in which locality and unitarity emerge from positivity, rather than being input.",
+  "references": [
+    {
+      "citation": "N. Arkani-Hamed and J. Trnka, The amplituhedron, JHEP 10, 030 (2014)",
+      "arxiv": "1312.2007",
+      "role": "original",
+      "arxiv_title": "The Amplituhedron"
+    },
+    {
+      "citation": "C. Even-Zohar, T. Lakrec and R. J. Tessler, The amplituhedron BCFW triangulation (2021)",
+      "arxiv": "2112.02703",
+      "role": "partial-result",
+      "arxiv_title": "The Amplituhedron BCFW Triangulation"
+    },
+    {
+      "citation": "E. Witten, Perturbative gauge theory as a string theory in twistor space, Commun. Math. Phys. 252, 189 (2004)",
+      "arxiv": "hep-th/0312171",
+      "role": "background",
+      "arxiv_title": "Perturbative Gauge Theory As A String Theory In Twistor Space"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the BCFW triangulation of the m=4 tree amplituhedron was proved (Even-Zohar–Lakrec–Tessler), and the m=2 case is well understood; the positive-geometry/canonical-form statement for general k and the loop amplituhedron remain open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "m=1 and m=2 amplituhedra: triangulations and canonical forms.",
+    "m=4 BCFW triangulation."
+  ],
+  "known_limitations": [
+    "Canonical forms of non-simplicial positive geometries need careful foundations."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "total positivity",
+    "positive geometries",
+    "combinatorics of Grassmannians"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-082",
+    "OU-GEO-080"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Concerns the structure of perturbative gauge-theory amplitudes; whether such geometric principles extend to gravity is open; indirect.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, active combinatorial-geometric conjectures with major partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

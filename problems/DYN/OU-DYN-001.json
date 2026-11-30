@@ -1,0 +1,103 @@
+{
+  "id": "OU-DYN-001",
+  "title": "Finiteness of central configurations in the Newtonian n-body problem (Smale's 6th problem)",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "For every choice of n positive masses, decide whether the number of central configurations of the Newtonian n-body problem, counted up to rotation, translation and scaling, is finite. The question goes back to Chazy and Wintner and is the sixth problem on Smale's list. It is open for every n ≥ 6 in the plane (and n ≥ 5 in space for all masses).",
+    "formal": "Given $m_1,\\dots,m_n>0$ and $U(q)=\\sum_{i<j} m_i m_j/|q_i-q_j|$, a configuration $q\\in(\\mathbb{R}^d)^n\\setminus\\Delta$ is central if $\\nabla U(q)+\\lambda M(q-c)=0$ for some $\\lambda>0$, where $M=\\mathrm{diag}(m_i)$ and $c$ is the centre of mass. Prove or disprove: for all $n$ and all positive masses the set of central configurations modulo similarity is finite ($d=2$, and the analogous spatial statement)."
+  },
+  "definitions": [
+    "Central configuration: a configuration in which the acceleration of each body is proportional to its position vector relative to the centre of mass, with a common constant.",
+    "Equivalence: configurations related by translation, rotation and positive scaling are identified."
+  ],
+  "assumptions": [
+    "Newtonian inverse-square gravity, point masses, positive masses (finiteness is known to fail for some signed masses)."
+  ],
+  "physical_interpretation": "Central configurations generate the only explicit families of solutions (homographic motions and relative equilibria), organize the topology of the integral manifolds, and describe the asymptotic shape of total collisions and parabolic escapes.",
+  "references": [
+    {
+      "citation": "S. Smale, Mathematical problems for the next century, Math. Intelligencer 20 (1998) 7–15",
+      "doi": "10.1007/BF03025291",
+      "role": "problem-list"
+    },
+    {
+      "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
+      "arxiv": "1305.3191",
+      "role": "problem-list"
+    },
+    {
+      "citation": "M. Hampton, R. Moeckel, Finiteness of relative equilibria of the four-body problem, Invent. Math. 163 (2006) 289–312",
+      "doi": "10.1007/s00222-005-0461-0",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Albouy, V. Kaloshin, Finiteness of central configurations of five bodies in the plane, Ann. of Math. 176 (2012) 535–588",
+      "doi": "10.4007/annals.2012.176.1.10",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Chenciner, Three body problem, Scholarpedia 2(10) (2007) 2111",
+      "doi": "10.4249/scholarpedia.2111",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "n = 3 (Euler, Lagrange) and n = 4 (Hampton–Moeckel 2006) are settled for all positive masses; n = 5 planar is settled for generic masses (Albouy–Kaloshin 2012). Several 2026 preprints claim the planar five-body case for all positive masses (see the five-body record); the general case n ≥ 6 is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact counts for n = 3: five classes (three collinear, two equilateral).",
+    "Hampton–Moeckel: finiteness for n = 4 via BKK theory and computer algebra.",
+    "Albouy–Kaloshin: planar n = 5 finite outside a codimension-2 algebraic subvariety of mass space.",
+    "Moulton: exactly n!/2 collinear classes for every n and every mass vector."
+  ],
+  "known_limitations": [
+    "Computer-algebra methods (BKK bounds, tropical geometry) grow combinatorially with n.",
+    "Finiteness fails for some choices of signed (vortex-like) masses, so positivity must be used essentially."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "algebraic geometry",
+    "BKK theory",
+    "tropical geometry",
+    "computer algebra",
+    "Morse theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-002",
+    "OU-DYN-003",
+    "OU-DYN-007",
+    "OU-DYN-010"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: a foundational structural question about classical Newtonian gravity; it does not bear on the unification of interactions, but central configurations recur as limits in any theory that recovers Newtonian dynamics.",
+  "points": {
+    "value": 7000,
+    "rationale": "Smale problem; field-defining open question in celestial mechanics."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

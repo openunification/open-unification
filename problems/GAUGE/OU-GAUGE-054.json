@@ -1,0 +1,94 @@
+{
+  "id": "OU-GAUGE-054",
+  "title": "Validity of large-N volume independence (Eguchi–Kawai reduction) in four dimensions",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish nonperturbatively the conditions under which large-N four-dimensional Yang–Mills theory on a small (even single-site) lattice or small torus reproduces the infinite-volume planar theory, as proposed by Eguchi and Kawai, and in particular prove that the twisted Eguchi–Kawai model or center-stabilized reductions preserve the required center symmetry at weak coupling for suitable choices of twist flux as N → ∞.",
+    "formal": "Let $W_\\infty(C)$ be planar Wilson loops of infinite-volume lattice $SU(N)$ gauge theory and $W_{L}(C)$ those of the theory on $L^4$ with twisted boundary conditions of flux $k$. Show $\\lim_{N\\to\\infty}W_L(C)=\\lim_{N\\to\\infty}W_\\infty(C)$ for all $\\beta$ (equivalently $\\lambda$) whenever the $(\\mathbb{Z}_N)^4$ center symmetry is unbroken, and exhibit $(L,k(N))$ for which it remains unbroken as $N\\to\\infty$ at all couplings."
+  },
+  "definitions": [
+    "Volume independence: equality of single-trace observables at large N between theories on different volumes, provided center symmetry is unbroken."
+  ],
+  "assumptions": [
+    "Lattice regularization; center symmetry is the key hypothesis."
+  ],
+  "physical_interpretation": "If valid, planar Yang–Mills could be simulated with single-site matrix models, making large-N computations dramatically cheaper and offering analytic insight into the planar theory.",
+  "references": [
+    {
+      "citation": "T. Eguchi, H. Kawai, Reduction of dynamical degrees of freedom in the large-N gauge theory, Phys. Rev. Lett. 48 (1982) 1063",
+      "doi": "10.1103/PhysRevLett.48.1063",
+      "role": "original"
+    },
+    {
+      "citation": "P. Kovtun, M. Ünsal, L. G. Yaffe, Volume independence in large N_c gauge theories, JHEP 06 (2007) 019",
+      "arxiv": "hep-th/0702021",
+      "role": "original",
+      "arxiv_title": "Volume independence in large Nc QCD-like gauge theories"
+    },
+    {
+      "citation": "A. González-Arroyo, M. Okawa, Large N reduction with the twisted Eguchi-Kawai model, JHEP 07 (2010) 043",
+      "arxiv": "1005.1981",
+      "role": "partial-result",
+      "arxiv_title": "Large $N$ reduction with the Twisted Eguchi-Kawai model"
+    },
+    {
+      "citation": "B. Lucini, M. Panero, SU(N) gauge theories at large N, Phys. Rept. 526 (2013) 93",
+      "arxiv": "1210.4997",
+      "role": "review",
+      "arxiv_title": "SU(N) gauge theories at large N"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Large-N loop equations show reduction holds if center symmetry is unbroken; the original model breaks center symmetry at weak coupling in d > 2; twisted versions with suitably scaled flux appear to work in simulations, and center-stabilized deformations and adjoint fermions also preserve it, but a general proof is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Equivalence of loop equations given unbroken center symmetry (Eguchi–Kawai).",
+    "Numerical tests of the twisted Eguchi–Kawai model with flux k scaling with √N."
+  ],
+  "known_limitations": [
+    "Center breaking in the original model; tachyonic instabilities in some twisted versions at intermediate N."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "large-N expansion",
+    "matrix models",
+    "lattice Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-053",
+    "OU-GAUGE-038",
+    "OU-GAUGE-055"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Bears on the structure of large-N gauge theory, a bridge to matrix-model descriptions of gravity; indirect relevance to unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with partial results and a clear criterion."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

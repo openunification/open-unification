@@ -1,0 +1,76 @@
+{
+  "id": "OU-DYN-038",
+  "title": "Arnold's conjecture: generic Lyapunov instability of elliptic equilibria in three or more degrees of freedom",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Arnold conjectured that a generic real-analytic Hamiltonian elliptic equilibrium with at least three degrees of freedom and sign-indefinite quadratic part is Lyapunov unstable, with instability driven by Arnold diffusion. Prove genericity of instability, or at least instability for Diophantine non-resonant frequencies in three degrees of freedom.",
+    "formal": "Let $H(x,y)=\\sum_{j=1}^n\\tfrac{\\omega_j}{2}(x_j^2+y_j^2)+O(3)$ be real analytic with $n\\ge3$ and $\\omega$ not of one sign. Show that for generic higher-order terms the origin is Lyapunov unstable; in particular construct examples with Diophantine $\\omega$ when $n=3$."
+  },
+  "definitions": [
+    "Elliptic equilibrium; Lyapunov stability; Birkhoff normal form."
+  ],
+  "assumptions": [
+    "Real-analytic Hamiltonians; n ≥ 3; quadratic part not definite (otherwise energy gives stability)."
+  ],
+  "physical_interpretation": "Elliptic equilibria model stable configurations such as L4/L5 and particle storage rings; generic instability would mean such stability is only effective.",
+  "references": [
+    {
+      "citation": "B. Fayad, Lyapunov unstable elliptic equilibria, J. Amer. Math. Soc. 36 (2023) 81–106",
+      "arxiv": "1809.09059",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Fayad (2023) constructed analytic Lyapunov-unstable elliptic equilibria with non-resonant frequencies in three degrees of freedom (and n ≥ 4 with indefinite signs); the generic statement and the Diophantine case in three degrees of freedom remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Douady: C^∞ examples of unstable elliptic points.",
+    "Kaloshin–Mather–Valdinoci: resonant totally elliptic points in dimension 4.",
+    "Fayad 2023: real-analytic unstable examples; double-exponential stability for generic analytic elliptic points (Bounemoura–Fayad–Niederman)."
+  ],
+  "known_limitations": [
+    "Instability times are at least double-exponentially long for generic analytic data, so numerics cannot test the conjecture."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "Arnold diffusion",
+    "Birkhoff normal forms",
+    "Gevrey/analytic constructions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-028",
+    "OU-DYN-019"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical stability theory.",
+  "points": {
+    "value": 900,
+    "rationale": "Classic conjecture of Arnold, partially resolved by examples."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

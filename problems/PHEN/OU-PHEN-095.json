@@ -1,0 +1,73 @@
+{
+  "id": "OU-PHEN-095",
+  "title": "Extraction of the leading hadronic contribution to a_μ from space-like μe scattering (MUonE)",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Develop and validate the theoretical framework (NNLO QED and electroweak corrections to μe→μe, fitting templates) needed to extract the hadronic running of α in the space-like region from elastic muon–electron scattering, and reproduce projected sensitivity to a_μ^{HVP,LO} as an independent cross-check of time-like and lattice approaches.",
+    "formal": "Using $a_\\mu^{\\rm HVP,LO}=\\frac{\\alpha}{\\pi}\\int_0^1dx\\,(1-x)\\Delta\\alpha_{\\rm had}[t(x)]$, $t(x)=-\\frac{x^2m_\\mu^2}{1-x}$, simulate the extraction of $\\Delta\\alpha_{\\rm had}(t)$ from the $\\mu e$ differential cross section with NNLO radiative corrections and quantify the attainable statistical and systematic precision."
+  },
+  "definitions": [
+    "Δα_had(t): hadronic contribution to the running of α at space-like momentum transfer."
+  ],
+  "assumptions": [
+    "Proposed MUonE configuration."
+  ],
+  "physical_interpretation": "Provides an independent determination of the dominant hadronic correction to g−2.",
+  "references": [
+    {
+      "citation": "G. Abbiendi et al., Measuring the leading hadronic contribution to the muon g−2 via μe scattering, Eur. Phys. J. C 77 (2017) 139",
+      "arxiv": "1609.08987",
+      "role": "original",
+      "arxiv_title": "Measuring the leading hadronic contribution to the muon g-2 via $μ\\,e$ scattering"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Framework developed; experiment in preparation. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires control of systematics at the 10 ppm level in the differential cross section."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Monte Carlo (McMule)",
+    "QED radiative corrections"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-091",
+    "OU-PHEN-092",
+    "OU-PHEN-099"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a phenomenological test of the Standard Model and its extensions; it constrains model building but does not directly address unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

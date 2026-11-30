@@ -1,0 +1,68 @@
+{
+  "id": "OU-AMO-091",
+  "title": "Formalize the Breit–Rabi formula for J = 1/2 hyperfine levels in a magnetic field",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Prove that the Hamiltonian A I·J + μ_B(g_J J_z + g_I I_z)B for electronic angular momentum J = 1/2 and nuclear spin I decomposes into blocks of fixed m_F = m_I + m_J of size at most two, whose eigenvalues are given by the Breit–Rabi formula.",
+    "formal": "With $\\Delta E_{\\rm hfs} = A(I+\\tfrac12)$ and $x = (g_J-g_I)\\mu_B B/\\Delta E_{\\rm hfs}$, prove the eigenvalues are $E_{F=I\\pm1/2,m} = -\\frac{\\Delta E_{\\rm hfs}}{2(2I+1)} + g_I\\mu_B m B \\pm \\frac{\\Delta E_{\\rm hfs}}{2}\\sqrt{1+\\frac{4mx}{2I+1}+x^2}$ (with the stretched states $|m|=I+\\tfrac12$ given by the linear expression)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines Zeeman structure of alkali ground states used in clocks, magnetometers and Feshbach physics.",
+  "references": [
+    {
+      "citation": "G. Breit, I. I. Rabi, Measurement of nuclear spin, Phys. Rev. 38, 2082 (1931)",
+      "doi": "10.1103/PhysRev.38.2082.2",
+      "role": "original"
+    },
+    {
+      "citation": "D. A. Steck, Alkali D line data (rubidium and caesium reference data, revision series)",
+      "url": "https://steck.us/alkalidata/",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib matrices"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-092"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: formal check of a standard atomic-physics formula.",
+  "points": {
+    "value": 35,
+    "rationale": "Elementary Lean candidate (finite-dimensional diagonalization)."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

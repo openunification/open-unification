@@ -1,0 +1,73 @@
+{
+  "id": "OU-STR-113",
+  "title": "Formalization: even self-duality of the Narain lattice Γ^{d,d}",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "For toroidal compactification on $T^d$ with metric $G$ and $B$-field, the momentum–winding vectors $(p_L,p_R)$ form a lattice $\\Gamma^{d,d}\\subset\\mathbb{R}^{d,d}$ that is even and self-dual with respect to $p_L^2-p_R^2$, for all $(G,B)$. Formalize: the lattice $\\mathbb{Z}^{2d}$ with quadratic form $Q(n,w)=2n\\cdot w$ is even unimodular of signature $(d,d)$, and the $(G,B)$-dependent embedding is an isometry, so all Narain lattices are isometric.",
+    "formal": "Let $L=\\mathbb{Z}^d\\oplus\\mathbb{Z}^d$ with bilinear form $\\langle(n,w),(n',w')\\rangle=n\\cdot w'+w\\cdot n'$. Prove $L$ is even ($\\langle x,x\\rangle\\in2\\mathbb{Z}$) and unimodular ($L^*=L$), and that for any positive-definite $G$ and antisymmetric $B$ the map $(n,w)\\mapsto(p_L,p_R)$ is an isometry onto its image with $p_L^2-p_R^2=2n\\cdot w$."
+  },
+  "definitions": [
+    "Narain lattice; even unimodular lattice; T-duality group $O(d,d;\\mathbb{Z})$."
+  ],
+  "assumptions": [
+    "Conventions $\\alpha'=2$ or as specified."
+  ],
+  "physical_interpretation": "Modular invariance of toroidal compactifications and T-duality both follow from this property.",
+  "references": [
+    {
+      "citation": "A. Giveon, M. Porrati, E. Rabinovici, Target space duality in string theory, Phys. Rept. 244 (1994) 77",
+      "arxiv": "hep-th/9401139",
+      "role": "background",
+      "arxiv_title": "Target Space Duality in String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Narain 1986); formalization only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "The physics identification of $(p_L,p_R)$ is a definitional step."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof compiling against the pinned Mathlib."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib quadratic forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-019",
+    "OU-GEO-022"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "No discovery credit: formal verification of an established ingredient of string-theoretic arguments.",
+  "points": {
+    "value": 60,
+    "rationale": "Established lattice theorem underlying T-duality; suitable for Lean."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

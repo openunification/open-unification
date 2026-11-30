@@ -1,0 +1,89 @@
+{
+  "id": "OU-QG-101",
+  "title": "Well-definedness of the sum over topologies in the gravitational path integral",
+  "category": "QG",
+  "classification": "A",
+  "statement": {
+    "informal": "Wheeler's 'spacetime foam' and Euclidean quantum gravity suggest summing over spacetime topologies, but in four dimensions the number of triangulations grows factorially with volume, topologies cannot be algorithmically classified, and the sum may diverge or be ill-defined. Determine whether, and in what sense, a sum over topologies can be part of a well-defined quantum theory of gravity in four dimensions, and what physical principle fixes the relative weights of topologies.",
+    "formal": "Define $Z=\\sum_{[M]}w([M])\\int_{\\mathrm{Met}(M)/\\mathrm{Diff}(M)}\\mathcal Dg\\,e^{-I[g]}$ over a stated class of 4-manifolds (or simplicial complexes) and determine whether a choice of weights and regularization yields a convergent (or Borel-summable) expansion that is computable in principle despite the algorithmic unrecognizability of 4-manifolds; or prove obstructions."
+  },
+  "definitions": [
+    "Unrecognizability: no algorithm decides whether two triangulated 4-manifolds are homeomorphic (Markov)."
+  ],
+  "assumptions": [
+    "Euclidean formulation; topological expansion analogous to the genus expansion of 2D gravity."
+  ],
+  "physical_interpretation": "Topology change and wormhole contributions are invoked in several current discussions; their consistency depends on this question.",
+  "references": [
+    {
+      "citation": "S. Carlip, Spacetime foam: a review, Rept. Prog. Phys. 86 (2023) 066001",
+      "arxiv": "2209.14282",
+      "role": "review",
+      "arxiv_title": "Spacetime foam: a review"
+    },
+    {
+      "citation": "R. Loll and W. Westra, Sum over topologies and double-scaling limit in 2D Lorentzian quantum gravity, Class. Quant. Grav. 23 (2006) 465",
+      "arxiv": "hep-th/0306183",
+      "role": "partial-result",
+      "arxiv_title": "Sum over topologies and double-scaling limit in 2D Lorentzian quantum gravity"
+    },
+    {
+      "citation": "P. Di Francesco, P. Ginsparg, J. Zinn-Justin, 2D gravity and random matrices, Phys. Rept. 254 (1995) 1",
+      "arxiv": "hep-th/9306153",
+      "role": "background",
+      "arxiv_title": "2D Gravity and Random Matrices"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. In two dimensions the genus expansion is asymptotic and double-scaling limits exist; in four dimensions no definition is known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "2D topology sums via matrix models; Lorentzian 2D models with controlled topology change."
+  ],
+  "known_limitations": [
+    "Algorithmic unrecognizability of 4-manifolds; factorial growth."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A definition with proofs, or a no-go theorem, subject to expert review."
+  },
+  "tools": [
+    "topology",
+    "combinatorics",
+    "resurgence"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-100",
+    "OU-QG-112",
+    "OU-QG-074",
+    "OU-BHQI-003"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Concerns whether the gravitational path integral is defined; no direct bearing on unification of interactions.",
+  "points": {
+    "value": 1500,
+    "rationale": "Foundational open problem without a single precise formulation in four dimensions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

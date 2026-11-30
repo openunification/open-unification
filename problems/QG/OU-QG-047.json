@@ -1,0 +1,96 @@
+{
+  "id": "OU-QG-047",
+  "title": "Spectral properties of the volume operator in loop quantum gravity: existence of a volume gap",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "The volume operator of loop quantum gravity (in the Rovelli–Smolin or Ashtekar–Lewandowski versions) acts on spin-network nodes. Unlike the area operator its spectrum is not known in closed form. Determine whether there is a uniform positive lower bound on the nonzero volume eigenvalues of nodes of a given valence (a volume gap), how the smallest nonzero eigenvalue scales with the spins, and whether the answer depends on the choice of volume operator.",
+    "formal": "For an $n$-valent gauge-invariant node with spins $j_1,\\dots,j_n$ and the Ashtekar–Lewandowski volume $\\hat V=\\ell_P^3\\sqrt{|\\hat Q|}$, $\\hat Q\\propto\\sum_{I<J<K}\\epsilon(e_I,e_J,e_K)\\,\\epsilon_{abc}J_I^aJ_J^bJ_K^c$, determine $\\inf\\{\\lambda\\in\\operatorname{spec}\\hat V\\setminus\\{0\\}:\\ j_1,\\dots,j_n\\}$ for fixed $n$ and its dependence on the embedding signs $\\epsilon(e_I,e_J,e_K)$."
+  },
+  "definitions": [
+    "Gauge-invariant intertwiner space $\\mathrm{Inv}(j_1\\otimes\\dots\\otimes j_n)$; $J_I^a$ are SU(2) generators on edge $I$."
+  ],
+  "assumptions": [
+    "Kinematical LQG Hilbert space."
+  ],
+  "physical_interpretation": "The volume spectrum enters the regularization of the Hamiltonian constraint and singularity-resolution arguments; a gap would support kinematical discreteness of volume.",
+  "references": [
+    {
+      "citation": "A. Ashtekar and J. Lewandowski, Quantum theory of geometry II: Volume operators, Adv. Theor. Math. Phys. 1 (1998) 388",
+      "arxiv": "gr-qc/9711031",
+      "role": "original",
+      "arxiv_title": "Quantum Theory of Geometry II: Volume operators"
+    },
+    {
+      "citation": "J. Brunnemann and T. Thiemann, Simplification of the spectral analysis of the volume operator in loop quantum gravity, Class. Quant. Grav. 23 (2006) 1289",
+      "arxiv": "gr-qc/0405060",
+      "role": "partial-result",
+      "arxiv_title": "Simplification of the Spectral Analysis of the Volume Operator in Loop Quantum Gravity"
+    },
+    {
+      "citation": "J. Brunnemann and D. Rideout, Properties of the volume operator in loop quantum gravity I: Results, Class. Quant. Grav. 25 (2008) 065001",
+      "arxiv": "0706.0469",
+      "role": "partial-result",
+      "arxiv_title": "Properties of the Volume Operator in Loop Quantum Gravity I: Results"
+    },
+    {
+      "citation": "E. Bianchi and H. M. Haggard, Discreteness of the volume of space from Bohr–Sommerfeld quantization, Phys. Rev. Lett. 107 (2011) 011301",
+      "arxiv": "1102.5439",
+      "role": "partial-result",
+      "arxiv_title": "Discreteness of the volume of space from Bohr-Sommerfeld quantization"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Numerical studies indicate a gap for 4-valent nodes with dependence on vertex geometry, and semiclassical (Bohr–Sommerfeld) analyses reproduce the 4-valent spectrum well; a general proof for arbitrary valence is not known to the curator. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed-form reduction of the 4-valent problem to a tridiagonal matrix.",
+    "Large-scale numerical spectra for valences up to about 6–7."
+  ],
+  "known_limitations": [
+    "Two inequivalent volume operators exist; results may differ between them."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1,
+      3,
+      4
+    ],
+    "requirements": "A proof of a lower bound (possibly computer-assisted with certified numerics), or a counterexample family."
+  },
+  "tools": [
+    "representation theory",
+    "certified linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-009",
+    "OU-QG-048",
+    "OU-QG-007"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Kinematical property of one quantum gravity approach; indirect bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise mathematical-physics subproblem with partial numerical results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

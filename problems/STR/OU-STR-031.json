@@ -1,0 +1,83 @@
+{
+  "id": "OU-STR-031",
+  "title": "Emergent string conjecture: classification of infinite-distance limits",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Lee, Lerche and Weigand conjectured that every infinite-distance limit in the moduli space of a quantum gravity theory is either a decompactification limit (the leading tower is a Kaluza–Klein tower) or an emergent-string limit in which a unique critical string becomes tensionless and weakly coupled. Prove this for broad classes of string compactifications or find a counterexample.",
+    "formal": "For every infinite-distance limit $p\\to\\infty$ in $\\mathcal{M}$, show that the lightest tower has $m_{\\rm tower}\\sim M_{s}$ of a unique weakly coupled critical string with $M_s/M_{\\rm Pl}\\to0$, or that $m_{\\rm tower}$ is a KK scale with $m_{\\rm tower}/\\Lambda_{\\rm sp}\\to$ decompactification to $D>d$ dimensions."
+  },
+  "definitions": [
+    "Emergent string limit: a limit in which a weakly coupled fundamental string becomes the lightest tower (up to KK modes of comparable mass).",
+    "Species scale $\\Lambda_{\\rm sp}$: cutoff below which gravity is weakly coupled given the number of light species."
+  ],
+  "assumptions": [
+    "String compactifications with moduli spaces of vacua (e.g. Calabi–Yau, F-theory, heterotic)."
+  ],
+  "physical_interpretation": "If true, quantum gravity in any weak-coupling limit becomes either higher-dimensional or a weakly coupled string theory — a strong statement about the universality of strings.",
+  "references": [
+    {
+      "citation": "S.-J. Lee, W. Lerche, T. Weigand, Emergent strings from infinite distance limits, JHEP 02 (2022) 190",
+      "arxiv": "1910.01135",
+      "role": "original",
+      "arxiv_title": "Emergent Strings from Infinite Distance Limits"
+    },
+    {
+      "citation": "H. Ooguri, C. Vafa, On the geometry of the string landscape and the swampland",
+      "arxiv": "hep-th/0605264",
+      "role": "background",
+      "arxiv_title": "On the Geometry of the String Landscape and the Swampland"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Established for Kähler moduli of Calabi–Yau threefolds in M-theory/type IIA and in several F-theory settings; general proof absent (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Kähler-moduli limits of M-theory and type IIA on Calabi–Yau threefolds (Lee–Lerche–Weigand).",
+    "Consistency with all known limits in maximally and half-maximally supersymmetric theories."
+  ],
+  "known_limitations": [
+    "Limits in theories with potentials, or with little supersymmetry, are not well understood."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof within a stated class of compactifications, reviewed by experts."
+  },
+  "tools": [
+    "F-theory",
+    "algebraic geometry",
+    "string dualities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-030",
+    "OU-STR-032",
+    "OU-STR-036"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Supports the claim that string theory is the unique weak-coupling limit of quantum gravity, a structural rather than phenomenological statement.",
+  "points": {
+    "value": 700,
+    "rationale": "Sharp refinement of the distance conjecture with substantial evidence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

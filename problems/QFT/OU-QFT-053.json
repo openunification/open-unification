@@ -1,0 +1,76 @@
+{
+  "id": "OU-QFT-053",
+  "title": "Existence of non-supersymmetric conformal manifolds in three and four dimensions",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "A conformal manifold is a continuous family of CFTs connected by exactly marginal deformations. In two dimensions many non-supersymmetric examples exist (e.g. the compact boson), and in four dimensions supersymmetric examples include N = 4 super-Yang–Mills. Determine whether any unitary, interacting, non-supersymmetric CFT in d = 3 or d = 4 (at finite N, with a stress tensor and discrete spectrum) possesses an exactly marginal deformation, or prove that exact marginality requires supersymmetry under natural assumptions.",
+    "formal": "Find a unitary interacting CFT in $d\\in\\{3,4\\}$ without supersymmetry with a scalar primary $\\mathcal{O}$ of dimension $\\Delta=d$ such that the deformation $\\lambda\\int\\mathcal{O}$ defines a one-parameter family of CFTs for $|\\lambda|<\\epsilon$ (i.e. all beta functions vanish identically along the family), or prove that no such theory exists under stated assumptions."
+  },
+  "definitions": [
+    "Exactly marginal operator: a marginal scalar whose deformation preserves conformality to all orders, e.g. one with vanishing OPE coefficient C_{𝒪𝒪𝒪} and appropriate higher-order conditions."
+  ],
+  "assumptions": [
+    "Unitarity, locality (stress tensor), finite number of operators below any dimension."
+  ],
+  "physical_interpretation": "Conformal manifolds control the moduli of string compactifications and dualities; whether supersymmetry is necessary bears on the expected structure of the space of QFTs.",
+  "references": [
+    {
+      "citation": "C. Behan, Conformal manifolds: ODEs from OPEs, JHEP 03 (2018) 127",
+      "arxiv": "1709.03967",
+      "role": "original",
+      "arxiv_title": "Conformal manifolds: ODEs from OPEs"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. All known interacting examples in d ≥ 3 at finite N are supersymmetric; perturbative and holographic searches for non-supersymmetric examples have found obstructions in specific classes (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Necessary conditions from conformal perturbation theory (vanishing of certain OPE coefficients at each order).",
+    "Bootstrap constraints along conformal manifolds (Behan 2017)."
+  ],
+  "known_limitations": [
+    "Large-N theories can have flat directions at leading order that are lifted by 1/N corrections."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "conformal perturbation theory",
+    "conformal bootstrap",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-047",
+    "OU-QFT-056"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: relevant to whether moduli spaces (a generic feature of string vacua) can exist without supersymmetry, and to swampland-type expectations.",
+  "points": {
+    "value": 500,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

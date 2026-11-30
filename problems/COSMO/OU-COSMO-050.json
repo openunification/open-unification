@@ -1,0 +1,94 @@
+{
+  "id": "OU-COSMO-050",
+  "title": "Generating the observed spectrum in ekpyrotic contraction: entropic mechanism and non-Gaussianity",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Single-field ekpyrotic contraction gives a strongly blue curvature spectrum. The entropic mechanism uses two fields to generate nearly scale-invariant isocurvature perturbations, which are then converted into curvature perturbations. Simple versions predict local non-Gaussianity $|f_{\\rm NL}|\\gtrsim10$, now excluded by Planck. Determine whether ekpyrotic models consistent with $n_s$, the Planck bounds on $f_{\\rm NL}$ and $r$ exist with natural parameters and a stable conversion process.",
+    "formal": "Find two-field ekpyrotic potentials $V(\\phi,\\chi)$ with $\\epsilon=\\frac32(1+w)\\gg1$ such that the converted spectrum has $n_s=0.965\\pm0.004$, $f_{\\rm NL}^{\\rm local}=-0.9\\pm5.1$ and $g_{\\rm NL}$ within bounds, with the background an attractor that is stable against entropic instabilities over the required number of e-folds."
+  },
+  "definitions": [
+    "Entropic mechanism: generating curvature perturbations from isocurvature fluctuations of a second field."
+  ],
+  "assumptions": [
+    "Classical contracting phase followed by a non-singular or singular bounce."
+  ],
+  "physical_interpretation": "Decides whether the leading non-inflationary scenario can match precision CMB data.",
+  "references": [
+    {
+      "citation": "J.-L. Lehners, P. McFadden, N. Turok, P. J. Steinhardt, Generating ekpyrotic curvature perturbations before the big bang, Phys. Rev. D 76 (2007) 103501",
+      "arxiv": "hep-th/0702153",
+      "role": "original",
+      "arxiv_title": "Generating Ekpyrotic Curvature Perturbations Before the Big Bang"
+    },
+    {
+      "citation": "E. I. Buchbinder, J. Khoury, B. A. Ovrut, New ekpyrotic cosmology, Phys. Rev. D 76 (2007) 123503",
+      "arxiv": "hep-th/0702154",
+      "role": "original",
+      "arxiv_title": "New Ekpyrotic Cosmology"
+    },
+    {
+      "citation": "J.-L. Lehners, Ekpyrotic and cyclic cosmology, Phys. Rept. 465 (2008) 223",
+      "arxiv": "0806.1245",
+      "role": "review",
+      "arxiv_title": "Ekpyrotic and Cyclic Cosmology"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. IX. Constraints on primordial non-Gaussianity, Astron. Astrophys. 641 (2020) A9",
+      "arxiv": "1905.05697",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. IX. Constraints on primordial non-Gaussianity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Non-minimally coupled (kinetic) entropic mechanisms can produce Gaussian, scale-invariant spectra, but their naturalness and stability are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Non-minimal kinetic coupling models give $f_{\\rm NL}\\approx0$."
+  ],
+  "known_limitations": [
+    "Entropic direction is generically unstable in simple models."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Background and perturbation calculations with numerical checks."
+  },
+  "tools": [
+    "δN formalism",
+    "numerical perturbation evolution"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-025",
+    "OU-COSMO-049",
+    "OU-COSMO-109"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: tests alternatives to inflation that may have string-theoretic origins.",
+  "points": {
+    "value": 400,
+    "rationale": "Specific subproblem within bouncing cosmology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

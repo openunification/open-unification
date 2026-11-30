@@ -1,0 +1,76 @@
+{
+  "id": "OU-DYN-055",
+  "title": "Formalize the Flaschka Lax pair and conserved traces of the periodic Toda lattice",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that in Flaschka variables the Toda lattice equations are equivalent to the Lax equation dL/dt = [B, L] for tridiagonal L, so that tr(L^k) are conserved for all k, giving N independent integrals in involution.",
+    "formal": "With $a_n=\\tfrac12e^{-(q_{n+1}-q_n)/2}$, $b_n=-\\tfrac12p_n$, $L$ the periodic Jacobi matrix with diagonal $b$ and off-diagonals $a$, and $B$ the antisymmetric part, the Toda equations $\\ddot q_n=e^{-(q_n-q_{n-1})}-e^{-(q_{n+1}-q_n)}$ imply $\\dot L=[B,L]$, hence $\\frac{d}{dt}\\mathrm{tr}(L^k)=0$."
+  },
+  "definitions": [
+    "Flaschka variables; Lax pair; isospectral flow."
+  ],
+  "assumptions": [
+    "Periodic or open Toda lattice with N particles."
+  ],
+  "physical_interpretation": "The Toda lattice is the integrable system nearest to the FPUT chain and controls its long metastable regime.",
+  "references": [
+    {
+      "citation": "H. Flaschka, The Toda lattice. II. Existence of integrals, Phys. Rev. B 9 (1974) 1924–1925",
+      "doi": "10.1103/PhysRevB.9.1924",
+      "role": "original"
+    },
+    {
+      "citation": "G. P. Berman, F. M. Izrailev, The Fermi–Pasta–Ulam problem: fifty years of progress, Chaos 15 (2005) 015104",
+      "arxiv": "nlin/0411062",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Toda 1967, Hénon and Flaschka 1974)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Isospectrality of Lax flows is short in Mathlib (trace of commutators vanishes)."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib matrices"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-075",
+    "OU-DYN-054"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: formal verification of an integrable lattice.",
+  "points": {
+    "value": 40,
+    "rationale": "Short-to-moderate formalization; good Lean candidate."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

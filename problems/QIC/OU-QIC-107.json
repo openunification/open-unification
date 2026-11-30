@@ -1,0 +1,70 @@
+{
+  "id": "OU-QIC-107",
+  "title": "Benchmark: the AME(4,6) state ('36 entangled officers of Euler')",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Verify the AME(4,6) state found by Rather et al.: a four-party state of qudits of dimension 6 all of whose two-party reductions are maximally mixed, equivalently a 36 x 36 2-unitary matrix, providing a quantum solution to Euler's 36 officers problem, which has no classical solution (no pair of orthogonal Latin squares of order 6). Also reproduce the Huber–Gühne–Siewert argument that AME states of seven qubits do not exist.",
+    "formal": "Given the published $U\\in U(36)$, verify that $U$, its partial transpose $U^{T_B}$ and its realignment $U^R$ are all unitary to machine precision."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A striking example of a quantum combinatorial object without classical analogue.",
+  "references": [
+    {
+      "citation": "S. A. Rather, A. Burchardt, W. Bruzda, G. Rajchel-Mieldzioć, A. Lakshminarayan, K. Życzkowski, Thirty-six entangled officers of Euler: quantum solution to a classically impossible problem, Phys. Rev. Lett. 128 (2022) 080507",
+      "arxiv": "2104.05122",
+      "arxiv_title": "Thirty-six entangled officers of Euler: Quantum solution to a classically impossible problem",
+      "role": "original"
+    },
+    {
+      "citation": "F. Huber, O. Gühne, J. Siewert, Absolutely maximally entangled states of seven qubits do not exist, Phys. Rev. Lett. 118 (2017) 200502",
+      "arxiv": "1608.06228",
+      "arxiv_title": "Absolutely maximally entangled states of seven qubits do not exist",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (2017, 2022)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "NumPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-106"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: benchmark; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

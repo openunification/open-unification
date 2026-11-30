@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-084",
+  "title": "Airy-function resummation of the ABJM sphere partition function and its non-perturbative corrections",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "The S³ partition function of ABJM theory localizes to a matrix model (Kapustin–Willett–Yaakov). Its all-genus 1/N expansion resums into an Airy function (Fuji–Hirano–Moriyama), reproducing the N^{3/2} scaling of M2-brane degrees of freedom. Compute Z(N, k) exactly or to high precision for small k (e.g. k = 1, 2) and N up to ~20 using the Fermi-gas formulation, and quantify the agreement with the Airy formula and the size of non-perturbative (membrane and worldsheet instanton) corrections.",
+    "formal": "Verify numerically that $Z(N,k)=C^{-1/3}e^{A(k)}\\mathrm{Ai}[C^{-1/3}(N-B)]\\,(1+\\delta(N,k))$ with $C=\\frac{2}{\\pi^2k}$, $B=\\frac{k}{24}+\\frac{1}{3k}$, and characterize $\\delta(N,k)$ as exponentially small in $\\sqrt{N}$, for $k=1,2$ and $N\\le20$, with stated precision."
+  },
+  "definitions": [
+    "Fermi-gas formulation: rewriting the ABJM matrix model as the partition function of N non-interacting fermions with a specific one-particle Hamiltonian."
+  ],
+  "assumptions": [
+    "Normalization of A(k) taken from the literature; only δ is fitted."
+  ],
+  "physical_interpretation": "Provides a precise test of the holographic prediction for M2-branes, including quantum corrections beyond supergravity.",
+  "references": [
+    {
+      "citation": "A. Kapustin, B. Willett and I. Yaakov, Exact results for Wilson loops in superconformal Chern–Simons theories with matter, JHEP 03 (2010) 089",
+      "arxiv": "0909.4559",
+      "role": "original",
+      "arxiv_title": "Exact Results for Wilson Loops in Superconformal Chern-Simons Theories with Matter"
+    },
+    {
+      "citation": "N. Drukker, M. Mariño and P. Putrov, From weak to strong coupling in ABJM theory, Commun. Math. Phys. 306 (2011) 511",
+      "arxiv": "1007.3837",
+      "role": "original",
+      "arxiv_title": "From weak to strong coupling in ABJM theory"
+    },
+    {
+      "citation": "H. Fuji, S. Hirano and S. Moriyama, Summing up all genus free energy of ABJM matrix model, JHEP 08 (2011) 001",
+      "arxiv": "1106.4631",
+      "role": "original",
+      "arxiv_title": "Summing Up All Genus Free Energy of ABJM Matrix Model"
+    },
+    {
+      "citation": "M. Mariño and P. Putrov, ABJM theory as a Fermi gas, J. Stat. Mech. (2012) P03001",
+      "arxiv": "1110.4066",
+      "role": "original",
+      "arxiv_title": "ABJM theory as a Fermi gas"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results with exact values computed in the literature for small k and N; objective is independent reproduction with documented precision."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Numerical evaluation of the matrix integral at large N requires the Fermi-gas or TBA-like recursions to be efficient."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "matrix models",
+    "high-precision numerics",
+    "Fermi-gas methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-081",
+    "OU-STR-123",
+    "OU-STR-001",
+    "OU-STR-057"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: a precision test of holography for M-theory backgrounds.",
+  "points": {
+    "value": 120,
+    "rationale": "Mid D range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

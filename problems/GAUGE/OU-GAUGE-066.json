@@ -1,0 +1,87 @@
+{
+  "id": "OU-GAUGE-066",
+  "title": "The Linde problem: nonperturbative contributions to the pressure of hot Yang–Mills theory",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Compute the coefficient of the g⁶ term in the weak-coupling expansion of the pressure of hot SU(N) Yang–Mills theory (and QCD), which perturbation theory cannot determine because of the infrared (magnetic) sector of the dimensionally reduced three-dimensional theory, and determine the magnetic screening mass of three-dimensional Yang–Mills theory to which it is related.",
+    "formal": "Write $p(T)/p_{\\rm SB}=\\sum_{k}c_k\\,g^k+c_6'\\,g^6\\log g+c_6\\,g^6+\\dots$. The coefficient $c_6$ contains a contribution proportional to the vacuum energy density of three-dimensional $SU(N)$ Yang–Mills theory with coupling $g_M^2\\approx g^2T$, $f_M=-\\lim\\frac{1}{V}\\log Z_{3D}=\\alpha_M\\,g_M^6$; determine $\\alpha_M$ (in a stated scheme) nonperturbatively and assemble $c_6$."
+  },
+  "definitions": [
+    "Linde problem: at order g⁶ all loop orders of the magnetostatic sector contribute equally, so the expansion breaks down.",
+    "Dimensional reduction: effective description of static long-wavelength modes of hot gauge theory by a three-dimensional theory."
+  ],
+  "assumptions": [
+    "High temperature T ≫ Λ_QCD; zero chemical potential."
+  ],
+  "physical_interpretation": "Determines how far weak-coupling methods describe the quark–gluon plasma and quantifies genuinely nonperturbative magnetic physics at high temperature.",
+  "references": [
+    {
+      "citation": "A. D. Linde, Infrared problem in the thermodynamics of the Yang-Mills gas, Phys. Lett. B 96 (1980) 289",
+      "doi": "10.1016/0370-2693(80)90769-8",
+      "role": "original"
+    },
+    {
+      "citation": "K. Kajantie, M. Laine, K. Rummukainen, Y. Schröder, The pressure of hot QCD up to g^6 ln(1/g), Phys. Rev. D 67 (2003) 105008",
+      "arxiv": "hep-ph/0211321",
+      "role": "partial-result",
+      "arxiv_title": "The pressure of hot QCD up to g^6 ln(1/g)"
+    },
+    {
+      "citation": "D. J. Gross, R. D. Pisarski, L. G. Yaffe, QCD and instantons at finite temperature, Rev. Mod. Phys. 53 (1981) 43",
+      "doi": "10.1103/RevModPhys.53.43",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The pressure is known through order g⁶ ln(1/g) and partial g⁶ pieces; the nonperturbative constant requires a lattice computation of the 3D theory matched in a consistent scheme, which has been attempted but not completed with full control. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Pressure through g⁶ ln(1/g) (Kajantie, Laine, Rummukainen, Schröder).",
+    "Lattice studies of three-dimensional Yang–Mills vacuum energy and magnetic masses."
+  ],
+  "known_limitations": [
+    "Requires four-loop perturbative matching in the 3D theory in addition to lattice input."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "thermal field theory",
+    "effective field theory",
+    "lattice gauge theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-007",
+    "OU-GAUGE-035"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Concerns the high-temperature behaviour of the Standard Model strong sector relevant to the early universe; indirect relevance to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined quantitative subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

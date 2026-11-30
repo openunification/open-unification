@@ -1,0 +1,88 @@
+{
+  "id": "OU-BHQI-094",
+  "title": "The black-hole/string transition (Horowitz–Polchinski correspondence) at the quantitative level",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Horowitz and Polchinski observed that when a black hole shrinks until its curvature at the horizon reaches the string scale, its entropy matches, up to order-one factors, that of a highly excited fundamental string (or self-gravitating string state, a \"Horowitz–Polchinski solution\"), suggesting a smooth transition. Chen, Maldacena and Witten studied the transition in detail and found obstacles to a smooth crossover in some dimensions. Determine whether the transition is smooth (a crossover) or a phase transition in each dimension, compute the order-one factors, and understand how the black-hole horizon emerges from the string description.",
+    "formal": "For type II or heterotic string theory in $D$ non-compact dimensions, determine the free energy $F(\\beta,g_s)$ in the canonical (or microcanonical) ensemble near the Hagedorn temperature, including both the Horowitz–Polchinski winding-condensate solutions and the Euclidean black-hole (cigar) saddle, and decide whether the two families are connected continuously as $g_s^2M$ varies, with matching of $S(M)$ including order-one coefficients."
+  },
+  "definitions": [
+    "Hagedorn temperature; winding-mode condensate; Horowitz–Polchinski solution."
+  ],
+  "assumptions": [
+    "Weakly coupled string theory; thermal ensemble with thermal circle."
+  ],
+  "physical_interpretation": "Would provide a controlled description of how black-hole entropy arises from string states without supersymmetry, relevant to Schwarzschild black holes.",
+  "references": [
+    {
+      "citation": "G. T. Horowitz, J. Polchinski, A correspondence principle for black holes and strings, Phys. Rev. D 55 (1997) 6189",
+      "arxiv": "hep-th/9612146",
+      "role": "original",
+      "arxiv_title": "A Correspondence Principle for Black Holes and Strings"
+    },
+    {
+      "citation": "G. T. Horowitz, J. Polchinski, Self gravitating fundamental strings, Phys. Rev. D 57 (1998) 2557",
+      "arxiv": "hep-th/9707170",
+      "role": "original",
+      "arxiv_title": "Self Gravitating Fundamental Strings"
+    },
+    {
+      "citation": "Y. Chen, J. Maldacena, E. Witten, On the black hole/string transition, JHEP 01 (2023) 103",
+      "arxiv": "2109.08563",
+      "role": "partial-result",
+      "arxiv_title": "On the black hole/string transition"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; scaling matches are established, the nature of the transition and order-one factors are not. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Entropy scaling matched at the correspondence point.",
+    "Detailed analysis of Horowitz–Polchinski solutions and their relation to black holes in various dimensions."
+  ],
+  "known_limitations": [
+    "Requires control of string theory near the Hagedorn regime where perturbation theory is delicate."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic or worldsheet-numerical results with explicit approximations; expert review."
+  },
+  "tools": [
+    "string theory",
+    "worldsheet CFT",
+    "effective field theory of winding modes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-005",
+    "OU-BHQI-034"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Relevant to whether string theory accounts for the entropy of non-supersymmetric black holes; indirect.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, long-standing question with recent progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

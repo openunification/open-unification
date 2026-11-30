@@ -1,0 +1,89 @@
+{
+  "id": "OU-QFT-076",
+  "title": "Formalize the no-natural-state theorem for locally covariant quantum field theory",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "In the locally covariant framework of Brunetti, Fredenhagen and Verch, a QFT is a functor from globally hyperbolic spacetimes (with isometric causal embeddings) to C*-algebras. A natural state would assign to each spacetime a state compatible with all embeddings. Formally verify the theorem that the free Klein–Gordon field (and more generally dynamically local theories satisfying mild conditions) admits no natural state.",
+    "formal": "Let $\\mathfrak{A}:\\mathbf{Loc}\\to\\mathbf{Alg}$ be the Klein–Gordon functor. There is no family $(\\omega_M)_{M\\in\\mathbf{Loc}}$ of states with $\\omega_N\\circ\\mathfrak{A}(\\psi)=\\omega_M$ for every morphism $\\psi:M\\to N$ (in any dimension $\\ge2$, for any mass)."
+  },
+  "definitions": [
+    "Loc: category of oriented, time-oriented globally hyperbolic spacetimes with isometric, causally convex embeddings.",
+    "Natural state: a natural transformation from 𝔄 to the state-space functor."
+  ],
+  "assumptions": [
+    "Free Klein–Gordon field as the main case; generalizations as in the references."
+  ],
+  "physical_interpretation": "Shows rigorously that there is no preferred vacuum that is determined locally by the geometry, the precise sense in which \"particles\" are observer- or situation-dependent in curved spacetime.",
+  "references": [
+    {
+      "citation": "R. Brunetti, K. Fredenhagen and R. Verch, The generally covariant locality principle — a new paradigm for local quantum field theory, Commun. Math. Phys. 237 (2003) 31",
+      "arxiv": "math-ph/0112041",
+      "role": "original",
+      "arxiv_title": "The generally covariant locality principle -- A new paradigm for local quantum physics"
+    },
+    {
+      "citation": "C. J. Fewster and R. Verch, Dynamical locality and covariance: what makes a physical theory the same in all spacetimes?, Ann. Henri Poincaré 13 (2012) 1613",
+      "arxiv": "1106.4785",
+      "role": "original",
+      "arxiv_title": "Dynamical locality and covariance: What makes a physical theory the same in all spacetimes?"
+    },
+    {
+      "citation": "C. J. Fewster and R. Verch, Algebraic quantum field theory in curved spacetimes (2015)",
+      "arxiv": "1504.00586",
+      "role": "review",
+      "arxiv_title": "Algebraic quantum field theory in curved spacetimes"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (Brunetti–Fredenhagen–Verch 2003 for the scalar field; generalized by Fewster–Verch). Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The proof compares the restriction of a would-be natural state to Minkowski space with its behaviour under embeddings into a spacetime with curvature, using the uniqueness of the Poincaré-invariant state and the time-slice property."
+  ],
+  "known_limitations": [
+    "Needs a formal treatment of globally hyperbolic spacetimes and of the Klein–Gordon CCR algebra, both absent from Mathlib."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "category theory in Mathlib",
+    "Lorentzian geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-073",
+    "OU-QFT-078",
+    "OU-QFT-024"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a basic structural fact about QFT on curved backgrounds that any semiclassical or quantum-gravity framework must accommodate.",
+  "points": {
+    "value": 80,
+    "rationale": "Upper-middle C range: needs substantial Lorentzian infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

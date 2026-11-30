@@ -1,0 +1,94 @@
+{
+  "id": "OU-NUC-051",
+  "title": "Existence and experimental identification of glueballs",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Establish experimentally the existence of glueballs, bound states dominated by gluonic degrees of freedom that pure Yang–Mills lattice theory predicts (lightest scalar ≈1.7 GeV, tensor ≈2.4 GeV, pseudoscalar ≈2.6 GeV), and determine how they mix with quark–antiquark mesons in full QCD.",
+    "formal": "Identify the physical state(s) carrying the dominant overlap with the $0^{++}$ (and $2^{++}$, $0^{-+}$) glueball operators of full lattice QCD with dynamical quarks, determine the mixing matrix among $f_0(1370)$, $f_0(1500)$, $f_0(1710)$ (and others) with controlled uncertainties, and confirm by production/decay patterns (e.g. radiative $J/\\psi$ decays)."
+  },
+  "definitions": [
+    "Glueball: color-singlet state of the pure gauge theory; in QCD a flavour-singlet state with large gluonic content."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Glueballs are a direct prediction of the self-interaction of gluons; their absence or presence tests confinement dynamics beyond the quark model.",
+  "references": [
+    {
+      "citation": "C. J. Morningstar and M. J. Peardon, The glueball spectrum from an anisotropic lattice study, Phys. Rev. D 60, 034509 (1999)",
+      "arxiv": "hep-lat/9901004",
+      "role": "partial-result",
+      "arxiv_title": "The glueball spectrum from an anisotropic lattice study"
+    },
+    {
+      "citation": "V. Mathieu, N. Kochelev and V. Vento, The physics of glueballs, Int. J. Mod. Phys. E 18, 1 (2009)",
+      "arxiv": "0810.4453",
+      "role": "review",
+      "arxiv_title": "The Physics of Glueballs"
+    },
+    {
+      "citation": "E. Klempt and A. Zaitsev, Glueballs, hybrids, multiquarks: Experimental facts versus QCD inspired concepts, Phys. Rept. 454, 1 (2007)",
+      "arxiv": "0708.4016",
+      "role": "review",
+      "arxiv_title": "Glueballs, Hybrids, Multiquarks. Experimental facts versus QCD inspired concepts"
+    },
+    {
+      "citation": "A. Athenodorou and M. Teper, The glueball spectrum of SU(3) gauge theory in 3+1 dimensions, JHEP 11, 172 (2020)",
+      "arxiv": "2007.06422",
+      "role": "partial-result",
+      "arxiv_title": "The glueball spectrum of SU(3) gauge theory in 3+1 dimension"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: no state is universally accepted as a glueball; analyses of radiative J/ψ decays (BESIII) point to a scalar glueball largely in f₀(1710)/f₀(1770), and an X(2370) pseudoscalar candidate has been discussed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Precise pure-gauge glueball spectrum from lattice QCD.",
+    "Coupled-channel analyses of J/ψ → γ ππ, KK̄, ηη."
+  ],
+  "known_limitations": [
+    "Mixing with nearby qq̄ states blurs the gluonic identity; lattice QCD with dynamical quarks struggles to isolate glueball states."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "lattice QCD",
+    "partial-wave analysis",
+    "QCD sum rules"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-052",
+    "OU-NUC-053",
+    "OU-NUC-054",
+    "OU-QFT-001"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: glueballs are the physical manifestation of the Yang–Mills mass gap in QCD (the mathematical problem is QFT/GAUGE); identifying them tests gauge-sector dynamics but not unification.",
+  "points": {
+    "value": 2000,
+    "rationale": "Long-standing, literature-recognized open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

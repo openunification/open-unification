@@ -1,0 +1,95 @@
+{
+  "id": "OU-QG-077",
+  "title": "Continuum limit of four-dimensional Euclidean dynamical triangulations",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Euclidean dynamical triangulations in four dimensions with the Einstein–Regge action show a crumpled and a branched-polymer phase separated by a first-order transition, so no continuum limit arises there. Determine whether an extended coupling space (e.g. with a non-trivial local measure term or higher-curvature couplings) contains a second-order critical point at which a four-dimensional semiclassical geometry emerges, as suggested by some recent studies.",
+    "formal": "For $Z=\\sum_T\\prod_{t}O(t)^{\\beta}e^{-\\kappa_2N_2+\\kappa_4N_4}$ over 4D simplicial manifolds of fixed topology, with $O(t)$ the order of triangle $t$, determine whether there exists $(\\kappa_2,\\beta)$ on the critical line where the transition is of second order and observables such as the spectral and Hausdorff dimensions approach 4 at large scales."
+  },
+  "definitions": [
+    "Crumpled phase: high connectivity, effectively infinite Hausdorff dimension; branched-polymer phase: $d_H=2$."
+  ],
+  "assumptions": [
+    "Fixed topology (typically $S^4$); Euclidean signature."
+  ],
+  "physical_interpretation": "A positive answer would give a second lattice definition of 4D quantum gravity independent of CDT's foliation.",
+  "references": [
+    {
+      "citation": "S. Catterall, J. Kogut, R. Renken, Phase structure of four-dimensional simplicial quantum gravity, Phys. Lett. B 328 (1994) 277",
+      "arxiv": "hep-lat/9401026",
+      "role": "original",
+      "arxiv_title": "Phase Structure of Four Dimensional Simplicial Quantum Gravity"
+    },
+    {
+      "citation": "P. Bialas, Z. Burda, A. Krzywicki, B. Petersson, Focusing on the fixed point of 4D simplicial gravity, Nucl. Phys. B 472 (1996) 293",
+      "arxiv": "hep-lat/9601024",
+      "role": "partial-result",
+      "arxiv_title": "Focusing on the Fixed Point of 4D Simplicial Gravity"
+    },
+    {
+      "citation": "J. Laiho and D. Coumbe, Evidence for asymptotic safety from lattice quantum gravity, Phys. Rev. Lett. 107 (2011) 161301",
+      "arxiv": "1104.5505",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for Asymptotic Safety from Lattice Quantum Gravity"
+    },
+    {
+      "citation": "J. Laiho, S. Bassler, D. Coumbe, D. Du, J. T. Neelakanta, Lattice quantum gravity and asymptotic safety, Phys. Rev. D 96 (2017) 064015",
+      "arxiv": "1604.02745",
+      "role": "partial-result",
+      "arxiv_title": "Lattice Quantum Gravity and Asymptotic Safety"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open and disputed: the original transition is first order; claims of a semiclassical region with a measure term have not been independently confirmed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "First-order nature of the transition without measure term.",
+    "Numerical studies with measure term reporting a de Sitter-like regime."
+  ],
+  "known_limitations": [
+    "Large finite-size effects; computational cost."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Finite-size scaling with independent reproduction and review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Monte Carlo",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-014",
+    "OU-QG-073",
+    "OU-QG-005"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Concerns a non-perturbative definition of quantum gravity; no claim of unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Long-standing subproblem of the lattice approach."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "OU-GAUGE-081",
+  "title": "Formalize Migdal's subdivision invariance of two-dimensional heat-kernel lattice gauge theory",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the key identity behind the exact solvability of two-dimensional Yang–Mills theory: with the plaquette weight given by a class function expanded in characters, ρ_t(U) = Σ_R d_R χ_R(U) e^{−t c(R)}, integrating out a link shared by two plaquettes yields the weight for the merged plaquette with area parameter t₁ + t₂, so the lattice partition function on a closed surface of genus g and total area t equals Σ_R d_R^{2−2g} e^{−t c(R)}. Start with finite groups, where the statement is the convolution identity of characters.",
+    "formal": "For a finite group $G$ with irreducible characters $\\chi_R$ of degree $d_R$, prove $\\frac{1}{|G|}\\sum_{v\\in G}\\chi_R(av)\\chi_S(v^{-1}b)=\\delta_{RS}\\frac{\\chi_R(ab)}{d_R}$. Deduce that $\\rho_t=\\sum_R d_R\\chi_R\\,e^{-t c_R}$ satisfies $\\rho_{t_1}*\\rho_{t_2}=\\rho_{t_1+t_2}$ for any function $c$ on irreducibles, and that the partition function of the plaquette model on a genus-$g$ surface equals $\\sum_R d_R^{2-2g}e^{-t c_R}$ (normalizing Haar/counting measure appropriately)."
+  },
+  "definitions": [
+    "Heat-kernel action: plaquette weight equal to the heat kernel on the group, invariant under exact renormalization in 2D."
+  ],
+  "assumptions": [
+    "Finite group version first; compact Lie group version requires Peter–Weyl."
+  ],
+  "physical_interpretation": "Two-dimensional Yang–Mills is exactly solvable and its lattice formulation is renormalization-group invariant; the result underlies Witten’s volume computations of moduli spaces of flat connections.",
+  "references": [
+    {
+      "citation": "E. Witten, On quantum gauge theories in two dimensions, Commun. Math. Phys. 141 (1991) 153",
+      "doi": "10.1007/BF02100009",
+      "role": "original"
+    },
+    {
+      "citation": "S. Cordes, G. Moore, S. Ramgoolam, Lectures on 2D Yang-Mills theory, equivariant cohomology and topological field theories, Nucl. Phys. Proc. Suppl. 41 (1995) 184",
+      "arxiv": "hep-th/9411210",
+      "role": "review",
+      "arxiv_title": "Lectures on 2D Yang-Mills Theory, Equivariant Cohomology and Topological Field Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a formalization task, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Compact Lie group case needs Peter–Weyl theory, partially available in Mathlib."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; definitions introduced must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib representation theory (characters of finite groups)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-085",
+    "OU-GAUGE-002"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formal piece of an exactly solvable gauge theory; indirect relevance to unification.",
+  "points": {
+    "value": 50,
+    "rationale": "Accessible character-theory formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

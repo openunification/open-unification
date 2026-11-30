@@ -1,0 +1,79 @@
+{
+  "id": "OU-QFT-066",
+  "title": "Reproduce the two-dimensional S-matrix bootstrap bound on the maximal cubic coupling",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "For a two-dimensional gapped QFT with a single stable particle of mass m that appears as a bound-state pole in its own 2→2 S-matrix, Paulos et al. showed that unitarity, analyticity and crossing bound the residue (the cubic coupling) and that the bound is saturated by an explicit product of CDD factors related to the sine-Gordon breather S-matrix. Reproduce the bound analytically (maximum modulus argument) and numerically (primal ansatz and optimization), and compare.",
+    "formal": "Among functions $S(s)$ analytic in the cut plane with $|S|\\le1$ on the physical cuts, crossing $S(s)=S(4m^2-s)$, and poles at $s=m^2$ and $s=3m^2$ with residue $-g^2\\mathcal{J}$, compute $\\max g^2$ for each value of the bound-state mass ratio, and verify that the optimum is attained by the CDD-pole S-matrix given in the reference."
+  },
+  "definitions": [
+    "CDD factor: a pure phase solution of unitarity and crossing with poles in the physical strip."
+  ],
+  "assumptions": [
+    "Single stable particle species; elastic unitarity bound |S| ≤ 1."
+  ],
+  "physical_interpretation": "A clean example showing that consistency alone fixes the strongest possible interaction, saturated by an integrable theory.",
+  "references": [
+    {
+      "citation": "M. F. Paulos, J. Penedones, J. Toledo, B. C. van Rees and P. Vieira, The S-matrix bootstrap II: two dimensional amplitudes, JHEP 11 (2017) 143",
+      "arxiv": "1607.06110",
+      "role": "original",
+      "arxiv_title": "The S-matrix Bootstrap II: Two Dimensional Amplitudes"
+    },
+    {
+      "citation": "M. F. Paulos, J. Penedones, J. Toledo, B. C. van Rees and P. Vieira, The S-matrix bootstrap I: QFT in AdS, JHEP 11 (2017) 133",
+      "arxiv": "1607.06109",
+      "role": "background",
+      "arxiv_title": "The S-matrix Bootstrap I: QFT in AdS"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2016); objective is reproduction with both analytic and numerical methods."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The analytic solution follows from the maximum modulus principle applied to S divided by the CDD factor."
+  ],
+  "known_limitations": [
+    "Numerical ansätze converge slowly near the bound; precision must be documented."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "complex analysis",
+    "convex optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-063",
+    "OU-QFT-041"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: methodological benchmark for S-matrix bootstrap methods.",
+  "points": {
+    "value": 70,
+    "rationale": "Lower D range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "OU-QIC-057",
+  "title": "Reproduce the circuit-level surface-code threshold with open-source simulation and decoding",
+  "category": "QIC",
+  "classification": "D",
+  "statement": {
+    "informal": "Using open-source tools (Stim for stabilizer-circuit sampling, PyMatching for minimum-weight perfect matching), reproduce the rotated surface-code memory experiment under uniform circuit-level depolarizing noise: logical error rate per round versus physical error rate for distances 3 to at least 11, and estimate the threshold (literature: roughly 0.5% to 1% depending on noise conventions) with finite-size scaling and confidence intervals.",
+    "formal": "Estimate $p_{\\rm th}$ as the crossing point of $p_L(p,d)$ curves for $d\\in\\{3,5,\\dots,11\\}$, with $p_L$ estimated from at least $10^6$ shots per point and reported binomial confidence intervals."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Establishes the baseline against which new codes and decoders are compared.",
+  "references": [
+    {
+      "citation": "C. Gidney, Stim: a fast stabilizer circuit simulator, Quantum 5 (2021) 497",
+      "arxiv": "2103.02202",
+      "arxiv_title": "Stim: a fast stabilizer circuit simulator",
+      "role": "background"
+    },
+    {
+      "citation": "O. Higgott, PyMatching: a Python package for decoding quantum codes with minimum-weight perfect matching, ACM Trans. Quantum Comput. 3 (2022) 16",
+      "arxiv": "2105.13082",
+      "arxiv_title": "PyMatching: A Python package for decoding quantum codes with minimum-weight perfect matching",
+      "role": "background"
+    },
+    {
+      "citation": "A. G. Fowler, M. Mariantoni, J. M. Martinis, A. N. Cleland, Surface codes: towards practical large-scale quantum computation, Phys. Rev. A 86 (2012) 032324",
+      "arxiv": "1208.0928",
+      "arxiv_title": "Surface codes: Towards practical large-scale quantum computation",
+      "role": "background"
+    },
+    {
+      "citation": "R. Raussendorf, J. Harrington, Fault-tolerant quantum computation with high threshold in two dimensions, Phys. Rev. Lett. 98 (2007) 190504",
+      "arxiv": "quant-ph/0610082",
+      "arxiv_title": "Fault-tolerant quantum computation with high threshold in two dimensions",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective (reproduction). Values depend on precise noise model and decoder conventions, which must be stated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Stim",
+    "PyMatching",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-056",
+    "OU-QIC-058",
+    "OU-QIC-040"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: computational benchmark for fault tolerance; no bearing on unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Reproducible computational objective with modest cost."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

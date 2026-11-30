@@ -1,0 +1,73 @@
+{
+  "id": "OU-PHEN-110",
+  "title": "Formalize B − L conservation of dimension-six baryon-number-violating operators",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that every gauge-invariant dimension-six operator built from Standard Model fields that violates baryon number conserves B − L (ΔB = ΔL), so that leading proton decays produce antileptons (p → e⁺π⁰, not e⁻π⁺⁺), as shown by Weinberg and by Wilczek–Zee.",
+    "formal": "Enumerate all four-fermion products of $\\{Q,u^c,d^c,L,e^c\\}$ (with conjugates) that are singlets under $SU(3)\\times SU(2)\\times U(1)_Y$ and Lorentz invariant with $\\Delta B\\neq0$; prove that every such operator has $\\Delta B=\\Delta L$ (hypercharge and colour constraints suffice at the level of charge bookkeeping)."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Standard Model field content without right-handed neutrinos; lowest dimension."
+  ],
+  "physical_interpretation": "Gives a selection rule distinguishing GUT-mediated proton decay channels.",
+  "references": [
+    {
+      "citation": "S. Weinberg, Baryon and Lepton Nonconserving Processes, Phys. Rev. Lett. 43 (1979) 1566",
+      "doi": "10.1103/PhysRevLett.43.1566",
+      "role": "original"
+    },
+    {
+      "citation": "F. Wilczek, A. Zee, Operator Analysis of Nucleon Decay, Phys. Rev. Lett. 43 (1979) 1571",
+      "doi": "10.1103/PhysRevLett.43.1571",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; a finite charge-bookkeeping statement suitable for Lean (colour triality and hypercharge sum)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "A first stage can formalize the charge-counting argument; full Lorentz/gauge invariance requires more structure."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-106",
+    "OU-PHEN-088"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Structural fact relevant to grand unification; formalization benchmark.",
+  "points": {
+    "value": 35,
+    "rationale": "Moderate finite formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

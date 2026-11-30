@@ -1,0 +1,72 @@
+{
+  "id": "OU-MP-051",
+  "title": "Numerical multifractal spectrum of critical eigenstates at the 3D Anderson transition",
+  "category": "MP",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the multifractal spectrum f(α) (equivalently the generalized dimensions D_q) of eigenstates at the mobility edge of the three-dimensional Anderson model, test the symmetry relation Δ_q = Δ_{1−q} predicted by Mirlin, Fyodorov, Mildenberger and Evers, and verify level-spacing statistics at criticality.",
+    "formal": "For eigenvectors $\\psi$ of $H_L$ near $(E=0,W=W_c)$, estimate $\\tau_q$ from $\\mathbb{E}\\sum_x|\\psi(x)|^{2q}\\sim L^{-\\tau_q}$, report $\\Delta_q=\\tau_q-3(q-1)$ with errors, and test $\\Delta_q=\\Delta_{1-q}$."
+  },
+  "definitions": [
+    "Multifractal exponents τ_q, anomalous dimensions Δ_q."
+  ],
+  "assumptions": [
+    "Box disorder, orthogonal class."
+  ],
+  "physical_interpretation": "Critical eigenstates of the metal–insulator transition are multifractal; this structure is a key prediction of field theories of localization.",
+  "references": [
+    {
+      "citation": "F. Evers, A. D. Mirlin, Anderson transitions, Rev. Mod. Phys. 80 (2008) 1355",
+      "arxiv": "0707.4378",
+      "role": "review",
+      "arxiv_title": "Anderson Transitions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Studied numerically (Rodriguez, Vasquez, Slevin, Römer and others); reproduction with full error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Finite-size corrections are large; numerical results do not constitute proofs."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis, independently reproduced; numerical evidence is never a proof."
+  },
+  "tools": [
+    "sparse eigensolvers (shift-invert)",
+    "box-counting",
+    "finite-size scaling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-046",
+    "OU-MP-040"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: computational study of a quantum critical point in disordered systems.",
+  "points": {
+    "value": 120,
+    "rationale": "Substantial reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

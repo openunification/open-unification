@@ -1,0 +1,76 @@
+{
+  "id": "OU-CMT-008",
+  "title": "What limits the transition temperature in underdoped cuprates: pairing scale or phase stiffness?",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the superconducting transition in underdoped cuprates is controlled by the loss of phase coherence of preformed pairs, set by the small superfluid stiffness, rather than by the pairing gap, and quantify the regime of preformed pairs above $T_c$.",
+    "formal": "Establish whether $T_c\\approx \\min(T_{\\rm pair}, c\\,\\rho_s(0))$, with $\\rho_s$ the zero-temperature phase stiffness and $c=O(1)$, by identifying a fluctuation regime $T_c<T<T_{\\rm pair}$ with measurable pair amplitude and only short-range phase coherence."
+  },
+  "definitions": [
+    "Phase stiffness $\\rho_s$: energy cost of a twist of the superconducting phase; proportional to the superfluid density."
+  ],
+  "assumptions": [
+    "Quasi-two-dimensional superconductors with low carrier density."
+  ],
+  "physical_interpretation": "Would explain why $T_c$ falls with underdoping while the spectral gap grows.",
+  "references": [
+    {
+      "citation": "B. Keimer, S. A. Kivelson, M. R. Norman, S. Uchida, J. Zaanen, From quantum matter to high-temperature superconductivity in copper oxides, Nature 518 (2015) 179",
+      "arxiv": "1409.4673",
+      "role": "review",
+      "arxiv_title": "High Temperature Superconductivity in the Cuprates"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially supported by Nernst-effect and diamagnetism measurements of fluctuating superconductivity, but the extent of the preformed-pair regime and its relation to the pseudogap remain debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Correlation between $T_c$ and superfluid density in underdoped samples."
+  ],
+  "known_limitations": [
+    "Disentangling pair fluctuations from other pseudogap phenomena is experimentally difficult."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "Ginzburg-Landau theory",
+    "Monte Carlo of XY models",
+    "transport"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-001",
+    "OU-CMT-002",
+    "OU-CMT-014"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

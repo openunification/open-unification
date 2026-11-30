@@ -1,0 +1,89 @@
+{
+  "id": "OU-GAUGE-061",
+  "title": "Infrared dynamics of strongly coupled chiral gauge theories",
+  "category": "GAUGE",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the infrared phase of asymptotically free four-dimensional chiral gauge theories such as SU(N) with one antisymmetric two-index Weyl fermion and N − 4 antifundamental Weyl fermions (Georgi–Glashow-type model), or the Bars–Yankielowicz models with a symmetric tensor: whether they confine with massless composite fermions saturating anomalies, break global symmetries dynamically (e.g. by \"tumbling\" into a Higgs phase via bifermion condensates), or flow to an interacting CFT.",
+    "formal": "For $SU(N)$ with Weyl fermions $\\psi^{[ij]}\\oplus (N-4)\\,\\bar\\eta_i$, global symmetry $SU(N-4)\\times U(1)$ (plus discrete factors), determine the IR phase: (a) symmetric confinement with massless composite fermions $\\psi\\bar\\eta\\bar\\eta$ matching all 't Hooft anomalies including mixed and generalized ones, (b) dynamical Higgsing via $\\langle\\psi\\bar\\eta\\rangle\\neq0$, or (c) IR conformality; and determine for which $N$ each occurs."
+  },
+  "definitions": [
+    "Tumbling: sequential symmetry breaking in which the gauge group itself is partially Higgsed by fermion condensates in the most attractive channel.",
+    "Complementarity: possible equivalence of Higgs and confined descriptions when matter is in the fundamental of the broken group."
+  ],
+  "assumptions": [
+    "Asymptotically free, anomaly-free chiral fermion content."
+  ],
+  "physical_interpretation": "Chiral gauge theories are candidates for dynamical electroweak symmetry breaking and composite fermions (preons); understanding them is also needed for any strongly coupled chiral sector beyond the Standard Model.",
+  "references": [
+    {
+      "citation": "S. Raby, S. Dimopoulos, L. Susskind, Tumbling gauge theories, Nucl. Phys. B 169 (1980) 373",
+      "doi": "10.1016/0550-3213(80)90093-0",
+      "role": "original"
+    },
+    {
+      "citation": "T. Appelquist, A. G. Cohen, M. Schmaltz, R. Shrock, New constraints on chiral gauge theories, Phys. Lett. B 459 (1999) 235",
+      "arxiv": "hep-th/9904172",
+      "role": "partial-result",
+      "arxiv_title": "New Constraints on Chiral Gauge Theories"
+    },
+    {
+      "citation": "S. Bolognesi, K. Konishi, A. Luzio, Dynamics from symmetries in chiral SU(N) gauge theories, JHEP 09 (2020) 001",
+      "arxiv": "2004.06639",
+      "role": "partial-result",
+      "arxiv_title": "Dynamics from symmetries in chiral $SU(N)$ gauge theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. 't Hooft anomaly matching admits symmetric confinement with massless baryons, while maximal-attractive-channel arguments favour Higgsing; refined generalized anomalies (with 1-form or discrete symmetries) have been argued to disfavour the symmetric phase in some models; there is no lattice formulation (see OU-GAUGE-046) and the question is unresolved. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Anomaly-matching solutions with massless composite fermions.",
+    "Constraints from generalized symmetries and the a-theorem / degree-of-freedom inequalities."
+  ],
+  "known_limitations": [
+    "No nonperturbative lattice regularization of chiral gauge theories is available for numerical study."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "anomaly matching",
+    "generalized symmetries",
+    "supersymmetric deformations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-046",
+    "OU-GAUGE-062",
+    "OU-GAUGE-082"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Chiral gauge dynamics appears in grand-unified and composite models; understanding it constrains UV completions of the Standard Model, without itself implying unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing recognized open problem; strong-coupling dynamics without numerical access."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

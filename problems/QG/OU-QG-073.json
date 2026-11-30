@@ -1,0 +1,89 @@
+{
+  "id": "OU-QG-073",
+  "title": "Escaping the branched-polymer phase: geometric continuum limits of random tensor models",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "The large-N limit of colored and uncolored random tensor models is dominated by melonic graphs, whose continuum limit is a branched polymer (Hausdorff dimension 2, spectral dimension 4/3), not an extended higher-dimensional geometry. Determine whether some tensor model or tensorial group field theory (via enhanced non-melonic interactions, multiple scaling limits, or a non-trivial RG fixed point) has a continuum phase with the properties of an extended manifold-like geometry of dimension three or four.",
+    "formal": "Find a family of tensor-invariant actions and a scaling limit $N\\to\\infty$, $\\lambda\\to\\lambda_c(N)$ such that the dual random triangulations have Hausdorff dimension $d_H\\ge3$ and spectral dimension $d_s\\ge3$ (with an appropriate definition) in the limit, or prove a no-go result for a stated class of models."
+  },
+  "definitions": [
+    "Branched polymer: tree-like random geometry with $d_H=2$, $d_s=4/3$."
+  ],
+  "assumptions": [
+    "Large-N expansion; tensor invariance."
+  ],
+  "physical_interpretation": "Without escaping branched polymers, tensor models cannot provide a theory of higher-dimensional quantum spacetime.",
+  "references": [
+    {
+      "citation": "R. Gurau and J. P. Ryan, Melons are branched polymers, Annales Henri Poincaré 15 (2014) 2085",
+      "arxiv": "1302.4386",
+      "role": "original",
+      "arxiv_title": "Melons are branched polymers"
+    },
+    {
+      "citation": "V. Bonzom, R. Gurau, J. P. Ryan, A. Tanasa, The double scaling limit of random tensor models, JHEP 09 (2014) 051",
+      "arxiv": "1404.7517",
+      "role": "partial-result",
+      "arxiv_title": "The double scaling limit of random tensor models"
+    },
+    {
+      "citation": "R. Gurau and J. P. Ryan, Colored tensor models - a review, SIGMA 8 (2012) 020",
+      "arxiv": "1109.4812",
+      "role": "review",
+      "arxiv_title": "Colored Tensor Models - a Review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Double-scaling and enhanced models have been studied; they produce other universality classes (e.g. planar-like), but no extended 3D/4D geometric phase is established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Melonic phase characterized as branched polymers.",
+    "Double-scaling limits computed for some models."
+  ],
+  "known_limitations": [
+    "Parallels the crumpled/branched-polymer problem of Euclidean dynamical triangulations (OU-QG-077)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proofs of scaling-limit properties, or numerical evidence with explicit caveats, subject to expert review."
+  },
+  "tools": [
+    "combinatorics",
+    "analytic combinatorics",
+    "RG"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-072",
+    "OU-QG-070",
+    "OU-QG-077"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Concerns the emergence of spacetime in one approach; indirect bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Recognized open problem of the tensor-model and GFT approach."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

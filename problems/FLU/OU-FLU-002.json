@@ -1,0 +1,92 @@
+{
+  "id": "OU-FLU-002",
+  "title": "Exclusion of Type I (scale-invariant rate) blow-up for 3D Navier–Stokes without symmetry",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Show that a solution of 3D Navier–Stokes whose velocity obeys the scale-invariant bound $|u(x,t)|\\le C/\\sqrt{T-t}$ near a putative blow-up time $T$ cannot actually become singular, without assuming axisymmetry or other structure.",
+    "formal": "Let $u$ be a suitable weak solution on $\\mathbb{R}^3\\times(0,T)$, smooth for $t<T$, with $\\sup_{t<T}\\sqrt{T-t}\\,\\|u(t)\\|_{L^\\infty}<\\infty$. Prove $u$ extends smoothly past $T$."
+  },
+  "definitions": [
+    "Type I blow-up: singularity whose amplitude grows at the rate allowed by the scaling symmetry."
+  ],
+  "assumptions": [
+    "No external force; finite energy data."
+  ],
+  "physical_interpretation": "Rules out singularities that look like rescaled copies of a fixed profile, the scenario most often probed numerically.",
+  "references": [
+    {
+      "citation": "J. Nečas, M. Růžička, V. Šverák, On Leray's self-similar solutions of the Navier–Stokes equations, Acta Math. 176 (1996) 283–294",
+      "doi": "10.1007/BF02551584",
+      "role": "partial-result"
+    },
+    {
+      "citation": "L. Escauriaza, G. Seregin, V. Šverák, L_{3,∞}-solutions of the Navier–Stokes equations and backward uniqueness, Russian Math. Surveys 58 (2003) 211–250",
+      "doi": "10.1070/RM2003v058n02ABEH000609",
+      "role": "partial-result"
+    },
+    {
+      "citation": "H. Jia, V. Šverák, Local-in-space estimates near initial time for weak solutions of the Navier–Stokes equations and forward self-similar solutions, Invent. Math. (2014)",
+      "arxiv": "1204.0529",
+      "role": "background",
+      "arxiv_title": "Local-in-space estimates near initial time for weak solutions of the Navier-Stokes equations and forward self-similar solutions"
+    },
+    {
+      "citation": "T. Tao, Quantitative bounds for critically bounded solutions to the Navier–Stokes equations (2019)",
+      "arxiv": "1908.04958",
+      "role": "partial-result",
+      "arxiv_title": "Quantitative bounds for critically bounded solutions to the Navier-Stokes equations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Backward self-similar solutions in $L^3$ are excluded (Nečas–Růžička–Šverák; Tsai), and Type I blow-up is excluded for axisymmetric flows; the general Type I case remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Nonexistence of Leray backward self-similar solutions with $L^3$ profile.",
+    "Exclusion of Type I blow-up for axisymmetric solutions (Chen–Strain–Tsai–Yau; Koch–Nadirashvili–Seregin–Šverák).",
+    "Quantitative regularity bounds for critically bounded solutions (Tao)."
+  ],
+  "known_limitations": [
+    "Bounds at the scaling-critical level are just short of what ε-regularity requires."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "ε-regularity",
+    "backward uniqueness",
+    "Liouville theorems for ancient solutions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-001",
+    "OU-FLU-003"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: a structural question about classical fluid equations; no direct bearing on fundamental interactions.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise subcase of the Millennium problem; would remove the most natural self-similar-type scenarios."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "OU-COSMO-035",
+  "title": "Cosmological viability of self-accelerating massive gravity",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Ghost-free (dRGT) massive gravity was proposed in part as a way to explain cosmic acceleration with a graviton mass $m\\sim H_0$. It admits no flat (or closed) FLRW solutions with a Minkowski reference metric. Open FLRW branches suffer from strong coupling or nonlinear ghost instabilities. Determine whether any extension (bigravity, quasi-dilaton, generalized massive gravity) gives a stable, observationally viable, self-accelerating cosmology within its regime of validity.",
+    "formal": "For dRGT gravity with reference metric $f_{\\mu\\nu}$ (or a dynamical second metric), find a homogeneous isotropic solution with $\\ddot a>0$ at late times driven by the graviton mass term, such that all scalar, vector and tensor perturbations have positive kinetic terms and real sound speeds with strong-coupling scale above the energies of cosmological observations."
+  },
+  "definitions": [
+    "dRGT: the de Rham–Gabadadze–Tolley ghost-free potential for a massive graviton."
+  ],
+  "assumptions": [
+    "Effective theory below the strong-coupling scale $\\Lambda_3=(m^2M_{\\rm Pl})^{1/3}$."
+  ],
+  "physical_interpretation": "Tests whether cosmic acceleration can be due to a modification of gravity at the largest distances rather than to vacuum energy.",
+  "references": [
+    {
+      "citation": "C. de Rham, G. Gabadadze, A. J. Tolley, Resummation of massive gravity, Phys. Rev. Lett. 106 (2011) 231101",
+      "arxiv": "1011.1232",
+      "role": "original",
+      "arxiv_title": "Resummation of Massive Gravity"
+    },
+    {
+      "citation": "G. D'Amico, C. de Rham, S. Dubovsky, G. Gabadadze, D. Pirtskhalava, A. J. Tolley, Massive cosmologies, Phys. Rev. D 84 (2011) 124046",
+      "arxiv": "1108.5231",
+      "role": "partial-result",
+      "arxiv_title": "Massive Cosmologies"
+    },
+    {
+      "citation": "A. De Felice, A. E. Gümrükçüoğlu, S. Mukohyama, Massive gravity: nonlinear instability of the homogeneous and isotropic universe, Phys. Rev. Lett. 109 (2012) 171101",
+      "arxiv": "1206.2080",
+      "role": "partial-result",
+      "arxiv_title": "Massive gravity: nonlinear instability of the homogeneous and isotropic universe"
+    },
+    {
+      "citation": "C. de Rham, Massive gravity, Living Rev. Rel. 17 (2014) 7",
+      "arxiv": "1401.4173",
+      "role": "review",
+      "arxiv_title": "Massive Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially resolved negatively for pure dRGT with a Minkowski reference metric. Bigravity has viable branches only for some parameters and with a late-time gradient instability, or with a strongly suppressed graviton mass. GW170817 constrains the tensor speed but not the graviton mass directly. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "No-go for flat FLRW in dRGT with Minkowski reference metric.",
+    "Nonlinear ghost on open FLRW branches."
+  ],
+  "known_limitations": [
+    "Positivity bounds limit dRGT as an EFT (OU-XT-034)."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Full perturbative stability analysis and comparison with cosmological data."
+  },
+  "tools": [
+    "perturbation theory",
+    "hi_class-type modified Boltzmann codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-034",
+    "OU-XT-035",
+    "OU-COSMO-001"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: tests whether infrared modifications of GR can replace vacuum energy.",
+  "points": {
+    "value": 400,
+    "rationale": "Narrow, well-defined subproblem; largely negative results so far."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

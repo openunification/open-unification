@@ -1,0 +1,78 @@
+{
+  "id": "OU-STAT-038",
+  "title": "Full replica symmetry breaking of the SK model at every temperature below T_c",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that for the Sherrington–Kirkpatrick model the unique Parisi measure μ_β has, for every β > 1, support containing an interval (full RSB) rather than finitely many atoms, as Parisi predicted.",
+    "formal": "For the SK model with zero external field and any $\\beta>1$, show that $\\mathrm{supp}(\\mu_\\beta)$ (the unique minimizer of $\\mathcal{P}_\\beta$) contains an interval $[0,q_\\beta]$ or more generally is not a finite set."
+  },
+  "definitions": [
+    "k-RSB: Parisi measure with k + 1 atoms."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Full RSB means a continuous hierarchy of pure states, the hallmark of the Parisi solution.",
+  "references": [
+    {
+      "citation": "A. Auffinger, W.-K. Chen and Q. Zeng, The SK model is infinite step replica symmetry breaking at zero temperature, Commun. Pure Appl. Math. 73 (2020) 921",
+      "arxiv": "1703.06872",
+      "arxiv_title": "The SK model is infinite step replica symmetry breaking at zero temperature",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Auffinger and W.-K. Chen, The Parisi formula has a unique minimizer, Commun. Math. Phys. 335 (2015) 1429",
+      "arxiv": "1402.5132",
+      "arxiv_title": "The Parisi formula has a unique minimizer",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: uniqueness of the minimizer, infinitely many steps at zero temperature and results near the critical temperature are proven; full RSB for all β > 1 is, to the curator's knowledge, open. Requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Uniqueness of the Parisi measure.",
+    "Infinite-step RSB at T = 0."
+  ],
+  "known_limitations": [
+    "Analysis of the Parisi PDE away from limiting regimes is delicate."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Parisi PDE",
+    "stochastic control representation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-037",
+    "OU-STAT-039"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise mathematical subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

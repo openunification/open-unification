@@ -1,0 +1,103 @@
+{
+  "id": "OU-PLAS-082",
+  "title": "Spectrum and anisotropy of strong Alfvénic MHD turbulence",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the universal inertial-range energy spectrum and anisotropy of strong, balanced, incompressible MHD turbulence in a strong mean field: whether the perpendicular spectrum is $k_\\perp^{-5/3}$ (Goldreich–Sridhar critical balance) or $k_\\perp^{-3/2}$ (scale-dependent dynamic alignment, Boldyrev), and how intermittency and alignment evolve with scale.",
+    "formal": "For forced reduced MHD with $\\delta B\\ll B_0$ in the limit of infinite Reynolds numbers, find the exponents in $E(k_\\perp)\\propto k_\\perp^{-\\alpha}$, $k_\\parallel\\propto k_\\perp^{\\beta}$ and the alignment angle $\\theta(\\lambda)\\propto\\lambda^{\\gamma}$; competing predictions are $(\\alpha,\\beta,\\gamma)=(5/3,2/3,0)$ and $(3/2,1/2,1/4)$."
+  },
+  "definitions": [
+    "Critical balance: linear Alfvén time comparable to nonlinear time at each scale.",
+    "Dynamic alignment: scale-dependent alignment of $\\delta u$ and $\\delta B$."
+  ],
+  "assumptions": [
+    "Incompressible MHD with strong guide field; balanced (zero cross-helicity) forcing."
+  ],
+  "physical_interpretation": "MHD turbulence governs heating, transport and particle scattering in the solar wind, interstellar medium and accretion flows.",
+  "references": [
+    {
+      "citation": "P. Goldreich, S. Sridhar, Toward a theory of interstellar turbulence. 2: Strong Alfvénic turbulence, Astrophys. J. 438, 763 (1995)",
+      "doi": "10.1086/175121",
+      "role": "original"
+    },
+    {
+      "citation": "S. Boldyrev, Spectrum of magnetohydrodynamic turbulence, Phys. Rev. Lett. 96, 115002 (2006)",
+      "arxiv": "astro-ph/0511290",
+      "role": "original",
+      "arxiv_title": "Spectrum of magnetohydrodynamic turbulence"
+    },
+    {
+      "citation": "J. C. Perez, J. Mason, S. Boldyrev, F. Cattaneo, On the energy spectrum of strong magnetohydrodynamic turbulence, Phys. Rev. X 2, 041005 (2012)",
+      "arxiv": "1209.2011",
+      "role": "partial-result",
+      "arxiv_title": "On the energy spectrum of strong magnetohydrodynamic turbulence"
+    },
+    {
+      "citation": "A. Beresnyak, Spectral slope and Kolmogorov constant of MHD turbulence, Phys. Rev. Lett. 106, 075001 (2011)",
+      "doi": "10.1103/PhysRevLett.106.075001",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. A. Schekochihin, MHD turbulence: a biased review, J. Plasma Phys. 88, 155880501 (2022)",
+      "arxiv": "2010.00699",
+      "role": "review",
+      "arxiv_title": "MHD Turbulence: A Biased Review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. High-resolution simulations give spectral slopes near $-3/2$ in the accessible range, but it is disputed whether this reflects the asymptotic regime (Beresnyak argues for $-5/3$ asymptotically). Reconnection-mediated steepening at small scales has also been proposed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Critical balance broadly confirmed in simulations and solar-wind data.",
+    "Alignment measured in simulations."
+  ],
+  "known_limitations": [
+    "Numerical Reynolds numbers are limited; different diagnostics give different conclusions."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "high-resolution MHD simulation",
+    "spacecraft data",
+    "scaling theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-010",
+    "OU-PLAS-083",
+    "OU-PLAS-025",
+    "OU-PLAS-026",
+    "OU-PLAS-085",
+    "OU-PLAS-086"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: classical turbulence theory; relevant to astrophysical plasmas, not to unification.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-defining open problem of plasma turbulence."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

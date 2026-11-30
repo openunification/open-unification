@@ -1,0 +1,92 @@
+{
+  "id": "OU-CMT-053",
+  "title": "Critical theory of the integer quantum Hall plateau transition",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Identify the critical field theory of the localization-delocalization transition between integer quantum Hall plateaus of non-interacting electrons (the Chalker-Coddington network-model universality class), compute its localization-length exponent exactly if it is a conformal field theory, and explain the discrepancy between numerical and experimental exponents.",
+    "formal": "Find the conformal (or logarithmic) field theory describing the critical point of the class-A Anderson model in a strong magnetic field, e.g. a non-linear sigma model with topological term at $\\theta=\\pi$ or a current-algebra/WZW-type proposal, and derive $\\nu$ (numerically $\\nu\\approx 2.6$) and multifractal spectra."
+  },
+  "definitions": [
+    "Plateau transition: delocalization transition at the centre of a disorder-broadened Landau level.",
+    "Chalker-Coddington model: network model of chiral edge channels with random scattering."
+  ],
+  "assumptions": [
+    "Non-interacting electrons; strong magnetic field; short-range disorder."
+  ],
+  "physical_interpretation": "A central unsolved critical point in disordered systems, and a test of two-dimensional non-unitary field theory.",
+  "references": [
+    {
+      "citation": "F. Evers, A. D. Mirlin, Anderson transitions, Rev. Mod. Phys. 80 (2008) 1355",
+      "arxiv": "0707.4378",
+      "role": "review",
+      "arxiv_title": "Anderson Transitions"
+    },
+    {
+      "citation": "K. Slevin, T. Ohtsuki, Critical exponent for the quantum Hall transition, Phys. Rev. B 80 (2009) 041304",
+      "arxiv": "0905.1163",
+      "role": "partial-result",
+      "arxiv_title": "Critical exponent for the quantum Hall transition"
+    },
+    {
+      "citation": "M. R. Zirnbauer, The integer quantum Hall plateau transition is a current algebra after all, Nucl. Phys. B 941 (2019) 458",
+      "arxiv": "1805.12555",
+      "role": "partial-result",
+      "arxiv_title": "The integer quantum Hall plateau transition is a current algebra after all"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; candidate conformal field theories have been proposed, and some numerics suggest an irrelevant or marginal operator complicating exponent extraction. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "High-precision numerical estimates $\\nu\\approx 2.6$.",
+    "Proposals that the critical theory is a WZW-type current algebra with marginal flow."
+  ],
+  "known_limitations": [
+    "Interactions alter the experimentally measured exponents."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "network models",
+    "non-linear sigma models",
+    "conformal field theory",
+    "transfer-matrix numerics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-114",
+    "OU-CMT-115"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing open problem in disordered systems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-CMT-111",
+  "title": "Configurational entropy of deeply supercooled liquids from swap Monte Carlo",
+  "category": "CMT",
+  "classification": "D",
+  "statement": {
+    "informal": "Use swap Monte Carlo to equilibrate polydisperse glass-forming liquids in three and two dimensions down to and below the experimental glass temperature, and measure the configurational entropy $s_c(T)$ by thermodynamic integration and Frenkel-Ladd methods, testing extrapolations to a Kauzmann temperature.",
+    "formal": "Compute $s_c(T)$ with systematic error budgets for at least two models over the widest accessible temperature range, and report whether the data constrain $T_K>0$ or are consistent with $s_c>0$ at all $T>0$ in $d=2$ and $d=3$."
+  },
+  "definitions": [
+    "Swap Monte Carlo: Monte Carlo moves exchanging particle diameters to accelerate equilibration."
+  ],
+  "assumptions": [
+    "Model, parameters and observables exactly as stated; all code and data released."
+  ],
+  "physical_interpretation": "Numerical test of the ideal-glass scenario.",
+  "references": [
+    {
+      "citation": "A. Ninarello, L. Berthier, D. Coslovich, Models and algorithms for the next generation of glass transition studies, Phys. Rev. X 7 (2017) 021039",
+      "arxiv": "1704.08864",
+      "role": "original",
+      "arxiv_title": "Models and algorithms for the next generation of glass transition studies"
+    },
+    {
+      "citation": "L. Berthier, G. Biroli, Theoretical perspective on the glass transition and amorphous materials, Rev. Mod. Phys. 83 (2011) 587",
+      "arxiv": "1011.2578",
+      "role": "review",
+      "arxiv_title": "Theoretical perspective on the glass transition and amorphous materials"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Equilibration below the mode-coupling and laboratory glass temperatures."
+  ],
+  "known_limitations": [
+    "Definition of configurational entropy in finite dimension has ambiguities."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "swap Monte Carlo",
+    "thermodynamic integration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-066",
+    "OU-CMT-112"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a reproducible computation on a many-body model that informs an open condensed-matter question; no bearing on unification.",
+  "points": {
+    "value": 200,
+    "rationale": "Computational investigation; credit for reproducible, error-controlled results, not for resolving the parent problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

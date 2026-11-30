@@ -1,0 +1,77 @@
+{
+  "id": "OU-GEO-093",
+  "title": "Virasoro constraints for Gromov–Witten theory of non-semisimple targets",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Eguchi, Hori and Xiong (with Katz) conjectured that the descendant Gromov–Witten potential of any smooth projective variety is annihilated by a family of Virasoro operators L_n, n ≥ −1, generalizing the Witten–Kontsevich point case. Givental and Teleman proved the conjecture for targets with generically semisimple quantum cohomology, and it is known for curves. Prove the Virasoro constraints for targets with non-semisimple quantum cohomology, such as Calabi–Yau and general-type varieties of dimension ≥ 2 (in all genera).",
+    "formal": "For a smooth projective $X$ with descendant potential $\\mathcal{D}_X=\\exp\\sum_g\\hbar^{g-1}F_g^X$, show $L_n\\mathcal{D}_X=0$ for $n\\ge-1$, where $L_n$ are the Eguchi–Hori–Xiong operators built from the grading operator and $c_1(X)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Virasoro constraints are the string-theoretic Ward identities of the topological sigma model coupled to two-dimensional topological gravity.",
+  "references": [
+    {
+      "citation": "T. Eguchi, K. Hori and C.-S. Xiong, Quantum cohomology and Virasoro algebra, Phys. Lett. B 402, 71 (1997)",
+      "arxiv": "hep-th/9703086",
+      "role": "original",
+      "arxiv_title": "Quantum Cohomology and Virasoro Algebra"
+    },
+    {
+      "citation": "C. Teleman, The structure of 2D semi-simple field theories, Invent. Math. 188, 525 (2012)",
+      "arxiv": "0712.0160",
+      "role": "partial-result",
+      "arxiv_title": "The structure of 2D semi-simple field theories"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: proved for semisimple targets (Givental–Teleman), curves (Okounkov–Pandharipande), and in genus zero in general; open for non-semisimple targets in higher genus (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Semisimple case via Givental–Teleman classification.",
+    "Analogous sheaf-theoretic Virasoro constraints proposed and partly proved (Moreira–Oblomkov–Okounkov–Pandharipande)."
+  ],
+  "known_limitations": [
+    "Without semisimplicity no reconstruction theorem determines higher-genus invariants from genus zero."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "cohomological field theories",
+    "Givental formalism",
+    "degeneration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-092",
+    "OU-GEO-028"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Structural identities of topological string theory; indirect.",
+  "points": {
+    "value": 550,
+    "rationale": "Long-standing precise conjecture, solved in the semisimple case."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

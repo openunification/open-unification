@@ -1,0 +1,89 @@
+{
+  "id": "OU-COSMO-052",
+  "title": "Does the no-boundary state predict sufficient inflation?",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "The no-boundary wave function, evaluated semiclassically, assigns probabilities roughly $\\exp(+24\\pi^2M_{\\rm Pl}^4/V)$ which favour the lowest values of the inflaton potential and hence little inflation. Volume weighting or top-down conditioning reverses this. Determine whether the no-boundary proposal, with a consistent definition of the path integral and of the conditional probabilities, predicts a universe with $\\gtrsim60$ e-folds and the observed perturbation amplitude.",
+    "formal": "With $\\Psi_{\\rm NB}[h_{ij},\\phi]\\approx e^{-I_R/\\hbar+iS/\\hbar}$ and the classicality condition $|\\nabla I_R|\\ll|\\nabla S|$, compute $P(N\\ge60\\mid\\text{classical history},\\text{observers})$ under a stated rule for conditioning, and test its robustness to the choice of contour (OU-QG-035) and to volume weighting."
+  },
+  "definitions": [
+    "No-boundary proposal (Hartle–Hawking): the wave function as a path integral over compact geometries with a single boundary."
+  ],
+  "assumptions": [
+    "Minisuperspace with a single inflaton; semiclassical saddle approximation."
+  ],
+  "physical_interpretation": "Tests whether a quantum state of the universe can explain why inflation happened.",
+  "references": [
+    {
+      "citation": "J. B. Hartle, S. W. Hawking, Wave function of the universe, Phys. Rev. D 28 (1983) 2960",
+      "doi": "10.1103/PhysRevD.28.2960",
+      "role": "original"
+    },
+    {
+      "citation": "J. B. Hartle, S. W. Hawking, T. Hertog, No-boundary measure of the universe, Phys. Rev. Lett. 100 (2008) 201301",
+      "arxiv": "0711.4630",
+      "role": "partial-result",
+      "arxiv_title": "The No-Boundary Measure of the Universe"
+    },
+    {
+      "citation": "J. Feldbrugge, J.-L. Lehners, N. Turok, No smooth beginning for spacetime, Phys. Rev. Lett. 119 (2017) 171301",
+      "arxiv": "1705.00192",
+      "role": "partial-result",
+      "arxiv_title": "No smooth beginning for spacetime"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Bottom-up probabilities disfavour long inflation, volume-weighted ones favour it, and the Lorentzian path-integral debate questions whether perturbations are even stable. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Classical histories selected by the classicality condition.",
+    "Top-down / volume-weighted predictions favouring inflation."
+  ],
+  "known_limitations": [
+    "Depends on the definition of the path integral contour and the conditioning rule."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit computation of saddles and probabilities with symbolic checks; expert review."
+  },
+  "tools": [
+    "Picard–Lefschetz theory",
+    "minisuperspace quantum cosmology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-035",
+    "OU-QG-034",
+    "OU-COSMO-030",
+    "OU-COSMO-023"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "A direct test of a quantum-gravity proposal for the initial state against cosmological data.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-posed subproblem connecting quantum cosmology to observation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "OU-COSMO-075",
+  "title": "Observable signatures of bubble collisions in eternal inflation",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "If our observable universe lies inside a bubble formed in eternal inflation, other bubbles may have collided with ours, leaving azimuthally symmetric disc-like features in the CMB. Determine the predicted distribution of the number, size and amplitude of such features from first principles, including the full nonlinear relativistic evolution of collisions and the dependence on the parent potential, and determine whether existing and future CMB data can test the scenario in a meaningful way.",
+    "formal": "Compute the expected number of collisions in our past light cone, $\\bar N\\sim\\gamma\\,(V_f/V_o)\\,\\sqrt{\\Omega_k}$ (in the notation of Freivogel et al.), and the distribution of temperature profiles $\\delta T(\\theta)$ from numerical-relativity collision simulations; derive the Bayesian evidence achievable with Planck and future polarization data."
+  },
+  "definitions": [
+    "Persistence of memory: collisions preferentially come from a direction set by initial conditions."
+  ],
+  "assumptions": [
+    "Coleman–De Luccia bubble nucleation; our bubble undergoes subsequent slow-roll inflation."
+  ],
+  "physical_interpretation": "Would provide a direct test of the eternal-inflation multiverse.",
+  "references": [
+    {
+      "citation": "A. Aguirre, M. C. Johnson, A status report on the observability of cosmic bubble collisions, Rept. Prog. Phys. 74 (2011) 074901",
+      "arxiv": "0908.4105",
+      "role": "review",
+      "arxiv_title": "A status report on the observability of cosmic bubble collisions"
+    },
+    {
+      "citation": "S. M. Feeney, M. C. Johnson, D. J. Mortlock, H. V. Peiris, First observational tests of eternal inflation, Phys. Rev. Lett. 107 (2011) 071301",
+      "arxiv": "1012.1995",
+      "role": "partial-result",
+      "arxiv_title": "First Observational Tests of Eternal Inflation"
+    },
+    {
+      "citation": "J. Garriga, A. H. Guth, A. Vilenkin, Eternal inflation, bubble collisions, and the persistence of memory, Phys. Rev. D 76 (2007) 123512",
+      "arxiv": "hep-th/0612242",
+      "role": "original",
+      "arxiv_title": "Eternal inflation, bubble collisions, and the persistence of memory"
+    },
+    {
+      "citation": "B. Freivogel, M. Kleban, A. Nicolis, K. Sigurdson, Eternal inflation, bubble collisions, and the disintegration of the persistence of memory, JCAP 08 (2009) 036",
+      "arxiv": "0901.0007",
+      "role": "partial-result",
+      "arxiv_title": "Eternal Inflation, Bubble Collisions, and the Disintegration of the Persistence of Memory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. No significant collision signatures have been found. Predictions depend on unknown parameters, and in many models the expected number of observable collisions is small. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bayesian searches in WMAP data with null results.",
+    "Numerical-relativity simulations of collisions."
+  ],
+  "known_limitations": [
+    "Requires non-negligible spatial curvature for observability in many models."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Simulations and data analysis with reproducible pipelines."
+  },
+  "tools": [
+    "numerical relativity",
+    "Bayesian source detection on the sphere"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-005",
+    "OU-COSMO-045",
+    "OU-COSMO-086"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: possible observational handle on landscape scenarios.",
+  "points": {
+    "value": 350,
+    "rationale": "Specific observational subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

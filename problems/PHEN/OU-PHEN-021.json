@@ -1,0 +1,82 @@
+{
+  "id": "OU-PHEN-021",
+  "title": "Lattice QCD topological susceptibility at high temperature with physical quark masses",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute, with controlled continuum extrapolation and physical light-quark masses, the QCD topological susceptibility χ(T) from the crossover temperature up to a few GeV, which sets the temperature-dependent axion mass and hence the misalignment abundance; compare with the dilute instanton gas exponent.",
+    "formal": "Compute $\\chi(T)=\\langle Q^2\\rangle/V$ in $N_f=2+1(+1)$ QCD for $T\\in[150\\,{\\rm MeV},3\\,{\\rm GeV}]$ with continuum extrapolation, fit $\\chi(T)\\propto T^{-b}$ at high $T$ and compare with the dilute-instanton-gas prediction $b\\approx8$."
+  },
+  "definitions": [
+    "Topological susceptibility: second cumulant of the topological charge per unit volume."
+  ],
+  "assumptions": [
+    "Standard lattice QCD discretizations; reweighting or fixed-sector methods allowed."
+  ],
+  "physical_interpretation": "Determines the axion mass during the QCD epoch, a key input to axion dark-matter predictions.",
+  "references": [
+    {
+      "citation": "S. Borsanyi et al., Calculation of the axion mass based on high-temperature lattice quantum chromodynamics, Nature 539 (2016) 69 (arXiv title: Lattice QCD for Cosmology)",
+      "arxiv": "1606.07494",
+      "role": "original",
+      "arxiv_title": "Lattice QCD for Cosmology"
+    },
+    {
+      "citation": "C. Bonati et al., Axion phenomenology and θ-dependence from N_f=2+1 lattice QCD, JHEP 03 (2016) 155",
+      "arxiv": "1512.06746",
+      "role": "partial-result",
+      "arxiv_title": "Axion phenomenology and $θ$-dependence from $N_f = 2+1$ lattice QCD"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Results exist but differ at high temperature by factors of order ten in early studies; topological freezing makes high-T computations costly. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Different groups find b roughly consistent with 8 at the highest temperatures."
+  ],
+  "known_limitations": [
+    "Topological freezing on fine lattices; chirality of fermion discretization matters."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "lattice QCD",
+    "gradient flow",
+    "high-performance computing"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-020",
+    "OU-GAUGE-006",
+    "OU-PHEN-023"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: nonperturbative QCD input to a dark-matter prediction.",
+  "points": {
+    "value": 200,
+    "rationale": "Large-scale reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

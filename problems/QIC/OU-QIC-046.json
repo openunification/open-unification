@@ -1,0 +1,75 @@
+{
+  "id": "OU-QIC-046",
+  "title": "Is MIP^co equal to coRE? Complexity of the commuting-operator value of nonlocal games",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the complexity of approximating the commuting-operator value of nonlocal games. The NPA hierarchy gives a converging sequence of upper bounds, so the problem is in coRE; the conjecture is that it is coRE-complete, mirroring MIP* = RE for the tensor-product value.",
+    "formal": "Conjecture: $\\mathrm{MIP}^{co}=\\mathrm{coRE}$, i.e. deciding $\\omega_{co}(G)=1$ vs. $\\omega_{co}(G)\\le1/2$ for nonlocal games $G$ is coRE-hard."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Characterizes what can be computed about correlations of commuting-operator (field-theoretic) quantum systems.",
+  "references": [
+    {
+      "citation": "Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen, MIP* = RE",
+      "arxiv": "2001.04383",
+      "arxiv_title": "MIP*=RE",
+      "role": "background"
+    },
+    {
+      "citation": "T. Fritz, Tsirelson's problem and Kirchberg's conjecture, Rev. Math. Phys. 24 (2012) 1250012",
+      "arxiv": "1008.1168",
+      "arxiv_title": "Tsirelson's problem and Kirchberg's conjecture",
+      "role": "background"
+    },
+    {
+      "citation": "M. Junge, M. Navascués, C. Palazuelos, D. Pérez-García, V. B. Scholz, R. F. Werner, Connes' embedding problem and Tsirelson's problem, J. Math. Phys. 52 (2011) 012102",
+      "arxiv": "1008.1142",
+      "arxiv_title": "Connes' embedding problem and Tsirelson's problem",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Containment in coRE follows from the NPA hierarchy; coRE-hardness is open (some hardness results for related synchronous or zero-gap variants exist). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-045",
+    "OU-QIC-047"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: computability of correlations in commuting-operator models; tangential to quantum field theory foundations.",
+  "points": {
+    "value": 800,
+    "rationale": "Natural companion conjecture to MIP* = RE."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "OU-CMT-083",
+  "title": "Formalize that the Laughlin 1/3 state is a zero-energy eigenstate of the V1 pseudopotential Hamiltonian",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the Laughlin wavefunction $\\Psi_3=\\prod_{i<j}(z_i-z_j)^3e^{-\\sum|z_i|^2/4}$ in the lowest Landau level is annihilated by the Haldane pseudopotential Hamiltonian that penalizes relative angular momentum 1, and that it is the densest such state (lowest total angular momentum).",
+    "formal": "For $N$ particles, with $P_{ij}^{(m)}$ the projector onto relative angular momentum $m$ of particles $i,j$ within the lowest Landau level, prove $\\sum_{i<j}P^{(1)}_{ij}\\Psi_3=0$, and that any antisymmetric lowest-Landau-level polynomial annihilated by it has degree at least $3N(N-1)/2$."
+  },
+  "definitions": [
+    "Haldane pseudopotential: projection of a rotationally invariant two-body interaction onto relative angular momentum channels."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "Explains why the Laughlin state is the exact ground state of short-range model interactions at $\\nu=1/3$.",
+  "references": [
+    {
+      "citation": "F. D. M. Haldane, Fractional quantization of the Hall effect: a hierarchy of incompressible quantum fluid states, Phys. Rev. Lett. 51 (1983) 605",
+      "doi": "10.1103/PhysRevLett.51.605",
+      "role": "original"
+    },
+    {
+      "citation": "S. A. Trugman, S. Kivelson, Exact results for the fractional quantum Hall effect with general interactions, Phys. Rev. B 31 (1985) 5280",
+      "doi": "10.1103/PhysRevB.31.5280",
+      "role": "original"
+    },
+    {
+      "citation": "F. D. M. Haldane, Geometrical description of the fractional quantum Hall effect, Phys. Rev. Lett. 107 (2011) 116801",
+      "arxiv": "1106.3375",
+      "role": "background",
+      "arxiv_title": "Geometrical Description of the Fractional Quantum Hall Effect"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Requires polynomial-algebra formalization of the lowest Landau level."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "polynomial algebra",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-094",
+    "OU-CMT-052",
+    "OU-CMT-056",
+    "OU-MP-091"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

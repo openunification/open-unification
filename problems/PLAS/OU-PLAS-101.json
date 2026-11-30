@@ -1,0 +1,102 @@
+{
+  "id": "OU-PLAS-101",
+  "title": "Injection and efficiency of diffusive shock acceleration at collisionless shocks",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine from first principles how thermal particles are injected into diffusive shock acceleration (DSA) at collisionless shocks, the fraction of shock energy transferred to nonthermal ions and electrons, and how these depend on Mach number, shock obliquity and plasma beta.",
+    "formal": "For a collisionless shock with Alfvénic Mach number $M_A$, sonic Mach number $M_s$ and obliquity $\\theta_{Bn}$, predict the injection fraction $\\eta_{\\rm inj}$, the acceleration efficiency $\\epsilon_{\\rm CR}=P_{\\rm CR}/(\\rho_0u_{sh}^2)$, and the electron-to-proton ratio $K_{ep}$ at fixed energy."
+  },
+  "definitions": [
+    "DSA (first-order Fermi): repeated shock crossings by particles scattered by magnetic fluctuations.",
+    "Obliquity $\\theta_{Bn}$: angle between upstream field and shock normal."
+  ],
+  "assumptions": [
+    "Nonrelativistic collisionless shocks; kinetic description."
+  ],
+  "physical_interpretation": "DSA at supernova-remnant and heliospheric shocks is the standard paradigm for Galactic cosmic-ray production.",
+  "references": [
+    {
+      "citation": "A. R. Bell, The acceleration of cosmic rays in shock fronts – I, Mon. Not. R. Astron. Soc. 182, 147 (1978)",
+      "doi": "10.1093/mnras/182.2.147",
+      "role": "original"
+    },
+    {
+      "citation": "R. D. Blandford, J. P. Ostriker, Particle acceleration by astrophysical shocks, Astrophys. J. Lett. 221, L29 (1978)",
+      "doi": "10.1086/182658",
+      "role": "original"
+    },
+    {
+      "citation": "D. Caprioli, A. Spitkovsky, Simulations of ion acceleration at non-relativistic shocks. I. Acceleration efficiency, Astrophys. J. 783, 91 (2014)",
+      "arxiv": "1310.2943",
+      "role": "partial-result",
+      "arxiv_title": "Simulations of Ion Acceleration at Non-relativistic Shocks. I. Acceleration Efficiency"
+    },
+    {
+      "citation": "A. Marcowith et al., The microphysics of collisionless shock waves, Rep. Prog. Phys. 79, 046901 (2016)",
+      "arxiv": "1604.00318",
+      "role": "review",
+      "arxiv_title": "The microphysics of collisionless shock waves"
+    },
+    {
+      "citation": "R. Blandford, D. Eichler, Particle acceleration at astrophysical shocks: a theory of cosmic ray origin, Phys. Rep. 154, 1 (1987)",
+      "doi": "10.1016/0370-1573(87)90134-7",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: hybrid simulations show efficient ion acceleration (~10–20%) for quasi-parallel shocks and suppression at quasi-perpendicular ones; electron injection and the electron-to-proton ratio remain poorly understood. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hybrid-kinetic determination of ion acceleration efficiency vs $\\theta_{Bn}$ (Caprioli–Spitkovsky).",
+    "Combined PIC demonstration of proton and electron acceleration at quasi-parallel shocks."
+  ],
+  "known_limitations": [
+    "Simulations limited in duration and dimensionality."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hybrid and PIC simulation",
+    "spacecraft shock crossings",
+    "kinetic theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-102",
+    "OU-PLAS-103",
+    "OU-PLAS-105",
+    "OU-PLAS-106",
+    "OU-PLAS-108",
+    "OU-PLAS-009"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: plasma physics underlying cosmic-ray production; relevant to astroparticle data, not to unification.",
+  "points": {
+    "value": 3000,
+    "rationale": "Major open problem of plasma astrophysics."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

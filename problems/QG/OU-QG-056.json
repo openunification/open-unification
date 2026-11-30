@@ -1,0 +1,93 @@
+{
+  "id": "OU-QG-056",
+  "title": "Equivalence between covariant spin-foam dynamics and canonical loop quantum gravity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Spin-foam models are intended as path-integral (covariant) versions of loop quantum gravity, whose boundary Hilbert space is spanned by spin networks. Determine whether a spin-foam model (e.g. EPRL/FK, extended to arbitrary 2-complexes) defines a rigging map or projector onto the kernel of a quantized Hamiltonian constraint of canonical LQG, i.e. whether the two formalisms define the same physical inner product, and how the simplicity constraints and the second-class structure of the Plebański formulation are correctly implemented.",
+    "formal": "Find a quantization $\\hat H$ of the scalar constraint on $\\mathcal H_{\\rm kin}^{\\rm LQG}$ and a spin-foam sum $\\eta(\\Psi)[\\Phi]=\\sum_{\\mathcal C}w_{\\mathcal C}\\,W_{\\mathcal C}(\\Psi,\\Phi)$ such that $\\eta$ is a rigging map for $\\hat H$ (and diffeomorphisms), i.e. $\\eta(\\hat H\\Psi)=0$ and $\\eta$ induces a positive physical inner product."
+  },
+  "definitions": [
+    "Rigging map / refined algebraic quantization; Plebański simplicity constraints."
+  ],
+  "assumptions": [
+    "LQG kinematical Hilbert space; KKL extension of spin foams to arbitrary 2-complexes."
+  ],
+  "physical_interpretation": "Equivalence would unify the two main formulations of the LQG approach and make spin-foam results statements about canonical LQG.",
+  "references": [
+    {
+      "citation": "S. Alexandrov and P. Roche, Critical overview of loops and foams, Phys. Rept. 506 (2011) 41",
+      "arxiv": "1009.4475",
+      "role": "review",
+      "arxiv_title": "Critical Overview of Loops and Foams"
+    },
+    {
+      "citation": "W. Kamiński, M. Kisielowski, J. Lewandowski, Spin-foams for all loop quantum gravity, Class. Quant. Grav. 27 (2010) 095006",
+      "arxiv": "0909.0939",
+      "role": "partial-result",
+      "arxiv_title": "Spin-Foams for All Loop Quantum Gravity"
+    },
+    {
+      "citation": "T. Thiemann and A. Zipfel, Linking covariant and canonical LQG II: Spin foam projector, Class. Quant. Grav. 31 (2014) 125008",
+      "arxiv": "1307.5885",
+      "role": "partial-result",
+      "arxiv_title": "Linking covariant and canonical LQG II: Spin foam projector"
+    },
+    {
+      "citation": "A. Perez, The spin foam approach to quantum gravity, Living Rev. Rel. 16 (2013) 3",
+      "arxiv": "1205.2019",
+      "role": "review",
+      "arxiv_title": "The Spin Foam Approach to Quantum Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Established in three dimensions for some models; in four dimensions only partial correspondences are known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ponzano–Regge/Turaev–Viro as projectors for 3D gravity.",
+    "Extension of spin foams to arbitrary valence; partial operator constructions."
+  ],
+  "known_limitations": [
+    "Disagreement on correct implementation of second-class constraints (Alexandrov–Roche critique)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A precise theorem or counterexample in a stated framework, subject to expert review."
+  },
+  "tools": [
+    "canonical quantization",
+    "representation theory of SL(2,C)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-007",
+    "OU-QG-011",
+    "OU-QG-046"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Internal consistency of one approach; indirect bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Recognized structural open problem of the LQG programme."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

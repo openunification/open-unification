@@ -1,0 +1,89 @@
+{
+  "id": "OU-COSMO-033",
+  "title": "Radiative stability and fifth-force constraints on quintessence",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Quintessence requires a scalar field with mass of order $H_0\\sim10^{-33}$ eV and a potential flat over Planckian field ranges. Without a protecting symmetry, quantum corrections from couplings to the Standard Model generate large masses, and generic couplings to matter mediate long-range fifth forces and time variation of constants that are excluded. Determine whether a technically natural quintessence model exists that is compatible with fifth-force, equivalence-principle and varying-constant bounds, and with the time evolution of $w$ that current data allow.",
+    "formal": "Find a Lagrangian $\\mathcal L=-\\frac12(\\partial\\phi)^2-V(\\phi)+\\sum_i\\frac{\\beta_i\\phi}{M_{\\rm Pl}}\\mathcal O_i^{\\rm SM}$ such that loop corrections give $\\delta m_\\phi^2\\lesssim H_0^2$, $|\\beta_i|$ satisfy Eöt-Wash/MICROSCOPE and $\\dot\\alpha/\\alpha$ bounds, and $V$ produces $w(z)$ consistent with CMB+BAO+SNe; or prove that the protecting symmetry (e.g. an approximate shift symmetry) must forbid all such couplings."
+  },
+  "definitions": [
+    "Technical naturalness: a small parameter is protected if setting it to zero enhances the symmetry."
+  ],
+  "assumptions": [
+    "Effective field theory below a cutoff; Standard Model matter."
+  ],
+  "physical_interpretation": "If dark energy evolves, a new ultralight field exists. Its couplings and stability tell us what symmetry protects it.",
+  "references": [
+    {
+      "citation": "S. M. Carroll, Quintessence and the rest of the world, Phys. Rev. Lett. 81 (1998) 3067",
+      "arxiv": "astro-ph/9806099",
+      "role": "original",
+      "arxiv_title": "Quintessence and the Rest of the World"
+    },
+    {
+      "citation": "C. F. Kolda, D. H. Lyth, Quintessential difficulties, Phys. Lett. B 458 (1999) 197",
+      "arxiv": "hep-ph/9811375",
+      "role": "original",
+      "arxiv_title": "Quintessential Difficulties"
+    },
+    {
+      "citation": "E. J. Copeland, M. Sami, S. Tsujikawa, Dynamics of dark energy, Int. J. Mod. Phys. D 15 (2006) 1753",
+      "arxiv": "hep-th/0603057",
+      "role": "review",
+      "arxiv_title": "Dynamics of dark energy"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Pseudo-Nambu–Goldstone (axion-like) quintessence gives approximate shift symmetry but generally needs super-Planckian decay constants or tuned initial conditions. Coupling bounds are very tight, and there is no generally accepted natural model. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Shift-symmetric (axion) quintessence suppresses dangerous couplings except for $\\phi F\\tilde F$, which leads to cosmic birefringence (OU-COSMO-065)."
+  ],
+  "known_limitations": [
+    "Swampland arguments about field ranges and decay constants are contested."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Explicit model with loop analysis and comparison with laboratory and cosmological bounds."
+  },
+  "tools": [
+    "effective field theory",
+    "Boltzmann codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-008",
+    "OU-COSMO-034",
+    "OU-COSMO-065",
+    "OU-XT-042"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: any fundamental theory producing evolving dark energy must supply such a protected light scalar.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed subproblem of dark-energy model building."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

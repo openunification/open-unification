@@ -1,0 +1,83 @@
+{
+  "id": "OU-QF-032",
+  "title": "Consistent dissipative and coloured-noise extensions of collapse models",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "White-noise CSL makes energy grow without bound. Dissipative CSL introduces a finite noise temperature so that systems thermalize, and coloured-noise variants introduce a frequency cutoff; both weaken some experimental bounds. Open: construct extensions that are simultaneously (i) completely positive and no-signalling at the ensemble level, (ii) energy-bounded with relaxation to a finite noise temperature, (iii) non-Markovian where required, with a consistent nonlinear stochastic unravelling, and derive the corresponding experimental bounds.",
+    "formal": "Find a family of stochastic state dynamics whose ensemble average is a (possibly time-nonlocal) completely positive, trace-preserving, translation-covariant evolution $\\Lambda_t$ with $\\lim_{t\\to\\infty}\\mathrm{Tr}(\\Lambda_t(\\rho)H)<\\infty$, reducing to CSL when the noise temperature $T_{\\rm CSL}\\to\\infty$ and correlation time $\\tau\\to0$, and compute bounds on $(\\lambda,r_C,T_{\\rm CSL},\\tau)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Removes an unphysical feature of the standard models and changes which experiments can test them.",
+  "references": [
+    {
+      "citation": "A. Smirne, A. Bassi, Dissipative continuous spontaneous localization (CSL) model, Sci. Rep. 5 (2015) 12518",
+      "arxiv": "1408.6446",
+      "role": "partial-result",
+      "arxiv_title": "Dissipative Continuous Spontaneous Localization (CSL) model"
+    },
+    {
+      "citation": "S. L. Adler, A. Bassi, Collapse models with non-white noises, J. Phys. A 40 (2007) 15083",
+      "arxiv": "0708.3624",
+      "role": "partial-result",
+      "arxiv_title": "Collapse models with non-white noises"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "review",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: dissipative and coloured-noise models exist separately; a fully consistent model combining all requirements is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dissipative CSL and GRW with finite noise temperature.",
+    "Coloured-noise collapse models at the level of master equations."
+  ],
+  "known_limitations": [
+    "Non-Markovian nonlinear unravellings risk violating no-signalling."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "open quantum systems",
+    "stochastic calculus"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-029",
+    "OU-QF-011",
+    "OU-QF-033"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: concerns the internal consistency of modified quantum dynamics.",
+  "points": {
+    "value": 500,
+    "rationale": "Concrete model-building subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

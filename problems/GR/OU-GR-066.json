@@ -1,0 +1,93 @@
+{
+  "id": "OU-GR-066",
+  "title": "A satisfactory definition of quasi-local energy-momentum and angular momentum in general relativity",
+  "category": "GR",
+  "classification": "A",
+  "statement": {
+    "informal": "Find a definition of the energy-momentum and angular momentum contained in a closed spacelike 2-surface in a general spacetime that has all the properties expected of it: positivity under energy conditions, vanishing exactly for surfaces in Minkowski space, correct limits (ADM and Bondi at infinity, matter energy for small spheres, Kerr values for horizons), and good behaviour under deformations. Many proposals exist (Hawking, Brown–York, Bartnik, Penrose, Wang–Yau and others); none is generally accepted as complete.",
+    "formal": "Find a map $S\\mapsto(E,P^i,J^{ij})(S)$, defined for closed spacelike 2-surfaces $S$ of spherical topology in a time-oriented Lorentzian 4-manifold satisfying the dominant energy condition, such that (i) $E(S)\\ge|P(S)|$, with equality iff the domain of dependence of a spanning hypersurface is flat; (ii) for large coordinate spheres the ADM (spatial infinity) and Bondi (null infinity) values are recovered; (iii) the small-sphere limits give $\\frac{4\\pi}{3}r^3T_{00}$ in matter and a Bel–Robinson term in vacuum; (iv) for Kerr horizon cross-sections the values agree with an accepted black-hole charge (e.g. irreducible mass and Komar angular momentum); (v) $J$ is free of supertranslation ambiguities."
+  },
+  "definitions": [
+    "Quasi-local quantity: a functional of the geometry of a 2-surface and its embedding in spacetime only.",
+    "Bel–Robinson tensor: the quadratic curvature tensor governing the leading small-sphere energy in vacuum."
+  ],
+  "assumptions": [
+    "Four-dimensional GR with matter satisfying the dominant energy condition."
+  ],
+  "physical_interpretation": "Gravity has no local energy density by the equivalence principle, but energy in finite regions is needed for formulations of black-hole thermodynamics, the hoop conjecture and the Penrose inequality, and for numerical relativity diagnostics.",
+  "references": [
+    {
+      "citation": "L. B. Szabados, Quasi-local energy-momentum and angular momentum in general relativity, Living Rev. Relativ. 12 (2009) 4",
+      "doi": "10.12942/lrr-2009-4",
+      "role": "review"
+    },
+    {
+      "citation": "J. D. Brown, J. W. York, Quasilocal energy and conserved charges derived from the gravitational action, Phys. Rev. D 47 (1993) 1407",
+      "arxiv": "gr-qc/9209012",
+      "role": "partial-result",
+      "arxiv_title": "Quasilocal Energy and Conserved Charges Derived from the Gravitational Action"
+    },
+    {
+      "citation": "M.-T. Wang, S.-T. Yau, Quasilocal mass in general relativity, Phys. Rev. Lett. 102 (2009) 021101",
+      "arxiv": "0804.1174",
+      "role": "partial-result",
+      "arxiv_title": "Quasilocal mass in general relativity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several definitions satisfy many of the requirements (Wang–Yau energy is positive and has correct limits under hypotheses; Brown–York energy is positive for suitable surfaces via Shi–Tam), but no definition is known to satisfy all of them, and quasi-local angular momentum is especially problematic (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Brown–York energy from the Hamilton–Jacobi analysis of the gravitational action; positivity for convex surfaces (Shi–Tam).",
+    "Wang–Yau quasi-local mass using isometric embeddings into Minkowski space, with positivity and limit results.",
+    "Bartnik mass (minimization over extensions), see OU-GR-013."
+  ],
+  "known_limitations": [
+    "Different definitions disagree already for simple surfaces in Schwarzschild or Kerr.",
+    "Requirements may be mutually incompatible; part of the problem is to find the right list."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof (or disproof) subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "geometric analysis",
+    "isometric embedding problems",
+    "Hamilton–Jacobi methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-013",
+    "OU-GR-007",
+    "OU-GR-067",
+    "OU-GR-068",
+    "OU-GR-084"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Quasi-local gravitational energy enters formulations of holographic and entropy bounds and of black-hole thermodynamics; an accepted definition would sharpen the classical side of those statements without by itself constraining quantum gravity.",
+  "points": {
+    "value": 3000,
+    "rationale": "Long-standing problem from Penrose's list; formulation is partly open, so below the top range."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

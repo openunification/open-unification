@@ -1,0 +1,80 @@
+{
+  "id": "OU-STR-121",
+  "title": "Benchmark: shear viscosity to entropy ratio η/s = 1/4π from black brane absorption",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the shear viscosity of strongly coupled $\\mathcal{N}=4$ SYM plasma from the low-frequency absorption cross section of a graviton $h_{xy}$ by the black D3-brane (or via the Kubo formula and the retarded correlator from the bulk equation of a minimally coupled scalar), and verify $\\eta/s=\\frac{1}{4\\pi}$.",
+    "formal": "Show $\\eta=\\frac{\\sigma_{\\rm abs}(\\omega\\to0)}{16\\pi G}$ with $\\sigma_{\\rm abs}(0)=A_{\\rm horizon}$ per unit volume, so $\\eta/s=\\frac{1}{4\\pi}$ for any two-derivative Einstein gravity dual."
+  },
+  "definitions": [
+    "Kubo formula; membrane paradigm; universality of $\\eta/s$ for Einstein gravity duals."
+  ],
+  "assumptions": [
+    "Two-derivative gravity; planar black branes."
+  ],
+  "physical_interpretation": "Connects black hole horizons to transport in strongly coupled plasmas; motivated comparisons with heavy-ion physics.",
+  "references": [
+    {
+      "citation": "P. Kovtun, D. T. Son, A. O. Starinets, Viscosity in strongly interacting quantum field theories from black hole physics, Phys. Rev. Lett. 94 (2005) 111601",
+      "arxiv": "hep-th/0405231",
+      "role": "original",
+      "arxiv_title": "Viscosity in Strongly Interacting Quantum Field Theories from Black Hole Physics"
+    },
+    {
+      "citation": "M. Brigante, H. Liu, R. C. Myers, S. Shenker, S. Yaida, Viscosity bound violation in higher derivative gravity, Phys. Rev. D 77 (2008) 126006",
+      "arxiv": "0712.0805",
+      "role": "background",
+      "arxiv_title": "Viscosity Bound Violation in Higher Derivative Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; the conjectured lower bound is known to be violated by higher-derivative corrections in some theories."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Universality for Einstein duals."
+  ],
+  "known_limitations": [
+    "Benchmark only; not a universal bound."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy",
+    "ODE solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-020",
+    "OU-STR-120"
+  ],
+  "branches": [
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 10,
+    "rationale": "Established holographic transport computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

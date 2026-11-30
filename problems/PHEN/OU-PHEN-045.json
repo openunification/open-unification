@@ -1,0 +1,69 @@
+{
+  "id": "OU-PHEN-045",
+  "title": "The B⁺ → K⁺νν̄ rate measured by Belle II",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the B⁺→K⁺νν̄ branching ratio reported by Belle II, about 2.7σ above the Standard Model prediction (≈ 4.6×10⁻⁶ after subtracting the tree-level τ contribution), is confirmed, and if so whether it signals new invisible light states or heavy new physics consistent with b→sμμ and other constraints.",
+    "formal": "Test ${\\rm BR}(B^+\\to K^+\\nu\\bar\\nu)_{\\rm exp}$ against ${\\rm BR}^{\\rm SM}=(4.4\\text{–}5.6)\\times10^{-6}$ (lattice form factors) and, if deviant, determine whether $q^2$ spectra favour $B\\to K+X$ with $m_X\\neq0$ over SMEFT $C_L^{\\nu}$ shifts."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A clean probe of flavour-changing neutral currents and of light dark-sector states.",
+  "references": [
+    {
+      "citation": "I. Adachi et al. (Belle II), Evidence for B+→K+νν̄ decays, Phys. Rev. D 109 (2024) 112006",
+      "arxiv": "2311.14647",
+      "role": "status",
+      "arxiv_title": "Evidence for $B^{+}\\to K^{+}ν\\barν$ decays"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Evidence at 3.5σ for the decay with central value above the SM by ~2.7σ. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Single-experiment result; inclusive tagging systematics."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "global fits",
+    "lattice form factors"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-043",
+    "OU-PHEN-041",
+    "OU-PHEN-072"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: probe of new FCNC or light dark-sector physics.",
+  "points": {
+    "value": 350,
+    "rationale": "Current tension with clear experimental test."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

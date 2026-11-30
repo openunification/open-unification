@@ -1,0 +1,93 @@
+{
+  "id": "OU-DYN-017",
+  "title": "Measure of oscillatory motions in the three-body problem (Alekseev–Kolmogorov question)",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Oscillatory motions — solutions for which limsup of the distances is infinite while liminf is finite — exist in the restricted and full three-body problems (Sitnikov, Alekseev, Moser; Guardia–Martín–Seara; Guardia–Martín–Paradela–Seara). Determine whether the set of oscillatory motions has positive Lebesgue measure on some energy surface (Alekseev conjectured measure zero).",
+    "formal": "In the three-body problem (or the planar circular restricted problem), let $OS=\\{x: \\limsup_{t\\to\\pm\\infty}\\max_{ij}|q_i-q_j|=\\infty,\\ \\liminf_{t\\to\\pm\\infty}\\max_{ij}|q_i-q_j|<\\infty\\}$. Decide whether $\\mathrm{Leb}(OS)>0$."
+  },
+  "definitions": [
+    "Chazy's classification of final motions: hyperbolic, parabolic, bounded, oscillatory (and their combinations)."
+  ],
+  "assumptions": [
+    "Newtonian three-body problem, positive masses; or restricted versions."
+  ],
+  "physical_interpretation": "Oscillatory motions are the most exotic final evolutions in gravitation; positive measure would mean that capture-and-escape-like behaviour is physically typical.",
+  "references": [
+    {
+      "citation": "M. Guardia, P. Martín, T. M. Seara, Oscillatory motions for the restricted planar circular three body problem, Invent. Math. 203 (2016) 417–492",
+      "arxiv": "1207.6531",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Guardia, P. Martín, J. Paradela, T. M. Seara, Hyperbolic dynamics and oscillatory motions in the 3 body problem (2022)",
+      "arxiv": "2207.14351",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Gorodetski, V. Kaloshin, Hausdorff dimension of oscillatory motions for restricted three body problems (preprint)",
+      "url": "https://www.math.uci.edu/~asgor/HD-Main-November-2013.pdf",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Chenciner, Three body problem, Scholarpedia 2(10) (2007) 2111",
+      "doi": "10.4249/scholarpedia.2111",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Existence is established in restricted and full planar three-body problems for wide parameter ranges; the set has maximal Hausdorff dimension in some settings (Gorodetski–Kaloshin). Its Lebesgue measure is unknown. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Sitnikov problem: symbolic dynamics and oscillatory motions (Sitnikov, Alekseev, Moser).",
+    "Restricted planar circular problem: existence for all mass ratios (Guardia–Martín–Seara 2016).",
+    "Full planar three-body problem: hyperbolic sets with oscillatory motions (2022).",
+    "Full Hausdorff dimension of oscillatory sets for Baire-generic parameters."
+  ],
+  "known_limitations": [
+    "Full Hausdorff dimension is compatible with zero measure; measure estimates near parabolic infinity are delicate."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "parabolic manifolds",
+    "McGehee coordinates",
+    "symbolic dynamics",
+    "Newhouse phenomena"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-018",
+    "OU-DYN-016"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical gravitational dynamics.",
+  "points": {
+    "value": 3000,
+    "rationale": "Long-standing question going back to Kolmogorov and Alekseev."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

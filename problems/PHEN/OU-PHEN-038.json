@@ -1,0 +1,69 @@
+{
+  "id": "OU-PHEN-038",
+  "title": "Formalize tree-level absence of flavour-changing neutral currents (GIM structure)",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that, in a gauge theory where all left-handed quarks of a given charge belong to identical SU(2)×U(1) representations, the neutral-current couplings remain flavour diagonal after the unitary basis change that diagonalizes the mass matrices, whereas the charged-current couplings acquire the mixing matrix V = U_u† U_d.",
+    "formal": "For $U_u,U_d\\in U(n)$ and neutral-current coupling matrices $g\\,\\mathbb{1}_n$ in the flavour basis, prove that in the mass basis the neutral couplings are $U_u^\\dagger(g\\mathbb{1})U_u=g\\mathbb{1}$ (likewise for $d$), and the charged-current matrix is $V=U_u^\\dagger U_d\\in U(n)$."
+  },
+  "definitions": [
+    "FCNC: flavour-changing neutral current."
+  ],
+  "assumptions": [
+    "Universal gauge couplings within each charge sector."
+  ],
+  "physical_interpretation": "Explains the suppression of processes such as K_L→μμ that historically predicted the charm quark.",
+  "references": [
+    {
+      "citation": "S. L. Glashow, J. Iliopoulos, L. Maiani, Weak Interactions with Lepton-Hadron Symmetry, Phys. Rev. D 2 (1970) 1285",
+      "doi": "10.1103/PhysRevD.2.1285",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Elementary established result; good introductory Lean target."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Formalizes the algebraic statement, not loop-level GIM suppression."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-033",
+    "OU-GAUGE-025"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Elementary structural fact of the Standard Model flavour sector.",
+  "points": {
+    "value": 20,
+    "rationale": "Short linear-algebra formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

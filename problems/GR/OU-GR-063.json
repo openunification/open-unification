@@ -1,0 +1,79 @@
+{
+  "id": "OU-GR-063",
+  "title": "Benchmark: Price-law decay for spherically symmetric self-gravitating scalar-field collapse (Dafermos–Rodnianski)",
+  "category": "GR",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark statement: for spherically symmetric Einstein–Maxwell–massless scalar field data that form a black hole with a complete future null infinity, the scalar field and its derivatives decay along the event horizon and in the exterior at an inverse-power rate consistent with Price's law; in particular the black hole settles down to Reissner–Nordström (or Schwarzschild).",
+    "formal": "Dafermos–Rodnianski (2005): in the setting above, with advanced time $v$ along the event horizon, $|\\phi|+|\\partial_v\\phi|\\le C_\\varepsilon v^{-3+\\varepsilon}$ on $\\mathcal{H}^+$ for every $\\varepsilon>0$, with analogous bounds in the exterior and along null infinity."
+  },
+  "definitions": [
+    "Advanced time v: the null coordinate increasing towards the future along the horizon."
+  ],
+  "assumptions": [
+    "Spherical symmetry; Einstein–Maxwell–uncharged scalar field; complete null infinity."
+  ],
+  "physical_interpretation": "The first nonlinear proof of the late-time decay heuristics of Price, and an essential input to the analysis of black-hole interiors (mass inflation).",
+  "references": [
+    {
+      "citation": "M. Dafermos, I. Rodnianski, A proof of Price's law for the collapse of a self-gravitating scalar field, Invent. Math. 162 (2005) 381",
+      "arxiv": "gr-qc/0309115",
+      "role": "original",
+      "arxiv_title": "A proof of Price's law for the collapse of a self-gravitating scalar field"
+    },
+    {
+      "citation": "R. H. Price, Nonspherical perturbations of relativistic gravitational collapse. I., Phys. Rev. D 5 (1972) 2419",
+      "doi": "10.1103/PhysRevD.5.2419",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Dafermos–Rodnianski 2005)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Upper bounds; sharp lower bounds in the nonlinear setting were obtained later in related work."
+  ],
+  "known_limitations": [
+    "Spherical symmetry is used essentially."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Benchmark: reproduce a precise statement with correct hypotheses and references; reviewers check fidelity to the literature."
+  },
+  "tools": [
+    "double null gauge",
+    "red-shift estimates"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-062",
+    "OU-GR-002",
+    "OU-GR-053"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Benchmark of classical black-hole relaxation; minimal direct unification relevance.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of an established theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

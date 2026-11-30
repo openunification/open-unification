@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-084",
+  "title": "The Drude–plasma puzzle in the thermal Casimir force between metals",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve why precision Casimir-force measurements between metallic surfaces at separations below about 1 μm agree with Lifshitz theory when the conduction electrons are described by the dissipationless plasma model and disagree with the physically better-motivated Drude model (which includes Ohmic dissipation), whereas a measurement at larger separations favours the Drude model.",
+    "formal": "In Lifshitz theory, the $n=0$ Matsubara term for TE modes contributes for the plasma model but vanishes for the Drude model; determine the correct $r_{TE}(0,k_\\perp)$ for real metals and reconcile all measured $F(d,T)$ with a single dielectric description."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Concerns the thermodynamics of fluctuation-induced forces and their role as backgrounds in short-range gravity tests.",
+  "references": [
+    {
+      "citation": "G. L. Klimchitskaya, U. Mohideen, V. M. Mostepanenko, The Casimir force between real materials: experiment and theory, Rev. Mod. Phys. 81, 1827 (2009)",
+      "arxiv": "0902.4022",
+      "role": "review",
+      "arxiv_title": "The Casimir force between real materials: experiment and theory"
+    },
+    {
+      "citation": "A. O. Sushkov, W. J. Kim, D. A. R. Dalvit, S. K. Lamoreaux, Observation of the thermal Casimir force, Nature Phys. 7, 230 (2011)",
+      "arxiv": "1011.5219",
+      "role": "partial-result",
+      "arxiv_title": "Observation of the thermal Casimir force"
+    },
+    {
+      "citation": "J. M. Obrecht, R. J. Wild, M. Antezza, L. P. Pitaevskii, S. Stringari, E. A. Cornell, Measurement of the temperature dependence of the Casimir-Polder force, Phys. Rev. Lett. 98, 063201 (2007)",
+      "arxiv": "physics/0608074",
+      "role": "partial-result",
+      "arxiv_title": "Measurement of the Temperature Dependence of the Casimir-Polder Force"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The disagreement persists and has been reported in many experiments; proposed explanations (surface patch potentials, spatial dispersion) are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "Lifshitz theory",
+    "micromechanical force measurements",
+    "atom–surface interferometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-083",
+    "OU-QFT-026"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: Casimir backgrounds limit searches for short-range modifications of gravity; resolution matters for those tests.",
+  "points": {
+    "value": 500,
+    "rationale": "Long-standing precision discrepancy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "OU-DYN-074",
+  "title": "Thermalization of Fermi–Pasta–Ulam–Tsingou chains in the thermodynamic limit",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether, and on what time scale, FPUT chains (α and β models) initialized with energy in long-wavelength modes reach energy equipartition, uniformly in the number of particles N → ∞ at fixed small specific energy ε. In particular, establish the scaling law of the equipartition time T_eq(ε, N) and whether it remains finite in the thermodynamic limit for every ε > 0.",
+    "formal": "For $H=\\sum_{n}\\tfrac12p_n^2+V(q_{n+1}-q_n)$, $V(r)=\\tfrac12r^2+\\tfrac\\alpha3r^3+\\tfrac\\beta4r^4$, with initial data in the lowest $\\kappa N$ modes and specific energy $\\varepsilon$, define $T_{\\rm eq}(\\varepsilon,N)$ as the time after which time-averaged harmonic mode energies are within a fixed tolerance of equipartition. Determine $\\lim_{N\\to\\infty}T_{\\rm eq}(\\varepsilon,N)$ and its asymptotics as $\\varepsilon\\to0$ (power law vs stretched exponential)."
+  },
+  "definitions": [
+    "Harmonic normal modes; spectral entropy; equipartition time; metastable (Toda-like) state."
+  ],
+  "assumptions": [
+    "Periodic or fixed boundary conditions; generic (non-integrable) α, β."
+  ],
+  "physical_interpretation": "The FPUT problem, the first computer experiment in physics, asks how ergodicity and statistical mechanics emerge in weakly nonlinear many-body systems.",
+  "references": [
+    {
+      "citation": "G. P. Berman, F. M. Izrailev, The Fermi–Pasta–Ulam problem: fifty years of progress, Chaos 15 (2005) 015104",
+      "arxiv": "nlin/0411062",
+      "role": "review"
+    },
+    {
+      "citation": "T. Dauxois, Fermi, Pasta, Ulam and a mysterious lady, Physics Today 61(1) (2008) 55–57",
+      "arxiv": "0801.1590",
+      "role": "background"
+    },
+    {
+      "citation": "M. Onorato, L. Vozella, D. Proment, Y. V. Lvov, Route to thermalization in the α-Fermi–Pasta–Ulam system, Proc. Natl. Acad. Sci. USA 112 (2015) 4208–4213",
+      "arxiv": "1402.1603",
+      "role": "partial-result"
+    },
+    {
+      "citation": "Y. V. Lvov, M. Onorato, Double scaling in the relaxation time in the β-Fermi–Pasta–Ulam–Tsingou model, Phys. Rev. Lett. 120 (2018) 144301",
+      "arxiv": "1802.07686",
+      "role": "partial-result"
+    },
+    {
+      "citation": "D. Bambusi, A. Ponno, On metastability in FPU, Commun. Math. Phys. 264 (2006) 539–561 (preprint mp_arc 05-218)",
+      "url": "https://web.ma.utexas.edu/mp_arc-bin/mpa?yn=05-218",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Numerics and wave-turbulence theory suggest power-law equipartition times (e.g. T_eq ∝ ε^{-2} for α-FPUT in some regimes and double scaling for β-FPUT), but rigorous results only control finite (polynomially long) times; whether thermalization is uniform in N is unproven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Metastability via proximity to Toda/KdV (Bambusi–Ponno; Benettin–Ponno).",
+    "Wave-turbulence derivation of equipartition scaling (Onorato et al. 2015; Lvov–Onorato 2018).",
+    "Birkhoff normal form results for finite N (Rink; Henrici–Kappeler)."
+  ],
+  "known_limitations": [
+    "Rigorous normal forms deteriorate with N; numerical times are limited by computational cost."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "normal forms",
+    "wave turbulence",
+    "symplectic integration",
+    "Toda lattice"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-075",
+    "OU-DYN-076",
+    "OU-DYN-077",
+    "OU-DYN-055"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: emergence of statistical behaviour from Hamiltonian dynamics; foundational for statistical mechanics (STAT), not for unification.",
+  "points": {
+    "value": 3000,
+    "rationale": "Iconic open problem of nonlinear physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

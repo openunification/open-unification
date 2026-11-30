@@ -1,0 +1,81 @@
+{
+  "id": "OU-PHEN-004",
+  "title": "Consistency of cosmological relaxation (relaxion) solutions to the hierarchy problem",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether relaxion models, in which a slowly rolling axion-like field scans the Higgs mass parameter and stops once electroweak symmetry breaks, can be realized with a consistent inflationary history, controlled field excursions, a sufficiently high cutoff and a UV completion (e.g. clockwork or monodromy), while satisfying the strong-CP constraint.",
+    "formal": "For $V=(-\\Lambda^2+g\\phi)|H|^2+g\\Lambda^3\\phi+\\Lambda_{\\rm br}^4(\\langle h\\rangle)\\cos(\\phi/f)$, find parameter regions with cutoff $\\Lambda\\gg v$ such that (i) $\\phi$ stops at $\\langle h\\rangle\\simeq v$, (ii) classical rolling dominates quantum fluctuations during inflation, (iii) $\\Delta\\phi\\gg f$ arises from a stated UV mechanism, and (iv) $\\bar\\theta<10^{-10}$ today."
+  },
+  "definitions": [
+    "Relaxion: an axion-like scalar whose evolution dynamically selects a small Higgs mass."
+  ],
+  "assumptions": [
+    "Inflation with a Hubble rate below the barrier scale."
+  ],
+  "physical_interpretation": "Proposes that the electroweak scale is small because of early-universe dynamics rather than symmetry.",
+  "references": [
+    {
+      "citation": "P. W. Graham, D. E. Kaplan, S. Rajendran, Cosmological Relaxation of the Electroweak Scale, Phys. Rev. Lett. 115 (2015) 221801",
+      "arxiv": "1504.07551",
+      "role": "original",
+      "arxiv_title": "Cosmological Relaxation of the Electroweak Scale"
+    },
+    {
+      "citation": "R. S. Gupta, Z. Komargodski, G. Perez, L. Ubaldi, Is the relaxion an axion?, JHEP 02 (2016) 166",
+      "arxiv": "1509.00047",
+      "role": "partial-result",
+      "arxiv_title": "Is the Relaxion an Axion?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Several realizations exist but require very long inflation, super-Planckian effective excursions or elaborate UV completions; whether any is fully consistent is debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Clockwork constructions generate large effective decay constants from several fields."
+  ],
+  "known_limitations": [
+    "Gravitational constraints on large field ranges (swampland arguments) are conjectural."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "effective field theory",
+    "inflationary cosmology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-008",
+    "OU-GAUGE-007",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Connects the hierarchy problem to cosmological dynamics and to possible quantum-gravity constraints on field ranges; indirect for unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise proposal whose consistency is a well-posed theoretical question."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

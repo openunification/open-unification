@@ -1,0 +1,83 @@
+{
+  "id": "OU-STAT-094",
+  "title": "Exact free energy of the two-dimensional Ising model in a non-zero magnetic field",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Onsager solved the square-lattice Ising model at zero field, and Zamolodchikov showed that the scaling limit exactly at T = T_c in a magnetic field is an integrable field theory with E8 symmetry. Find the exact free energy of the 2D Ising model (lattice or scaling field theory) for general temperature and field, or prove that no solution of the integrable type exists away from the two integrable lines.",
+    "formal": "For the Ising field theory $\\mathcal{A}=\\mathcal{A}_{\\rm CFT}+\\tau\\int\\varepsilon+h\\int\\sigma$, determine the universal scaling function $\\Phi(\\eta)$, $\\eta=\\tau/|h|^{8/15}$, in $f(\\tau,h)=-\\frac{\\tau^2}{8\\pi}\\log\\tau^2+h^{16/15}\\Phi(\\eta)$, in closed form or via an exact (e.g. TBA-like) characterization; or prove non-integrability for $\\eta\\neq0,\\pm\\infty$."
+  },
+  "definitions": [
+    "Ising field theory: the scaling limit of the 2D Ising model near T_c, perturbed by the energy and spin fields.",
+    "E8 theory: Zamolodchikov's integrable massive theory at T = T_c, h ≠ 0, with eight stable particles."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Describes the full near-critical behaviour of 2D uniaxial magnets and is the simplest example of confinement of kinks (McCoy–Wu \"mesons\") in a field.",
+  "references": [
+    {
+      "citation": "G. Delfino, Integrable field theory and critical phenomena: the Ising model in a magnetic field, J. Phys. A 37 (2004) R45",
+      "arxiv": "hep-th/0312119",
+      "arxiv_title": "Integrable field theory and critical phenomena. The Ising model in a magnetic field",
+      "role": "review"
+    },
+    {
+      "citation": "P. Fonseca and A. Zamolodchikov, Ising field theory in a magnetic field: analytic properties of the free energy, J. Stat. Phys. 110 (2003) 527",
+      "arxiv": "hep-th/0112167",
+      "arxiv_title": "Ising field theory in a magnetic field: analytic properties of the free energy",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Exact solutions exist on the lines h = 0 (Onsager) and τ = 0 (Zamolodchikov's E8 S-matrix); the scaling function Φ(η) is known numerically to high precision and its analytic structure (including the Yang–Lee edge) is well understood, but no exact solution exists in general."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Integrability on h = 0 and τ = 0.",
+    "High-precision truncated-conformal-space and analytic studies of Φ(η)."
+  ],
+  "known_limitations": [
+    "Lattice Ising model in a field at T ≠ T_c is believed to be non-integrable."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "integrable field theory",
+    "truncated conformal space approach",
+    "form factors"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-001",
+    "OU-STAT-009",
+    "OU-STAT-085",
+    "OU-QFT-038"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: exactly solvable 2D field theories (with E8 structure) are a laboratory for non-perturbative QFT; no bearing on unification of interactions.",
+  "points": {
+    "value": 2500,
+    "rationale": "Classic, recognized exact-solution problem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

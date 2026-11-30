@@ -1,0 +1,88 @@
+{
+  "id": "OU-GAUGE-055",
+  "title": "Nonperturbative validity of large-N orientifold planar equivalence",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that, at large N and nonperturbatively, SU(N) gauge theory with one massless Dirac fermion in the two-index antisymmetric (or symmetric) representation is equivalent in its charge-conjugation-even bosonic sector to N=1 super-Yang–Mills theory, as proposed by Armoni, Shifman and Veneziano, including the claimed relation between the gaugino condensate and the quark condensate; equivalently, establish that charge conjugation is not spontaneously broken in the orientifold theory on R⁴.",
+    "formal": "Let $\\mathcal{T}_{\\rm AS}$ be $SU(N)$ with one Dirac fermion in the antisymmetric two-index representation and $\\mathcal{T}_{\\rm SYM}$ be $\\mathcal N=1$ $SU(N)$ SYM. Show that for all $C$-even single-trace bosonic operators $\\mathcal O$, $\\lim_{N\\to\\infty}\\langle\\mathcal O\\rangle_{\\rm AS}=\\lim_{N\\to\\infty}\\langle\\mathcal O\\rangle_{\\rm SYM}$ (with appropriate identification), given $\\langle\\mathcal O_{C\\text{-odd}}\\rangle_{\\rm AS}=0$, and prove the latter in infinite volume."
+  },
+  "definitions": [
+    "Orientifold theory: a gauge theory obtained from SYM by replacing the adjoint Majorana fermion with a two-index (anti)symmetric Dirac fermion; for N = 3 the antisymmetric case is one-flavour QCD."
+  ],
+  "assumptions": [
+    "Leading order in 1/N; massless or equal-mass fermions."
+  ],
+  "physical_interpretation": "Would transfer exact results of supersymmetric gauge theory (e.g. the gaugino condensate, domain-wall tensions) to a non-supersymmetric QCD-like theory, giving predictions for one-flavour QCD up to 1/N corrections.",
+  "references": [
+    {
+      "citation": "A. Armoni, M. Shifman, G. Veneziano, Exact results in non-supersymmetric large N orientifold field theories, Nucl. Phys. B 667 (2003) 170",
+      "arxiv": "hep-th/0302163",
+      "role": "original",
+      "arxiv_title": "Exact Results in Non-Supersymmetric Large N Orientifold Field Theories"
+    },
+    {
+      "citation": "A. Armoni, M. Shifman, G. Veneziano, From super-Yang-Mills theory to QCD: planar equivalence and its implications",
+      "arxiv": "hep-th/0403071",
+      "role": "review",
+      "arxiv_title": "From Super-Yang-Mills Theory to QCD: Planar Equivalence and its Implications"
+    },
+    {
+      "citation": "P. Kovtun, M. Ünsal, L. G. Yaffe, Necessary and sufficient conditions for non-perturbative equivalences of large N_c orbifold gauge theories, JHEP 07 (2005) 008",
+      "arxiv": "hep-th/0411177",
+      "role": "partial-result",
+      "arxiv_title": "Necessary and sufficient conditions for non-perturbative equivalences of large N orbifold gauge theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Perturbative planar equivalence holds diagrammatically; the nonperturbative statement relies on unbroken charge conjugation, which can fail on small spaces (C is broken at small volume on R³×S¹ with periodic fermions in some cases); lattice tests at finite N are limited. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof of planar equivalence to all orders in perturbation theory.",
+    "Necessary and sufficient symmetry conditions for orbifold/orientifold equivalences (Kovtun–Ünsal–Yaffe)."
+  ],
+  "known_limitations": [
+    "Finite-N corrections are O(1/N), large for N = 3."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "large-N expansion",
+    "loop equations",
+    "lattice gauge theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-054",
+    "OU-GAUGE-090"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Connects supersymmetric and non-supersymmetric gauge dynamics; indirect relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Specific nonperturbative equivalence claim with a sharp symmetry criterion."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

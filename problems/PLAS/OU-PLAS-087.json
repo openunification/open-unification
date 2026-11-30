@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-087",
+  "title": "Nature of the electron-scale dissipation range of solar-wind turbulence",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the solar-wind magnetic spectrum near and below the electron gyroscale is a further power law (a cascade continuing to whistler or electron scales) or an exponential cutoff signalling dissipation, and identify the dissipation mechanism (electron Landau damping, stochastic heating, coherent structures).",
+    "formal": "Characterize $E_B(k)$ for $k\\rho_e\\gtrsim1$: test $E_B\\propto k^{-\\alpha}\\exp(-k\\ell_d)$ with $\\ell_d\\propto\\rho_e$ against pure power-law models using measurements spanning many solar-wind conditions."
+  },
+  "definitions": [
+    "Electron gyroradius $\\rho_e$."
+  ],
+  "assumptions": [
+    "Solar-wind conditions near 1 au and in the inner heliosphere."
+  ],
+  "physical_interpretation": "Identifies how turbulent energy is finally converted to heat in collisionless plasmas.",
+  "references": [
+    {
+      "citation": "F. Sahraoui, M. L. Goldstein, P. Robert, Yu. V. Khotyaintsev, Evidence of a cascade and dissipation of solar-wind turbulence at the electron gyroscale, Phys. Rev. Lett. 102, 231102 (2009)",
+      "doi": "10.1103/PhysRevLett.102.231102",
+      "role": "original"
+    },
+    {
+      "citation": "O. Alexandrova et al., Universality of solar-wind turbulent spectrum from MHD to electron scales, Phys. Rev. Lett. 103, 165003 (2009)",
+      "doi": "10.1103/PhysRevLett.103.165003",
+      "role": "original"
+    },
+    {
+      "citation": "C. H. K. Chen, Recent progress in astrophysical plasma turbulence from solar wind observations, J. Plasma Phys. 82, 535820602 (2016)",
+      "arxiv": "1611.03386",
+      "role": "review",
+      "arxiv_title": "Recent progress in astrophysical plasma turbulence from solar wind observations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Different analyses of Cluster data reached different conclusions; instrument noise limits measurement at electron scales. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Evidence for an exponential-like cutoff scaling with $\\rho_e$ (Alexandrova et al.)."
+  ],
+  "known_limitations": [
+    "Search-coil noise floor near electron scales."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "spacecraft data analysis",
+    "kinetic simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-086",
+    "OU-PLAS-089"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: space plasma physics; no bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Open observational-theoretical subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

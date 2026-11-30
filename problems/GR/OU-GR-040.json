@@ -1,0 +1,96 @@
+{
+  "id": "OU-GR-040",
+  "title": "Stability and instability of higher-dimensional rotating (Myers–Perry) black holes",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine rigorously, for vacuum Myers–Perry black holes in D ≥ 5 spacetime dimensions, the parameter regions of linear and nonlinear stability, prove the ultraspinning and bar-mode instabilities found numerically, and identify their nonlinear end states.",
+    "formal": "For the Myers–Perry family $g_{M,\\vec a}$ in $D\\ge5$, determine the set $\\mathcal{S}\\subset\\{(M,\\vec a)\\}$ for which the linearized vacuum equations admit no growing modes (after gauge fixing), and prove that for parameters outside $\\mathcal{S}$ (e.g. $D\\ge6$ singly spinning with $a/r_+$ above the ultraspinning threshold) there exist growing mode solutions; then determine the nonlinear evolution of small perturbations in each region."
+  },
+  "definitions": [
+    "Ultraspinning regime: singly spinning Myers–Perry black holes in D ≥ 6 have no upper bound on angular momentum and become pancake-like for large spin.",
+    "Bar-mode instability: a non-axisymmetric instability found in nonlinear simulations of rapidly spinning higher-dimensional black holes."
+  ],
+  "assumptions": [
+    "Asymptotically flat vacuum spacetimes in D ≥ 5."
+  ],
+  "physical_interpretation": "Higher-dimensional gravity has a much richer phase structure than four-dimensional GR (black rings, strings, lumpy black holes); instabilities of Myers–Perry black holes mark branch points between these phases.",
+  "references": [
+    {
+      "citation": "R. Emparan, R. C. Myers, Instability of ultra-spinning black holes, JHEP 09 (2003) 025",
+      "arxiv": "hep-th/0308056",
+      "role": "original",
+      "arxiv_title": "Instability of Ultra-Spinning Black Holes"
+    },
+    {
+      "citation": "Ó. J. C. Dias, P. Figueras, R. Monteiro, J. E. Santos, Ultraspinning instability of rotating black holes, Phys. Rev. D 82 (2010) 104025",
+      "arxiv": "1006.1904",
+      "role": "partial-result",
+      "arxiv_title": "Ultraspinning instability of rotating black holes"
+    },
+    {
+      "citation": "P. Figueras, M. Kunesch, L. Lehner, S. Tunyasuvunakool, End point of the ultraspinning instability and violation of cosmic censorship, Phys. Rev. Lett. 118 (2017) 151103",
+      "arxiv": "1702.01755",
+      "role": "partial-result",
+      "arxiv_title": "End Point of the Ultraspinning Instability and Violation of Cosmic Censorship"
+    },
+    {
+      "citation": "R. Emparan, H. S. Reall, Black holes in higher dimensions, Living Rev. Relativ. 11 (2008) 6",
+      "arxiv": "0801.3471",
+      "role": "review",
+      "arxiv_title": "Black Holes in Higher Dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as rigorous mathematics. Linear instabilities are established numerically (Dias, Figueras, Monteiro, Santos and others), and nonlinear simulations indicate fragmentation that may violate weak cosmic censorship in higher dimensions (Figueras et al.) (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Numerical identification of axisymmetric ultraspinning instabilities (Dias–Figueras–Monteiro–Santos 2010).",
+    "Nonlinear simulations of the ultraspinning instability end point, showing a cascade towards pinch-off (Figueras–Kunesch–Lehner–Tunyasuvunakool 2017)."
+  ],
+  "known_limitations": [
+    "No rigorous decay results are known even for linear waves on general Myers–Perry backgrounds with several rotation parameters."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "linear perturbation theory",
+    "numerical relativity in D dimensions",
+    "spectral methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-041",
+    "OU-GR-001",
+    "OU-GR-056"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Higher-dimensional black holes appear in string theory and holography; understanding their classical stability constrains which higher-dimensional configurations can serve as backgrounds, though it says nothing directly about quantum gravity.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise open subproblem with numerical but no rigorous resolution."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-PLAS-037",
+  "title": "Benchmark: the linear Landau damping rate of Langmuir waves in a Maxwellian plasma",
+  "category": "PLAS",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Landau dispersion relation for electrostatic waves in a Maxwellian electron plasma and its weak-damping asymptotic $\\gamma\\approx-\\sqrt{\\pi/8}\\,\\omega_{pe}(k\\lambda_D)^{-3}\\exp(-1/(2k^2\\lambda_D^2)-3/2)$, and compare with the exact root of $1-\\frac{1}{2k^2\\lambda_D^2}Z'(\\zeta)=0$.",
+    "formal": "Solve $1-\\frac{1}{2k^2\\lambda_D^2}Z'\\!\\left(\\frac{\\omega}{\\sqrt2 k v_{th}}\\right)=0$ for complex $\\omega(k)$ numerically for $k\\lambda_D\\in[0.1,0.5]$ and compare with the asymptotic formula."
+  },
+  "definitions": [
+    "Plasma dispersion function $Z(\\zeta)$ (Fried–Conte).",
+    "Debye length $\\lambda_D$."
+  ],
+  "assumptions": [
+    "Maxwellian electrons, immobile ions."
+  ],
+  "physical_interpretation": "Collisionless damping of plasma waves; the canonical kinetic effect.",
+  "references": [
+    {
+      "citation": "C. Mouhot, C. Villani, On Landau damping, Acta Math. 207, 29 (2011)",
+      "arxiv": "0904.2760",
+      "role": "background",
+      "arxiv_title": "On Landau damping"
+    },
+    {
+      "citation": "D. Bohm, E. P. Gross, Theory of plasma oscillations. A. Origin of medium-like behavior, Phys. Rev. 75, 1851 (1949)",
+      "doi": "10.1103/PhysRev.75.1851",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Landau 1946); derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard textbook result."
+  ],
+  "known_limitations": [
+    "Asymptotic formula valid only for $k\\lambda_D\\ll1$."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduction of the stated known result with explicit assumptions and an automated check; reproduction of a known result is not a discovery."
+  },
+  "tools": [
+    "SciPy (Faddeeva function)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-035",
+    "OU-PLAS-040",
+    "OU-PLAS-038"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: standard benchmark; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

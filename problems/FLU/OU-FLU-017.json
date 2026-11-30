@@ -1,0 +1,82 @@
+{
+  "id": "OU-FLU-017",
+  "title": "Maximal vorticity-gradient growth for smooth 2D Euler without boundary",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "For 2D Euler, vorticity gradients can grow at most double exponentially in time. Kiselev and Šverák showed this is attained in a disk because of the boundary. Determine whether double-exponential (or any super-exponential) growth of $\\|\\nabla\\omega\\|_{L^\\infty}$ is possible for smooth solutions on $\\mathbb{T}^2$ or $\\mathbb{R}^2$.",
+    "formal": "Does there exist smooth $\\omega_0$ on $\\mathbb{T}^2$ with $\\limsup_{t\\to\\infty}\\frac{\\log\\log\\|\\nabla\\omega(t)\\|_{L^\\infty}}{t}>0$? More weakly, is $\\sup_t e^{-ct}\\|\\nabla\\omega(t)\\|_\\infty=\\infty$ for every $c$?"
+  },
+  "definitions": [],
+  "assumptions": [
+    "Smooth data; no boundary."
+  ],
+  "physical_interpretation": "Measures how efficiently 2D ideal flows can create small scales, relevant to the enstrophy cascade.",
+  "references": [
+    {
+      "citation": "A. Kiselev, V. Šverák, Small scale creation for solutions of the incompressible two-dimensional Euler equation, Ann. of Math. (2014)",
+      "arxiv": "1310.4799",
+      "role": "original",
+      "arxiv_title": "Small scale creation for solutions of the incompressible two dimensional Euler equation"
+    },
+    {
+      "citation": "T. D. Drivas, T. M. Elgindi, Singularity formation in the incompressible Euler equation in finite and infinite time, EMS Surv. Math. Sci. (2023)",
+      "arxiv": "2203.17221",
+      "role": "review",
+      "arxiv_title": "Singularity formation in the incompressible Euler equation in finite and infinite time"
+    },
+    {
+      "citation": "A. J. Majda, A. L. Bertozzi, Vorticity and Incompressible Flow (Cambridge University Press, 2002)",
+      "doi": "10.1017/CBO9780511613203",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open on the torus and plane; exponential growth examples are known (Denisov; Zlatoš). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Double-exponential growth in the disk (Kiselev–Šverák)."
+  ],
+  "known_limitations": [
+    "Boundary hyperbolic points are essential in the known construction."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "Lagrangian analysis",
+    "Biot–Savart estimates"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-018",
+    "OU-FLU-079"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 600,
+    "rationale": "Sharp, well-posed question; known only with boundaries."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

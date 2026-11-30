@@ -1,0 +1,84 @@
+{
+  "id": "OU-GAUGE-082",
+  "title": "Formalize 't Hooft's anomaly-matching argument for chiral symmetry breaking with three colours",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the finite Diophantine core of 't Hooft's 1979 argument: for SU(3) colour with N_f massless flavours, if SU(N_f)_L × SU(N_f)_R × U(1)_V were unbroken, its 't Hooft anomalies would have to be reproduced by massless colour-singlet three-quark composite fermions; subject to 't Hooft's additional decoupling (N_f-independence) condition on the multiplicity indices, the matching equations have no integer solution for N_f ≥ 3, implying chiral symmetry breaking.",
+    "formal": "Enumerate the irreducible $SU(N_f)_L\\times SU(N_f)_R$ representations $r$ appearing in $(\\mathbf{N_f}\\oplus\\mathbf{1})^{\\otimes 3}$-type three-quark composites with baryon number 1, assign integer indices $\\ell_r$, and impose that $\\sum_r\\ell_r\\,A_{SU(N_f)_L^3}(r)$ and $\\sum_r\\ell_r\\,A_{SU(N_f)_L^2U(1)_V}(r)$ equal the corresponding anomalies of $N_c=3$ colours of free quarks, together with 't Hooft's decoupling conditions relating $\\ell_r$ across $N_f$. Prove there is no integer solution for $N_f\\ge3$."
+  },
+  "definitions": [
+    "'t Hooft anomaly matching: anomalies of global symmetries must agree between UV and IR descriptions.",
+    "Decoupling condition: indices are required to be independent of N_f when flavours are given masses and decoupled."
+  ],
+  "assumptions": [
+    "Confinement into colour singlets; the decoupling condition is an additional assumption, later justified differently (e.g. persistent-mass arguments)."
+  ],
+  "physical_interpretation": "Gives a symmetry-based argument that QCD with three colours and at least three light flavours must break chiral symmetry.",
+  "references": [
+    {
+      "citation": "Y. Frishman, A. Schwimmer, T. Banks, S. Yankielowicz, The axial anomaly and the bound-state spectrum in confining theories, Nucl. Phys. B 177 (1981) 157",
+      "doi": "10.1016/0550-3213(81)90268-6",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Coleman, B. Grossman, 't Hooft's consistency condition as a consequence of analyticity and unitarity, Nucl. Phys. B 203 (1982) 205",
+      "doi": "10.1016/0550-3213(82)90028-1",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Coleman, E. Witten, Chiral-symmetry breakdown in large-N chromodynamics, Phys. Rev. Lett. 45 (1980) 100",
+      "doi": "10.1103/PhysRevLett.45.100",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a formalization task, not an open problem. The precise set of auxiliary assumptions (decoupling vs persistent mass conditions) must be stated explicitly in the formalization."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "The original 't Hooft lecture (Cargèse 1979) has no DOI recorded here; the statement must be reconstructed carefully from the literature.",
+    "Without the decoupling condition, integer solutions exist for some N_f."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; definitions introduced must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "representation theory of SU(N)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-005",
+    "OU-GAUGE-061",
+    "OU-GAUGE-087"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formalizes a symmetry argument about the Standard Model strong sector; indirect relevance to unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Finite but intricate statement whose assumptions require careful encoding."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

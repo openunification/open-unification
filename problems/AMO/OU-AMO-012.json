@@ -1,0 +1,74 @@
+{
+  "id": "OU-AMO-012",
+  "title": "Laser cooling and trapping of polyatomic molecules for eEDM and symmetry-violation searches",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Achieve laser cooling, trapping and long coherence times for heavy polyatomic molecules (such as YbOH, RaOH, SrOH) that combine large E_eff with parity-doublet structure, and demonstrate EDM sensitivity beyond diatomic beam experiments.",
+    "formal": "Achieve statistical sensitivity $\\delta d_e = \\hbar/(2E_{\\rm eff}\\,\\tau\\,\\sqrt{N_{\\rm mol}\\,T_{\\rm int}/\\tau})$ with coherence time $\\tau \\gtrsim 1$ s and trapped samples $N_{\\rm mol}$ large enough to reach $\\delta d_e \\lesssim 10^{-31}\\,e\\,\\mathrm{cm}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Polarizable bending modes give internal comagnetometer states that suppress systematics, while trapping extends coherence time.",
+  "references": [
+    {
+      "citation": "I. Kozyryev, N. R. Hutzler, Precision measurement of time-reversal symmetry violation with laser-cooled polyatomic molecules, Phys. Rev. Lett. 119, 133002 (2017)",
+      "arxiv": "1705.11020",
+      "role": "original",
+      "arxiv_title": "Precision Measurement of Time-Reversal Symmetry Violation with Laser-Cooled Polyatomic Molecules"
+    },
+    {
+      "citation": "N. J. Fitch, M. R. Tarbutt, Laser-cooled molecules, Adv. At. Mol. Opt. Phys. 70, 157 (2021)",
+      "arxiv": "2103.00968",
+      "role": "review",
+      "arxiv_title": "Laser cooled molecules"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several polyatomics have been laser cooled and some trapped; EDM-competitive measurements with them have not been reported. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Vibrational branching to many states requires many repump lasers."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "laser cooling",
+    "magneto-optical traps",
+    "optical tweezers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-009"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: enabling technology for CP-violation searches.",
+  "points": {
+    "value": 500,
+    "rationale": "Concrete experimental subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

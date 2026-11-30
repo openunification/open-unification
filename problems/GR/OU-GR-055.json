@@ -1,0 +1,88 @@
+{
+  "id": "OU-GR-055",
+  "title": "Mass–angular momentum inequality for axisymmetric data with matter and multiple horizons",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Dain and others proved m ≥ √|J| for complete, maximal, axisymmetric vacuum data with suitable asymptotics. Extend the inequality (with rigidity: equality only for extreme Kerr) to data with matter satisfying an energy condition, non-maximal data, and data with several horizon components, where the problem is linked to the absence of balanced multi-Kerr configurations.",
+    "formal": "For axisymmetric asymptotically flat data $(\\Sigma,g,k)$ satisfying the dominant energy condition, with matter carrying no angular momentum flux in the axial direction, show $m\\ge\\sqrt{|J|}$, where $J$ is the total Komar angular momentum, with equality only for extreme Kerr data; in particular for data with $N\\ge2$ asymptotic ends (multiple horizons)."
+  },
+  "definitions": [
+    "Extreme Kerr: the Kerr solution with $|a|=M$, i.e. $J=M^2$."
+  ],
+  "assumptions": [
+    "Axisymmetry; dominant energy condition."
+  ],
+  "physical_interpretation": "Without axisymmetry the inequality is false in general because angular momentum can be carried by gravitational waves far away; axisymmetry makes J quasi-locally conserved.",
+  "references": [
+    {
+      "citation": "S. Dain, Proof of the angular momentum–mass inequality for axisymmetric black holes, J. Diff. Geom. 79 (2008) 33",
+      "arxiv": "gr-qc/0606105",
+      "role": "partial-result",
+      "arxiv_title": "Proof of the angular momentum-mass inequality for axisymmetric black holes"
+    },
+    {
+      "citation": "P. T. Chruściel, Y. Li, G. Weinstein, Mass and angular-momentum inequalities for axi-symmetric initial data sets. II. Angular momentum, Ann. Phys. 323 (2008) 2591",
+      "arxiv": "0712.4064",
+      "role": "partial-result",
+      "arxiv_title": "Mass and angular-momentum inequalities for axi-symmetric initial data sets. II. Angular-momentum"
+    },
+    {
+      "citation": "L.-H. Huang, R. Schoen, M.-T. Wang, Specifying angular momentum and center of mass for vacuum initial data sets, Commun. Math. Phys. 306 (2011) 785",
+      "arxiv": "1008.4996",
+      "role": "background",
+      "arxiv_title": "Specifying angular momentum and center of mass for vacuum initial data sets"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially open. Proven for vacuum maximal axisymmetric data (Dain; Chruściel–Li–Weinstein; Schoen–Zhou for the charged case); open with general matter and in the multi-horizon case (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Vacuum, maximal, one or two ends: Dain (2008), Chruściel–Li–Weinstein (2008).",
+    "Huang–Schoen–Wang (2011): without axisymmetry, vacuum data can have arbitrary angular momentum for given mass, so axisymmetry cannot simply be dropped."
+  ],
+  "known_limitations": [
+    "Proofs use a reduction to a harmonic-map energy which requires vacuum (or electrovacuum) outside the horizons."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "harmonic maps",
+    "Weyl–Papapetrou coordinates",
+    "variational methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-054",
+    "OU-GR-059",
+    "OU-GR-017"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: a classical inequality consistent with the cosmic censorship picture of collapse; minimal direct relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise extension of an established theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

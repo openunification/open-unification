@@ -1,0 +1,79 @@
+{
+  "id": "OU-DYN-067",
+  "title": "Benchmark: Kuramoto critical coupling and the Ott–Antonsen order-parameter equation",
+  "category": "DYN",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce Kuramoto's self-consistency result K_c = 2/(π g(0)) for a symmetric unimodal frequency density g, and, for the Lorentzian g(ω) = Δ/(π(ω² + Δ²)), the Ott–Antonsen reduction dr/dt = −Δ r + (K/2) r (1 − r²), giving r_∞ = √(1 − 2Δ/K) for K > 2Δ.",
+    "formal": "Show the self-consistency equation $r=Kr\\int_{-\\pi/2}^{\\pi/2}\\cos^2\\theta\\,g(Kr\\sin\\theta)\\,d\\theta$ has a non-zero solution branching at $K_c=2/(\\pi g(0))$, and that for Lorentzian $g$ the Ott–Antonsen manifold yields $\\dot r=-\\Delta r+\\tfrac K2r(1-r^2)$."
+  },
+  "definitions": [
+    "Order parameter; Ott–Antonsen manifold."
+  ],
+  "assumptions": [
+    "N → ∞ mean-field limit."
+  ],
+  "physical_interpretation": "Basic quantitative prediction of synchronization theory, tested in many experiments.",
+  "references": [
+    {
+      "citation": "S. H. Strogatz, From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators, Physica D 143 (2000) 1–20",
+      "doi": "10.1016/S0167-2789(00)00094-4",
+      "role": "review"
+    },
+    {
+      "citation": "E. Ott, T. M. Antonsen, Low dimensional behavior of large systems of globally coupled oscillators, Chaos 18 (2008) 037113",
+      "arxiv": "0806.0004",
+      "role": "original"
+    },
+    {
+      "citation": "J. A. Acebrón, L. L. Bonilla, C. J. Pérez Vicente, F. Ritort, R. Spigler, The Kuramoto model: a simple paradigm for synchronization phenomena, Rev. Mod. Phys. 77 (2005) 137–185",
+      "doi": "10.1103/RevModPhys.77.137",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Kuramoto 1975; Ott–Antonsen 2008)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic or numerical reproduction script printing OU-CHECK PASS lines against the known result; reproduction is not a discovery."
+  },
+  "tools": [
+    "SymPy",
+    "numerical integration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-065",
+    "OU-DYN-068"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark only.",
+  "points": {
+    "value": 10,
+    "rationale": "Short symbolic derivation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

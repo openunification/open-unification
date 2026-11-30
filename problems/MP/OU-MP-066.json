@@ -1,0 +1,82 @@
+{
+  "id": "OU-MP-066",
+  "title": "Benchmark: Bose–Einstein condensation and Bogoliubov theory in the Gross–Pitaevskii limit",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the proof that the ground state of N bosons in a trap (or a unit torus) with interaction potential scaled as N²v(Nx) exhibits complete Bose–Einstein condensation into the Gross–Pitaevskii minimizer (Lieb–Seiringer), together with the energy functional derivation (Lieb–Seiringer–Yngvason) and the optimal-rate result with the Bogoliubov excitation spectrum (Boccato–Brennecke–Cenatiempo–Schlein).",
+    "formal": "$\\lim_{N\\to\\infty}\\frac1N\\gamma^{(1)}_N=|\\phi_{GP}\\rangle\\langle\\phi_{GP}|$ in trace norm, where $\\gamma^{(1)}_N$ is the one-body density matrix of the ground state; on the torus, $1-\\frac1N\\langle a_0^\\dagger a_0\\rangle\\le C/N$."
+  },
+  "definitions": [
+    "Gross–Pitaevskii functional: E[φ] = ∫|∇φ|² + V|φ|² + 4πa|φ|⁴."
+  ],
+  "assumptions": [
+    "Gross–Pitaevskii scaling; repulsive potentials."
+  ],
+  "physical_interpretation": "Mathematical justification of the GP description used for trapped condensates.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, R. Seiringer, J. Yngvason, Bosons in a trap: a rigorous derivation of the Gross–Pitaevskii energy functional, Phys. Rev. A 61 (2000) 043602",
+      "arxiv": "math-ph/9908027",
+      "role": "original",
+      "arxiv_title": "Bosons in a Trap: A Rigorous Derivation of the Gross-Pitaevskii Energy Functional"
+    },
+    {
+      "citation": "E. H. Lieb, R. Seiringer, Proof of Bose–Einstein condensation for dilute trapped gases, Phys. Rev. Lett. 88 (2002) 170409",
+      "arxiv": "math-ph/0112032",
+      "role": "partial-result",
+      "arxiv_title": "Proof of Bose-Einstein Condensation for Dilute Trapped Gases"
+    },
+    {
+      "citation": "C. Boccato, C. Brennecke, S. Cenatiempo, B. Schlein, Bogoliubov theory in the Gross–Pitaevskii limit, Acta Math. 222 (2019) 219",
+      "arxiv": "1801.01389",
+      "role": "partial-result",
+      "arxiv_title": "Bogoliubov Theory in the Gross-Pitaevskii Limit"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (2000–2019). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "Dyson lemma",
+    "Bogoliubov transformations",
+    "localization methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-060",
+    "OU-MP-064"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark of rigorous many-body quantum mechanics.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

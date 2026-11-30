@@ -1,0 +1,84 @@
+{
+  "id": "OU-ASTRO-134",
+  "title": "Benchmark: orbital decay of the Hulse–Taylor binary pulsar",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the general-relativistic prediction for the orbital period derivative of PSR B1913+16 from the Peters–Mathews formula $\\dot P_b = -\\frac{192\\pi G^{5/3}}{5c^5}\\left(\\frac{P_b}{2\\pi}\\right)^{-5/3}f(e)\\frac{m_pm_c}{(m_p+m_c)^{1/3}}$ with $f(e) = \\frac{1+\\frac{73}{24}e^2+\\frac{37}{96}e^4}{(1-e^2)^{7/2}}$, using published masses and orbital elements, obtaining $\\dot P_b\\approx-2.40\\times10^{-12}$, and compare with the Galactic-acceleration-corrected observed value.",
+    "formal": "Evaluate $\\dot P_b^{\\rm GR}$ with $P_b = 0.322997$ d, $e = 0.6171$, $m_p\\approx1.438M_\\odot$, $m_c\\approx1.390M_\\odot$ and report agreement ratio $\\dot P_b^{\\rm obs,corr}/\\dot P_b^{\\rm GR}$ with uncertainties."
+  },
+  "definitions": [
+    "Enhancement factor $f(e)$."
+  ],
+  "assumptions": [
+    "Point masses; quadrupole radiation."
+  ],
+  "physical_interpretation": "The first evidence for gravitational radiation.",
+  "references": [
+    {
+      "citation": "P. C. Peters and J. Mathews, Gravitational radiation from point masses in a Keplerian orbit, Phys. Rev. 131 (1963) 435",
+      "doi": "10.1103/PhysRev.131.435",
+      "role": "original"
+    },
+    {
+      "citation": "R. A. Hulse and J. H. Taylor, Discovery of a pulsar in a binary system, Astrophys. J. Lett. 195 (1975) L51",
+      "doi": "10.1086/181708",
+      "role": "original"
+    },
+    {
+      "citation": "J. M. Weisberg and Y. Huang, Relativistic measurements from timing the binary pulsar PSR B1913+16, Astrophys. J. 829 (2016) 55",
+      "arxiv": "1606.02744",
+      "role": "status",
+      "arxiv_title": "Relativistic Measurements from Timing the Binary Pulsar PSR B1913+16"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Agreement at the 0.2–0.3\\% level after Galactic correction."
+  ],
+  "known_limitations": [
+    "Galactic potential correction dominates uncertainty."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-055",
+    "OU-ASTRO-133"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a classic confirmation of general relativity's radiative sector; benchmark only.",
+  "points": {
+    "value": 10,
+    "rationale": "Standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

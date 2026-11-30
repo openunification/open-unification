@@ -1,0 +1,79 @@
+{
+  "id": "OU-MP-092",
+  "title": "Computer search for local conserved charges in random nearest-neighbour spin chains",
+  "category": "MP",
+  "classification": "D",
+  "statement": {
+    "informal": "For translation-invariant nearest-neighbour spin-1/2 and spin-1 chains, solve the linear equations [H, Q_k] = 0 for k-local conserved densities (k = 3, 4, 5, ...) symbolically or in exact arithmetic over parametrized families of Hamiltonians, map the loci where a Q_3 exists, and test whether every such locus also admits Q_4, Q_5 (the Grabowski–Mathieu conjecture), reproducing known integrable families and non-integrability results.",
+    "formal": "For $H=\\sum_ih_{i,i+1}$ with $h\\in\\operatorname{End}(\\mathbb{C}^d\\otimes\\mathbb{C}^d)$ in a parametrized family, compute $\\dim\\{q\\in\\operatorname{End}((\\mathbb{C}^d)^{\\otimes k}):[H,\\sum_i q_{i..i+k-1}]=0\\}$ modulo trivial charges for $k\\le k_{max}$, and identify parameter varieties where it is positive."
+  },
+  "definitions": [
+    "k-local conserved charge; trivial charges (functions of lower charges and identities)."
+  ],
+  "assumptions": [
+    "Commutator computed on a sufficiently long periodic or infinite chain."
+  ],
+  "physical_interpretation": "Provides systematic evidence for the integrable/non-integrable dichotomy of quantum spin chains (OU-MP-099).",
+  "references": [
+    {
+      "citation": "M. P. Grabowski, P. Mathieu, Structure of the conservation laws in quantum integrable spin chains with short range interactions, Ann. Phys. 243 (1995) 299",
+      "arxiv": "hep-th/9411045",
+      "role": "original",
+      "arxiv_title": "Structure of the conservation laws in integrable spin chains with short range interactions"
+    },
+    {
+      "citation": "N. Shiraishi, Proof of the absence of local conserved quantities in the XYZ chain with a magnetic field, EPL 128 (2019) 17002",
+      "arxiv": "1803.02637",
+      "role": "partial-result",
+      "arxiv_title": "Proof of the absence of local conserved quantities in the XYZ chain with a magnetic field"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partial searches exist (Grabowski–Mathieu; recent classification efforts); a reproducible exhaustive search is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Finite k cannot establish infinitely many charges; symbolic computations grow rapidly with d and k."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis, independently reproduced; numerical evidence is never a proof."
+  },
+  "tools": [
+    "computer algebra (Gröbner bases)",
+    "exact linear algebra",
+    "Reshetikhin condition"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-099",
+    "OU-MP-105"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: computational study of quantum integrability.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial reproducible symbolic computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

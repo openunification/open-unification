@@ -1,0 +1,97 @@
+{
+  "id": "OU-XT-022",
+  "title": "Full nonlinear bulk Einstein equations from boundary entanglement in holographic CFTs",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "In holographic conformal field theories, the entanglement first law together with the Ryu–Takayanagi formula implies the bulk linearized Einstein equations, and later work extended this to second order in perturbations around the vacuum. Derive the bulk equations to all orders (or nonperturbatively) from boundary entanglement constraints, including the conditions on the CFT (large N, sparse spectrum) under which the bulk dynamics is Einstein gravity rather than a higher-derivative theory.",
+    "formal": "For a holographic CFT$_d$ state $\\rho$ close to the vacuum, with bulk metric $g=g_{\\rm AdS}+\\epsilon h^{(1)}+\\epsilon^2h^{(2)}+\\dots$ determined by $S(\\rho_B)=\\mathrm{Area}(\\gamma_B)/4G_N$ for all balls $B$ (plus quantum corrections), show that the entanglement constraints for all balls imply $E_{ab}[g]=8\\pi G_N T^{\\rm bulk}_{ab}$ to every order in $\\epsilon$, or identify the obstruction."
+  },
+  "definitions": [
+    "Ryu–Takayanagi and quantum extremal surface formulas; relative entropy positivity; entanglement first law."
+  ],
+  "assumptions": [
+    "Holographic CFT with a classical Einstein dual at leading order in $1/N$; perturbations around the vacuum; ball-shaped regions."
+  ],
+  "physical_interpretation": "Would show that, within AdS/CFT, Einstein’s equations are equivalent to properties of boundary quantum entanglement — a precise form of emergent gravity.",
+  "references": [
+    {
+      "citation": "N. Lashkari, M. B. McDermott, M. Van Raamsdonk, Gravitational dynamics from entanglement \"thermodynamics\", JHEP 04 (2014) 195",
+      "arxiv": "1308.3716",
+      "role": "original",
+      "arxiv_title": "Gravitational Dynamics From Entanglement \"Thermodynamics\""
+    },
+    {
+      "citation": "T. Faulkner, M. Guica, T. Hartman, R. C. Myers, M. Van Raamsdonk, Gravitation from entanglement in holographic CFTs, JHEP 03 (2014) 051",
+      "arxiv": "1312.7856",
+      "role": "original",
+      "arxiv_title": "Gravitation from Entanglement in Holographic CFTs"
+    },
+    {
+      "citation": "T. Faulkner, F. M. Haehl, E. Hijano, O. Parrikar, C. Rabideau, M. Van Raamsdonk, Nonlinear gravity from entanglement in conformal field theories, JHEP 08 (2017) 057",
+      "arxiv": "1705.03026",
+      "role": "partial-result",
+      "arxiv_title": "Nonlinear Gravity from Entanglement in Conformal Field Theories"
+    },
+    {
+      "citation": "B. Swingle, M. Van Raamsdonk, Universality of gravity from entanglement",
+      "arxiv": "1405.2933",
+      "role": "partial-result",
+      "arxiv_title": "Universality of Gravity from Entanglement"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Linear order established; second order derived for perturbations around the vacuum. All-orders or nonperturbative derivation open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linearized Einstein equations from the first law of entanglement for balls (2013).",
+    "Second-order bulk equations from CFT entanglement (Faulkner et al. 2017)."
+  ],
+  "known_limitations": [
+    "Restricted to holographic CFTs and to perturbations around the AdS vacuum; ball-shaped regions only probe part of the bulk."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Analytic derivation, possibly with symbolic checks, and expert review."
+  },
+  "tools": [
+    "holographic entanglement",
+    "perturbation theory",
+    "covariant phase space"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-020",
+    "OU-XT-023",
+    "OU-STR-001",
+    "OU-STR-016"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "A controlled setting in which gravitational dynamics provably follows from quantum entanglement; it does not by itself extend beyond AdS.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem with clear next order."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

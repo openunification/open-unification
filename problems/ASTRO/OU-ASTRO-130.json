@@ -1,0 +1,83 @@
+{
+  "id": "OU-ASTRO-130",
+  "title": "Continuous gravitational waves from rotating neutron stars and the maximum ellipticity of crusts",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the maximum non-axisymmetric deformation (ellipticity) that neutron-star crusts or magnetic fields can sustain, the realistic ellipticities of millisecond pulsars and accreting neutron stars, and whether gravitational-wave torques limit the spin of accreting neutron stars, in light of increasingly stringent continuous-wave upper limits.",
+    "formal": "Compute $\\epsilon_{\\max}$ from elastic breaking strain $\\sigma_{\\rm br}$ and shear modulus profiles, $\\epsilon_{\\max}\\propto\\sigma_{\\rm br}\\int\\mu\\,dV$, and test whether mountain formation and torque balance $\\frac{32G}{5c^5}I^2\\epsilon^2\\Omega^5 \\approx \\dot M\\sqrt{GMR}$ can explain the observed spin cutoff near 700 Hz of accreting millisecond pulsars; compare with upper limits $h_0<h_0^{\\rm UL}$ and the spin-down limit."
+  },
+  "definitions": [
+    "Ellipticity $\\epsilon = (I_{xx}-I_{yy})/I_{zz}$.",
+    "Breaking strain $\\sigma_{\\rm br}\\approx0.1$ (from molecular dynamics)."
+  ],
+  "assumptions": [
+    "Elastic crust; GR or Newtonian perturbations."
+  ],
+  "physical_interpretation": "Continuous waves would give a new probe of neutron-star structure.",
+  "references": [
+    {
+      "citation": "G. Ushomirsky, C. Cutler, L. Bildsten, Deformations of accreting neutron star crusts and gravitational wave emission, Mon. Not. R. Astron. Soc. 319 (2000) 902",
+      "arxiv": "astro-ph/0001136",
+      "role": "original",
+      "arxiv_title": "Deformations of Accreting Neutron Star Crusts and Gravitational Wave Emission"
+    },
+    {
+      "citation": "K. Riles, Searches for continuous-wave gravitational radiation, Living Rev. Relativ. 26 (2023) 3",
+      "arxiv": "2206.06447",
+      "role": "review",
+      "arxiv_title": "Searches for Continuous-Wave Gravitational Radiation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; no detection; upper limits below $10^{-8}$ ellipticity for some nearby pulsars. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Maximum crust ellipticity estimates $\\sim10^{-6}$–$10^{-5}$."
+  ],
+  "known_limitations": [
+    "Realistic mountain-building processes uncertain."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "elasticity theory",
+    "CW searches"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-021",
+    "OU-ASTRO-125"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: probes dense-matter properties.",
+  "points": {
+    "value": 450,
+    "rationale": "Subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

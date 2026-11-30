@@ -1,0 +1,74 @@
+{
+  "id": "OU-STR-071",
+  "title": "Reproduce numerical modular bootstrap bounds on the 2D CFT spectral gap",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the linear-programming (or semidefinite) modular bootstrap for the torus partition function of unitary 2D CFTs with Virasoro symmetry and reproduce published upper bounds on the scalar and spin-independent gap $\\Delta_{\\rm gap}(c)$ for $1<c\\le 30$ and as far as feasible at larger $c$, with convergence in derivative order documented.",
+    "formal": "Find linear functionals $\\alpha=\\sum_{m+n\\le\\Lambda}a_{mn}\\partial_\\tau^m\\partial_{\\bar\\tau}^n|_{\\tau=i}$ acting on $\\Phi_{h,\\bar h}=\\chi_h\\bar\\chi_{\\bar h}-(\\tau\\to-1/\\tau)$ (reduced characters) with $\\alpha[\\Phi_{\\rm vac}]>0$ and $\\alpha[\\Phi_{h,\\bar h}]\\ge0$ for $h+\\bar h\\ge\\Delta^*$, minimizing $\\Delta^*$; tabulate $\\Delta^*(c,\\Lambda)$."
+  },
+  "definitions": [
+    "Reduced Virasoro characters; linear-programming bootstrap."
+  ],
+  "assumptions": [
+    "Unitary modular-invariant CFTs with $c>1$."
+  ],
+  "physical_interpretation": "Provides verified numerical constraints relevant to 3D gravity.",
+  "references": [
+    {
+      "citation": "S. Collier, Y.-H. Lin, X. Yin, Modular bootstrap revisited, JHEP 09 (2018) 061",
+      "arxiv": "1608.06241",
+      "role": "original",
+      "arxiv_title": "Modular Bootstrap Revisited"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Published bounds exist; the task is independent reproduction (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published bounds at a range of $c$."
+  ],
+  "known_limitations": [
+    "Numerical bounds depend on truncation $\\Lambda$; extrapolation must be documented. Numerical evidence is never a proof."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code and tables with convergence study."
+  },
+  "tools": [
+    "SDPB or LP solvers",
+    "mpmath",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-070",
+    "OU-STR-068"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: reproducible computational evidence on a string-theoretic question; numerical results are not proofs.",
+  "points": {
+    "value": 150,
+    "rationale": "Reproducible computational objective with published targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-FLU-023",
+  "title": "Formalize Kelvin's circulation theorem and Helmholtz vortex-line transport for smooth Euler flows",
+  "category": "FLU",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that for smooth solutions of the incompressible Euler equations the circulation around any material loop is constant in time, and that vortex lines are transported by the flow (Cauchy formula $\\omega(X(a,t),t)=\\nabla_aX\\,\\omega_0(a)$).",
+    "formal": "For smooth $u$ solving Euler with flow map $X$, $\\frac{d}{dt}\\oint_{X(\\gamma,t)}u\\cdot dl=0$ for every closed curve $\\gamma$, and $\\omega(X(a,t),t)=\\nabla_aX(a,t)\\,\\omega_0(a)$."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Smooth solutions on $\\mathbb{R}^3$ or $\\mathbb{T}^3$; barotropic or incompressible fluid."
+  ],
+  "physical_interpretation": "Underlies the conservation of vortex topology in ideal fluids.",
+  "references": [
+    {
+      "citation": "A. J. Majda, A. L. Bertozzi, Vorticity and Incompressible Flow (Cambridge University Press, 2002)",
+      "doi": "10.1017/CBO9780511613203",
+      "role": "background"
+    },
+    {
+      "citation": "H. K. Moffatt, The degree of knottedness of tangled vortex lines, J. Fluid Mech. 35 (1969) 117–129",
+      "doi": "10.1017/S0022112069000991",
+      "role": "background"
+    },
+    {
+      "citation": "C. Bardos, E. S. Titi, Mathematics and turbulence: where do we stand?, J. Turbul. (2013)",
+      "arxiv": "1301.0273",
+      "role": "background",
+      "arxiv_title": "Mathematics and Turbulence: where do we stand?"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Helmholtz 1858; Kelvin 1869; Cauchy)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Needs flow maps of smooth vector fields and line integrals; partly available in Mathlib."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof against the pinned Mathlib, or, until definitions exist, a structured formal statement with a dependency map reviewed by experts."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-034"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of classical mechanics of continua.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary established results; good Lean candidates."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

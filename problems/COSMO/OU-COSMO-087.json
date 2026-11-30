@@ -1,0 +1,81 @@
+{
+  "id": "OU-COSMO-087",
+  "title": "Formalize Hawking's cosmological singularity theorem",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the globally hyperbolic version of Hawking's cosmological singularity theorem: if a globally hyperbolic spacetime satisfies the timelike convergence condition R_ab T^a T^b ≥ 0 and has a Cauchy surface Σ on which the mean curvature (expansion of the future-directed normal congruence) satisfies θ ≥ C > 0, then every past-directed timelike curve from Σ has length at most 3/C. So the spacetime is past timelike geodesically incomplete.",
+    "formal": "Let $(M,g)$ be a smooth, time-oriented, globally hyperbolic Lorentzian 4-manifold with $R_{ab}T^aT^b\\ge0$ for all timelike $T$, and $\\Sigma$ a smooth spacelike Cauchy surface whose future-directed unit normal congruence has expansion $\\theta\\ge C>0$ on $\\Sigma$. Prove that every past-directed timelike curve starting on $\\Sigma$ has proper length $\\le3/C$."
+  },
+  "definitions": [
+    "Timelike convergence condition (strong energy condition via the Einstein equation)."
+  ],
+  "assumptions": [
+    "Smooth metric; global hyperbolicity."
+  ],
+  "physical_interpretation": "The rigorous statement that an expanding universe with ordinary matter began at a singularity (OU-COSMO-024).",
+  "references": [
+    {
+      "citation": "S. W. Hawking, R. Penrose, The singularities of gravitational collapse and cosmology, Proc. R. Soc. Lond. A 314 (1970) 529",
+      "doi": "10.1098/rspa.1970.0021",
+      "role": "original"
+    },
+    {
+      "citation": "J. M. M. Senovilla, D. Garfinkle, The 1965 Penrose singularity theorem, Class. Quant. Grav. 32 (2015) 124008",
+      "arxiv": "1410.5226",
+      "role": "review",
+      "arxiv_title": "The 1965 Penrose singularity theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "FLRW special case: OU-COSMO-078."
+  ],
+  "known_limitations": [
+    "Requires Lorentzian geometry not present in Mathlib (Raychaudhuri equation, conjugate points, existence of maximal curves)."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 formalization with new Lorentzian-geometry definitions; may share infrastructure with OU-GR-028."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib differential geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-028",
+    "OU-COSMO-078",
+    "OU-COSMO-024",
+    "OU-COSMO-051"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Formal infrastructure for singularity theorems, which mark the breakdown of classical GR that quantum gravity must address.",
+  "points": {
+    "value": 100,
+    "rationale": "Large formalization of an established theorem; upper end of class C range."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

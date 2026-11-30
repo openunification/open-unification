@@ -1,0 +1,91 @@
+{
+  "id": "OU-ASTRO-004",
+  "title": "Impact of fast neutrino flavor conversions on supernova dynamics and nucleosynthesis",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether collective neutrino flavor conversions driven by angular crossings in the electron-lepton-number distribution (fast flavor instabilities) occur in realistic supernova cores, and quantify their effect on neutrino heating, shock revival, the neutrino signal and nucleosynthesis.",
+    "formal": "For the neutrino density matrices $\\rho_{\\mathbf{p}}(t,\\mathbf{x})$ obeying $(\\partial_t + \\hat{\\mathbf{p}}\\cdot\\nabla)\\rho_{\\mathbf{p}} = -i[H_{\\rm vac}+H_{\\rm mat}+H_{\\nu\\nu}[\\rho],\\rho_{\\mathbf{p}}] + \\mathcal{C}[\\rho]$, with $H_{\\nu\\nu}\\propto \\sqrt{2}G_F\\int d^3q\\,(1-\\hat{\\mathbf{p}}\\cdot\\hat{\\mathbf{q}})(\\rho_{\\mathbf{q}}-\\bar\\rho_{\\mathbf{q}})$, determine where the electron-lepton-number angular distribution has crossings and the nonlinear asymptotic state of the instability, and couple the result consistently to hydrodynamics."
+  },
+  "definitions": [
+    "Fast flavor instability: instability with growth rate of order $\\sqrt{2}G_F n_\\nu$, independent of vacuum mixing, triggered by angular crossings."
+  ],
+  "assumptions": [
+    "Three-flavor Standard Model neutrinos; mean-field (quantum kinetic) description."
+  ],
+  "physical_interpretation": "Flavor conversion can redistribute energy between neutrino species and alter heating, the neutron-to-proton ratio of ejecta and the detectable signal of a nearby supernova.",
+  "references": [
+    {
+      "citation": "I. Tamborra and S. Shalgar, New developments in flavor evolution of a dense neutrino gas, Ann. Rev. Nucl. Part. Sci. 71 (2021) 165",
+      "arxiv": "2011.01948",
+      "role": "review",
+      "arxiv_title": "New Developments in Flavor Evolution of a Dense Neutrino Gas"
+    },
+    {
+      "citation": "H. Duan, G. M. Fuller, Y.-Z. Qian, Collective neutrino oscillations, Ann. Rev. Nucl. Part. Sci. 60 (2010) 569",
+      "arxiv": "1001.2799",
+      "role": "review",
+      "arxiv_title": "Collective Neutrino Oscillations"
+    },
+    {
+      "citation": "A. Mirizzi et al., Supernova neutrinos: production, oscillations and detection, Riv. Nuovo Cim. 39 (2016) 1",
+      "arxiv": "1508.00785",
+      "role": "review",
+      "arxiv_title": "Supernova Neutrinos: Production, Oscillations and Detection"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Angular crossings appear in many simulations; the nonlinear saturated state and its dynamical impact are actively studied with subgrid prescriptions, without consensus. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear stability criteria for fast modes established.",
+    "Local box simulations show rapid approximate flavor equilibration in some configurations."
+  ],
+  "known_limitations": [
+    "Scale separation (centimetres versus hundreds of kilometres) prevents direct coupling in global simulations.",
+    "Beyond-mean-field effects are not well understood."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "quantum kinetic equations",
+    "linear stability",
+    "multi-scale simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-001",
+    "OU-ASTRO-016"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: involves the many-body dynamics of Standard Model neutrinos; important for using supernovae to test neutrino properties, not for unification itself.",
+  "points": {
+    "value": 700,
+    "rationale": "Sharp open subproblem with clear equations; nonlinear regime unresolved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

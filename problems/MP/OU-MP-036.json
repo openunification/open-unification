@@ -1,0 +1,81 @@
+{
+  "id": "OU-MP-036",
+  "title": "Hausdorff dimension of the spectrum of the critical almost Mathieu operator",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the Hausdorff dimension of the spectrum of the critical (λ = 1) almost Mathieu operator for irrational frequencies, e.g. the golden mean. It is known to have Lebesgue measure zero and, for all irrational α, dimension at most 1/2 (Jitomirskaya–Krasovsky); numerics suggest a value slightly below 1/2 for the golden mean. Decide whether the dimension is strictly less than 1/2 and whether it depends on α.",
+    "formal": "For $\\Sigma_{\\alpha}=\\sigma(H_{1,\\alpha,\\theta})$, compute or bound $\\dim_H\\Sigma_\\alpha$; in particular decide whether $\\dim_H\\Sigma_{(\\sqrt5-1)/2}<1/2$."
+  },
+  "definitions": [
+    "Hausdorff dimension."
+  ],
+  "assumptions": [
+    "Critical coupling λ = 1."
+  ],
+  "physical_interpretation": "The critical Harper model governs a metal–insulator transition in quasi-periodic systems; fractal dimensions of the spectrum relate to anomalous transport exponents.",
+  "references": [
+    {
+      "citation": "S. Jitomirskaya, I. Krasovsky, Critical almost Mathieu operator: hidden singularity, gap continuity, and the Hausdorff dimension of the spectrum",
+      "arxiv": "1909.04429",
+      "role": "partial-result",
+      "arxiv_title": "Critical almost Mathieu operator: hidden singularity, gap continuity, and the Hausdorff dimension of the spectrum"
+    },
+    {
+      "citation": "A. Avila, S. Jitomirskaya, The Ten Martini Problem, Ann. of Math. 170 (2009) 303",
+      "arxiv": "math/0503363",
+      "role": "original",
+      "arxiv_title": "The Ten Martini Problem"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Upper bound 1/2 for all irrational α (Jitomirskaya–Krasovsky); dimension zero for some Liouville α (Last–Shamis); numerics around 0.498 for the golden mean (Wilkinson–Austin). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Zero measure for all irrational α at criticality (Last; Avila–Krikorian).",
+    "Dimension ≤ 1/2 (Jitomirskaya–Krasovsky)."
+  ],
+  "known_limitations": [
+    "Renormalization approaches (Helffer–Sjöstrand) cover only some frequencies."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "Chambers formula",
+    "renormalization",
+    "continued fractions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-034",
+    "OU-MP-035"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: fractal spectral theory of quasi-periodic systems.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise quantitative open question."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

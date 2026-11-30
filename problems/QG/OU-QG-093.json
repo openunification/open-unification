@@ -1,0 +1,95 @@
+{
+  "id": "OU-QG-093",
+  "title": "Algebras of observables for gravitational subregions beyond the G → 0 limit",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "In quantum field theory, local regions carry type III von Neumann algebras without a well-defined entropy. Recent work shows that including gravitational constraints at leading order in G (via an observer or boundary Hamiltonian, through a crossed-product construction) yields type II algebras with well-defined traces. Determine whether this construction extends beyond leading order in G and to general subregions in non-holographic settings, and what replaces the local algebra non-perturbatively; relate the outcome to edge-mode (extended Hilbert space) constructions of gravitational subsystems.",
+    "formal": "For a subregion $\\mathcal R$ with QFT algebra $\\mathcal A_{\\mathcal R}$ (type III$_1$) and modular Hamiltonian $K$, the leading-order gravitational algebra is $\\mathcal A_{\\mathcal R}\\rtimes_\\sigma\\mathbb{R}$ (type II). Determine whether a well-defined algebra $\\mathcal A_{\\mathcal R}^{(G)}$ exists to all orders in $G$ with a semifinite trace, and characterize it for generic subregions without Killing symmetry."
+  },
+  "definitions": [
+    "Crossed product of a von Neumann algebra by its modular flow; type II$_1$/II$_\\infty$ factors.",
+    "Edge modes: boundary degrees of freedom required for gauge-invariant factorization of Hilbert spaces."
+  ],
+  "assumptions": [
+    "Perturbative quantum gravity; presence of an observer or asymptotic boundary in some constructions."
+  ],
+  "physical_interpretation": "Defines subsystems in quantum gravity, which is needed to formulate locality and entanglement statements precisely. Entropy and information-paradox applications belong to BHQI.",
+  "references": [
+    {
+      "citation": "W. Donnelly and L. Freidel, Local subsystems in gauge theory and gravity, JHEP 09 (2016) 102",
+      "arxiv": "1601.04744",
+      "role": "original",
+      "arxiv_title": "Local subsystems in gauge theory and gravity"
+    },
+    {
+      "citation": "E. Witten, Gravity and the crossed product, JHEP 10 (2022) 008",
+      "arxiv": "2112.12828",
+      "role": "partial-result",
+      "arxiv_title": "Gravity and the Crossed Product"
+    },
+    {
+      "citation": "V. Chandrasekaran, R. Longo, G. Penington, E. Witten, An algebra of observables for de Sitter space, JHEP 02 (2023) 082",
+      "arxiv": "2206.10780",
+      "role": "partial-result",
+      "arxiv_title": "An Algebra of Observables for de Sitter Space"
+    },
+    {
+      "citation": "K. Jensen, J. Sorce, A. Speranza, Generalized entropy for general subregions in quantum gravity, JHEP 12 (2023) 020",
+      "arxiv": "2306.01837",
+      "role": "partial-result",
+      "arxiv_title": "Generalized entropy for general subregions in quantum gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Leading-order constructions exist for horizons and general subregions under assumptions; higher-order and nonperturbative structure is unknown. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Type II algebras for static patch, black-hole exteriors and some general subregions at leading order."
+  ],
+  "known_limitations": [
+    "Reliance on observers or boundaries; perturbative in G."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous operator-algebraic construction, subject to expert review."
+  },
+  "tools": [
+    "von Neumann algebras",
+    "modular theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-088",
+    "OU-BHQI-016",
+    "OU-QFT-017"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-FOUND",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Clarifies the kinematic structure of quantum gravity; indirect bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Active precise subproblem; boundary with BHQI noted."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

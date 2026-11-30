@@ -1,0 +1,88 @@
+{
+  "id": "OU-GAUGE-064",
+  "title": "Gauge-invariant description of the electroweak spectrum (Fröhlich–Morchio–Strocchi mechanism)",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish nonperturbatively that the physical (gauge-invariant, composite) spectrum of the SU(2) Higgs sector of the electroweak theory coincides with the elementary W, Z and Higgs spectrum predicted by perturbation theory in a fixed gauge, as argued by Fröhlich, Morchio and Strocchi, and determine for which gauge groups and Higgs representations (e.g. grand-unified theories) the gauge-invariant spectrum differs qualitatively from the gauge-fixed perturbative one.",
+    "formal": "For lattice $SU(2)$ gauge theory with a fundamental Higgs doublet in the Higgs region, let $O_{1^-}^{a,\\mu}=\\operatorname{tr}(\\tau^a\\Phi^\\dagger D^\\mu\\Phi)$ and $O_{0^+}=\\Phi^\\dagger\\Phi$. Show that the masses extracted from their gauge-invariant correlators agree to leading order in the FMS expansion $\\Phi=v+\\varphi$ with the perturbative $m_W$ and $m_H$, and determine, for general $(G,R_{\\rm Higgs})$, the mapping between gauge-invariant multiplets (under global custodial symmetry) and elementary fields."
+  },
+  "definitions": [
+    "FMS mechanism: expansion of gauge-invariant composite operators around the Higgs vacuum expectation value in a fixed gauge, relating composite and elementary propagators.",
+    "Elitzur theorem: local gauge symmetry cannot break spontaneously; \"Higgs vacuum expectation value\" is a gauge-fixed notion."
+  ],
+  "assumptions": [
+    "Lattice regularization of the bosonic sector; inclusion of chiral fermions is beyond current methods (OU-GAUGE-046)."
+  ],
+  "physical_interpretation": "Clarifies what the Brout–Englert–Higgs mechanism means nonperturbatively and could predict deviations from naive perturbative spectra in extended Higgs sectors and GUTs.",
+  "references": [
+    {
+      "citation": "J. Fröhlich, G. Morchio, F. Strocchi, Higgs phenomenon without symmetry breaking order parameter, Nucl. Phys. B 190 (1981) 553",
+      "doi": "10.1016/0550-3213(81)90448-X",
+      "role": "original"
+    },
+    {
+      "citation": "A. Maas, Brout-Englert-Higgs physics: From foundations to phenomenology, Prog. Part. Nucl. Phys. 106 (2019) 132",
+      "arxiv": "1712.04721",
+      "role": "review",
+      "arxiv_title": "Brout-Englert-Higgs physics: From foundations to phenomenology"
+    },
+    {
+      "citation": "S. Elitzur, Impossibility of spontaneously breaking local symmetries, Phys. Rev. D 12 (1975) 3978",
+      "doi": "10.1103/PhysRevD.12.3978",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Lattice studies of the SU(2)–Higgs model confirm the FMS predictions for the Standard Model-like case; for theories where the gauge group differs from the custodial structure (e.g. SU(3) with a fundamental Higgs, some GUTs) lattice results indicate a different gauge-invariant spectrum than naive perturbation theory, but a general proof and classification are lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lattice confirmation of FMS in SU(2)–Higgs theory.",
+    "Group-theoretic FMS analyses of GUT-like models."
+  ],
+  "known_limitations": [
+    "Gauge-invariant composite operators require nonperturbative or carefully reorganized perturbative treatment."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "lattice gauge theory",
+    "group theory",
+    "perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-003",
+    "OU-GAUGE-073",
+    "OU-GAUGE-074"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Affects how extended Higgs sectors and grand-unified models should be analysed nonperturbatively; indirect relevance to unification.",
+  "points": {
+    "value": 350,
+    "rationale": "Concrete subproblem with partial confirmation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "OU-AMO-013",
+  "title": "Nuclear Schiff moments of diamagnetic atoms with controlled nuclear-structure uncertainty",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Compute the nuclear Schiff moments of ¹⁹⁹Hg, ¹²⁹Xe, ²²⁵Ra and other diamagnetic EDM systems in terms of CP-odd pion–nucleon couplings and the QCD θ parameter with uncertainties below a factor of two, including octupole-enhanced nuclei, so that atomic EDM bounds can be translated reliably into hadronic CP-violation bounds.",
+    "formal": "Determine coefficients $a_i$ in $S = \\sum_{i=0,1,2} a_i\\, g\\,\\bar g_\\pi^{(i)}$ (and their uncertainties) for each nucleus, where $\\bar g^{(i)}_\\pi$ are isoscalar, isovector and isotensor CP-odd pion–nucleon couplings."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Atomic EDMs of closed-shell atoms are dominated by the Schiff moment, which encodes hadronic CP violation.",
+  "references": [
+    {
+      "citation": "J. Engel, M. J. Ramsey-Musolf, U. van Kolck, Electric dipole moments of nucleons, nuclei, and atoms: the Standard Model and beyond, Prog. Part. Nucl. Phys. 71, 21 (2013)",
+      "arxiv": "1303.2371",
+      "role": "review",
+      "arxiv_title": "Electric Dipole Moments of Nucleons, Nuclei, and Atoms: The Standard Model and Beyond"
+    },
+    {
+      "citation": "T. E. Chupp, P. Fierlinger, M. J. Ramsey-Musolf, J. T. Singh, Electric dipole moments of atoms, molecules, nuclei, and particles, Rev. Mod. Phys. 91, 015001 (2019)",
+      "arxiv": "1710.02504",
+      "role": "review",
+      "arxiv_title": "Electric Dipole Moments of the Atoms, Molecules, Nuclei and Particles"
+    },
+    {
+      "citation": "B. Graner, Y. Chen, E. G. Lindahl, B. R. Heckel, Reduced limit on the permanent electric dipole moment of ¹⁹⁹Hg, Phys. Rev. Lett. 116, 161601 (2016)",
+      "arxiv": "1601.04339",
+      "role": "status",
+      "arxiv_title": "Reduced Limit on the Permanent Electric Dipole Moment of $^{199}$Hg"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Different nuclear methods give Schiff-moment coefficients for ¹⁹⁹Hg differing by factors of several and even in sign for some couplings. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Spin–isospin structure of the CP-odd interaction is sensitive to many-body correlations."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "nuclear density functional theory",
+    "shell model",
+    "relativistic atomic theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-009",
+    "OU-PHEN-027"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: bears on the strong CP problem bounds and on new CP-violating sources.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise theory subproblem limiting EDM interpretation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

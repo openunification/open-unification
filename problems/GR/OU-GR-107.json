@@ -1,0 +1,89 @@
+{
+  "id": "OU-GR-107",
+  "title": "The Burnett conjecture on high-frequency limits of vacuum spacetimes",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Burnett conjectured that if a sequence of vacuum metrics converges uniformly (with first derivatives converging weakly but not strongly) to a limit metric, then the limit solves the Einstein equations coupled to massless Vlasov matter (an effective null dust), describing the averaged back-reaction of high-frequency gravitational waves; and conversely that every Einstein–massless Vlasov solution arises in this way. Prove the conjecture outside the symmetry classes where it is known.",
+    "formal": "Let $g_n$ be smooth solutions of $\\mathrm{Ric}(g_n)=0$ on $\\mathcal{M}$ with $g_n\\to g_0$ in $C^0_{\\rm loc}$, $\\partial g_n\\rightharpoonup\\partial g_0$ weakly in $L^2_{\\rm loc}$ (with uniform $L^\\infty$ bounds). Conjecture: there is a nonnegative measure $d\\nu$ on the null bundle such that $(g_0,d\\nu)$ solves the Einstein–massless Vlasov system; and the converse realization statement holds for (suitably generic) Einstein–massless Vlasov solutions."
+  },
+  "definitions": [
+    "High-frequency limit: a weak limit of rapidly oscillating solutions, in which quadratic terms in derivatives produce effective stress-energy.",
+    "Massless Vlasov matter: collisionless particles moving on null geodesics."
+  ],
+  "assumptions": [
+    "Vacuum sequences with uniform bounds; four dimensions."
+  ],
+  "physical_interpretation": "Formalizes the Isaacson effective stress-energy of gravitational waves and the question of whether small-scale inhomogeneities can mimic matter on large scales (cosmological back-reaction).",
+  "references": [
+    {
+      "citation": "G. A. Burnett, The high-frequency limit in general relativity, J. Math. Phys. 30 (1989) 90",
+      "doi": "10.1063/1.528594",
+      "role": "original"
+    },
+    {
+      "citation": "C. Huneau, J. Luk, High-frequency backreaction for the Einstein equations under polarized U(1)-symmetry, Duke Math. J. 167 (2018) 3315",
+      "arxiv": "1706.09501",
+      "role": "partial-result",
+      "arxiv_title": "High-frequency backreaction for the Einstein equations under polarized $\\mathbb U(1)$ symmetry"
+    },
+    {
+      "citation": "S. R. Green, R. M. Wald, A new framework for analyzing the effects of small scale inhomogeneities in cosmology, Phys. Rev. D 83 (2011) 084020",
+      "arxiv": "1011.4920",
+      "role": "background",
+      "arxiv_title": "A new framework for analyzing the effects of small scale inhomogeneities in cosmology"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Proved in U(1)-polarized symmetry for specific constructions (Huneau–Luk) and in further symmetry classes and for the converse direction in special settings by Luk–Rodnianski and others (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Huneau–Luk (2018): construction of high-frequency vacuum sequences with null-dust limits in polarized U(1) symmetry.",
+    "Green–Wald (2011): framework showing that, under assumptions, back-reaction of small-scale inhomogeneities is traceless and satisfies the weak energy condition.",
+    "Luk–Rodnianski: results on the high-frequency limit in generalized wave gauge and in symmetry classes (as reported)."
+  ],
+  "known_limitations": [
+    "General sequences may concentrate (not just oscillate), which the conjecture must exclude by hypotheses."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "compensated compactness",
+    "microlocal defect measures",
+    "geometric optics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-108",
+    "OU-COSMO-001"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: concerns whether nonlinear gravitational dynamics on small scales can act as effective matter on large scales; relevant to debates on cosmological back-reaction, not to unification directly.",
+  "points": {
+    "value": 700,
+    "rationale": "Recognized conjecture with partial results in symmetry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

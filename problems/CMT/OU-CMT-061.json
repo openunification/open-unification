@@ -1,0 +1,88 @@
+{
+  "id": "OU-CMT-061",
+  "title": "Stability of many-body localization in two and more dimensions",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether many-body localization can exist in dimensions $d\\ge 2$ (or with power-law interactions), given the avalanche argument that rare thermal regions can thermalize an arbitrarily large localized surrounding in higher dimensions, and reconcile this with long-lived non-ergodic dynamics observed in two-dimensional experiments.",
+    "formal": "Prove or refute that for $d\\ge 2$ and any finite disorder strength, a rare ergodic bubble of linear size $\\ell$ thermalizes a region of size growing without bound, so that a short-range disordered lattice system has no MBL phase at infinite time."
+  },
+  "definitions": [
+    "Avalanche: runaway thermalization seeded by a rare locally thermal region."
+  ],
+  "assumptions": [
+    "Short-range interactions; i.i.d. disorder."
+  ],
+  "physical_interpretation": "Clarifies whether MBL is restricted to one dimension and what timescales govern experiments.",
+  "references": [
+    {
+      "citation": "W. De Roeck, F. Huveneers, Stability and instability towards delocalization in many-body localization systems, Phys. Rev. B 95 (2017) 155129",
+      "arxiv": "1608.01815",
+      "role": "original",
+      "arxiv_title": "Stability and instability towards delocalization in MBL systems"
+    },
+    {
+      "citation": "T. Thiery, F. Huveneers, M. Müller, W. De Roeck, Many-body delocalization as a quantum avalanche, Phys. Rev. Lett. 121 (2018) 140601",
+      "arxiv": "1706.09338",
+      "role": "partial-result",
+      "arxiv_title": "Many-body delocalization as a quantum avalanche"
+    },
+    {
+      "citation": "J.-y. Choi et al., Exploring the many-body localization transition in two dimensions, Science 352 (2016) 1547",
+      "arxiv": "1604.04178",
+      "role": "partial-result",
+      "arxiv_title": "Exploring the many-body localization transition in two dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; the avalanche argument is widely accepted heuristically, implying asymptotic delocalization in $d\\ge 2$, but no proof exists and experiments see slow dynamics on accessible time scales. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Heuristic and numerical support for avalanche instability."
+  ],
+  "known_limitations": [
+    "Time scales for delocalization can be astronomically long."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1,
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "avalanche models",
+    "quantum simulators",
+    "rigorous analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-060"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: concerns thermalization in isolated quantum systems; no bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

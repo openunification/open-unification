@@ -1,0 +1,89 @@
+{
+  "id": "OU-STR-061",
+  "title": "Quantum fate of the w_{1+∞} celestial symmetry of gravity",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Tree-level gravitational soft theorems organize into a $w_{1+\\infty}$ algebra acting on the celestial sphere. Determine whether this symmetry (or a deformation of it) persists in the full quantum theory of gravity in asymptotically flat space, beyond the self-dual sector where it is known to be perturbatively exact up to a one-loop deformation, and how loop corrections and infrared divergences modify it.",
+    "formal": "Compute the algebra of soft graviton charges $\\{q^p_m\\}$ including loop-level corrections to collinear splitting functions, and determine whether the commutators close on a deformation of $[w^p_m,w^q_n]=(m(q-1)-n(p-1))w^{p+q-2}_{m+n}$ in Einstein gravity coupled to matter."
+  },
+  "definitions": [
+    "$w_{1+\\infty}$: wedge algebra of area-preserving diffeomorphisms of the plane, appearing as symmetry of tree-level celestial OPEs."
+  ],
+  "assumptions": [
+    "Perturbative gravity in asymptotically flat 4D spacetime."
+  ],
+  "physical_interpretation": "Infinite-dimensional symmetries would strongly constrain flat-space quantum gravity, analogous to Virasoro in 2D CFT.",
+  "references": [
+    {
+      "citation": "A. Guevara, E. Himwich, M. Pate, A. Strominger, Holographic symmetry algebras for gauge theory and gravity, JHEP 11 (2021) 152",
+      "arxiv": "2103.03961",
+      "role": "original",
+      "arxiv_title": "Holographic Symmetry Algebras for Gauge Theory and Gravity"
+    },
+    {
+      "citation": "A. Strominger, w(1+infinity) and the celestial sphere",
+      "arxiv": "2105.14346",
+      "role": "original",
+      "arxiv_title": "w(1+infinity) and the Celestial Sphere"
+    },
+    {
+      "citation": "A. Ball, S. A. Narayanan, J. Salzer, A. Strominger, Perturbatively exact w(1+infinity) asymptotic symmetry of quantum self-dual gravity, JHEP 01 (2022) 114",
+      "arxiv": "2111.10392",
+      "role": "partial-result",
+      "arxiv_title": "Perturbatively Exact $w_{1+\\infty}$ Asymptotic Symmetry of Quantum Self-Dual Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Exactness in self-dual gravity (with a one-loop deformation) is established; the fate in Einstein gravity is unknown (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Perturbative exactness in quantum self-dual gravity.",
+    "Identification of loop-level deformations in self-dual theories via twistor methods."
+  ],
+  "known_limitations": [
+    "Infrared divergences complicate the definition of soft charges at loop level."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit loop computations and algebraic analysis, expert review."
+  },
+  "tools": [
+    "soft theorems",
+    "twistor theory",
+    "collinear limits"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-060",
+    "OU-STR-002",
+    "OU-QG-031"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise question about loop corrections to an infinite-dimensional symmetry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

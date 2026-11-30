@@ -1,0 +1,82 @@
+{
+  "id": "OU-ASTRO-008",
+  "title": "Origin of neutron-star natal kicks and spins",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the observed pulsar velocities of several hundred km/s (and their spins) arise mainly from asymmetric mass ejection (gravitational tug-boat mechanism), anisotropic neutrino emission, or binary disruption, and predict the kick distribution as a function of progenitor and explosion properties.",
+    "formal": "Derive the distribution $p(v_{\\rm kick}\\mid M_{\\rm ZAMS},\\ldots)$ from momentum conservation $M_{\\rm NS}\\mathbf{v}_{\\rm NS} = -\\int \\rho\\mathbf{v}\\,dV_{\\rm ejecta} - \\mathbf{P}_\\nu/c$ in 3D explosion models, and test it against proper-motion samples, including whether kicks correlate with ejecta asymmetries (e.g. intermediate-mass elements in remnants)."
+  },
+  "definitions": [
+    "Natal kick: velocity imparted to a neutron star at birth beyond any binary-orbital velocity."
+  ],
+  "assumptions": [
+    "Kicks assessed from proper motions with distance estimates."
+  ],
+  "physical_interpretation": "Kicks control the survival of binaries, the retention of neutron stars in globular clusters, and gravitational-wave merger rates.",
+  "references": [
+    {
+      "citation": "A. Wongwathanarat, H.-T. Janka, E. Müller, Three-dimensional neutrino-driven supernovae: neutron star kicks, spins, and asymmetric ejection of nucleosynthesis products, Astron. Astrophys. 552 (2013) A126",
+      "arxiv": "1210.8148",
+      "role": "partial-result",
+      "arxiv_title": "Three-dimensional neutrino-driven supernovae: Neutron star kicks, spins, and asymmetric ejection of nucleosynthesis products"
+    },
+    {
+      "citation": "H.-T. Janka, Explosion mechanisms of core-collapse supernovae, Ann. Rev. Nucl. Part. Sci. 62 (2012) 407",
+      "arxiv": "1206.2503",
+      "role": "review",
+      "arxiv_title": "Explosion Mechanisms of Core-Collapse Supernovae"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: hydrodynamic asymmetries in 3D simulations can produce kicks of the observed magnitude, but the full distribution and the role of neutrino anisotropy remain debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "3D simulations produce kicks of several hundred km/s from ejecta asymmetry."
+  ],
+  "known_limitations": [
+    "Observed velocity distribution is affected by selection and distance errors."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "3D hydrodynamics",
+    "astrometry",
+    "population synthesis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-001",
+    "OU-ASTRO-040"
+  ],
+  "branches": [
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: astrophysical; neutrino-driven kick models historically constrained sterile-neutrino and magnetic-moment scenarios.",
+  "points": {
+    "value": 400,
+    "rationale": "Specific subproblem with established partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

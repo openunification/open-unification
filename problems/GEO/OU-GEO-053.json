@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-053",
+  "title": "Exotic smooth structures on small simply connected 4-manifolds (CP², S²×S²)",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Gauge theory and knot surgery give infinitely many smooth structures on many simply connected 4-manifolds, and exotic structures are now known on CP^2 # k(−CP^2) for k ≥ 2. It is unknown whether CP^2, S^2×S^2, or S^4 admit exotic smooth structures, because Seiberg–Witten and Donaldson invariants of these manifolds (b^+ ≤ 1, no useful chambers) do not distinguish smooth structures. Decide whether CP^2 and S^2×S^2 admit exotic smooth structures, and whether every closed simply connected smooth 4-manifold admits infinitely many.",
+    "formal": "Determine whether there exists a smooth closed 4-manifold homeomorphic but not diffeomorphic to $\\mathbb{CP}^2$ (resp. $S^2\\times S^2$), and whether every closed simply connected smooth 4-manifold $X$ admits infinitely many pairwise non-diffeomorphic smooth structures."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Smooth structure is the arena for Lagrangian field theory on spacetime; topological quantum field theories sensitive to smooth structure (Donaldson–Witten) are the main physics-derived tools.",
+  "references": [
+    {
+      "citation": "E. Witten, Monopoles and four-manifolds, Math. Res. Lett. 1, 769 (1994)",
+      "arxiv": "hep-th/9411102",
+      "role": "original",
+      "arxiv_title": "Monopoles and Four-Manifolds"
+    },
+    {
+      "citation": "R. Fintushel and R. J. Stern, Knots, links, and 4-manifolds, Invent. Math. 134, 363 (1998)",
+      "arxiv": "dg-ga/9612014",
+      "role": "partial-result",
+      "arxiv_title": "Knots, Links, and 4-Manifolds"
+    },
+    {
+      "citation": "M. Freedman, R. Gompf, S. Morrison and K. Walker, Man and machine thinking about the smooth 4-dimensional Poincaré conjecture, Quantum Topol. 1, 171 (2010)",
+      "arxiv": "0906.5177",
+      "role": "status",
+      "arxiv_title": "Man and machine thinking about the smooth 4-dimensional Poincaré conjecture"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Exotic structures are known on CP^2#2(−CP^2) and larger (Akhmedov–Park; Fintushel–Stern and others); the minimal cases remain open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Knot surgery produces infinitely many smooth structures whenever SW invariants are non-zero.",
+    "Exotic CP^2#k(−CP^2) for small k via rational blowdowns and Luttinger surgery."
+  ],
+  "known_limitations": [
+    "Invariants for b^+ = 0 or 1 with small b^- are weak or vanish."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Seiberg–Witten theory",
+    "Heegaard Floer theory",
+    "Kirby calculus"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-052",
+    "OU-GEO-071"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Structure of possible smooth spacetimes; indirect.",
+  "points": {
+    "value": 3000,
+    "rationale": "Major open problem in 4-manifold topology attacked with physics-derived invariants."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

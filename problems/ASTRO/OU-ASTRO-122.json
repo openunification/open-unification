@@ -1,0 +1,96 @@
+{
+  "id": "OU-ASTRO-122",
+  "title": "Origin and universality of the stellar initial mass function",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain physically why the stellar initial mass function has its observed form — a peak near $0.2$–$0.3$ solar masses and a power-law tail $dN/dM\\propto M^{-2.35}$ at high masses — and determine whether and how it varies with environment (metallicity, density, cosmic epoch), as suggested by observations of massive elliptical galaxies and early-universe star formation.",
+    "formal": "Derive the IMF $\\xi(M) = dN/dM$ from gravo-turbulent fragmentation with magnetic fields, radiative feedback and protostellar outflows, i.e. identify the mechanism setting the characteristic mass $M_{\\rm ch}$ (thermal Jeans mass at the opacity limit, or tidal screening, or feedback heating), and predict the dependence $M_{\\rm ch}(Z,\\Sigma,T_{\\rm CMB})$ and the high-mass slope, testable against observations."
+  },
+  "definitions": [
+    "Salpeter slope $\\Gamma = -1.35$ in $dN/d\\log M$.",
+    "Chabrier/Kroupa forms."
+  ],
+  "assumptions": [
+    "Star formation in turbulent, magnetized molecular clouds."
+  ],
+  "physical_interpretation": "The IMF controls the light, chemical yields and feedback of every stellar population, and thus the interpretation of galaxy observations and stellar-remnant populations.",
+  "references": [
+    {
+      "citation": "P. Kroupa, On the variation of the initial mass function, Mon. Not. R. Astron. Soc. 322 (2001) 231",
+      "arxiv": "astro-ph/0009005",
+      "role": "partial-result",
+      "arxiv_title": "On the variation of the Initial Mass Function"
+    },
+    {
+      "citation": "G. Chabrier, Galactic stellar and substellar initial mass function, Publ. Astron. Soc. Pac. 115 (2003) 763",
+      "arxiv": "astro-ph/0304382",
+      "role": "partial-result",
+      "arxiv_title": "Galactic Stellar and Substellar Initial Mass Function"
+    },
+    {
+      "citation": "N. Bastian, K. R. Covey, M. R. Meyer, A universal stellar initial mass function? A critical look at variations, Ann. Rev. Astron. Astrophys. 48 (2010) 339",
+      "arxiv": "1001.2965",
+      "role": "review",
+      "arxiv_title": "A Universal Stellar Initial Mass Function? A Critical Look at Variations"
+    },
+    {
+      "citation": "C. F. McKee and E. C. Ostriker, Theory of star formation, Ann. Rev. Astron. Astrophys. 45 (2007) 565",
+      "arxiv": "0707.3514",
+      "role": "review",
+      "arxiv_title": "Theory of Star Formation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Simulations with feedback produce IMF-like distributions but the controlling physics and environmental dependence are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Local IMF consistent with near-universality.",
+    "Evidence for bottom-heavy IMFs in massive early-type galaxies (debated)."
+  ],
+  "known_limitations": [
+    "Simulation results depend on included physics and resolution."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "radiation MHD star-formation simulations",
+    "stellar population synthesis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-015",
+    "OU-ASTRO-123"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: astrophysical; no direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major open problem of star formation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

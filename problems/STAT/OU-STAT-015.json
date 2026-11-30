@@ -1,0 +1,73 @@
+{
+  "id": "OU-STAT-015",
+  "title": "Liquid–vapour phase transition for continuum particles with a realistic pair potential",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove the existence of a first-order liquid–vapour phase transition (coexistence of two infinite-volume Gibbs states of different density) for classical particles in R^d, d ≥ 2, interacting by a realistic finite-range or Lennard-Jones-type pair potential without additional many-body or Kac-scaling assumptions.",
+    "formal": "For particles in $\\mathbb{R}^d$ with stable pair potential $V$, show there exist $\\beta$ and $z=z_c(\\beta)$ at which the pressure $p(\\beta,z)$ is not differentiable in $z$, i.e. two translation-invariant Gibbs states with different densities coexist."
+  },
+  "definitions": [
+    "Kac potential: a long-range potential scaled so that mean-field theory becomes exact in a limit."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The liquid–gas transition is the most familiar phase transition; it has no proof for realistic models.",
+  "references": [
+    {
+      "citation": "J. L. Lebowitz, A. Mazel and E. Presutti, Liquid–vapor phase transitions for systems with finite-range interactions, J. Stat. Phys. 94 (1999) 955",
+      "arxiv": "cond-mat/9809145",
+      "arxiv_title": "Liquid-Vapor Phase Transitions for Systems with Finite Range Interactions",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for realistic potentials. Proven for the Widom–Rowlinson model (Ruelle), for Kac-type potentials with many-body terms near mean field (Lebowitz–Mazel–Presutti), and for some other special models."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Widom–Rowlinson model transition (Ruelle 1971).",
+    "Lebowitz–Mazel–Presutti: finite-range models with four-body repulsion and Kac scaling."
+  ],
+  "known_limitations": [
+    "Pirogov–Sinai methods need a small parameter or symmetry that realistic potentials lack."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Pirogov–Sinai theory",
+    "Lebowitz–Penrose theory",
+    "cluster expansions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-014"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: no direct bearing on fundamental physics.",
+  "points": {
+    "value": 3000,
+    "rationale": "Classic open problem; slightly narrower than crystallization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

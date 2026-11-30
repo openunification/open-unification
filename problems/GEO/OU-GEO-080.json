@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-080",
+  "title": "Penrose's googly problem: twistor description of non-self-dual Einstein and Yang–Mills fields",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Penrose's nonlinear graviton construction and Ward's construction describe anti-self-dual Einstein metrics and anti-self-dual Yang–Mills fields by holomorphic data on twistor space, but the opposite helicity (self-dual part) and hence general solutions of the vacuum Einstein and Yang–Mills equations have no comparable twistor description. Find a twistor-geometric encoding of general (non-anti-self-dual) solutions of the Einstein vacuum equations, or of full Yang–Mills, in which both helicities appear on an equal footing.",
+    "formal": null
+  },
+  "definitions": [
+    "Nonlinear graviton: correspondence between anti-self-dual conformal structures on 4-manifolds and complex 3-folds with families of rational curves of normal bundle O(1)⊕O(1)."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "A complete twistor description would recast general relativity (including both helicities of gravitons) in a holomorphic, non-local geometry, which Penrose proposed as a route to quantum gravity; partial successes underlie modern twistor methods for scattering amplitudes.",
+  "references": [
+    {
+      "citation": "R. Penrose, Palatial twistor theory and the twistor googly problem, Phil. Trans. R. Soc. A 373, 20140237 (2015)",
+      "doi": "10.1098/rsta.2014.0237",
+      "role": "status"
+    },
+    {
+      "citation": "M. F. Atiyah, N. J. Hitchin and I. M. Singer, Self-duality in four-dimensional Riemannian geometry, Proc. R. Soc. Lond. A 362, 425 (1978)",
+      "doi": "10.1098/rspa.1978.0143",
+      "role": "background"
+    },
+    {
+      "citation": "E. Witten, Perturbative gauge theory as a string theory in twistor space, Commun. Math. Phys. 252, 189 (2004)",
+      "arxiv": "hep-th/0312171",
+      "role": "background",
+      "arxiv_title": "Perturbative Gauge Theory As A String Theory In Twistor Space"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Penrose's 'palatial twistor theory' (2015) proposes an approach using quantized twistor algebras; Yang–Mills is described by ambitwistor space (Witten; Isenberg–Yasskin–Green) only as an extension problem to third order, and the full Einstein case is unsolved (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ambitwistor correspondences for full Yang–Mills (formal neighbourhood extension conditions).",
+    "Twistor actions describing full Yang–Mills and conformal gravity perturbatively around the self-dual sector."
+  ],
+  "known_limitations": [
+    "No precise formal statement is universally accepted; formal is therefore null."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A precise twistor correspondence for general solutions, subject to structured expert review."
+  },
+  "tools": [
+    "twistor theory",
+    "complex geometry",
+    "sheaf cohomology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-081",
+    "OU-GEO-082"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "A long-standing proposed geometric route to quantum gravity; progress would not by itself constitute a unified theory.",
+  "points": {
+    "value": 2000,
+    "rationale": "Long-standing, well-known open problem of twistor theory; recorded as A despite lacking a single formal statement."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

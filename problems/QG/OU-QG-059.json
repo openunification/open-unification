@@ -1,0 +1,95 @@
+{
+  "id": "OU-QG-059",
+  "title": "Unitarity of asymptotically safe quantum gravity",
+  "category": "QG",
+  "classification": "A",
+  "statement": {
+    "informal": "Asymptotic safety requires an interacting ultraviolet fixed point of gravity, and in truncations the fixed-point action generically contains higher-derivative terms whose naive propagators have ghost poles. Determine whether an asymptotically safe theory of gravity, if it exists, is unitary: whether the full (dressed) graviton propagator and scattering amplitudes derived from the effective action at the fixed point and along the flow to the infrared are free of physical ghosts and consistent with a positive-norm Hilbert space and the optical theorem.",
+    "formal": "Let $\\Gamma_{k\\to0}$ be the quantum effective action on the UV-complete RG trajectory emanating from a non-Gaussian fixed point. Show (or refute) that the Lorentzian spectral functions $\\rho_{\\rm TT}(p^2)$ and $\\rho_{\\rm scalar}(p^2)$ of metric fluctuations, and the graviton $2\\to2$ amplitudes computed from $\\Gamma_0$, satisfy positivity and perturbative unitarity constraints for all $p^2$."
+  },
+  "definitions": [
+    "Spectral function: the Källén–Lehmann density of a two-point function; ghost: pole or branch with negative spectral weight."
+  ],
+  "assumptions": [
+    "Existence of the fixed point (OU-QG-005); Wick rotation or a Lorentzian formulation (OU-QG-060)."
+  ],
+  "physical_interpretation": "Without unitarity an ultraviolet fixed point would not define a physically acceptable quantum theory.",
+  "references": [
+    {
+      "citation": "A. Bonanno, A. Eichhorn, H. Gies, J. M. Pawlowski, R. Percacci, M. Reuter, F. Saueressig, G. P. Vacca, Critical reflections on asymptotically safe gravity, Front. Phys. 8 (2020) 269",
+      "arxiv": "2004.06810",
+      "role": "review",
+      "arxiv_title": "Critical reflections on asymptotically safe gravity"
+    },
+    {
+      "citation": "J. F. Donoghue, A critique of the asymptotic safety program, Front. Phys. 8 (2020) 56",
+      "arxiv": "1911.02967",
+      "role": "status",
+      "arxiv_title": "A Critique of the Asymptotic Safety Program"
+    },
+    {
+      "citation": "A. Platania and C. Wetterich, Non-perturbative unitarity and fictitious ghosts in quantum gravity, Phys. Lett. B 811 (2020) 135911",
+      "arxiv": "2009.06637",
+      "role": "partial-result",
+      "arxiv_title": "Non-perturbative unitarity and fictitious ghosts in quantum gravity"
+    },
+    {
+      "citation": "B. Knorr, C. Ripken, F. Saueressig, Form factors in asymptotic safety: conceptual ideas and computational toolbox, Class. Quant. Grav. 36 (2019) 234001",
+      "arxiv": "1907.02903",
+      "role": "partial-result",
+      "arxiv_title": "Form Factors in Asymptotic Safety: conceptual ideas and computational toolbox"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Truncated computations generate higher-derivative terms; arguments that the resulting poles are truncation artefacts ('fictitious ghosts') or that form factors remove them exist but have not been established in a controlled computation. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Form-factor computations of momentum-dependent propagators.",
+    "Direct Lorentzian computations of graviton spectral functions in truncations."
+  ],
+  "known_limitations": [
+    "All results are in truncations; the Euclidean–Lorentzian relation is unclear."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A controlled non-perturbative computation or proof, subject to expert review."
+  },
+  "tools": [
+    "functional renormalization group",
+    "spectral reconstruction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-005",
+    "OU-QG-004",
+    "OU-QG-060",
+    "OU-QG-028"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Unitarity is a necessary condition for asymptotic safety to serve as a UV completion of gravity coupled to the Standard Model; it would not by itself unify the interactions.",
+  "points": {
+    "value": 2000,
+    "rationale": "Literature-recognized open problem central to the viability of asymptotic safety."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

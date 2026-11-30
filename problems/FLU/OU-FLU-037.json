@@ -1,0 +1,88 @@
+{
+  "id": "OU-FLU-037",
+  "title": "Spontaneous stochasticity of Lagrangian trajectories in turbulent Navier–Stokes flows",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "In the Kraichnan model, particle trajectories in a rough velocity field remain random as noise and viscosity vanish (Richardson dispersion makes initial separation irrelevant). Establish whether Lagrangian trajectories of Navier–Stokes flows at vanishing viscosity are spontaneously stochastic in this sense, and connect this to anomalous dissipation.",
+    "formal": "For NS solutions $u^\\nu$ and stochastic trajectories $dX=u^\\nu(X,t)dt+\\sqrt{2\\kappa}dW$, show that as $\\nu,\\kappa\\to0$ the transition probabilities of $X$ converge to a non-degenerate (non-Dirac) limit for typical initial points."
+  },
+  "definitions": [
+    "Spontaneous stochasticity: persistence of randomness in the limit of vanishing noise."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Would explain the Richardson $t^3$ law of pair dispersion and the irreversibility of turbulent mixing.",
+  "references": [
+    {
+      "citation": "D. Bernard, K. Gawędzki, A. Kupiainen, Slow modes in passive advection, J. Stat. Phys. (1998)",
+      "arxiv": "cond-mat/9706035",
+      "role": "original",
+      "arxiv_title": "Slow modes in passive advection"
+    },
+    {
+      "citation": "G. L. Eyink, T. D. Drivas, Spontaneous stochasticity and anomalous dissipation for Burgers equation, J. Stat. Phys. (2015)",
+      "arxiv": "1401.5541",
+      "role": "partial-result",
+      "arxiv_title": "Spontaneous Stochasticity and Anomalous Dissipation for Burgers Equation"
+    },
+    {
+      "citation": "G. Falkovich, K. Gawędzki, M. Vergassola, Particles and fields in fluid turbulence, Rev. Mod. Phys. (2001)",
+      "arxiv": "cond-mat/0105199",
+      "role": "review",
+      "arxiv_title": "Particles and fields in fluid turbulence"
+    },
+    {
+      "citation": "F. Toschi, E. Bodenschatz, Lagrangian properties of particles in turbulence, Annu. Rev. Fluid Mech. 41 (2009) 375–404",
+      "doi": "10.1146/annurev.fluid.010908.165210",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Proved for Kraichnan and Burgers models; open for NS. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Kraichnan model (Bernard–Gawędzki–Kupiainen).",
+    "Burgers equation (Eyink–Drivas)."
+  ],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "stochastic analysis",
+    "Lagrangian DNS"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-045",
+    "OU-FLU-035"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: emergence of randomness from deterministic classical dynamics; conceptual interest for foundations of statistical physics.",
+  "points": {
+    "value": 700,
+    "rationale": "Conjectured mechanism linking roughness, non-uniqueness and anomalous dissipation."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

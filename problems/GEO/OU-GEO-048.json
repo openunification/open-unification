@@ -1,0 +1,93 @@
+{
+  "id": "OU-GEO-048",
+  "title": "Enumerative invariants of G2 manifolds: counting associatives and G2-instantons",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Joyce proposed counting associative 3-folds in G2 manifolds, and Donaldson–Thomas and Donaldson–Segal proposed counting G2-instantons, as candidate invariants analogous to Gromov–Witten and Casson invariants. Naive counts jump under deformations because of degenerations; Doan and Walpuski showed that compensating counts of Seiberg–Witten monopoles on associatives are needed. Define a deformation-invariant enumerative invariant of G2 manifolds (and similarly Spin(7) instanton invariants of Spin(7) manifolds), and prove its invariance.",
+    "formal": "For a closed $G_2$-manifold $(Y,\\varphi)$, define a weighted count $n(Y,\\varphi)=\\sum_{P}\\epsilon(P)+\\sum_{A}w(A)$ over (i) irreducible $G_2$-instantons $P$ on a fixed bundle and (ii) associatives $A$ weighted by solutions of Seiberg–Witten-type equations on $A$, such that $n$ is invariant along generic paths of torsion-free (or co-closed) $G_2$-structures."
+  },
+  "definitions": [
+    "Associative submanifold: a 3-dimensional submanifold calibrated by φ.",
+    "G2-instanton: a connection with $F_A\\wedge*\\varphi=0$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Associatives are supersymmetric M2-brane instanton worldvolumes contributing to the superpotential of M-theory compactifications; G2-instantons describe supersymmetric gauge fields in heterotic G2 compactifications.",
+  "references": [
+    {
+      "citation": "S. K. Donaldson and E. Segal, Gauge theory in higher dimensions, II (2009)",
+      "arxiv": "0902.3239",
+      "role": "original",
+      "arxiv_title": "Gauge Theory in higher dimensions, II"
+    },
+    {
+      "citation": "D. Joyce, On counting special Lagrangian homology 3-spheres (1999)",
+      "arxiv": "hep-th/9907013",
+      "role": "background",
+      "arxiv_title": "On counting special Lagrangian homology 3-spheres"
+    },
+    {
+      "citation": "A. Doan and T. Walpuski, On counting associative submanifolds and Seiberg–Witten monopoles, Pure Appl. Math. Q. 15, 1047 (2019)",
+      "arxiv": "1712.08383",
+      "role": "partial-result",
+      "arxiv_title": "On counting associative submanifolds and Seiberg-Witten monopoles"
+    },
+    {
+      "citation": "T. Walpuski, G2-instantons on generalised Kummer constructions, Geom. Topol. 17, 2345 (2013)",
+      "arxiv": "1109.6609",
+      "role": "partial-result",
+      "arxiv_title": "${\\rm G}_2$-instantons on generalised Kummer constructions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Examples of G2-instantons and associatives in twisted connected sums and generalized Kummer constructions exist; the compensation mechanism is understood conjecturally but no invariant has been rigorously constructed (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Constructions of G2-instantons (Walpuski; Sá Earp–Walpuski; Menet–Nordström–Sá Earp).",
+    "Identification of wall-crossing phenomena for associatives (Doan–Walpuski)."
+  ],
+  "known_limitations": [
+    "Compactness of moduli spaces fails through bubbling along associatives, which must be controlled."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "gauge theory",
+    "calibrated geometry",
+    "Fredholm and compactness theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-046",
+    "OU-GEO-030"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Mathematical counterpart of instanton corrections in M-theory compactifications; indirect.",
+  "points": {
+    "value": 750,
+    "rationale": "Well-known foundational program with precise intermediate goals."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

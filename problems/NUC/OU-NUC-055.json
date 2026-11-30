@@ -1,0 +1,78 @@
+{
+  "id": "OU-NUC-055",
+  "title": "The two-pole structure of the Λ(1405)",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish experimentally and from lattice QCD whether the Λ(1405) region contains two poles, as predicted by chiral unitary approaches (one near 1.42 GeV coupling mainly to K̄N and a broader one near 1.38 GeV coupling to πΣ), and determine their positions precisely.",
+    "formal": "Determine the poles $z_1,z_2$ of the $S=-1$, $I=0$ $s$-wave coupled-channel ($\\bar KN$, $\\pi\\Sigma$, …) amplitude on the relevant Riemann sheets with uncertainties below 10 MeV, from fits to $K^-p$ scattering, kaonic hydrogen, and photo/electroproduction line shapes, and confirm with lattice QCD finite-volume spectra."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A test case for dynamically generated baryon resonances and K̄N interactions relevant to kaonic nuclei and dense matter.",
+  "references": [
+    {
+      "citation": "J. A. Oller and U.-G. Meißner, Chiral dynamics in the presence of bound states: kaon-nucleon interactions revisited, Phys. Lett. B 500, 263 (2001)",
+      "arxiv": "hep-ph/0011146",
+      "role": "original",
+      "arxiv_title": "Chiral dynamics in the presence of bound states: kaon-nucleon interactions revisited"
+    },
+    {
+      "citation": "D. Jido, J. A. Oller, E. Oset, A. Ramos and U.-G. Meißner, Chiral dynamics of the two Λ(1405) states, Nucl. Phys. A 725, 181 (2003)",
+      "arxiv": "nucl-th/0303062",
+      "role": "original",
+      "arxiv_title": "Chiral Dynamics of the Two Λ(1405) States"
+    },
+    {
+      "citation": "M. Mai, Review of the Λ(1405): A curious case of a strangeness resonance, Eur. Phys. J. ST 230, 1593 (2021)",
+      "arxiv": "2010.00056",
+      "role": "review",
+      "arxiv_title": "Review of the ${\\mathbf Λ}$(1405): A curious case of a strange-ness resonance"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the two-pole picture is listed by the PDG and supported by a first lattice-QCD coupled-channel study, but the position of the lower pole is poorly constrained. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "unitarized ChPT",
+    "lattice QCD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-047",
+    "OU-NUC-100"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: the hadron spectrum is a non-perturbative prediction of QCD; understanding it tests confinement dynamics but has no direct bearing on unification.",
+  "points": {
+    "value": 350,
+    "rationale": "Precise subproblem with clear tests."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

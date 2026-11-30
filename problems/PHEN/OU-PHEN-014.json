@@ -1,0 +1,80 @@
+{
+  "id": "OU-PHEN-014",
+  "title": "Reproduce MSSM predictions for the 125 GeV Higgs mass and the implied stop mass scale",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Using open effective-field-theory and fixed-order codes, reproduce the predicted lightest Higgs mass in the MSSM as a function of a common stop mass, stop mixing and tan β, including resummation of large logarithms, and determine the stop mass range compatible with m_h = 125.1 GeV together with a documented theoretical uncertainty.",
+    "formal": "Compute $m_h(M_S, X_t/M_S, \\tan\\beta)$ at NNLL+NNLO accuracy (EFT matching of $\\lambda(M_S)$ with SM running) and determine $\\{M_S: m_h\\in[124,126.5]\\,{\\rm GeV}\\}$ for $X_t=0$ and $X_t=\\sqrt6 M_S$, with an uncertainty estimate."
+  },
+  "definitions": [
+    "X_t: stop mixing parameter A_t − μ cot β."
+  ],
+  "assumptions": [
+    "Degenerate soft masses for the benchmark; other superpartners at M_S."
+  ],
+  "physical_interpretation": "Quantifies how heavy supersymmetric partners must be to explain the observed Higgs mass.",
+  "references": [
+    {
+      "citation": "P. Slavich et al., Higgs-mass predictions in the MSSM and beyond, Eur. Phys. J. C 81 (2021) 450",
+      "arxiv": "2012.15629",
+      "role": "review",
+      "arxiv_title": "Higgs-mass predictions in the MSSM and beyond"
+    },
+    {
+      "citation": "S. P. Martin, A Supersymmetry Primer (1997, updated)",
+      "arxiv": "hep-ph/9709356",
+      "role": "background",
+      "arxiv_title": "A Supersymmetry Primer"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published EFT results indicate stop masses of a few TeV (maximal mixing) to tens of TeV (no mixing); independent reproduction is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Theory uncertainties of roughly 1 GeV on m_h translate into large uncertainties on M_S."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "FeynHiggs",
+    "SusyHD/HSSUSY",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-013",
+    "OU-PHEN-001",
+    "OU-PHEN-006"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: quantifies the supersymmetry scale preferred by the Higgs mass.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible computation with established tools."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

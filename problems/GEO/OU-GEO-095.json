@@ -1,0 +1,78 @@
+{
+  "id": "OU-GEO-095",
+  "title": "Existence of extremal holomorphic conformal field theories with central charge 24k, k ≥ 2",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "An extremal self-dual (holomorphic) vertex operator algebra of central charge c = 24k has no primary fields other than the vacuum of conformal weight ≤ k, so its partition function is fixed by modularity. For k = 1 the Frenkel–Lepowsky–Meurman moonshine module realizes it. Witten proposed extremal CFTs as duals of pure three-dimensional gravity with negative cosmological constant. Does an extremal holomorphic VOA exist for c = 48 (k = 2) or any k ≥ 2?",
+    "formal": "Decide whether there exists a holomorphic $C_2$-cofinite VOA $V$ of CFT type with $c=48$ such that $\\mathrm{ch}_V(\\tau)=q^{-2}\\prod_{n\\ge2}(1-q^n)^{-1}+O(q)$, i.e. every Virasoro primary other than the vacuum has weight $\\ge3$; similarly for $c=24k$, $k\\ge2$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "If they exist, extremal CFTs would be the holographic duals of pure AdS_3 quantum gravity with black-hole states only above the BTZ threshold.",
+  "references": [
+    {
+      "citation": "E. Witten, Three-dimensional gravity revisited (2007)",
+      "arxiv": "0706.3359",
+      "role": "original",
+      "arxiv_title": "Three-Dimensional Gravity Revisited"
+    },
+    {
+      "citation": "D. Gaiotto, Monster symmetry and extremal CFTs, JHEP 11, 149 (2012)",
+      "arxiv": "0801.0988",
+      "role": "partial-result",
+      "arxiv_title": "Monster symmetry and Extremal CFTs"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Gaiotto ruled out c=48 extremal CFTs with Monster symmetry, and Höhn and others ruled out some families; no example for k ≥ 2 is known (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Non-existence under extra symmetry assumptions (Gaiotto; Höhn).",
+    "Partition functions of pure AdS_3 gravity (Maloney–Witten) are not consistent with a unitary extremal CFT interpretation without modification."
+  ],
+  "known_limitations": [
+    "Modular bootstrap constraints are not strong enough to exclude existence."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "vertex operator algebras",
+    "modular bootstrap",
+    "lattice VOAs and orbifolds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-096",
+    "OU-BHQI-013"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Bears on whether pure three-dimensional quantum gravity has a holographic dual; a low-dimensional test case.",
+  "points": {
+    "value": 650,
+    "rationale": "Precise existence question with clear physical motivation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

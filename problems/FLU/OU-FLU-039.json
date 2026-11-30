@@ -1,0 +1,76 @@
+{
+  "id": "OU-FLU-039",
+  "title": "Formalize the E–Khanin–Mazel–Sinai invariant measure for randomly forced inviscid Burgers",
+  "category": "FLU",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize existence and uniqueness of the invariant measure of the periodic inviscid Burgers equation with white-in-time spatially smooth forcing, constructed via one-sided minimisers of the action, and the resulting structure of the main shock.",
+    "formal": "For $u_t+uu_x=\\epsilon\\,\\partial_x F(x,t)$ on $\\mathbb{T}$ with $F$ white in time and smooth in space, and fixed mean $\\int u=b$, there exists a unique invariant measure for entropy solutions, supported on functions with a single main shock."
+  },
+  "definitions": [
+    "One-sided minimiser: action-minimising backward trajectory on $(-\\infty,t]$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Burgers turbulence is an exactly analysable model of shock-dominated (compressible) turbulence and intermittency.",
+  "references": [
+    {
+      "citation": "W. E, K. Khanin, A. Mazel, Ya. Sinai, Invariant measures for Burgers equation with stochastic forcing, Ann. of Math. (2000)",
+      "arxiv": "math/0005306",
+      "role": "original",
+      "arxiv_title": "Invariant measures for Burgers equation with stochastic forcing"
+    },
+    {
+      "citation": "J. Bec, K. Khanin, Burgers turbulence, Phys. Rep. (2007)",
+      "arxiv": "0704.1611",
+      "role": "review",
+      "arxiv_title": "Burgers Turbulence"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (2000). Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires stochastic calculus and variational infrastructure."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof against the pinned Mathlib, or, until definitions exist, a structured formal statement with a dependency map reviewed by experts."
+  },
+  "tools": [
+    "Lean 4",
+    "Aubry–Mather theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-038",
+    "OU-FLU-048"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: exact results for a turbulence model; Burgers also models structure formation in cosmology (adhesion model).",
+  "points": {
+    "value": 90,
+    "rationale": "Established theorem giving exact statistics of a turbulence model."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

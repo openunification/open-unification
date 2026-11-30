@@ -1,0 +1,78 @@
+{
+  "id": "OU-CMT-121",
+  "title": "Speculative: can gauge bosons and chiral fermions of the Standard Model type emerge from a local qubit lattice?",
+  "category": "CMT",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: following string-net condensation proposals in which photons and electrons emerge as collective excitations of a local bosonic lattice model, ask whether a local lattice model can produce, at low energies, non-Abelian gauge fields together with chiral fermions with the Standard Model's anomaly-free content, and what obstructions (lattice chiral-fermion no-go theorems, anomalies, gravitational coupling) arise.",
+    "formal": null
+  },
+  "definitions": [],
+  "assumptions": [
+    "Speculative framing; not an established conjecture."
+  ],
+  "physical_interpretation": "Bears on whether gauge structure and fermions could be emergent rather than fundamental; currently a speculative programme.",
+  "references": [
+    {
+      "citation": "M. Levin, X.-G. Wen, Colloquium: Photons and electrons as emergent phenomena, Rev. Mod. Phys. 77 (2005) 871",
+      "arxiv": "cond-mat/0407140",
+      "role": "background",
+      "arxiv_title": "Photons and electrons as emergent phenomena"
+    },
+    {
+      "citation": "M. Levin, X.-G. Wen, String-net condensation: a physical mechanism for topological phases, Phys. Rev. B 71 (2005) 045110",
+      "arxiv": "cond-mat/0404617",
+      "role": "background",
+      "arxiv_title": "String-net condensation: A physical mechanism for topological phases"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative research direction; not an established, precisely formulated conjecture."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No precise formulation exists; formal statement is null for this reason."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written exploration subject to expert review; any claim must state precisely what is and is not shown."
+  },
+  "tools": [
+    "effective field theory",
+    "lattice models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-043",
+    "OU-CMT-036",
+    "OU-GAUGE-016"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-UNIFY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Speculative and indirect. Even a successful emergent construction would not by itself yield a unified theory or show that nature works this way.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F: speculative, zero points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

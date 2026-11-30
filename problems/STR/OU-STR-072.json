@@ -1,0 +1,97 @@
+{
+  "id": "OU-STR-072",
+  "title": "Non-perturbative bulk reconstruction with gravitational dressing",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "HKLL-type smearing and entanglement-wedge reconstruction define bulk operators in perturbation theory around a fixed background. Define bulk observables non-perturbatively in $G_N$ (diffeomorphism-invariant, gravitationally dressed operators) in terms of boundary CFT data, determine their algebra and the precise sense in which bulk locality and causality emerge, and characterize the limits of reconstruction (state dependence, black hole interiors).",
+    "formal": "Construct boundary operators $\\Phi_{\\rm dressed}(X)$ for bulk points $X$ specified relationally (e.g. via geodesic distance from the boundary), such that for $1/N\\to0$ they reduce to HKLL operators, their commutators vanish at bulk spacelike separation up to effects $O(e^{-N})$ or a specified non-locality, and their algebra is well defined in the full CFT."
+  },
+  "definitions": [
+    "HKLL reconstruction: representation of bulk fields as smeared boundary operators.",
+    "Gravitational dressing: attaching a bulk operator to the boundary by gravitational Wilson lines or relational definitions."
+  ],
+  "assumptions": [
+    "Holographic CFTs in the large-$N$, large-gap regime."
+  ],
+  "physical_interpretation": "Bulk locality is the defining feature of emergent spacetime; understanding its non-perturbative status is central to quantum gravity via holography.",
+  "references": [
+    {
+      "citation": "A. Hamilton, D. Kabat, G. Lifschytz, D. A. Lowe, Holographic representation of local bulk operators, Phys. Rev. D 74 (2006) 066009",
+      "arxiv": "hep-th/0606141",
+      "role": "original",
+      "arxiv_title": "Holographic representation of local bulk operators"
+    },
+    {
+      "citation": "W. Donnelly, S. B. Giddings, Diffeomorphism-invariant observables and their nonlocal algebra, Phys. Rev. D 93 (2016) 024030",
+      "arxiv": "1507.07921",
+      "role": "partial-result",
+      "arxiv_title": "Diffeomorphism-invariant observables and their nonlocal algebra"
+    },
+    {
+      "citation": "X. Dong, D. Harlow, A. C. Wall, Reconstruction of bulk operators within the entanglement wedge in gauge-gravity duality, Phys. Rev. Lett. 117 (2016) 021601",
+      "arxiv": "1601.05416",
+      "role": "partial-result",
+      "arxiv_title": "Reconstruction of Bulk Operators within the Entanglement Wedge in Gauge-Gravity Duality"
+    },
+    {
+      "citation": "D. Harlow, TASI lectures on the emergence of bulk physics in AdS/CFT",
+      "arxiv": "1802.01040",
+      "role": "review",
+      "arxiv_title": "TASI Lectures on the Emergence of the Bulk in AdS/CFT"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Perturbative reconstruction including leading gravitational dressing is understood; non-perturbative definitions and the treatment of black hole interiors are open, with proposals involving state-dependence (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "HKLL smearing functions; entanglement wedge reconstruction.",
+    "Algebra of gravitationally dressed operators at leading order (Donnelly–Giddings)."
+  ],
+  "known_limitations": [
+    "Precise locality cannot hold exactly in quantum gravity; one must specify the expected non-locality."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Construction with expert review; consistency checks in solvable models."
+  },
+  "tools": [
+    "AdS/CFT",
+    "operator algebras",
+    "quantum error correction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-073",
+    "OU-BHQI-014",
+    "OU-STR-067",
+    "OU-STR-001"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Progress would clarify the consistency and structure of string theory as a candidate framework for quantum gravity and unification; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 2000,
+    "rationale": "Core open problem in understanding how bulk locality emerges from holographic CFTs."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

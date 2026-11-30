@@ -1,0 +1,74 @@
+{
+  "id": "OU-NUC-088",
+  "title": "Predictive microscopic theory of nuclear fission",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Develop a microscopic, predictive theory of nuclear fission — from nuclear forces to fission barriers, the dynamics of shape evolution and scission, fragment mass and charge yields, and neutron multiplicities — with quantified uncertainties, sufficient to predict fission of nuclei far from stability (superheavy and r-process nuclei).",
+    "formal": "Compute, from an energy density functional or ab initio-based Hamiltonian without fission-specific fitting, the primary fragment yields $Y(A,Z)$, total kinetic energy and prompt-neutron multiplicity for $^{235}$U$(n_{\\rm th},f)$ and $^{252}$Cf(sf) within 10% of data, and propagate uncertainties to unmeasured nuclei."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Fission terminates the r-process, limits superheavy stability, and is an archetype of large-amplitude collective quantum dynamics.",
+  "references": [
+    {
+      "citation": "N. Schunck and L. M. Robledo, Microscopic theory of nuclear fission: a review, Rep. Prog. Phys. 79, 116301 (2016)",
+      "arxiv": "1511.07517",
+      "role": "review",
+      "arxiv_title": "Microscopic Theory of Nuclear Fission: A Review"
+    },
+    {
+      "citation": "M. Bender et al., Future of nuclear fission theory, J. Phys. G 47, 113002 (2020)",
+      "arxiv": "2005.10216",
+      "role": "problem-list",
+      "arxiv_title": "Future of Nuclear Fission Theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: time-dependent DFT and generator-coordinate approaches reproduce gross features; a fully predictive, uncertainty-quantified theory does not exist. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "time-dependent DFT",
+    "generator coordinate method",
+    "stochastic dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-084",
+    "OU-NUC-099"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: the structure and limits of nuclei are emergent consequences of QCD and electroweak forces; this problem tests nuclear many-body theory and has no direct bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Major, recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

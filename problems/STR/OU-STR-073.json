@@ -1,0 +1,89 @@
+{
+  "id": "OU-STR-073",
+  "title": "Explicit entanglement wedge reconstruction via modular flow or recovery channels",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Entanglement wedge reconstruction asserts that any bulk operator in the entanglement wedge of a boundary region $A$ can be represented on $A$. Give explicit, computable reconstruction formulas (e.g. via boundary modular flow or the twirled Petz map) for operators deep in the entanglement wedge, beyond the causal wedge, valid to all orders in $1/N$, and determine their state-dependence and complexity.",
+    "formal": "For code subspace $\\mathcal{H}_{\\rm code}$ and region $A$ with entanglement wedge $\\mathcal{E}_A$, give an explicit map $\\phi\\mapsto O_A[\\phi]$ with $\\|(O_A[\\phi]-\\phi)|\\psi\\rangle\\|\\le\\epsilon$ for all $|\\psi\\rangle\\in\\mathcal{H}_{\\rm code}$, constructed from $\\rho_A$ and $\\rho_{\\mathcal{E}_A}$ (e.g. $O_A=\\int ds\\,\\beta(s)\\,\\Delta_A^{is}\\phi\\,\\Delta_A^{-is}$), with controlled $\\epsilon$."
+  },
+  "definitions": [
+    "Modular operator $\\Delta_A$; Petz recovery map; code subspace."
+  ],
+  "assumptions": [
+    "Holographic codes with approximate error correction; JLMS relation between bulk and boundary modular Hamiltonians."
+  ],
+  "physical_interpretation": "Makes the emergence of the bulk interior from boundary data concrete and computable.",
+  "references": [
+    {
+      "citation": "J. Cotler, P. Hayden, G. Penington, G. Salton, B. Swingle, M. Walter, Entanglement wedge reconstruction via universal recovery channels, Phys. Rev. X 9 (2019) 031011",
+      "arxiv": "1704.05839",
+      "role": "partial-result",
+      "arxiv_title": "Entanglement Wedge Reconstruction via Universal Recovery Channels"
+    },
+    {
+      "citation": "T. Faulkner, A. Lewkowycz, Bulk locality from modular flow, JHEP 07 (2017) 151",
+      "arxiv": "1704.05464",
+      "role": "partial-result",
+      "arxiv_title": "Bulk locality from modular flow"
+    },
+    {
+      "citation": "D. L. Jafferis, A. Lewkowycz, J. Maldacena, S. J. Suh, Relative entropy equals bulk relative entropy, JHEP 06 (2016) 004",
+      "arxiv": "1512.06431",
+      "role": "original",
+      "arxiv_title": "Relative entropy equals bulk relative entropy"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Existence follows from JLMS; explicit formulas via modular flow and universal recovery channels exist with limited control of errors and state-dependence (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Petz-map based reconstruction (Cotler et al.).",
+    "Modular-flow reconstruction in perturbation theory (Faulkner–Lewkowycz)."
+  ],
+  "known_limitations": [
+    "Error bounds deteriorate for large code subspaces; non-perturbative effects matter near phase transitions."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit construction with error analysis, expert review."
+  },
+  "tools": [
+    "modular theory",
+    "quantum information",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-072",
+    "OU-BHQI-014",
+    "OU-STR-074"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with existence results but limited explicit constructions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

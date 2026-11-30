@@ -1,0 +1,97 @@
+{
+  "id": "OU-XT-036",
+  "title": "Compatibility of scalar–tensor dark energy with positivity bounds and gravitational-wave constraints",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Scalar–tensor theories (Horndeski, beyond-Horndeski, Galileons) proposed as dark-energy or modified-gravity models must satisfy (i) the GW170817 bound on the speed of tensor modes, (ii) constraints from gravitational-wave decay and dispersion, and (iii) positivity bounds that follow if the EFT admits a standard UV completion. Determine the subset of the cosmological EFT-of-dark-energy parameter space consistent with all three, and whether any model producing observably modified late-time gravity survives.",
+    "formal": "In the effective field theory of dark energy with time-dependent functions $\\alpha_M,\\alpha_B,\\alpha_T,\\alpha_K$, impose $|\\alpha_T|\\lesssim10^{-15}$ today, the absence of graviton decay into dark energy, and the positivity conditions on the covariant Lagrangian coefficients obtained from $2\\to2$ scalar scattering around flat space (and their cosmological generalization), and characterize the remaining region, e.g. whether $\\alpha_B\\ne0$ at $O(1)$ is allowed."
+  },
+  "definitions": [
+    "Horndeski theory; α-parametrization of the EFT of dark energy; Galileon symmetry."
+  ],
+  "assumptions": [
+    "Standard UV completion assumptions behind positivity (locality, Lorentz invariance in the UV, unitarity); validity of the EFT at LIGO frequencies, which is itself questioned."
+  ],
+  "physical_interpretation": "Determines whether dark energy can be explained by an infrared modification of gravity consistent both with gravitational-wave observations and with basic QFT principles.",
+  "references": [
+    {
+      "citation": "J. M. Ezquiaga, M. Zumalacárregui, Dark energy after GW170817: dead ends and the road ahead, Phys. Rev. Lett. 119 (2017) 251304",
+      "arxiv": "1710.05901",
+      "role": "partial-result",
+      "arxiv_title": "Dark Energy after GW170817: dead ends and the road ahead"
+    },
+    {
+      "citation": "P. Creminelli, F. Vernizzi, Dark energy after GW170817 and GRB170817A, Phys. Rev. Lett. 119 (2017) 251302",
+      "arxiv": "1710.05877",
+      "role": "partial-result",
+      "arxiv_title": "Dark Energy after GW170817 and GRB170817A"
+    },
+    {
+      "citation": "C. de Rham, S. Melville, A. J. Tolley, S.-Y. Zhou, Positivity bounds for scalar theories, Phys. Rev. D 96 (2017) 081702",
+      "arxiv": "1702.06134",
+      "role": "partial-result",
+      "arxiv_title": "Positivity Bounds for Scalar Theories"
+    },
+    {
+      "citation": "S. Melville, J. Noller, Positivity in the sky: constraining dark energy and modified gravity from the UV, Phys. Rev. D 101 (2020) 021502",
+      "arxiv": "1904.05874",
+      "role": "partial-result",
+      "arxiv_title": "Positivity in the sky"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. GW170817 eliminated large classes of models; positivity constraints further restrict the remainder, but the application of flat-space positivity to cosmological backgrounds and the EFT’s validity at LIGO frequencies are unsettled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "GW speed bound removes quartic and quintic Horndeski couplings with unsuppressed $alpha_T$."
+  ],
+  "known_limitations": [
+    "Positivity on time-dependent backgrounds with spontaneously broken Lorentz invariance is not rigorously established."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Analytic constraints plus a reproducible parameter scan; expert review."
+  },
+  "tools": [
+    "EFT of dark energy",
+    "dispersion relations",
+    "Boltzmann codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-034",
+    "OU-XT-037",
+    "OU-COSMO-008",
+    "OU-XT-016"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Cross-checks infrared modifications of gravity against observation and UV consistency simultaneously.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise, observationally driven subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

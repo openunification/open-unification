@@ -1,0 +1,72 @@
+{
+  "id": "OU-QF-064",
+  "title": "Speculative: testable superdeterministic completions of quantum mechanics",
+  "category": "QF",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: whether a local, deterministic theory that violates measurement independence (superdeterminism) can be formulated with explicit dynamics that reproduce quantum predictions, are not fine-tuned, and make distinctive testable predictions (for example deviations from the Born rule in rapidly repeated measurements on small systems), as proposed by Hossenfelder and Palmer.",
+    "formal": null
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would offer a local account of Bell correlations at the cost of measurement independence.",
+  "references": [
+    {
+      "citation": "S. Hossenfelder, T. Palmer, Rethinking superdeterminism, Front. Phys. 8 (2020) 139",
+      "arxiv": "1912.06462",
+      "role": "original",
+      "arxiv_title": "Rethinking Superdeterminism"
+    },
+    {
+      "citation": "M. J. W. Hall, Local deterministic model of singlet state correlations based on relaxing measurement independence, Phys. Rev. Lett. 105 (2010) 250404",
+      "arxiv": "1007.5518",
+      "role": "background",
+      "arxiv_title": "Local deterministic model of singlet state correlations based on relaxing measurement independence"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative: no explicit superdeterministic dynamics reproducing quantum theory is generally accepted; critics argue such models are conspiratorial or fine-tuned. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No precise formulation; fine-tuning objections (cf. Wood–Spekkens) apply."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review; any claim must be stated as speculative."
+  },
+  "tools": [
+    "foundations of physics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-057",
+    "OU-QF-077"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Speculative; any bearing on unification is hypothetical.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F carries no points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "OU-NUC-061",
+  "title": "Order of the QCD chiral transition in the chiral limit and the Columbia plot",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the order and universality class of the finite-temperature chiral transition of QCD as a function of the light and strange quark masses (the \"Columbia plot\"): in particular, whether the transition for two massless flavours is second order (O(4) or U(2)×U(2) class) or first order, whether the three-flavour chiral limit has a first-order region and how large it is, and the role of effective U(1)_A restoration.",
+    "formal": "For $N_f=2+1$ QCD at $\\mu_B=0$, determine the boundaries in the $(m_{ud},m_s)$ plane of the regions where $\\partial f/\\partial m$ (chiral condensate) is discontinuous at $T_c$, and the critical exponents along the $m_{ud}=0$ line, in the continuum limit; in particular determine whether $m_{ud}^{\\rm crit}(m_s^{\\rm phys})>0$."
+  },
+  "definitions": [
+    "Columbia plot: the diagram of the nature of the QCD thermal transition versus quark masses."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Fixes the universality structure underlying the QCD crossover at physical masses and the possible existence of a critical point at finite density.",
+  "references": [
+    {
+      "citation": "R. D. Pisarski and F. Wilczek, Remarks on the chiral phase transition in chromodynamics, Phys. Rev. D 29, 338 (1984)",
+      "doi": "10.1103/PhysRevD.29.338",
+      "role": "original"
+    },
+    {
+      "citation": "H.-T. Ding et al. (HotQCD), Chiral phase transition temperature in (2+1)-flavor QCD, Phys. Rev. Lett. 123, 062002 (2019)",
+      "arxiv": "1903.04801",
+      "role": "partial-result",
+      "arxiv_title": "Chiral phase transition temperature in (2+1)-Flavor QCD"
+    },
+    {
+      "citation": "F. Cuteri, O. Philipsen and A. Sciarra, On the order of the QCD chiral phase transition for different numbers of quark flavours, JHEP 11, 141 (2021)",
+      "arxiv": "2107.12739",
+      "role": "partial-result",
+      "arxiv_title": "On the order of the QCD chiral phase transition for different numbers of quark flavours"
+    },
+    {
+      "citation": "Y. Aoki, G. Endrodi, Z. Fodor, S. D. Katz and K. K. Szabo, The order of the quantum chromodynamics transition predicted by the standard model of particle physics, Nature 443, 675 (2006)",
+      "arxiv": "hep-lat/0611014",
+      "role": "background",
+      "arxiv_title": "The order of the quantum chromodynamics transition predicted by the standard model of particle physics"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: at physical masses the transition is an analytic crossover (T_pc ≈ 156 MeV); lattice studies in the chiral limit (T_c⁰ ≈ 132 MeV) are consistent with a second-order transition, and recent continuum-oriented work suggests the first-order region of the three-flavour corner may shrink to zero, but this is not settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Continuum-extrapolated crossover at physical masses.",
+    "Chiral-limit T_c from O(4)-scaling fits."
+  ],
+  "known_limitations": [
+    "Staggered and Wilson fermions break chiral symmetry at finite lattice spacing; first-order regions seen on coarse lattices shrink in the continuum."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "lattice QCD",
+    "finite-size scaling",
+    "functional RG"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-062",
+    "OU-NUC-063",
+    "OU-GAUGE-029",
+    "OU-GAUGE-005"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns the thermodynamics of QCD, which governed the early universe a few microseconds after the Big Bang; it tests non-perturbative gauge dynamics but has no direct bearing on unification.",
+  "points": {
+    "value": 2000,
+    "rationale": "Recognized fundamental open question of QCD thermodynamics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

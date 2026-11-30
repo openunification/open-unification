@@ -1,0 +1,83 @@
+{
+  "id": "OU-ASTRO-080",
+  "title": "Reconciling black-hole spin measurements from continuum fitting, X-ray reflection and gravitational waves",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the reliability of black-hole spin measurements from thermal continuum fitting and relativistic X-ray reflection (iron-line) spectroscopy, explain discrepancies between methods for the same sources, and reconcile the high spins found in X-ray binaries with the typically low spins of gravitational-wave black holes.",
+    "formal": "For sources with both continuum and reflection measurements $(a_{\\rm cont}, a_{\\rm refl})$, test the consistency $a_{\\rm cont}=a_{\\rm refl}$ with full systematic error budgets (disk thickness, inner-edge stress, coronal geometry, density); and test whether X-ray-binary and merging-BBH spin distributions can arise from a common or distinct formation channels."
+  },
+  "definitions": [
+    "Continuum fitting: inference of $r_{\\rm ISCO}$ from thermal disk emission.",
+    "Reflection spectroscopy: relativistic broadening of fluorescent lines."
+  ],
+  "assumptions": [
+    "Novikov–Thorne thin disk truncated at ISCO."
+  ],
+  "physical_interpretation": "Spins test models of black-hole formation and jet power and, in principle, the Kerr metric.",
+  "references": [
+    {
+      "citation": "C. S. Reynolds, Observational constraints on black hole spin, Ann. Rev. Astron. Astrophys. 59 (2021) 117",
+      "arxiv": "2011.08948",
+      "role": "review",
+      "arxiv_title": "Observational Constraints on Black Hole Spin"
+    },
+    {
+      "citation": "LIGO Scientific, Virgo and KAGRA Collaborations, Population of merging compact binaries inferred using gravitational waves through GWTC-3, Phys. Rev. X 13 (2023) 011048",
+      "arxiv": "2111.03634",
+      "role": "background",
+      "arxiv_title": "The population of merging compact binaries inferred using gravitational waves through GWTC-3"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Many X-ray binaries have high inferred spins."
+  ],
+  "known_limitations": [
+    "Model systematics dominate the error budget."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "X-ray spectroscopy",
+    "ray tracing"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-041",
+    "OU-ASTRO-074"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: spin measurements assume the Kerr metric and are used in some tests of it; the open problem is astrophysical systematics.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

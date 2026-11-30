@@ -1,0 +1,84 @@
+{
+  "id": "OU-STAT-025",
+  "title": "Avalanche exponents of the two-dimensional abelian sandpile",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine exactly (and prove) the exponents governing the distribution of avalanche sizes, areas and durations in the Bak–Tang–Wiesenfeld abelian sandpile on Z^2, which are not known even at the level of physics derivations and whose numerical estimates show persistent finite-size anomalies (possible multifractality).",
+    "formal": "For the stationary abelian sandpile on $\\{1,\\dots,L\\}^2$ with dissipative boundary, determine whether $\\mathbb{P}(s\\ge t)=t^{-(\\tau_s-1)+o(1)}$ holds uniformly as $L\\to\\infty$ with simple finite-size scaling, and if so find $\\tau_s$; or prove that avalanche statistics are multifractal."
+  },
+  "definitions": [
+    "Abelian sandpile: sites topple when height ≥ 4, sending one grain to each neighbour; toppling order does not matter."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Prototype of self-organized criticality; many exact results (height probabilities, connection to spanning trees) coexist with unknown avalanche exponents.",
+  "references": [
+    {
+      "citation": "P. Bak, C. Tang and K. Wiesenfeld, Self-organized criticality: an explanation of 1/f noise, Phys. Rev. Lett. 59 (1987) 381",
+      "doi": "10.1103/PhysRevLett.59.381",
+      "role": "original"
+    },
+    {
+      "citation": "D. Dhar, Self-organized critical state of sandpile automaton models, Phys. Rev. Lett. 64 (1990) 1613",
+      "doi": "10.1103/PhysRevLett.64.1613",
+      "role": "background"
+    },
+    {
+      "citation": "A. A. Járai, Sandpile models, Probab. Surveys 15 (2018) 243",
+      "arxiv": "1401.0354",
+      "arxiv_title": "Sandpile models",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Exact single-site height probabilities, the stationary measure and some exponents (e.g. of waves) are known; full avalanche-size exponents remain undetermined and possibly non-simple."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Abelian group structure and uniform measure on recurrent configurations (Dhar).",
+    "Exact height probabilities via spanning trees.",
+    "Exact exponents for the related wave decomposition."
+  ],
+  "known_limitations": [
+    "Numerics suffer from multifractal corrections."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "spanning-tree bijections",
+    "logarithmic CFT",
+    "Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-089"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 600,
+    "rationale": "Recognized open problem in nonequilibrium critical phenomena."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

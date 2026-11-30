@@ -1,0 +1,74 @@
+{
+  "id": "OU-QIC-125",
+  "title": "Ultimate precision limits in multiparameter quantum estimation",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "For simultaneous estimation of several parameters encoded in quantum states, the quantum Fisher information matrix bound is generally not attainable because optimal measurements for different parameters do not commute. Determine the ultimate attainable precision for finite numbers of copies and practical measurements, characterize when the Holevo Cramér–Rao bound is attainable with separable or few-copy measurements, and give computable expressions for the optimal tradeoffs.",
+    "formal": "For a family $\\rho_\\theta$, $\\theta\\in\\mathbb R^k$, and weight $W>0$, characterize $\\min_{\\text{POVM},\\hat\\theta}\\mathrm{tr}(W\\,\\mathrm{Cov}(\\hat\\theta))$ for $n$ copies with collective or separable measurements, its relation to the Holevo bound $C_H(W)$ and the SLD bound $\\mathrm{tr}(WF_Q^{-1})$, and conditions for equality."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Relevant to imaging, field sensing and simultaneous estimation of noncommuting generators, where measurement incompatibility is itself a quantum resource limitation.",
+  "references": [
+    {
+      "citation": "S. Ragy, M. Jarzyna, R. Demkowicz-Dobrzański, Compatibility in multiparameter quantum metrology, Phys. Rev. A 94 (2016) 052108",
+      "arxiv": "1608.02634",
+      "arxiv_title": "Compatibility in Multiparameter Quantum Metrology",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Tsang, R. Nair, X.-M. Lu, Quantum theory of superresolution for two incoherent optical point sources, Phys. Rev. X 6 (2016) 031033",
+      "arxiv": "1511.00552",
+      "arxiv_title": "Quantum Theory of Superresolution for Two Incoherent Optical Point Sources",
+      "role": "background"
+    },
+    {
+      "citation": "V. Giovannetti, S. Lloyd, L. Maccone, Advances in quantum metrology, Nature Photon. 5 (2011) 222",
+      "arxiv": "1102.2318",
+      "arxiv_title": "Advances in Quantum Metrology",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved in asymptotic settings (Holevo bound attainable asymptotically with collective measurements via local asymptotic normality); finite-copy and separable-measurement regimes, and computable closed forms, are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-124",
+    "OU-QIC-126"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: limits of quantum measurement; no direct bearing on unification.",
+  "points": {
+    "value": 1500,
+    "rationale": "Recognized open problem in quantum estimation theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

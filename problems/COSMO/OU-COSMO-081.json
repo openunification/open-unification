@@ -1,0 +1,79 @@
+{
+  "id": "OU-COSMO-081",
+  "title": "Formalize the leading-order tensor consistency relation n_t = −r/8",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the derivation of the single-field consistency relation at leading order in slow roll: with P_T = 2H²/(π²M²) and P_ζ = H²/(8π²εM²) evaluated at horizon crossing k = aH, together with d ln H/d ln k = −ε/(1−ε), one obtains n_t = −2ε + O(ε²) and r = 16ε, hence n_t = −r/8 at first order.",
+    "formal": "Given $\\mathcal P_T(k)=\\frac{2H^2}{\\pi^2M^2}\\big|_{k=aH}$, $\\mathcal P_\\zeta=\\frac{H^2}{8\\pi^2\\epsilon M^2}\\big|_{k=aH}$, $\\frac{d\\ln k}{dN}=1-\\epsilon$ and $\\frac{d\\ln H}{dN}=-\\epsilon$, prove $n_t\\equiv\\frac{d\\ln\\mathcal P_T}{d\\ln k}=\\frac{-2\\epsilon}{1-\\epsilon}$, $r\\equiv\\mathcal P_T/\\mathcal P_\\zeta=16\\epsilon$, and hence $n_t+r/8=-\\frac{2\\epsilon^2}{1-\\epsilon}$."
+  },
+  "definitions": [
+    "$\\epsilon=-\\dot H/H^2$."
+  ],
+  "assumptions": [
+    "Horizon-crossing approximation for the spectra."
+  ],
+  "physical_interpretation": "Measuring both $r$ and $n_t$ tests single-field inflation (OU-COSMO-057).",
+  "references": [
+    {
+      "citation": "D. Baumann, TASI lectures on inflation (2009)",
+      "arxiv": "0907.5424",
+      "role": "background",
+      "arxiv_title": "TASI Lectures on Inflation"
+    },
+    {
+      "citation": "D. H. Lyth, A. Riotto, Particle physics models of inflation and the cosmological density perturbation, Phys. Rept. 314 (1999) 1",
+      "arxiv": "hep-ph/9807278",
+      "role": "review",
+      "arxiv_title": "Particle Physics Models of Inflation and the Cosmological Density Perturbation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Horizon-crossing spectra are themselves leading-order approximations."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (chain rule on real functions); SymPy cross-check."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-057",
+    "OU-COSMO-080"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Infrastructure: formalized cosmology results support verification of more advanced claims. It has no direct bearing on unification.",
+  "points": {
+    "value": 25,
+    "rationale": "Formalization of an established textbook result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "OU-NUC-027",
+  "title": "Simultaneous reproduction of nuclear saturation, binding energies and charge radii from chiral interactions",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Construct chiral NN+3N interactions, fixed only by few-body data with quantified uncertainties, that reproduce empirical nuclear-matter saturation (n₀ ≈ 0.16 fm⁻³, E/A ≈ −16 MeV) and the binding energies and charge radii of medium-mass and heavy nuclei, without fitting to those nuclei; the systematic underprediction of radii by many such interactions has been a persistent problem.",
+    "formal": "Find interactions at fixed chiral order with LECs determined from $A\\le 4$ data such that ab initio results satisfy $|E/A-\\overline{E/A}|$ and $|r_{\\rm ch}-r_{\\rm ch}^{\\rm exp}|$ within EFT truncation uncertainty for $^{16}$O, $^{40,48}$Ca, $^{208}$Pb, and nuclear matter saturates within the empirical region."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Saturation is the defining property of nuclear matter; achieving it from few-body physics tests whether chiral EFT captures the essential many-body physics.",
+  "references": [
+    {
+      "citation": "A. Ekström et al., Accurate nuclear radii and binding energies from a chiral interaction, Phys. Rev. C 91, 051301 (2015)",
+      "arxiv": "1502.04682",
+      "role": "partial-result",
+      "arxiv_title": "Accurate nuclear radii and binding energies from a chiral interaction"
+    },
+    {
+      "citation": "C. Drischler, K. Hebeler and A. Schwenk, Chiral interactions up to next-to-next-to-next-to-leading order and nuclear saturation, Phys. Rev. Lett. 122, 042501 (2019)",
+      "arxiv": "1710.08220",
+      "role": "partial-result",
+      "arxiv_title": "Chiral interactions up to next-to-next-to-next-to-leading order and nuclear saturation"
+    },
+    {
+      "citation": "K. Hebeler, Three-nucleon forces: Implementation and applications to atomic nuclei and dense matter, Phys. Rept. 890, 1 (2021)",
+      "arxiv": "2002.09548",
+      "role": "review",
+      "arxiv_title": "Three-Nucleon Forces: Implementation and Applications to Atomic Nuclei and Dense Matter"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: some interactions (NNLO_sat, Δ-full N²LO) reproduce radii by including heavier-nucleus data in fits; interactions constrained only by few-body data often overbind or underpredict radii. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Correlation between saturation properties and short-distance (regulator) details."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "coupled cluster",
+    "IMSRG",
+    "many-body perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-022",
+    "OU-NUC-025",
+    "OU-NUC-028",
+    "OU-NUC-037"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns how the low-energy consequences of QCD (nuclear forces and nuclei) are derived systematically from the underlying gauge theory; it bears on unification only through the requirement that QCD reproduce nuclear physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Central practical subproblem for ab initio nuclear theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

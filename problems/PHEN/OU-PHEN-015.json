@@ -1,0 +1,92 @@
+{
+  "id": "OU-PHEN-015",
+  "title": "Robustness of the Standard Model metastability conclusion to the top-quark mass definition and α_s",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the conclusion that the Standard Model electroweak vacuum is metastable (Higgs quartic turning negative near 10¹⁰–10¹¹ GeV) is robust once the relation between the experimentally measured (Monte-Carlo) top mass and the MS-bar or pole mass is controlled, together with α_s and m_H uncertainties, and quantify the confidence level at which absolute stability is excluded.",
+    "formal": "With $\\lambda(\\mu)$ from NNLO matching and three-loop running, determine the significance of $\\min_\\mu \\lambda(\\mu)<0$ and of metastability as a function of $\\delta m_t=m_t^{\\rm MC}-m_t^{\\rm pole}$ including a quantified uncertainty for the MC-to-pole relation, and of $\\alpha_s(m_Z)$."
+  },
+  "definitions": [
+    "Metastable: lifetime longer than the age of the universe but a deeper minimum exists.",
+    "Monte-Carlo top mass: the mass parameter of event generators fitted in direct measurements."
+  ],
+  "assumptions": [
+    "No new physics below the Planck scale for the baseline analysis."
+  ],
+  "physical_interpretation": "Decides whether the measured Standard Model parameters place our vacuum near the boundary between stability and metastability.",
+  "references": [
+    {
+      "citation": "D. Buttazzo et al., Investigating the near-criticality of the Higgs boson, JHEP 12 (2013) 089",
+      "arxiv": "1307.3536",
+      "role": "original",
+      "arxiv_title": "Investigating the near-criticality of the Higgs boson"
+    },
+    {
+      "citation": "A. H. Hoang, What is the Top Quark Mass?, Ann. Rev. Nucl. Part. Sci. 70 (2020) 225",
+      "arxiv": "2004.12915",
+      "role": "partial-result",
+      "arxiv_title": "What is the Top Quark Mass?"
+    },
+    {
+      "citation": "G. Degrassi et al., Higgs mass and vacuum stability in the Standard Model at NNLO, JHEP 08 (2012) 098",
+      "arxiv": "1205.6497",
+      "role": "original",
+      "arxiv_title": "Higgs mass and vacuum stability in the Standard Model at NNLO"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Metastability is favoured at about 3σ in standard analyses; the significance depends on the interpretation of the top mass, which carries an uncertainty of up to about 0.5–1 GeV. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Calibration of the MC top mass against short-distance masses has progressed."
+  ],
+  "known_limitations": [
+    "Near-criticality means small parameter shifts change the qualitative conclusion."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "renormalization group",
+    "QCD factorization",
+    "event generators"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-021",
+    "OU-PHEN-016",
+    "OU-COSMO-074",
+    "OU-PHEN-018",
+    "OU-PHEN-007"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Directly relevant to whether the Standard Model can be valid up to the Planck scale without new physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with clear observables."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

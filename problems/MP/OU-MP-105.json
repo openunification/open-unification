@@ -1,0 +1,75 @@
+{
+  "id": "OU-MP-105",
+  "title": "Speculative: an intrinsic, model-independent definition of quantum integrability",
+  "category": "MP",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: find a definition of quantum integrability for many-body Hamiltonians that is intrinsic (not relying on a chosen solution method), agrees with the Yang–Baxter/Bethe-ansatz notion on known examples, and predicts physical signatures (Poisson level statistics, ballistic transport, failure of thermalization to Gibbs states).",
+    "formal": null
+  },
+  "definitions": [
+    "Candidate notions: existence of extensive families of local conserved charges; Yang–Baxter integrability; Poisson spectral statistics."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Classical integrability (Liouville–Arnold) has a precise definition; quantum analogues based on counting commuting operators are trivial because any Hamiltonian commutes with its own spectral projections.",
+  "references": [
+    {
+      "citation": "J.-S. Caux, J. Mossel, Remarks on the notion of quantum integrability, J. Stat. Mech. (2011) P02023",
+      "arxiv": "1012.3587",
+      "role": "background",
+      "arxiv_title": "Remarks on the notion of quantum integrability"
+    },
+    {
+      "citation": "M. P. Grabowski, P. Mathieu, Structure of the conservation laws in quantum integrable spin chains with short range interactions, Ann. Phys. 243 (1995) 299",
+      "arxiv": "hep-th/9411045",
+      "role": "background",
+      "arxiv_title": "Structure of the conservation laws in integrable spin chains with short range interactions"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative; several inequivalent proposals exist (Caux–Mossel review). Formal statement omitted because no precise conjecture is established."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Different proposed definitions disagree on borderline examples."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written argument identifying a precise conjecture or a reason the direction is ill-posed; structured review."
+  },
+  "tools": [
+    "algebraic Bethe ansatz",
+    "random matrix diagnostics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-099",
+    "OU-MP-097"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Speculative and indirect: conceptual foundations of exactly solvable quantum models.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F speculative direction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

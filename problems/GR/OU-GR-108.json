@@ -1,0 +1,82 @@
+{
+  "id": "OU-GR-108",
+  "title": "Local well-posedness of the Einstein vacuum equations below the bounded L² curvature threshold",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Klainerman–Rodnianski–Szeftel proved local well-posedness of the Einstein vacuum equations for data with curvature in L² (metric in H², i.e. one derivative above scaling). Determine the minimal Sobolev regularity H^s, 3/2 < s < 2 (scaling-critical s = 3/2), for which the problem is locally well posed in a suitable gauge, or show ill-posedness, and treat low-regularity data such as impulsive gravitational waves.",
+    "formal": "For vacuum data $(g_0,k_0)$ on $\\mathbb{R}^3$ with $g_0-\\delta\\in H^s$, $k_0\\in H^{s-1}$, determine $s_*=\\inf\\{s:$ the vacuum Einstein equations are locally well posed in $H^s$ (existence, uniqueness up to diffeomorphism, continuous dependence)$\\}$. Conjecture (natural from the wave-equation analogy): $s_*<2$, possibly with $s_*=3/2$ in a geometric sense."
+  },
+  "definitions": [
+    "Scaling-critical regularity: the Sobolev exponent left invariant by the scaling $g(x)\\mapsto g(\\lambda x)$, which is $H^{3/2}$ for the metric in three space dimensions."
+  ],
+  "assumptions": [
+    "Vacuum; asymptotically flat or local in space."
+  ],
+  "physical_interpretation": "Low-regularity theory controls the formation of singularities and the evolution of impulsive gravitational waves and shocks.",
+  "references": [
+    {
+      "citation": "S. Klainerman, I. Rodnianski, J. Szeftel, The bounded L² curvature conjecture, Invent. Math. 202 (2015) 91",
+      "arxiv": "1204.1767",
+      "role": "partial-result",
+      "arxiv_title": "The Bounded L2 Curvature Conjecture"
+    },
+    {
+      "citation": "J. Luk, I. Rodnianski, Nonlinear interaction of impulsive gravitational waves for the vacuum Einstein equations, Camb. J. Math. 5 (2017) 435",
+      "arxiv": "1301.1072",
+      "role": "partial-result",
+      "arxiv_title": "Nonlinear interaction of impulsive gravitational waves for the vacuum Einstein equations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open below H². The bounded L² curvature theorem is the sharpest general result; improvements in symmetry classes and for impulsive waves exist (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bounded L² curvature theorem (Klainerman–Rodnianski–Szeftel 2015).",
+    "Local existence for interacting impulsive gravitational waves (Luk–Rodnianski)."
+  ],
+  "known_limitations": [
+    "Below H² the null structure required to control the geometry of light cones is not available with current methods."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "bilinear estimates",
+    "parametrices for wave equations",
+    "null structure"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-016",
+    "OU-GR-107",
+    "OU-GR-077"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: sharp local theory clarifies what minimal regularity classical GR needs, relevant to where classical evolution breaks down.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise analytic subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

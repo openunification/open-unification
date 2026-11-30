@@ -1,0 +1,83 @@
+{
+  "id": "OU-ASTRO-050",
+  "title": "Existence and demographics of intermediate-mass black holes",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish whether black holes of $10^2$–$10^5$ solar masses exist in significant numbers, in globular clusters, dwarf galaxy nuclei or as wandering black holes, through dynamical, accretion, tidal-disruption and gravitational-wave evidence, and determine their occupation fraction in dwarf galaxies.",
+    "formal": "Determine the occupation fraction $f_{\\rm occ}(M_\\star)$ of black holes with $M_{\\rm BH}<10^5M_\\odot$ in galaxies of stellar mass $M_\\star\\in[10^8,10^{10}]M_\\odot$, and the number density of IMBHs, with uncertainties, from combined dynamical and accretion signatures."
+  },
+  "definitions": [
+    "Intermediate-mass black hole (IMBH): mass between stellar and supermassive."
+  ],
+  "assumptions": [
+    "Standard accretion and dynamics."
+  ],
+  "physical_interpretation": "IMBHs are the missing link between seeds and supermassive black holes and are targets for LISA.",
+  "references": [
+    {
+      "citation": "J. E. Greene, J. Strader, L. C. Ho, Intermediate-mass black holes, Ann. Rev. Astron. Astrophys. 58 (2020) 257",
+      "arxiv": "1911.09678",
+      "role": "review",
+      "arxiv_title": "Intermediate-Mass Black Holes"
+    },
+    {
+      "citation": "LIGO Scientific and Virgo Collaborations, GW190521: A binary black hole merger with a total mass of 150 solar masses, Phys. Rev. Lett. 125 (2020) 101102",
+      "arxiv": "2009.01075",
+      "role": "partial-result",
+      "arxiv_title": "GW190521: A Binary Black Hole Merger with a Total Mass of $150 ~ M_{\\odot}$"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the remnant of GW190521 is an IMBH of about 140 solar masses; populations at $10^3$–$10^5$ remain poorly constrained. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dynamical evidence in some dwarf nuclei.",
+    "GW190521 remnant."
+  ],
+  "known_limitations": [
+    "Claims in globular clusters disputed."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "stellar dynamics",
+    "X-ray and radio surveys",
+    "gravitational waves"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-046",
+    "OU-ASTRO-037"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: astrophysical demographics.",
+  "points": {
+    "value": 450,
+    "rationale": "Observational subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

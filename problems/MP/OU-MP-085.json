@@ -1,0 +1,89 @@
+{
+  "id": "OU-MP-085",
+  "title": "The Haldane conjecture: spectral gap of the integer-spin Heisenberg antiferromagnetic chain",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove Haldane's conjecture that the nearest-neighbour Heisenberg antiferromagnetic chain with integer spin S (in particular S = 1) has a unique ground state in the thermodynamic limit, exponentially decaying correlations and a spectral gap above the ground state, uniformly in the length of the chain.",
+    "formal": "For $H_L=\\sum_{i=1}^{L}\\vec S_i\\cdot\\vec S_{i+1}$ on $(\\mathbb{C}^{3})^{\\otimes L}$ (spin 1, periodic), show $\\liminf_{L\\to\\infty}(E_1(L)-E_0(L))>0$, with $E_0,E_1$ the two lowest eigenvalues; more generally for all integer $S$."
+  },
+  "definitions": [
+    "Haldane gap: approximately 0.41 J for S = 1 numerically."
+  ],
+  "assumptions": [
+    "Nearest-neighbour isotropic Heisenberg coupling."
+  ],
+  "physical_interpretation": "Haldane predicted (1983) that integer-spin chains are gapped while half-integer chains are gapless, contradicting naive spin-wave theory; this was confirmed experimentally and numerically and led to the AKLT model and symmetry-protected topological phases.",
+  "references": [
+    {
+      "citation": "F. D. M. Haldane, Nonlinear field theory of large-spin Heisenberg antiferromagnets: semiclassically quantized solitons of the one-dimensional easy-axis Néel state, Phys. Rev. Lett. 50 (1983) 1153",
+      "doi": "10.1103/PhysRevLett.50.1153",
+      "role": "original"
+    },
+    {
+      "citation": "D. Gosset, E. Mozgunov, Local gap threshold for frustration-free spin systems, J. Math. Phys. 57 (2016) 091901",
+      "arxiv": "1512.00088",
+      "role": "partial-result",
+      "arxiv_title": "Local gap threshold for frustration-free spin systems"
+    },
+    {
+      "citation": "U. Schollwöck, The density-matrix renormalization group in the age of matrix product states, Ann. Phys. 326 (2011) 96",
+      "arxiv": "1008.3477",
+      "role": "review",
+      "arxiv_title": "The density-matrix renormalization group in the age of matrix product states"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Proven for the AKLT model (1987–88) and for related frustration-free models; strong numerical evidence (DMRG) for the Heisenberg chain; large-S field theory (O(3) sigma model with θ = 2πS) is non-rigorous. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "AKLT gap (Affleck–Kennedy–Lieb–Tasaki).",
+    "Finite-size criteria for frustration-free gaps (Knabe; Gosset–Mozgunov) not applicable to the Heisenberg chain directly."
+  ],
+  "known_limitations": [
+    "The Heisenberg chain is not frustration-free; perturbation from AKLT is not controlled.",
+    "Mapping to the O(3) sigma model is not rigorous, and the mass gap of that model is itself unproven."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "matrix product states",
+    "renormalization group",
+    "computer-assisted proofs"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-086",
+    "OU-MP-087",
+    "OU-MP-088",
+    "OU-CMT-089"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: closely analogous to mass-gap problems in quantum field theory (the O(3) sigma model with topological angle), but proving it would not establish anything about unification.",
+  "points": {
+    "value": 5000,
+    "rationale": "Iconic open problem of quantum spin systems."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

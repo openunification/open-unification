@@ -1,0 +1,90 @@
+{
+  "id": "OU-GAUGE-044",
+  "title": "Correctness criteria for complex Langevin simulations of gauge theories",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish necessary and sufficient, practically checkable conditions under which complex Langevin dynamics for lattice gauge theories with complex action (finite density QCD, real-time, θ-terms) converges to the correct expectation values, including control of boundary terms at infinity and of poles of the drift arising from zeros of the fermion determinant, and prove that gauge cooling or dynamical stabilization does not bias the results.",
+    "formal": "For complexified fields $z\\in SL(N,\\mathbb{C})^{\\#\\text{links}}$ evolving by $dz = -\\nabla S(z)\\,dt + dW$ with stationary density $P(x,y)$, give conditions guaranteeing $\\int O(x+iy)P(x,y)\\,dx\\,dy = \\frac{1}{Z}\\int O(x)e^{-S(x)}dx$ for holomorphic observables $O$, e.g. sufficiently fast decay of $P$ at infinity and near drift singularities, and show these can be verified from simulation data."
+  },
+  "definitions": [
+    "Complex Langevin: stochastic evolution on the complexified field manifold whose stationary averages are meant to reproduce averages with complex weight.",
+    "Gauge cooling: non-stochastic complexified gauge transformations reducing excursions away from the unitary submanifold."
+  ],
+  "assumptions": [
+    "Holomorphic action and observables, except at isolated singularities from det D = 0."
+  ],
+  "physical_interpretation": "Complex Langevin is the leading candidate to sidestep the sign problem in dense QCD, but its known failures (convergence to wrong results) make reliability criteria essential.",
+  "references": [
+    {
+      "citation": "G. Aarts, E. Seiler, I.-O. Stamatescu, The complex Langevin method: When can it be trusted?, Phys. Rev. D 81 (2010) 054508",
+      "arxiv": "0912.3360",
+      "role": "original",
+      "arxiv_title": "The Complex Langevin method: When can it be trusted?"
+    },
+    {
+      "citation": "M. Scherzer, E. Seiler, D. Sexty, I.-O. Stamatescu, Complex Langevin and boundary terms, Phys. Rev. D 99 (2019) 014512",
+      "arxiv": "1808.05187",
+      "role": "partial-result",
+      "arxiv_title": "Complex Langevin and boundary terms"
+    },
+    {
+      "citation": "G. Aarts, Introductory lectures on lattice QCD at nonzero baryon number, J. Phys. Conf. Ser. 706 (2016) 022004",
+      "arxiv": "1512.05145",
+      "role": "review",
+      "arxiv_title": "Introductory lectures on lattice QCD at nonzero baryon number"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Formal justification requires decay of the distribution and vanishing boundary terms; boundary-term diagnostics have been developed and tested in models, but a complete criterion including drift poles is lacking for QCD. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Formal convergence proof given suitable decay (Aarts–Seiler–Stamatescu).",
+    "Boundary-term estimators and corrections (Scherzer et al.)."
+  ],
+  "known_limitations": [
+    "Cases with correct convergence of the Langevin process to a wrong answer are known in simple models."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "stochastic processes",
+    "lattice gauge theory",
+    "Fokker–Planck analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-064",
+    "OU-GAUGE-097",
+    "OU-GAUGE-045"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Methodological; indirect relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise subproblem of the sign problem with partial theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

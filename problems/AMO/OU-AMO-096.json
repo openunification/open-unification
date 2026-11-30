@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-096",
+  "title": "Blackbody-radiation shifts of optical lattice clocks at the 10⁻¹⁹ level",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Reduce the uncertainty of the room-temperature blackbody-radiation (BBR) frequency shift of Sr, Yb and ion clocks to the 10⁻¹⁹ fractional level by improving the dynamic correction (frequency dependence of the differential polarizability) through combined measurements of static polarizabilities, lifetimes and high-accuracy relativistic many-body theory, and by characterizing the radiation environment.",
+    "formal": "With $\\Delta\\nu_{\\rm BBR} = -\\frac{\\Delta\\alpha_{\\rm stat}}{2h}\\langle E^2\\rangle_T[1+\\eta(T)]$, $\\langle E^2\\rangle_T = (8.319\\,\\mathrm{V/cm})^2(T/300\\,\\mathrm K)^4$, determine $\\Delta\\alpha_{\\rm stat}$ and $\\eta(T)$ with uncertainties yielding $|\\delta\\Delta\\nu_{\\rm BBR}/\\nu|\\le10^{-19}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "BBR shifts are among the largest systematic effects in optical clocks used for tests of fundamental physics.",
+  "references": [
+    {
+      "citation": "M. S. Safronova, S. G. Porsev, U. I. Safronova, M. G. Kozlov, C. W. Clark, Blackbody-radiation shift in the Sr optical atomic clock, Phys. Rev. A 87, 012509 (2013)",
+      "arxiv": "1210.7272",
+      "role": "partial-result",
+      "arxiv_title": "Blackbody radiation shift in the Sr optical atomic clock"
+    },
+    {
+      "citation": "T. Middelmann, S. Falke, C. Lisdat, U. Sterr, High accuracy correction of blackbody radiation shift in an optical lattice clock, Phys. Rev. Lett. 109, 263004 (2012)",
+      "arxiv": "1208.2848",
+      "role": "partial-result",
+      "arxiv_title": "High accuracy correction of blackbody radiation shift in an optical lattice clock"
+    },
+    {
+      "citation": "A. D. Ludlow, M. M. Boyd, J. Ye, E. Peik, P. O. Schmidt, Optical atomic clocks, Rev. Mod. Phys. 87, 637 (2015)",
+      "arxiv": "1407.3493",
+      "role": "review",
+      "arxiv_title": "Optical Atomic Clocks"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Sr BBR uncertainties reach the low 10⁻¹⁹ range in the best systems, limited by the dynamic correction and temperature inhomogeneity. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "relativistic CI+all-order",
+    "Stark-shift spectroscopy",
+    "thermal modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-001",
+    "OU-AMO-007",
+    "OU-AMO-095"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: clock accuracy limits clock-based tests of fundamental physics.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise metrology-theory subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

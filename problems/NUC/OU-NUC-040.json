@@ -1,0 +1,80 @@
+{
+  "id": "OU-NUC-040",
+  "title": "The hyperon puzzle in dense matter",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether hyperons appear in cold dense matter at 2–3n₀ and, if so, what mechanism (repulsive hyperon–nucleon–nucleon three-body forces, early deconfinement, or other) keeps the equation of state stiff enough to support observed two-solar-mass neutron stars, using hyperon–nucleon and hyperon–nucleon–nucleon interactions constrained by scattering, hypernuclear and lattice QCD data.",
+    "formal": "Using YN and YNN interactions fixed by $\\Lambda p$ scattering, hypernuclear binding energies $B_\\Lambda(A)$ and lattice QCD, compute the $\\Lambda$ (and $\\Sigma^-$) threshold density $n_Y$ in $\\beta$-equilibrated matter and the resulting maximum mass, with uncertainties, and determine whether $M_{\\max}\\ge 2M_\\odot$ is compatible with hyperons."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Hyperon onset softens the EOS; the puzzle is a direct link between strangeness nuclear physics and dense matter.",
+  "references": [
+    {
+      "citation": "D. Lonardoni, A. Lovato, S. Gandolfi and F. Pederiva, Hyperon puzzle: Hints from quantum Monte Carlo calculations, Phys. Rev. Lett. 114, 092301 (2015)",
+      "arxiv": "1407.4448",
+      "role": "partial-result",
+      "arxiv_title": "Hyperon Puzzle: Hints from Quantum Monte Carlo Calculations"
+    },
+    {
+      "citation": "A. Gal, E. V. Hungerford and D. J. Millener, Strangeness in nuclear physics, Rev. Mod. Phys. 88, 035004 (2016)",
+      "arxiv": "1605.00557",
+      "role": "review",
+      "arxiv_title": "Strangeness in nuclear physics"
+    },
+    {
+      "citation": "G. Baym, T. Hatsuda, T. Kojo, P. D. Powell, Y. Song and T. Takatsuka, From hadrons to quarks in neutron stars: a review, Rep. Prog. Phys. 81, 056902 (2018)",
+      "arxiv": "1707.04966",
+      "role": "review",
+      "arxiv_title": "From hadrons to quarks in neutron stars: a review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: QMC calculations show that the ΛNN force strongly affects hyperon onset, but it is poorly constrained; femtoscopy and lattice QCD are adding constraints on YN and YNN interactions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "quantum Monte Carlo",
+    "chiral EFT for hyperons",
+    "femtoscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-038",
+    "OU-NUC-100"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: dense-matter properties are a low-energy, finite-density consequence of QCD; they constrain no unified theory directly but test non-perturbative QCD in a regime inaccessible to lattice methods.",
+  "points": {
+    "value": 500,
+    "rationale": "Recognized open subproblem of the dense EOS."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

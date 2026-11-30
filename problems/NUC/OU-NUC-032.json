@@ -1,0 +1,64 @@
+{
+  "id": "OU-NUC-032",
+  "title": "Formalize the generalized Pauli selection rule (−1)^{L+S+T} = −1 for two-nucleon states",
+  "category": "NUC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that a two-nucleon state that is totally antisymmetric under exchange of all labels (space, spin, isospin) must satisfy L + S + T odd, and enumerate the resulting allowed partial waves (e.g. the deuteron has T = 0, S = 1, L ∈ {0, 2}).",
+    "formal": "Let the exchange operator act on $|L\\rangle\\otimes|S\\rangle\\otimes|T\\rangle$ with eigenvalues $(-1)^L$, $(-1)^{S+1}$, $(-1)^{T+1}$ for two spin-1/2, isospin-1/2 particles. Prove that the product equals $-1$ iff $L+S+T$ is odd, and that the allowed $(L,S,T)$ with $L\\le 3$ are exactly $ {}^1S_0(T{=}1)$, $ {}^3S_1(T{=}0)$, $ {}^1P_1(T{=}0)$, $ {}^3P_J(T{=}1)$, $ {}^1D_2(T{=}1)$, $ {}^3D_J(T{=}0)$, $ {}^1F_3(T{=}0)$, $ {}^3F_J(T{=}1)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines which NN partial waves exist and why the deuteron is an isosinglet.",
+  "references": [
+    {
+      "citation": "E. Epelbaum, H.-W. Hammer and U.-G. Meißner, Modern theory of nuclear forces, Rev. Mod. Phys. 81, 1773 (2009)",
+      "arxiv": "0811.1338",
+      "role": "review",
+      "arxiv_title": "Modern Theory of Nuclear Forces"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result (established; see references)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, with any physics definitions stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib representation theory of SU(2) (spin-1/2 tensor products)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-022"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Formalization only; it has no direct bearing on unification.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

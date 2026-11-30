@@ -1,0 +1,89 @@
+{
+  "id": "OU-GR-043",
+  "title": "Rigorous existence of time-periodic solutions (geons and boson-star-like states) in asymptotically AdS gravity",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove the existence of genuinely time-periodic, nonlinear solutions of the Einstein vacuum (or Einstein–massless scalar) equations with reflecting boundary conditions in asymptotically anti-de Sitter space, bifurcating from single linear normal modes, as constructed perturbatively and numerically in the literature.",
+    "formal": "For the spherically symmetric Einstein–massless scalar system in AdS$_{d+1}$ (or vacuum gravity in AdS$_4$ without symmetry), show that for each normal mode frequency $\\omega_j$ there is $\\varepsilon_0>0$ and a family of smooth solutions $(g_\\varepsilon,\\phi_\\varepsilon)$, $0<\\varepsilon<\\varepsilon_0$, periodic in global time with period $2\\pi/\\Omega(\\varepsilon)$, $\\Omega(\\varepsilon)\\to\\omega_j$, whose amplitude is of order $\\varepsilon$."
+  },
+  "definitions": [
+    "Normal modes of AdS: the fully resonant spectrum of linear fields in global AdS, whose frequencies are integer-spaced.",
+    "Geon: a time-periodic, horizon-free vacuum gravitational configuration held together by its own gravity."
+  ],
+  "assumptions": [
+    "Global AdS, reflecting boundary conditions."
+  ],
+  "physical_interpretation": "Time-periodic solutions form islands of stability that do not collapse, showing that AdS instability (OU-GR-008) is not universal for all small data.",
+  "references": [
+    {
+      "citation": "M. Maliborski, A. Rostworowski, Time-periodic solutions in Einstein AdS–massless scalar field system, Phys. Rev. Lett. 111 (2013) 051102",
+      "arxiv": "1303.3186",
+      "role": "partial-result",
+      "arxiv_title": "Time-periodic solutions in Einstein AdS - massless scalar field system"
+    },
+    {
+      "citation": "Ó. J. C. Dias, G. T. Horowitz, J. E. Santos, Gravitational turbulent instability of anti-de Sitter space, Class. Quant. Grav. 29 (2012) 194002",
+      "arxiv": "1109.1825",
+      "role": "partial-result",
+      "arxiv_title": "Gravitational Turbulent Instability of Anti-de Sitter Space"
+    },
+    {
+      "citation": "P. Bizoń, A. Rostworowski, On weakly turbulent instability of anti-de Sitter space, Phys. Rev. Lett. 107 (2011) 031102",
+      "arxiv": "1104.3702",
+      "role": "background",
+      "arxiv_title": "On weakly turbulent instability of anti-de Sitter space"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a theorem for the gravitational problem; perturbative constructions to high order and convergent numerics support existence. The fully resonant spectrum creates small-divisor-like difficulties for a rigorous construction (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "High-order perturbative and numerical construction of time-periodic Einstein–scalar solutions (Maliborski–Rostworowski 2013).",
+    "Perturbative construction of vacuum geons (Dias–Horowitz–Santos 2012)."
+  ],
+  "known_limitations": [
+    "Resonant normal-mode spectra mean that standard Lyapunov–Schmidt or Nash–Moser arguments must handle infinitely many resonances."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "bifurcation theory",
+    "Nash–Moser iteration",
+    "spectral methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-008",
+    "OU-GR-030"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Islands of stability in AdS correspond to non-thermalizing states of holographic field theories; a rigorous construction would clarify which holographic states avoid thermalization, an indirect input to holographic quantum gravity.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed existence problem with strong perturbative evidence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

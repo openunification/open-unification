@@ -1,0 +1,88 @@
+{
+  "id": "OU-STR-025",
+  "title": "Existence and regularity of Zwiebach's minimal-area metrics for higher-genus closed string vertices",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Zwiebach proposed defining closed string field theory vertices from minimal-area metrics: on a Riemann surface of genus $g$ with $n$ punctures, minimize the area among metrics in which every non-contractible closed curve (homotopic to a puncture or not) has length at least $2\\pi$. Prove existence of such minimizers for all $(g,n)$, establish their uniqueness and the conjectured structure (foliation by closed geodesics forming flat cylinders), and make them computable.",
+    "formal": "For a Riemann surface $\\Sigma_{g,n}$, minimize $A(\\rho)=\\int_\\Sigma\\rho^2\\,d^2z$ over conformal metrics $\\rho|dz|$ subject to $\\ell_\\rho(\\gamma)\\ge2\\pi$ for all non-contractible closed curves $\\gamma$. Prove existence of a minimizer in a suitable class (e.g. $L^2$ densities), uniqueness, and that the minimizer is a union of flat foliations by geodesics of length $2\\pi$."
+  },
+  "definitions": [
+    "Minimal-area problem: a convex extremal-length type problem on conformal metrics.",
+    "String vertex: subset of the moduli space of punctured surfaces with local coordinates whose sum satisfies the geometric BV master equation."
+  ],
+  "assumptions": [
+    "Conformal metrics on a fixed complex structure; length constraints on all non-contractible curves."
+  ],
+  "physical_interpretation": "Explicit vertices are needed to compute anything in closed string field theory beyond lowest orders; minimal-area metrics give vertices with a clean geometric meaning.",
+  "references": [
+    {
+      "citation": "B. Zwiebach, Closed string field theory: Quantum action and the BV master equation, Nucl. Phys. B 390 (1993) 33",
+      "arxiv": "hep-th/9206084",
+      "role": "original",
+      "arxiv_title": "Closed String Field Theory: Quantum Action and the BV Master Equation"
+    },
+    {
+      "citation": "M. Headrick, B. Zwiebach, Convex programs for minimal-area problems, Commun. Math. Phys. 377 (2020) 2217",
+      "arxiv": "1806.00449",
+      "role": "partial-result",
+      "arxiv_title": "Convex programs for minimal-area problems"
+    },
+    {
+      "citation": "K. Costello, B. Zwiebach, Hyperbolic string vertices, JHEP 02 (2022) 002",
+      "arxiv": "1909.00033",
+      "role": "partial-result",
+      "arxiv_title": "Hyperbolic String Vertices"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Existence is known in special cases (genus zero via Strebel quadratic differentials); Headrick–Zwiebach recast the problem as a convex program with a dual, enabling numerics, and hyperbolic vertices provide an alternative. A general existence and structure theorem is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Genus-zero case reduces to Jenkins–Strebel quadratic differentials.",
+    "Convex-program formulation and numerical minimal-area metrics on examples (Headrick–Zwiebach).",
+    "Alternative hyperbolic vertices satisfying the master equation (Costello–Zwiebach)."
+  ],
+  "known_limitations": [
+    "The minimizer may fail to exist among smooth metrics; the right function space is part of the problem."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical proof reviewed by experts in extremal length and Riemann surfaces."
+  },
+  "tools": [
+    "convex optimization",
+    "quadratic differentials",
+    "geometric measure theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-023"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Technical but necessary for a computable string field theory; does not by itself address phenomenology.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise geometric problem underlying explicit closed string field theory vertices."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

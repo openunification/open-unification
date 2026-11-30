@@ -1,0 +1,106 @@
+{
+  "id": "OU-CMT-025",
+  "title": "Deconfined quantum criticality: continuous transition or weakly first order?",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether the direct transition between a Néel antiferromagnet and a valence-bond solid in two-dimensional quantum magnets (for example in the J-Q model) is a continuous deconfined quantum critical point described by the non-compact CP$^1$ field theory, a weakly first-order transition controlled by a nearby complex fixed point, or something else.",
+    "formal": "Determine whether the $SU(2)$-symmetric non-compact CP$^1$ model $\\mathcal L=|(\\partial_\\mu-ia_\\mu)z|^2+r|z|^2+u(|z|^2)^2+\\frac{1}{2e^2}(\\epsilon\\partial a)^2$ (with quadrupled monopoles irrelevant) has a unitary infrared fixed point in $2+1$ dimensions, and if so compute its scaling dimensions; if not, characterize the pseudocritical flow."
+  },
+  "definitions": [
+    "Valence-bond solid: paramagnet breaking lattice symmetry by forming singlet dimers.",
+    "Deconfinement: emergent fractionalized spinons and gauge field at the critical point only."
+  ],
+  "assumptions": [
+    "Square-lattice spin-1/2 magnets with SU(2) spin symmetry and $C_4$ lattice symmetry."
+  ],
+  "physical_interpretation": "A prototype of phase transitions beyond the Landau-Ginzburg-Wilson paradigm and of emergent symmetry (SO(5)) and duality in $2+1$ dimensions.",
+  "references": [
+    {
+      "citation": "T. Senthil, A. Vishwanath, L. Balents, S. Sachdev, M. P. A. Fisher, Deconfined quantum critical points, Science 303 (2004) 1490",
+      "arxiv": "cond-mat/0311326",
+      "role": "original",
+      "arxiv_title": "\"Deconfined\" quantum critical points"
+    },
+    {
+      "citation": "A. W. Sandvik, Evidence for deconfined quantum criticality in a two-dimensional Heisenberg model with four-spin interactions, Phys. Rev. Lett. 98 (2007) 227202",
+      "arxiv": "cond-mat/0611343",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for deconfined quantum criticality in a two-dimensional Heisenberg model with four-spin interactions"
+    },
+    {
+      "citation": "A. Nahum, J. T. Chalker, P. Serna, M. Ortuño, A. M. Somoza, Deconfined quantum criticality, scaling violations, and classical loop models, Phys. Rev. X 5 (2015) 041048",
+      "arxiv": "1506.06798",
+      "role": "partial-result",
+      "arxiv_title": "Deconfined Quantum Criticality, Scaling Violations, and Classical Loop Models"
+    },
+    {
+      "citation": "C. Wang, A. Nahum, M. A. Metlitski, C. Xu, T. Senthil, Deconfined quantum critical points: symmetries and dualities, Phys. Rev. X 7 (2017) 031051",
+      "arxiv": "1703.02426",
+      "role": "partial-result",
+      "arxiv_title": "Deconfined quantum critical points: symmetries and dualities"
+    },
+    {
+      "citation": "A. Nahum, Note on Wess-Zumino-Witten models and quasiuniversality in 2+1 dimensions, Phys. Rev. B 102 (2020) 201116",
+      "arxiv": "1912.13468",
+      "role": "partial-result",
+      "arxiv_title": "Note on Wess-Zumino-Witten models and quasiuniversality in 2+1 dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; large-scale simulations show drifting exponents and emergent SO(5) symmetry, and conformal-bootstrap bounds conflict with the measured exponents of a unitary SO(5)-symmetric fixed point, supporting a weakly first-order or pseudocritical scenario. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Emergent SO(5) symmetry observed in simulations.",
+    "Conformal-bootstrap constraints that exclude a unitary CFT with the measured exponents.",
+    "Fuzzy-sphere and loop-model studies supporting approximate conformality."
+  ],
+  "known_limitations": [
+    "Logarithmic drifts make extrapolation from finite sizes difficult."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "quantum Monte Carlo",
+    "conformal bootstrap",
+    "dualities",
+    "fuzzy-sphere regularization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-108",
+    "OU-CMT-031",
+    "OU-CMT-030"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Field-defining problem in quantum criticality."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

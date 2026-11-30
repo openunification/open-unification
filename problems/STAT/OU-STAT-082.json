@@ -1,0 +1,75 @@
+{
+  "id": "OU-STAT-082",
+  "title": "Benchmark: Kramers–Wannier self-dual temperature of the square-lattice Ising model",
+  "category": "STAT",
+  "classification": "E",
+  "statement": {
+    "informal": "Verify symbolically that the Kramers–Wannier duality map tanh K* = e^{−2K} on the square-lattice Ising model has the unique fixed point K_c = ½ log(1 + √2), equivalently sinh(2K_c) = 1, which is the critical coupling.",
+    "formal": "Show that $\\phi(K)=\\operatorname{artanh}(e^{-2K})$ is a decreasing involution on $(0,\\infty)$ whose unique fixed point is $K_c=\\frac12\\log(1+\\sqrt2)$, and that $\\sinh(2K_c)=1$."
+  },
+  "definitions": [
+    "Kramers–Wannier duality: map between high- and low-temperature expansions of the planar Ising model."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Locates the exact critical temperature of the 2D Ising model.",
+  "references": [
+    {
+      "citation": "H. A. Kramers and G. H. Wannier, Statistics of the two-dimensional ferromagnet. Part I, Phys. Rev. 60 (1941) 252",
+      "doi": "10.1103/PhysRev.60.252",
+      "role": "original"
+    },
+    {
+      "citation": "V. Beffara and H. Duminil-Copin, The self-dual point of the two-dimensional random-cluster model is critical for q ≥ 1, Probab. Theory Relat. Fields 153 (2012) 511",
+      "arxiv": "1006.5073",
+      "arxiv_title": "The self-dual point of the two-dimensional random-cluster model is critical for $q\\geq 1$",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; elementary benchmark, also suitable for Lean (real analysis)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "That the self-dual point is the critical point is a separate theorem (see random-cluster record)."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproducible derivation or computation matching the established value within a stated tolerance."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-088",
+    "OU-STAT-085"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: dualities of this kind are prototypes of dualities in QFT and string theory.",
+  "points": {
+    "value": 10,
+    "rationale": "Exercise-level benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

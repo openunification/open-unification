@@ -1,0 +1,79 @@
+{
+  "id": "OU-PLAS-045",
+  "title": "Formalize adiabatic invariance of the magnetic moment (guiding-centre theory)",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Kruskal's result that for a charged particle in a smooth, slowly varying (relative to gyration) magnetic field, the magnetic moment $\\mu=mv_\\perp^2/(2B)$ is an adiabatic invariant: it is conserved to all orders in the small parameter $\\epsilon=\\rho/L$ by a near-identity formal series, with changes over times $O(1/\\epsilon)$ bounded by $O(\\epsilon)$.",
+    "formal": "For $\\ddot{\\mathbf x}=\\epsilon^{-1}\\dot{\\mathbf x}\\times\\mathbf B(\\mathbf x)$ with $|\\mathbf B|\\ge B_{\\min}>0$ smooth, show $|\\mu(t)-\\mu(0)|\\le C\\epsilon$ for $0\\le t\\le T$ (fixed $T$ in slow time)."
+  },
+  "definitions": [
+    "Guiding centre: averaged position of the gyrating particle.",
+    "Adiabatic invariant: quantity whose change is small over long times."
+  ],
+  "assumptions": [
+    "Static, smooth, nonvanishing magnetic field."
+  ],
+  "physical_interpretation": "Underpins gyrokinetics, magnetic mirrors and particle confinement in tokamaks and planetary magnetospheres.",
+  "references": [
+    {
+      "citation": "M. Kruskal, Asymptotic theory of Hamiltonian and other systems with all solutions nearly periodic, J. Math. Phys. 3, 806 (1962)",
+      "doi": "10.1063/1.1724285",
+      "role": "original"
+    },
+    {
+      "citation": "J. R. Cary, A. J. Brizard, Hamiltonian theory of guiding-center motion, Rev. Mod. Phys. 81, 693 (2009)",
+      "doi": "10.1103/RevModPhys.81.693",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Averaging theorems available in the literature."
+  ],
+  "known_limitations": [
+    "Lean averaging theory for ODEs not yet in Mathlib."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib (ODEs)",
+    "averaging theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-076",
+    "OU-PLAS-053"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical mechanics result; no bearing on unification.",
+  "points": {
+    "value": 60,
+    "rationale": "Formalization of a known theorem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

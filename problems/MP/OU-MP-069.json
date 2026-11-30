@@ -1,0 +1,87 @@
+{
+  "id": "OU-MP-069",
+  "title": "Existence of superconducting (off-diagonal) long-range order in an interacting fermion model",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that some translation-invariant model of interacting fermions with short-range interactions (for example the attractive Hubbard model on Z^3, or continuum fermions with an attractive pair potential) has off-diagonal long-range order in the two-particle density matrix (Cooper pairing, as in Yang's definition of superconductivity) at low positive temperature in the thermodynamic limit.",
+    "formal": "For the attractive Hubbard model $H=-t\\sum_{\\langle xy\\rangle,\\sigma}c^\\dagger_{x\\sigma}c_{y\\sigma}-U\\sum_xn_{x\\uparrow}n_{x\\downarrow}$ on $\\mathbb{Z}^3$ ($U>0$) at some filling, show $\\liminf_{L\\to\\infty}\\frac{1}{|\\Lambda_L|^2}\\sum_{x,y}\\langle c^\\dagger_{x\\uparrow}c^\\dagger_{x\\downarrow}c_{y\\downarrow}c_{y\\uparrow}\\rangle_{\\beta,L}>0$ for $\\beta$ large."
+  },
+  "definitions": [
+    "ODLRO in the two-body density matrix (C. N. Yang 1962)."
+  ],
+  "assumptions": [
+    "Short-range attractive interaction; three dimensions (or two at zero temperature)."
+  ],
+  "physical_interpretation": "BCS theory is a variational (mean-field) theory; a proof of pairing order in a genuinely many-body model has never been obtained. Exceptions are models with special structure (e.g. η-pairing states, reduced BCS Hamiltonians).",
+  "references": [
+    {
+      "citation": "C. Hainzl, R. Seiringer, The Bardeen–Cooper–Schrieffer functional of superconductivity and its mathematical properties, J. Math. Phys. 57 (2016) 021101",
+      "arxiv": "1511.01995",
+      "role": "review",
+      "arxiv_title": "The BCS functional of superconductivity and its mathematical properties"
+    },
+    {
+      "citation": "C. Hainzl, E. Hamza, R. Seiringer, J. P. Solovej, The BCS functional for general pair interactions, Commun. Math. Phys. 281 (2008) 349",
+      "arxiv": "math-ph/0703086",
+      "role": "background",
+      "arxiv_title": "The BCS Functional for General Pair Interactions"
+    },
+    {
+      "citation": "V. Bach, E. H. Lieb, J. P. Solovej, Generalized Hartree–Fock theory and the Hubbard model, J. Stat. Phys. 76 (1994) 3",
+      "arxiv": "cond-mat/9312044",
+      "role": "background",
+      "arxiv_title": "Generalized Hartree-Fock Theory and the Hubbard Model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Rigorous results concern the BCS functional, mean-field and reduced BCS models, and perturbative Fermi-liquid behaviour above the pairing temperature (Feldman–Knörrer–Trubowitz; Benfatto–Giuliani–Mastropietro in 2D). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mathematical theory of the BCS functional (Hainzl–Seiringer et al.).",
+    "Fermi-liquid construction above T_c in special 2D settings."
+  ],
+  "known_limitations": [
+    "Pairing occurs at an exponentially small scale, requiring non-perturbative renormalization-group control of the Fermi surface."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "fermionic renormalization group",
+    "BCS theory",
+    "reflection positivity (half filling only)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-070",
+    "OU-MP-071"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: rigorous foundation of superconductivity, the condensed-matter analogue of the Higgs mechanism; proving it would not bear directly on unification.",
+  "points": {
+    "value": 5000,
+    "rationale": "Major open problem of mathematical many-body theory."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "OU-PHEN-024",
+  "title": "Viability of Nelson–Barr spontaneous CP violation as a solution to the strong CP problem",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether Nelson–Barr models, in which CP is an exact symmetry spontaneously broken so that θ̄ vanishes at tree level while a large CKM phase is generated, can keep radiative and higher-dimensional corrections to θ̄ below 10⁻¹⁰ without fine-tuning, and whether they make distinctive predictions.",
+    "formal": "In a Nelson–Barr model with heavy vector-like quarks and CP-breaking scalars, show $\\arg\\det M_q=0$ at tree level and bound $|\\delta\\bar\\theta|$ at one and two loops and from operators of dimension $\\le d$, finding conditions under which $|\\delta\\bar\\theta|<10^{-10}$ with $\\delta_{\\rm CKM}=O(1)$."
+  },
+  "definitions": [
+    "Nelson–Barr structure: mass matrix texture ensuring real determinant despite complex entries."
+  ],
+  "assumptions": [
+    "CP (or a generalized CP) is a gauge symmetry of the UV theory, as in string-theory constructions."
+  ],
+  "physical_interpretation": "An alternative to the axion that would predict no axion and tiny but nonzero θ̄.",
+  "references": [
+    {
+      "citation": "A. E. Nelson, Naturally weak CP violation, Phys. Lett. B 136 (1984) 387",
+      "doi": "10.1016/0370-2693(84)92025-2",
+      "role": "original"
+    },
+    {
+      "citation": "S. M. Barr, Solving the strong CP problem without the Peccei-Quinn symmetry, Phys. Rev. Lett. 53 (1984) 329",
+      "doi": "10.1103/PhysRevLett.53.329",
+      "role": "original"
+    },
+    {
+      "citation": "M. Dine, P. Draper, Challenges for the Nelson-Barr Mechanism, JHEP 08 (2015) 132",
+      "arxiv": "1506.05433",
+      "role": "partial-result",
+      "arxiv_title": "Challenges for the Nelson-Barr Mechanism"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Models exist, but corrections typically require small couplings or additional structure; the field regards their naturalness as an open issue. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Quality problem analogous to the axion case for CP-breaking sectors."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "effective field theory",
+    "loop calculations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-007",
+    "OU-PHEN-019",
+    "OU-PHEN-026"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: CP as a gauge symmetry is natural in string theory, linking this problem to UV completions.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem of strong CP."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "OU-QIC-119",
+  "title": "Maximal number of mutually unbiased bases in dimension six",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the maximum number of mutually unbiased bases (MUBs) in C^6. In prime-power dimensions d there are d + 1 MUBs; in d = 6 only three are known, and extensive numerical and computer-algebra evidence suggests that four do not exist. Prove that no four MUBs exist in C^6 (or construct them), and more generally determine the maximum for any non-prime-power dimension.",
+    "formal": "Let $M(d)$ be the maximal number of orthonormal bases of $\\mathbb C^d$ with $|\\langle e_i,f_j\\rangle|^2=1/d$ across bases. Determine $M(6)$ (known $3\\le M(6)\\le7$; conjecture $M(6)=3$)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "MUBs encode maximally complementary measurements, used in tomography, quantum key distribution and entropic uncertainty relations; d = 6 is the smallest dimension where the structure is unknown.",
+  "references": [
+    {
+      "citation": "T. Durt, B.-G. Englert, I. Bengtsson, K. Życzkowski, On mutually unbiased bases, Int. J. Quantum Inf. 8 (2010) 535",
+      "arxiv": "1004.3348",
+      "arxiv_title": "On mutually unbiased bases",
+      "role": "review"
+    },
+    {
+      "citation": "M. Grassl, On SIC-POVMs and MUBs in dimension 6",
+      "arxiv": "quant-ph/0406175",
+      "arxiv_title": "On SIC-POVMs and MUBs in Dimension 6",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Brierley, S. Weigert, Maximal sets of mutually unbiased quantum states in dimension six, Phys. Rev. A 78 (2008) 042312",
+      "arxiv": "0808.1614",
+      "arxiv_title": "Maximal Sets of Mutually Unbiased Quantum States in Dimension Six",
+      "role": "partial-result"
+    },
+    {
+      "citation": "P. Jaming, M. Matolcsi, P. Móra, F. Szöllősi, M. Weiner, A generalized Pauli problem and an infinite family of MUB-triplets in dimension 6, J. Phys. A 42 (2009) 245305",
+      "arxiv": "0902.0882",
+      "arxiv_title": "A generalized Pauli problem and an infinite family of MUB-triplets in dimension 6",
+      "role": "partial-result"
+    },
+    {
+      "citation": "W. Tadej, K. Życzkowski, A concise guide to complex Hadamard matrices, Open Syst. Inf. Dyn. 13 (2006) 133",
+      "arxiv": "quant-ph/0512154",
+      "arxiv_title": "A concise guide to complex Hadamard matrices",
+      "role": "background"
+    },
+    {
+      "citation": "P. Horodecki, Ł. Rudnicki, K. Życzkowski, Five open problems in quantum information theory, PRX Quantum 3 (2022) 010101",
+      "arxiv": "2002.03233",
+      "arxiv_title": "Five open problems in quantum information",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Strong evidence that M(6) = 3: no MUB triplet extends with known Hadamard families, and computer-assisted proofs exclude four MUBs containing specific families of complex Hadamard matrices; the full classification of 6x6 complex Hadamard matrices, which would likely settle the question, is incomplete. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "complex Hadamard matrices",
+    "Gröbner bases",
+    "numerical optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-120",
+    "OU-QIC-121",
+    "OU-QIC-122",
+    "OU-QIC-123",
+    "OU-QIC-096"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: structure of complementary quantum measurements in a composite dimension; no bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Famous open problem of finite-dimensional quantum geometry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

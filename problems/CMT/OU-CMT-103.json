@@ -1,0 +1,71 @@
+{
+  "id": "OU-CMT-103",
+  "title": "Benchmark: weak-coupling BCS gap-to-Tc ratio 2Delta(0)/k_B T_c = 3.528",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce from the BCS gap equation the universal weak-coupling ratio $2\\Delta(0)/k_BT_c=2\\pi e^{-\\gamma_E}\\approx3.528$ and the specific-heat jump $\\Delta C/(\\gamma T_c)=12/(7\\zeta(3))\\approx1.43$.",
+    "formal": "Solve $1=\\lambda\\int_0^{\\omega_D}\\frac{d\\xi}{E}\\tanh\\frac{E}{2T}$, $E=\\sqrt{\\xi^2+\\Delta^2}$, numerically for $\\lambda\\to0$ and verify the two ratios to four significant digits, comparing with the analytic weak-coupling limits."
+  },
+  "definitions": [
+    "BCS theory: mean-field theory of phonon-mediated pairing."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "Baseline against which unconventional and strong-coupling superconductors are compared.",
+  "references": [
+    {
+      "citation": "J. Bardeen, L. N. Cooper, J. R. Schrieffer, Theory of superconductivity, Phys. Rev. 108 (1957) 1175",
+      "doi": "10.1103/PhysRev.108.1175",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Strong-coupling corrections are excluded by taking $\\lambda\\to0$."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "numerical root finding",
+    "quadrature"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-014"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 5,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

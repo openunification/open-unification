@@ -1,0 +1,86 @@
+{
+  "id": "OU-QG-104",
+  "title": "One-loop finiteness of pure Einstein gravity on shell ('t Hooft–Veltman) (benchmark)",
+  "category": "QG",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the 't Hooft–Veltman computation of the one-loop divergences of pure Einstein gravity in four dimensions with the background-field method, showing that the counterterm is a combination of R² and R_{μν}R^{μν} (modulo the Gauss–Bonnet density) and therefore vanishes on shell, while coupling to a scalar field produces a non-vanishing on-shell divergence.",
+    "formal": "Using the background-field method in de Donder gauge with dimensional regularization, show the one-loop divergence of pure gravity is $\\Delta\\mathcal L=\\frac{\\sqrt g}{8\\pi^2(4-d)}\\big(\\frac{1}{120}R^2+\\frac{7}{20}R_{\\mu\\nu}R^{\\mu\\nu}\\big)$ (up to total derivatives), which vanishes on $R_{\\mu\\nu}=0$."
+  },
+  "definitions": [
+    "Background-field method; Gauss–Bonnet density $E=R_{\\mu\\nu\\rho\\sigma}^2-4R_{\\mu\\nu}^2+R^2$."
+  ],
+  "assumptions": [
+    "Four dimensions; flat-space topology so that $\\int E$ does not contribute to S-matrix elements."
+  ],
+  "physical_interpretation": "The starting point of the perturbative non-renormalizability story (continued at two loops in OU-QG-001).",
+  "references": [
+    {
+      "citation": "G. 't Hooft and M. J. G. Veltman, One-loop divergencies in the theory of gravitation, Ann. Inst. H. Poincaré A 20 (1974) 69",
+      "url": "https://www.numdam.org/item/AIHPA_1974__20_1_69_0/",
+      "role": "original"
+    },
+    {
+      "citation": "J. F. Donoghue, General relativity as an effective field theory: The leading quantum corrections, Phys. Rev. D 50 (1994) 3874",
+      "arxiv": "gr-qc/9405057",
+      "role": "background",
+      "arxiv_title": "General relativity as an effective field theory: The leading quantum corrections"
+    },
+    {
+      "citation": "D. V. Vassilevich, Heat kernel expansion: user's manual, Phys. Rept. 388 (2003) 279",
+      "arxiv": "hep-th/0306138",
+      "role": "background",
+      "arxiv_title": "Heat kernel expansion: user's manual"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established, standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Heat-kernel methods give the result efficiently."
+  ],
+  "known_limitations": [
+    "Coefficient conventions vary; the solver must state normalization."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic computation of the one-loop counterterm reproducing the stated coefficients."
+  },
+  "tools": [
+    "xAct",
+    "Cadabra",
+    "heat-kernel techniques"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-001",
+    "OU-QG-002",
+    "OU-QG-107"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark only; no bearing on unification.",
+  "points": {
+    "value": 15,
+    "rationale": "Research-level reproduction of a classic perturbative result."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

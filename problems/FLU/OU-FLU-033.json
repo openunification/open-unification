@@ -1,0 +1,86 @@
+{
+  "id": "OU-FLU-033",
+  "title": "Endpoint and intermittent versions of Onsager's threshold",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Onsager's threshold is formulated in $L^\\infty$-based Hölder spaces. Real turbulence is intermittent, so $L^p$-based thresholds matter. Following Novack–Vicol and Giri–Kwon–Novack (non-conservative solutions below $B^{1/3}_{3,\\infty}$), determine the sharp threshold for energy conservation at the endpoint $B^{1/3}_{3,\\infty}$ and in other $L^p$-based Besov scales.",
+    "formal": "Does every weak Euler solution in $L^3_tB^{1/3}_{3,\\infty}$ conserve energy? (Known: conservation in $B^{1/3}_{3,c_0}$; non-conservative examples in $C_tB^{1/3-}_{3,\\infty}$.)"
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Connects rigorous thresholds with measured third-order structure functions, which scale exactly like $r^1$ (the 4/5 law).",
+  "references": [
+    {
+      "citation": "M. Novack, V. Vicol, An intermittent Onsager theorem, Invent. Math. (2023)",
+      "arxiv": "2203.13115",
+      "role": "partial-result",
+      "arxiv_title": "An Intermittent Onsager Theorem"
+    },
+    {
+      "citation": "V. Giri, H. Kwon, M. Novack, The L^3-based strong Onsager theorem (2023)",
+      "arxiv": "2305.18509",
+      "role": "partial-result",
+      "arxiv_title": "The $L^3$-based strong Onsager theorem"
+    },
+    {
+      "citation": "A. Cheskidov, P. Constantin, S. Friedlander, R. Shvydkoy, Energy conservation and Onsager's conjecture for the Euler equations, Nonlinearity (2008)",
+      "arxiv": "0704.0759",
+      "role": "partial-result",
+      "arxiv_title": "Energy conservation and Onsager's conjecture for the Euler equations"
+    },
+    {
+      "citation": "P. Constantin, W. E, E. S. Titi, Onsager's conjecture on the energy conservation for solutions of Euler's equation, Comm. Math. Phys. 165 (1994) 207–209",
+      "doi": "10.1007/BF02099744",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Endpoint open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Intermittent Onsager theorem (Novack–Vicol).",
+    "$L^3$-based strong Onsager theorem (Giri–Kwon–Novack)."
+  ],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "convex integration",
+    "Besov spaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-030",
+    "OU-FLU-029",
+    "OU-FLU-040"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: mathematics of turbulence.",
+  "points": {
+    "value": 500,
+    "rationale": "Sharp refinement of a resolved problem relevant to intermittency."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

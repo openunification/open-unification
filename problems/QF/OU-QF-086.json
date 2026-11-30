@@ -1,0 +1,73 @@
+{
+  "id": "OU-QF-086",
+  "title": "Decoherence of spatial superpositions by horizons",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Danielson, Satishchandran and Wald argued that the presence of a black hole (and more generally of Killing horizons, including Rindler and cosmological horizons) eventually decoheres any stationary spatial superposition of a massive or charged body, because soft gravitons or photons radiated through the horizon carry which-path information. Open: establish the general validity and interpretation of this effect (local versus global description, dependence on the horizon type and on asymptotics), and determine whether it imposes practical limits on superposition experiments.",
+    "formal": "For a body of mass $m$ held in a superposition of locations separated by $d$ for time $T$ outside a Killing horizon of surface gravity $\\kappa$, derive the decoherence $1-|\\langle\\Psi_1|\\Psi_2\\rangle|$ from the expected number of soft quanta crossing the horizon, prove its linear growth in $T$ under stated assumptions, and give a local (detector-based) description equivalent to the horizon-flux one."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Suggests that horizons act as universal which-path detectors, with possible implications for gravity-mediated entanglement tests.",
+  "references": [
+    {
+      "citation": "D. L. Danielson, G. Satishchandran, R. M. Wald, Black holes decohere quantum superpositions, Int. J. Mod. Phys. D 31 (2022) 2241003",
+      "arxiv": "2205.06279",
+      "role": "original",
+      "arxiv_title": "Black Holes Decohere Quantum Superpositions"
+    },
+    {
+      "citation": "D. L. Danielson, G. Satishchandran, R. M. Wald, Gravitationally mediated entanglement: Newtonian field versus gravitons, Phys. Rev. D 105 (2022) 086001",
+      "arxiv": "2112.10798",
+      "role": "background",
+      "arxiv_title": "Gravitationally Mediated Entanglement: Newtonian Field vs. Gravitons"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: the effect is derived in several settings; interpretation and generality under discussion. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "quantum field theory in curved spacetime",
+    "soft theorems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-085",
+    "OU-QG-039",
+    "OU-BHQI-001"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Concerns quantum superpositions interacting with gravitational horizons; relevant to the interface of quantum theory and gravity, not a unification result.",
+  "points": {
+    "value": 450,
+    "rationale": "Recent, precisely posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "OU-FLU-106",
+  "title": "Universality of the Rayleigh–Taylor turbulent mixing growth rate",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "The width of a turbulent Rayleigh–Taylor mixing layer grows as $h=\\alpha Agt^2$. Experiments typically give $\\alpha\\approx0.05$–$0.07$ while simulations from small random perturbations give $\\alpha\\approx0.02$–$0.03$. Determine whether $\\alpha$ is universal, how it depends on initial long-wavelength content, and derive it from the dynamics.",
+    "formal": "For the variable-density incompressible NS (or Euler) equations with gravity and Atwood number $A$, define $h(t)$ as the mixing-zone width; decide whether $\\lim_{t\\to\\infty}h/(Agt^2)$ exists and is independent of initial perturbations in a stated class."
+  },
+  "definitions": [
+    "Atwood number $A=(\\rho_1-\\rho_2)/(\\rho_1+\\rho_2)$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Mixing in inertial confinement fusion capsules and supernova explosions depends on $\\alpha$.",
+  "references": [
+    {
+      "citation": "Y. Zhou, Rayleigh–Taylor and Richtmyer–Meshkov instability induced flow, turbulence, and mixing. I, Phys. Rep. 720–722 (2017) 1–136",
+      "doi": "10.1016/j.physrep.2017.07.005",
+      "role": "review"
+    },
+    {
+      "citation": "B. Gebhard, J. J. Kolumbán, L. Székelyhidi Jr., A new approach to the Rayleigh–Taylor instability, Arch. Ration. Mech. Anal. (2021)",
+      "arxiv": "2002.08843",
+      "role": "partial-result",
+      "arxiv_title": "A new approach to the Rayleigh-Taylor instability"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; dependence on initial conditions is the leading explanation of the discrepancy. Convex-integration subsolutions give admissible mixing-zone growth bounds. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "DNS",
+    "experiments",
+    "convex integration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-050",
+    "OU-FLU-099"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 1200,
+    "rationale": "Long-standing discrepancy between experiments and simulations; important in fusion and astrophysics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

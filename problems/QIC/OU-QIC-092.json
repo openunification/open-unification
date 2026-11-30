@@ -1,0 +1,73 @@
+{
+  "id": "OU-QIC-092",
+  "title": "Formalize the Helstrom bound for binary state discrimination",
+  "category": "QIC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Helstrom–Holevo theorem: the minimum error probability for distinguishing two density matrices rho_0 and rho_1 with priors p_0, p_1 is (1 - ||p_0 rho_0 - p_1 rho_1||_1)/2, achieved by projecting onto the positive part of p_0 rho_0 - p_1 rho_1.",
+    "formal": "$\\min_{0\\le M\\le I}\\big[p_0\\mathrm{tr}((I-M)\\rho_0)+p_1\\mathrm{tr}(M\\rho_1)\\big]=\\frac12\\big(1-\\|p_0\\rho_0-p_1\\rho_1\\|_1\\big)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The basic limit on distinguishing quantum states, underlying quantum hypothesis testing, metrology and cryptography.",
+  "references": [
+    {
+      "citation": "J. Bae, L.-C. Kwek, Quantum state discrimination and its applications, J. Phys. A 48 (2015) 083001",
+      "arxiv": "1707.02571",
+      "arxiv_title": "Quantum state discrimination and its applications",
+      "role": "review"
+    },
+    {
+      "citation": "K. M. R. Audenaert, J. Calsamiglia, R. Muñoz-Tapia, E. Bagan, Ll. Masanes, A. Acín, F. Verstraete, Discriminating states: the quantum Chernoff bound, Phys. Rev. Lett. 98 (2007) 160501",
+      "arxiv": "quant-ph/0610027",
+      "arxiv_title": "The Quantum Chernoff Bound",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Helstrom 1969; Holevo)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Needs trace norm and positive parts of Hermitian matrices; spectral theorem for Hermitian matrices is available in Mathlib, making this an accessible target."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib, with the definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-091",
+    "OU-QIC-093"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum Shannon theory sets operational limits on information in quantum systems; it bears on fundamental physics mainly through entropy inequalities that are also used in black-hole and holographic arguments, not as a route to unification.",
+  "points": {
+    "value": 40,
+    "rationale": "Accessible formalization; good Lean starter task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

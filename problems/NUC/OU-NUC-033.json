@@ -1,0 +1,71 @@
+{
+  "id": "OU-NUC-033",
+  "title": "Formalize existence, uniqueness and bounds of the Efimov scaling exponent s₀ ≈ 1.00624",
+  "category": "NUC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that the transcendental equation s cosh(πs/2) = (8/√3) sinh(πs/6), arising for three identical bosons at unitarity, has a unique positive real solution s₀ of the analytically continued equation for imaginary exponent, and prove the bounds 1.0062 < s₀ < 1.0063, which fix the Efimov scaling factor e^{π/s₀} ≈ 22.7.",
+    "formal": "Prove that $g(s)=s\\cosh(\\pi s/2)-\\tfrac{8}{\\sqrt3}\\sinh(\\pi s/6)$ has exactly one zero $s_0$ in $(0,\\infty)$ and that $1.0062<s_0<1.0063$; hence $22.69<e^{\\pi/s_0}<22.70$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Efimov physics governs universal three-body behaviour in systems with large scattering length, including halo nuclei and the triton in pionless EFT.",
+  "references": [
+    {
+      "citation": "E. Braaten and H.-W. Hammer, Universality in few-body systems with large scattering length, Phys. Rept. 428, 259 (2006)",
+      "arxiv": "cond-mat/0410417",
+      "role": "review",
+      "arxiv_title": "Universality in Few-body Systems with Large Scattering Length"
+    },
+    {
+      "citation": "H.-W. Hammer, S. König and U. van Kolck, Nuclear effective field theory: status and perspectives, Rev. Mod. Phys. 92, 025004 (2020)",
+      "arxiv": "1906.12122",
+      "role": "review",
+      "arxiv_title": "Nuclear effective field theory: status and perspectives"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically and analytically; a formal proof uses only real analysis."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, with any physics definitions stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib Real.cosh/Real.sinh, intermediate value theorem, interval arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-022",
+    "OU-NUC-087"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Formalization only; it has no direct bearing on unification.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary real analysis with nontrivial numerical bounds."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

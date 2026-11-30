@@ -1,0 +1,74 @@
+{
+  "id": "OU-MP-027",
+  "title": "The hot spots conjecture for convex domains",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove Rauch's conjecture that for a bounded convex (or, more generally, simply connected planar) domain, every eigenfunction of the first non-trivial Neumann eigenvalue attains its maximum and minimum only on the boundary, so that the hottest and coldest points of a generic insulated body eventually lie on the boundary.",
+    "formal": "For bounded convex $\\Omega\\subset\\mathbb{R}^d$ and any eigenfunction $u$ of the second Neumann eigenvalue $\\mu_2$, show $\\max_{\\overline\\Omega}u=\\max_{\\partial\\Omega}u$ and $\\min_{\\overline\\Omega}u=\\min_{\\partial\\Omega}u$ with no interior extremum."
+  },
+  "definitions": [
+    "Neumann Laplacian on Ω."
+  ],
+  "assumptions": [
+    "Convexity (counterexamples exist for some non-convex domains)."
+  ],
+  "physical_interpretation": "Describes long-time asymptotics of heat flow in an insulated body; also relevant to vibration modes.",
+  "references": [
+    {
+      "citation": "C. Judge, S. Mondal, Euclidean triangles have no hot spots, Ann. of Math. 191 (2020) 167",
+      "arxiv": "1802.01800",
+      "role": "partial-result",
+      "arxiv_title": "Euclidean Triangles Have No Hot Spots"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: known for triangles (Judge–Mondal), for some symmetric or lip domains, and false for some domains with holes (Burdzy–Werner) and some simply connected planar domains; open for general convex domains. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Obtuse and acute triangles; domains with symmetry (Bañuelos–Burdzy; Jerison–Nadirashvili).",
+    "Counterexamples for non-convex domains (Burdzy–Werner; Burdzy)."
+  ],
+  "known_limitations": [
+    "Probabilistic coupling methods work only under special geometric conditions."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "spectral geometry",
+    "reflected Brownian motion coupling",
+    "nodal line analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-026"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: spectral theory of the Laplacian; no bearing on unification beyond methods.",
+  "points": {
+    "value": 2000,
+    "rationale": "Well-known open conjecture of spectral theory with physical origin."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

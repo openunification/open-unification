@@ -1,0 +1,79 @@
+{
+  "id": "OU-GEO-035",
+  "title": "Formalize the pentagon identity for the q-exponential (quantum dilogarithm)",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Faddeev–Kashaev pentagon identity: in the algebra of formal power series in two q-commuting variables, the q-exponential (compact quantum dilogarithm) satisfies a five-term product identity. It is the simplest instance of the Kontsevich–Soibelman wall-crossing formula for BPS indices.",
+    "formal": "Let $\\Psi(x)=(x;q)_\\infty^{-1}=\\sum_{n\\ge0}\\frac{x^n}{(q;q)_n}$ as a formal power series. In the completed algebra $\\mathbb{Q}(q)[[U,V]]$ with $VU=qUV$, prove $\\Psi(V)\\Psi(U)=\\Psi(U)\\Psi(-VU)\\Psi(V)$ (equivalently, in another standard convention, the Schützenberger identity $\\Psi(U+V)=\\Psi(V)\\Psi(U)$ together with its consequence). The formalization must fix one convention explicitly."
+  },
+  "definitions": [
+    "q-Pochhammer: $(x;q)_n=\\prod_{k=0}^{n-1}(1-q^kx)$."
+  ],
+  "assumptions": [
+    "Formal power series in q-commuting variables; no analytic issues arise."
+  ],
+  "physical_interpretation": "The pentagon identity expresses invariance of the BPS spectrum across a wall of marginal stability (for example in the Argyres–Douglas theory) and underlies cluster algebras and quantum Teichmüller theory.",
+  "references": [
+    {
+      "citation": "L. D. Faddeev and R. M. Kashaev, Quantum dilogarithm, Mod. Phys. Lett. A 9, 427 (1994)",
+      "arxiv": "hep-th/9310070",
+      "role": "original",
+      "arxiv_title": "Quantum Dilogarithm"
+    },
+    {
+      "citation": "M. Kontsevich and Y. Soibelman, Stability structures, motivic Donaldson–Thomas invariants and cluster transformations (2008)",
+      "arxiv": "0811.2435",
+      "role": "background",
+      "arxiv_title": "Stability structures, motivic Donaldson-Thomas invariants and cluster transformations"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established classical identity (Schützenberger 1953; Faddeev–Kashaev 1994)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary proofs via q-binomial coefficients exist."
+  ],
+  "known_limitations": [
+    "Mathlib has power series but not q-commuting completed algebras; a small amount of infrastructure is needed."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file, using only permitted axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (PowerSeries, noncommutative algebra)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-034"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formal verification of a basic algebraic identity behind wall-crossing of BPS states; no discovery credit.",
+  "points": {
+    "value": 40,
+    "rationale": "Short formalization requiring modest noncommutative infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

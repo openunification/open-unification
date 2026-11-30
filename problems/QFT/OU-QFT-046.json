@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-046",
+  "title": "Convergence of the operator product expansion beyond conformal and perturbative settings",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Wilson's operator product expansion (OPE) expresses a product of local fields at nearby points as a sum of local fields with c-number coefficients. In conformal field theory the OPE converges inside correlation functions, and Hollands and Kopper proved convergence order by order in perturbation theory for massive Euclidean φ⁴₄. Prove convergence (not merely asymptoticity) of the OPE non-perturbatively in a constructed interacting QFT that is not conformal, for example P(φ)₂ or φ⁴₃, or show that in such theories the expansion is only asymptotic.",
+    "formal": "In a constructed QFT with Schwinger functions $S_n$, show that there exist local fields $\\{\\mathcal{O}_C\\}$ and coefficient functions $\\mathcal{C}^C_{AB}(x)$ such that $\\langle\\phi_A(x)\\phi_B(0)\\prod_i\\phi(y_i)\\rangle=\\sum_C\\mathcal{C}^C_{AB}(x)\\langle\\mathcal{O}_C(0)\\prod_i\\phi(y_i)\\rangle$ with the sum converging absolutely for $|x|<\\min_i|y_i|$."
+  },
+  "definitions": [
+    "Operator product expansion: φ_A(x)φ_B(0) ~ Σ_C 𝒞^C_{AB}(x) 𝒪_C(0) as x → 0."
+  ],
+  "assumptions": [
+    "A rigorously constructed Euclidean QFT with a mass gap and a well-defined set of local composite fields."
+  ],
+  "physical_interpretation": "The OPE underlies the analysis of short-distance physics (deep inelastic scattering, the conformal bootstrap and lattice matching); knowing whether it converges determines whether it can serve as a non-perturbative definition of the local operator algebra.",
+  "references": [
+    {
+      "citation": "K. G. Wilson, Non-Lagrangian models of current algebra, Phys. Rev. 179 (1969) 1499",
+      "doi": "10.1103/PhysRev.179.1499",
+      "role": "original"
+    },
+    {
+      "citation": "S. Hollands and C. Kopper, The operator product expansion converges in perturbative field theory, Commun. Math. Phys. 313 (2012) 257",
+      "arxiv": "1105.3375",
+      "role": "partial-result",
+      "arxiv_title": "The operator product expansion converges in perturbative field theory"
+    },
+    {
+      "citation": "D. Pappadopulo, S. Rychkov, J. Espin and R. Rattazzi, OPE convergence in conformal field theory, Phys. Rev. D 86 (2012) 105043",
+      "arxiv": "1208.6449",
+      "role": "partial-result",
+      "arxiv_title": "OPE Convergence in Conformal Field Theory"
+    },
+    {
+      "citation": "S. Hollands and R. M. Wald, Axiomatic quantum field theory in curved spacetime, Commun. Math. Phys. 293 (2010) 85",
+      "arxiv": "0803.2003",
+      "role": "background",
+      "arxiv_title": "Axiomatic quantum field theory in curved spacetime"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as far as the curator knows (requires literature verification). Convergence is established in CFT and order by order in perturbation theory for massive φ⁴₄; Hollands and Wald proposed axioms for QFT in curved spacetime with the OPE as a basic structure. A non-perturbative proof in a non-conformal interacting model is not known."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Convergence in unitary CFT via radial quantization (Mack 1977; Pappadopulo et al. 2012).",
+    "Perturbative convergence to all orders in massive φ⁴₄ (Hollands–Kopper 2012)."
+  ],
+  "known_limitations": [
+    "Perturbative convergence at each order does not imply convergence for the full theory."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "constructive QFT",
+    "renormalization group flow equations",
+    "cluster expansions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-039",
+    "OU-QFT-056",
+    "OU-QFT-023"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: the OPE is a candidate organizing principle for QFT in curved spacetime and thus for semiclassical gravity; its status matters for axiomatic approaches to QFT on general backgrounds.",
+  "points": {
+    "value": 450,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

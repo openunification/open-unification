@@ -1,0 +1,77 @@
+{
+  "id": "OU-PLAS-071",
+  "title": "Cross-device generalization of machine-learning disruption predictors",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Assess, with reproducible public data and code, how well machine-learning disruption predictors trained on one or more tokamaks transfer to a different device with minimal target-device data, quantifying warning time and false-alarm rates, and identifying physics-based normalized features that improve transfer.",
+    "formal": "Train predictors on devices $\\{D_1,\\ldots,D_k\\}$ and test on $D_{k+1}$; report ROC curves, true-positive rate at fixed false-positive rate and median warning time versus amount of target-device training data, with and without dimensionless (physics-normalized) inputs."
+  },
+  "definitions": [
+    "Warning time: interval between alarm and disruption."
+  ],
+  "assumptions": [
+    "Access to labelled multi-machine shot databases."
+  ],
+  "physical_interpretation": "Reliable avoidance is needed for ITER, where few disruptions can be tolerated.",
+  "references": [
+    {
+      "citation": "J. Kates-Harbeck, A. Svyatkovskiy, W. Tang, Predicting disruptive instabilities in controlled fusion plasmas through deep learning, Nature 568, 526 (2019)",
+      "doi": "10.1038/s41586-019-1116-4",
+      "role": "original"
+    },
+    {
+      "citation": "T. C. Hender et al., Progress in the ITER Physics Basis, Chapter 3: MHD stability, operational limits and disruptions, Nucl. Fusion 47, S128 (2007)",
+      "doi": "10.1088/0029-5515/47/6/S03",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational investigation; published results show partial transfer with deep learning. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Kates-Harbeck et al. 2019 cross-machine results."
+  ],
+  "known_limitations": [
+    "Data access restrictions; results are empirical and not proofs."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "deep learning",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-068"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: applied machine learning in fusion; no bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

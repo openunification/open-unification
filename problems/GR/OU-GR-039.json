@@ -1,0 +1,87 @@
+{
+  "id": "OU-GR-039",
+  "title": "Compute Kerr–Newman gravito-electromagnetic quasinormal modes by solving the non-separable eigenvalue problem",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement a two-dimensional (r, θ) spectral or finite-element solver for the coupled linearized Einstein–Maxwell equations on Kerr–Newman, reproduce published quasinormal frequencies (including the small-charge and Kerr limits), and scan the subextremal parameter space for growing modes.",
+    "formal": "Solve the generalized eigenvalue problem $L(\\omega;M,a,Q)\\,u=0$ for $u(r,\\theta)$ obtained from the linearized Einstein–Maxwell system on Kerr–Newman with quasinormal boundary conditions; report the fundamental $\\ell=m=2$ gravitational-led and $\\ell=m=1$ electromagnetic-led frequencies $M\\omega$ on a grid in $(a/M,Q/M)$ with error estimates, and check $\\operatorname{Im}\\omega<0$ throughout."
+  },
+  "definitions": [
+    "Gravitational-led and electromagnetic-led families: modes that continuously connect to gravitational, respectively electromagnetic, Kerr modes as Q→0."
+  ],
+  "assumptions": [
+    "Subextremal parameters; a gauge choice that makes the problem elliptic in (r, θ) for fixed ω."
+  ],
+  "physical_interpretation": "Provides numerical evidence for mode stability (OU-GR-038) and reference ringdown frequencies for charged rotating black holes.",
+  "references": [
+    {
+      "citation": "Ó. J. C. Dias, M. Godazgar, J. E. Santos, Linear mode stability of the Kerr–Newman black hole and its quasinormal modes, Phys. Rev. Lett. 114 (2015) 151101",
+      "arxiv": "1501.04625",
+      "role": "original",
+      "arxiv_title": "Linear mode stability of Kerr-Newman and its quasinormal modes"
+    },
+    {
+      "citation": "Z. Mark, H. Yang, A. Zimmerman, Y. Chen, Quasinormal modes of weakly charged Kerr–Newman spacetimes, Phys. Rev. D 91 (2015) 044025",
+      "arxiv": "1409.5800",
+      "role": "background",
+      "arxiv_title": "The Quasinormal Modes of Weakly Charged Kerr-Newman Spacetimes"
+    },
+    {
+      "citation": "E. Berti, V. Cardoso, A. O. Starinets, Quasinormal modes of black holes and black branes, Class. Quant. Grav. 26 (2009) 163001",
+      "arxiv": "0905.2975",
+      "role": "review",
+      "arxiv_title": "Quasinormal modes of black holes and black branes"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published computations exist; an independent open-source reproduction with error analysis is the objective (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Spectral computations of Dias–Godazgar–Santos covering most of the subextremal range."
+  ],
+  "known_limitations": [
+    "Convergence degrades near extremality, where the horizon structure changes."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code and data, convergence or error analysis, comparison with published values, and independent reproducibility; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Chebyshev spectral methods",
+    "Newton–Raphson eigenvalue solvers",
+    "Python/Julia"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-038",
+    "OU-GR-032",
+    "OU-GR-037"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Computational infrastructure for classical black-hole spectroscopy; minimal direct unification relevance.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate computational reproduction with a non-separable PDE eigenproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

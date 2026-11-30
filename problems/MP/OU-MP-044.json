@@ -1,0 +1,87 @@
+{
+  "id": "OU-MP-044",
+  "title": "Wigner–Dyson level statistics in the delocalized regime of random Schrödinger operators",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that, in the conjectured delocalized regime of the three-dimensional Anderson model (or of other random operators with extended states), the local eigenvalue statistics of finite-volume restrictions converge to those of the Gaussian orthogonal ensemble, complementing the Poisson statistics proved in the localized regime (Minami; Germinet–Klopp).",
+    "formal": "For $H_{\\omega,L}$ the restriction of $H_\\omega$ to $\\Lambda_L=[0,L)^3$ and $E$ in the delocalized region, show that the point process $\\{L^3 n(E)(E_j-E)\\}$ converges to the GOE sine-kernel process as $L\\to\\infty$."
+  },
+  "definitions": [
+    "Local eigenvalue statistics; GOE sine-kernel process; density of states n(E)."
+  ],
+  "assumptions": [
+    "Presupposes or proves delocalization."
+  ],
+  "physical_interpretation": "The Bohigas–Giannoni–Schmit paradigm predicts random-matrix statistics for chaotic or diffusive systems; in disordered metals this is supported by numerics and the supersymmetric sigma model (Efetov).",
+  "references": [
+    {
+      "citation": "W. Kirsch, An invitation to random Schrödinger operators, Panoramas et Synthèses 25 (2008)",
+      "arxiv": "0709.3707",
+      "role": "review",
+      "arxiv_title": "An Invitation to Random Schroedinger operators"
+    },
+    {
+      "citation": "P. Bourgade, Random band matrices, Proc. Int. Cong. Math. 2018",
+      "arxiv": "1807.03031",
+      "role": "review",
+      "arxiv_title": "Random band matrices"
+    },
+    {
+      "citation": "F. Evers, A. D. Mirlin, Anderson transitions, Rev. Mod. Phys. 80 (2008) 1355",
+      "arxiv": "0707.4378",
+      "role": "review",
+      "arxiv_title": "Anderson Transitions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; Poisson statistics in the localized regime are established (Minami 1996, Germinet–Klopp). Random-matrix statistics are proved for mean-field models such as random band matrices with wide bands. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Poisson statistics in the localized regime (Minami estimate).",
+    "GUE/GOE statistics for band matrices with W ≫ N^{1/2} (see OU-MP-047)."
+  ],
+  "known_limitations": [
+    "Requires delocalization, itself open (OU-MP-040)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "random matrix theory",
+    "supersymmetry",
+    "Dyson Brownian motion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-040",
+    "OU-MP-047"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns universality of quantum spectra.",
+  "points": {
+    "value": 900,
+    "rationale": "Precise subproblem tied to the central conjecture."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

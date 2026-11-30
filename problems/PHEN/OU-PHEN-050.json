@@ -1,0 +1,88 @@
+{
+  "id": "OU-PHEN-050",
+  "title": "The absolute neutrino mass scale",
+  "category": "PHEN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the absolute masses of the neutrinos (equivalently the lightest mass m_lightest), which oscillation experiments cannot access, by combining kinematic endpoint measurements in β decay (m_β), cosmological measurements of Σm_ν, and, for Majorana neutrinos, neutrinoless double-beta decay (m_ββ).",
+    "formal": "Determine $m_{\\rm lightest}$, or equivalently $m_\\beta=\\sqrt{\\sum_i|U_{ei}|^2m_i^2}$ and $\\Sigma=\\sum_im_i$, with positive (nonzero) detection of at least one observable, consistently across methods."
+  },
+  "definitions": [
+    "m_β: effective electron-neutrino mass in β decay."
+  ],
+  "assumptions": [
+    "Three light neutrinos."
+  ],
+  "physical_interpretation": "The neutrino mass scale bears on the seesaw scale, on structure formation and on the theory of fermion masses.",
+  "references": [
+    {
+      "citation": "M. Aker et al. (KATRIN), Direct neutrino-mass measurement based on 259 days of KATRIN data, Science 388 (2025) 180",
+      "arxiv": "2406.13516",
+      "role": "status",
+      "arxiv_title": "Direct neutrino-mass measurement based on 259 days of KATRIN data"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, Astron. Astrophys. 641 (2020) A6",
+      "arxiv": "1807.06209",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. VI. Cosmological parameters"
+    },
+    {
+      "citation": "A. G. Adame et al. (DESI), DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations (2024)",
+      "arxiv": "2404.03002",
+      "role": "status",
+      "arxiv_title": "DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "KATRIN bounds m_β < 0.45 eV (90% CL); cosmology bounds Σm_ν below roughly 0.07–0.12 eV in ΛCDM; the oscillation lower bound is about 0.06 eV. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Cosmological bounds are model dependent."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the literature; empirical claims require independent experimental confirmation. Claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "β spectroscopy",
+    "cosmological inference"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-041",
+    "OU-PHEN-047",
+    "OU-PHEN-052",
+    "OU-GAUGE-023",
+    "OU-PHEN-051"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "A fundamental parameter whose value constrains mass-generation mechanisms; indirect for unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Field-recognized open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

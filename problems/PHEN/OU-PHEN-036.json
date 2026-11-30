@@ -1,0 +1,73 @@
+{
+  "id": "OU-PHEN-036",
+  "title": "Standard Model prediction of ε′/ε and the ΔI = 1/2 rule from lattice QCD",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Compute the Standard Model value of direct CP violation in kaon decays, Re(ε′/ε), with uncertainty comparable to the experimental (about 10%), from first-principles K→ππ amplitudes including isospin breaking and electromagnetic effects, and explain quantitatively the ΔI = 1/2 enhancement of K→(ππ)_{I=0} over K→(ππ)_{I=2}.",
+    "formal": "Compute ${\\rm Re}(A_0)/{\\rm Re}(A_2)\\approx 22.5$ and ${\\rm Re}(\\epsilon'/\\epsilon)=\\frac{\\omega}{\\sqrt2|\\epsilon|}\\left(\\frac{{\\rm Im}A_2}{{\\rm Re}A_2}-\\frac{{\\rm Im}A_0}{{\\rm Re}A_0}\\right)$ in lattice QCD with total error $\\lesssim 2\\times10^{-4}$ on ε′/ε, compared with the experimental $(16.6\\pm2.3)\\times10^{-4}$."
+  },
+  "definitions": [
+    "A_I: K→ππ amplitudes with final-state isospin I."
+  ],
+  "assumptions": [
+    "Effective weak Hamiltonian with Wilson coefficients at NLO or better."
+  ],
+  "physical_interpretation": "Tests the Standard Model mechanism of CP violation in a hadronic process.",
+  "references": [
+    {
+      "citation": "R. Abbott et al. (RBC/UKQCD), Direct CP violation and the ΔI=1/2 rule in K→ππ decay from the Standard Model, Phys. Rev. D 102 (2020) 054509",
+      "arxiv": "2004.09440",
+      "role": "original",
+      "arxiv_title": "Direct CP violation and the $ΔI=1/2$ rule in $K\\toππ$ decay from the Standard Model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The 2020 lattice result is consistent with experiment but with ~40% uncertainty; isospin breaking is not yet included at the required level. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lattice results reproduce a large part of the ΔI=1/2 enhancement."
+  ],
+  "known_limitations": [
+    "Isospin-breaking corrections are large because of the ΔI=1/2 enhancement."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "lattice QCD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-034",
+    "OU-PHEN-037"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: nonperturbative test of the Standard Model CP-violation mechanism.",
+  "points": {
+    "value": 500,
+    "rationale": "Demanding lattice subproblem with clear target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

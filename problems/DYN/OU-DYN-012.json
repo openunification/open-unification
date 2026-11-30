@@ -1,0 +1,75 @@
+{
+  "id": "OU-DYN-012",
+  "title": "Formalize Sundman's theorem: total collision requires zero angular momentum",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Sundman proved that if all n bodies collide simultaneously at a finite time then the total angular momentum vanishes. Formalize the statement together with the Lagrange–Jacobi identity and Sundman's inequality used in the proof.",
+    "formal": "If $q(t)$ solves the Newtonian n-body equations on $[0,\\sigma)$ and $I(t)=\\sum m_i|q_i-c|^2\\to0$ as $t\\to\\sigma<\\infty$, then the angular momentum $C=\\sum m_i q_i\\times\\dot q_i=0$. Key inequality: $I\\,(2T)\\ge |C|^2+\\tfrac14\\dot I^2$."
+  },
+  "definitions": [
+    "Total collision: all bodies tend to the centre of mass in finite time."
+  ],
+  "assumptions": [
+    "Newtonian potential, positive masses."
+  ],
+  "physical_interpretation": "Shows that rotating systems cannot collapse totally, a basic structural fact of gravitational dynamics.",
+  "references": [
+    {
+      "citation": "A. Chenciner, Three body problem, Scholarpedia 2(10) (2007) 2111",
+      "doi": "10.4249/scholarpedia.2111",
+      "role": "review"
+    },
+    {
+      "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
+      "arxiv": "1305.3191",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Sundman 1912; Weierstrass for n = 3)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires ODE solutions and limits on the configuration space; Mathlib has the needed analysis but no n-body definitions."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-011",
+    "OU-DYN-013"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formal verification of classical mechanics.",
+  "points": {
+    "value": 70,
+    "rationale": "Moderately substantial analytic formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

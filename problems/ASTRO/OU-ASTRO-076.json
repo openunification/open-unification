@@ -1,0 +1,80 @@
+{
+  "id": "OU-ASTRO-076",
+  "title": "Benchmark: Blandford–Znajek power of the split monopole",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the perturbative Blandford–Znajek result for a slowly rotating Kerr black hole threaded by a split-monopole field: field lines rotate at $\\Omega_F = \\Omega_H/2$ and the extracted power is $P = \\kappa\\Phi^2\\Omega_H^2/c$ with $\\kappa\\approx1/(6\\pi)\\approx0.053$ in Gaussian units ($\\Phi$ the flux through one hemisphere), and compare with force-free numerical solutions at higher spin.",
+    "formal": "Solve the stationary axisymmetric force-free (Grad–Shafranov) equation on Kerr to first order in $a$ with monopole flux $\\psi = \\psi_0(1-\\cos\\theta)$, impose the Znajek regularity condition on the horizon and the outgoing-radiation condition at infinity, obtain $\\Omega_F = \\Omega_H/2$ and $P\\propto\\Omega_F(\\Omega_H-\\Omega_F)\\psi_0^2$; the reproduction must fix and state the normalization and match the coefficient $\\kappa\\approx1/(6\\pi)$ in $P = \\kappa\\Phi^2\\Omega_H^2/c$."
+  },
+  "definitions": [
+    "Force-free electrodynamics: $\\rho_e\\mathbf{E}+\\mathbf{j}\\times\\mathbf{B}/c=0$."
+  ],
+  "assumptions": [
+    "Slow rotation; force-free magnetosphere; split monopole."
+  ],
+  "physical_interpretation": "This calculation underlies jet-power scalings with spin used in observational studies.",
+  "references": [
+    {
+      "citation": "R. D. Blandford and R. L. Znajek, Electromagnetic extraction of energy from Kerr black holes, Mon. Not. R. Astron. Soc. 179 (1977) 433",
+      "doi": "10.1093/mnras/179.3.433",
+      "role": "original"
+    },
+    {
+      "citation": "A. Tchekhovskoy, R. Narayan, J. C. McKinney, Black hole spin and the radio loud/quiet dichotomy of active galactic nuclei, Astrophys. J. 711 (2010) 50",
+      "arxiv": "0911.2228",
+      "role": "partial-result",
+      "arxiv_title": "Black Hole Spin and the Radio Loud/Quiet Dichotomy of Active Galactic Nuclei"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Higher-order corrections in $\\Omega_H$ derived by Tchekhovskoy et al."
+  ],
+  "known_limitations": [
+    "Unit conventions vary; must be stated."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "SymPy",
+    "force-free codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-074",
+    "OU-ASTRO-077"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: jets probe the extraction of rotational energy from Kerr black holes, a strong-field general-relativistic effect, but the open questions are magnetohydrodynamic and plasma-physical.",
+  "points": {
+    "value": 18,
+    "rationale": "Benchmark with nontrivial derivation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

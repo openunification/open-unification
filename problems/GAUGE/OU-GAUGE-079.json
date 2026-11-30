@@ -1,0 +1,81 @@
+{
+  "id": "OU-GAUGE-079",
+  "title": "Formalize 't Hooft's genus counting for ribbon graphs",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the combinatorial core of 't Hooft's large-N expansion: in double-line notation each connected vacuum diagram of a U(N) matrix theory is a ribbon graph (combinatorial map) with V vertices, E edges and F faces, contributing a power N^{V−E+F}; prove that V − E + F = 2 − 2g with genus g a non-negative integer, so planar diagrams dominate with weight N².",
+    "formal": "Let $D$ be a finite set, $\\alpha$ a fixed-point-free involution and $\\sigma$ a permutation of $D$ such that $\\langle\\sigma,\\alpha\\rangle$ acts transitively. With $V=c(\\sigma)$, $E=c(\\alpha)=|D|/2$, $F=c(\\sigma\\alpha)$ the numbers of cycles, prove $V-E+F\\le2$ and $V-E+F\\equiv0\\pmod 2$."
+  },
+  "definitions": [
+    "Combinatorial map: encoding of a graph embedded in an oriented surface by a vertex rotation σ and an edge involution α; faces are the cycles of σα."
+  ],
+  "assumptions": [
+    "Connected maps (transitivity)."
+  ],
+  "physical_interpretation": "Underlies the topological 1/N expansion of gauge theories and matrix models, and the identification of large-N gauge theory with string worldsheets of genus g.",
+  "references": [
+    {
+      "citation": "G. 't Hooft, A planar diagram theory for strong interactions, Nucl. Phys. B 72 (1974) 461",
+      "doi": "10.1016/0550-3213(74)90154-0",
+      "role": "original"
+    },
+    {
+      "citation": "E. Brézin, C. Itzykson, G. Parisi, J.-B. Zuber, Planar diagrams, Commun. Math. Phys. 59 (1978) 35",
+      "doi": "10.1007/BF01614153",
+      "role": "background"
+    },
+    {
+      "citation": "P. Di Francesco, P. Ginsparg, J. Zinn-Justin, 2D gravity and random matrices, Phys. Rept. 254 (1995) 1",
+      "arxiv": "hep-th/9306153",
+      "role": "review",
+      "arxiv_title": "2D Gravity and Random Matrices"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a formalization task, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Only the combinatorial statement; the analytic justification of the 1/N expansion is not included."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; definitions introduced must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib permutations (Equiv.Perm, cycle types)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-053",
+    "OU-GAUGE-085"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formal core of the large-N/string connection; indirect relevance to unification.",
+  "points": {
+    "value": 50,
+    "rationale": "Self-contained finite combinatorics; good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

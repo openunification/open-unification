@@ -1,0 +1,104 @@
+{
+  "id": "OU-NUC-093",
+  "title": "Nuclear matrix elements for neutrinoless double-beta decay with controlled uncertainties",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Compute the nuclear matrix elements (NMEs) governing neutrinoless double-beta (0νββ) decay of the experimentally relevant isotopes (⁴⁸Ca, ⁷⁶Ge, ⁸²Se, ¹⁰⁰Mo, ¹³⁰Te, ¹³⁶Xe) from nuclear forces and currents consistent with chiral EFT, with quantified and credible uncertainties; current model calculations (shell model, QRPA, EDF, IBM) disagree by factors of 2–3, which translates into an order-of-magnitude uncertainty in the half-life for a given effective Majorana mass.",
+    "formal": "For light Majorana exchange, $[T_{1/2}^{0\\nu}]^{-1}=G^{0\\nu}g_A^4|M^{0\\nu}|^2\\,|m_{\\beta\\beta}|^2/m_e^2$. Compute $M^{0\\nu}=M_{GT}-\\frac{g_V^2}{g_A^2}M_F+M_T+M_{\\rm ct}$ (including the leading-order contact term) for each isotope with a total uncertainty (many-body plus EFT truncation) below 30%, validated by consistent calculations of $2\\nu\\beta\\beta$ rates, Gamow–Teller strengths and muon capture."
+  },
+  "definitions": [
+    "m_ββ = |Σ U_ei² m_i|: effective Majorana mass.",
+    "G^{0ν}: phase-space factor."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "NMEs are the bridge between measured half-lives and the neutrino-mass scale; they determine the sensitivity goals of tonne-scale experiments.",
+  "references": [
+    {
+      "citation": "J. Engel and J. Menéndez, Status and future of nuclear matrix elements for neutrinoless double-beta decay: a review, Rep. Prog. Phys. 80, 046301 (2017)",
+      "arxiv": "1610.06548",
+      "role": "review",
+      "arxiv_title": "Status and Future of Nuclear Matrix Elements for Neutrinoless Double-Beta Decay: A Review"
+    },
+    {
+      "citation": "M. Agostini, G. Benato, J. A. Detwiler, J. Menéndez and F. Vissani, Toward the discovery of matter creation with neutrinoless ββ decay, Rev. Mod. Phys. 95, 025002 (2023)",
+      "arxiv": "2202.01787",
+      "role": "review",
+      "arxiv_title": "Toward the discovery of matter creation with neutrinoless double-beta decay"
+    },
+    {
+      "citation": "V. Cirigliano, W. Dekens, J. de Vries, M. L. Graesser, E. Mereghetti, S. Pastore and U. van Kolck, New leading contribution to neutrinoless double-beta decay, Phys. Rev. Lett. 120, 202001 (2018)",
+      "arxiv": "1802.10097",
+      "role": "original",
+      "arxiv_title": "A new leading contribution to neutrinoless double-beta decay"
+    },
+    {
+      "citation": "J. M. Yao, B. Bally, J. Engel, R. Wirth, T. R. Rodríguez and H. Hergert, Ab initio treatment of collective correlations and the neutrinoless double beta decay of 48Ca, Phys. Rev. Lett. 124, 232501 (2020)",
+      "arxiv": "1908.05424",
+      "role": "partial-result",
+      "arxiv_title": "Ab Initio Treatment of Collective Correlations and the Neutrinoless Double Beta Decay of $^{48}$Ca"
+    },
+    {
+      "citation": "A. Belley, C. G. Payne, S. R. Stroberg, T. Miyagi and J. D. Holt, Ab initio neutrinoless double-beta decay matrix elements for 48Ca, 76Ge, and 82Se, Phys. Rev. Lett. 126, 042502 (2021)",
+      "arxiv": "2008.06588",
+      "role": "partial-result",
+      "arxiv_title": "Ab initio neutrinoless double-beta decay matrix elements for 48Ca, 76Ge, and 82Se"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: first ab initio NMEs for ⁴⁸Ca, ⁷⁶Ge, ⁸²Se exist and tend to be smaller than many phenomenological values; heavy isotopes (¹³⁰Te, ¹³⁶Xe) and full uncertainty budgets are in progress. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ab initio IMSRG, coupled-cluster and shell-model NMEs for light candidates.",
+    "Identification of a leading-order short-range contact term and estimates of its coefficient."
+  ],
+  "known_limitations": [
+    "NME uncertainty is correlated with quenching of g_A and with many-body truncations."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "ab initio many-body methods",
+    "shell model",
+    "QRPA",
+    "chiral EFT currents"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-094",
+    "OU-NUC-095",
+    "OU-NUC-096",
+    "OU-NUC-022",
+    "OU-GAUGE-023",
+    "OU-PHEN-055"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect but significant: observation of neutrinoless double-beta decay would establish lepton-number violation and the Majorana nature of neutrinos; nuclear matrix elements are needed to translate half-life limits into constraints on the underlying lepton-number-violating physics (whose origin belongs to PHEN/GAUGE).",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-defining nuclear-theory problem with direct implications for lepton-number-violation searches."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

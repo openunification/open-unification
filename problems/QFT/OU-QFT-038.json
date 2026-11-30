@@ -1,0 +1,87 @@
+{
+  "id": "OU-QFT-038",
+  "title": "The critical point of continuum two-dimensional φ⁴ theory is described by the Ising conformal field theory",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Continuum φ⁴ theory in two Euclidean dimensions (with Wick-ordered interaction λ:φ⁴: + μ:φ²:) is rigorously constructed and has a phase transition at a critical ratio of couplings where the physical mass vanishes. Prove that the long-distance scaling limit of its correlation functions at the critical point coincides with that of the critical Ising model, i.e. is the c = 1/2 minimal-model CFT with Δ_σ = 1/8 and Δ_ε = 1.",
+    "formal": "Let $\\langle\\cdot\\rangle_{\\lambda,\\mu}$ be the infinite-volume Schwinger functions of $\\phi^4_2$ and $\\mu_c(\\lambda)$ the critical point. Show there is $Z(L)$ such that $\\lim_{L\\to\\infty}Z(L)^{n}\\langle\\phi(Lx_1)\\cdots\\phi(Lx_n)\\rangle_{\\lambda,\\mu_c}=\\langle\\sigma(x_1)\\cdots\\sigma(x_n)\\rangle_{\\mathrm{Ising\\,CFT}}$ for distinct points, with $Z(L)\\sim L^{1/4}$ up to slowly varying factors."
+  },
+  "definitions": [
+    "Ising CFT: the unitary Virasoro minimal model with c = 1/2, primaries 1, σ (Δ = 1/8), ε (Δ = 1)."
+  ],
+  "assumptions": [
+    "Infinite-volume limit taken with the standard Wick ordering at fixed mass parameter.",
+    "The critical point is the one at which the even phase ends."
+  ],
+  "physical_interpretation": "Universality predicts that every Z₂-symmetric scalar theory in two dimensions with a continuous transition flows to the Ising CFT; proving it for a constructed continuum QFT would connect constructive field theory with the exact solution of 2D critical phenomena.",
+  "references": [
+    {
+      "citation": "D. Chelkak, C. Hongler and K. Izyurov, Conformal invariance of spin correlations in the planar Ising model, Ann. of Math. 181 (2015) 1087",
+      "arxiv": "1202.2838",
+      "role": "partial-result",
+      "arxiv_title": "Conformal Invariance of Spin Correlations in the Planar Ising Model"
+    },
+    {
+      "citation": "S. Rychkov and L. G. Vitale, Hamiltonian truncation study of the φ⁴ theory in two dimensions, Phys. Rev. D 91 (2015) 085011",
+      "arxiv": "1412.3460",
+      "role": "background",
+      "arxiv_title": "Hamiltonian Truncation Study of the Phi^4 Theory in Two Dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as far as the curator knows (requires literature verification). Existence of the critical point and vanishing of the mass are known from constructive work in the 1970s; conformal invariance of critical correlations is proved for the lattice Ising model on Z² and some isoradial graphs, but not for the continuum φ⁴₂ model, whose critical point is located only numerically."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Existence of a phase transition in φ⁴₂ (Glimm–Jaffe–Spencer) and of a critical point with vanishing mass (McBryan–Rosen).",
+    "Conformal invariance of critical Ising spin and energy correlations on the square lattice (Chelkak–Hongler–Izyurov; Hongler–Smirnov).",
+    "Numerical determinations of the critical coupling and of Ising exponents for φ⁴₂ (OU-QFT-031)."
+  ],
+  "known_limitations": [
+    "Discrete complex-analytic methods used for the lattice Ising model rely on exact fermionic observables that have no analogue in φ⁴₂.",
+    "The Griffiths–Simon representation relates φ⁴ to Ising-type systems but does not by itself give universality of the critical scaling limit."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "constructive QFT",
+    "random current representation",
+    "discrete complex analysis",
+    "renormalization group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-031",
+    "OU-QFT-004",
+    "OU-QFT-047",
+    "OU-STAT-096"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a test case for universality, the principle by which low-energy physics is insensitive to the microscopic theory, which is also central to effective field theory reasoning about unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Mid-high B range: precise and believed true, but requires new universality techniques."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

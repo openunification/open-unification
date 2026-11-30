@@ -1,0 +1,73 @@
+{
+  "id": "OU-ASTRO-085",
+  "title": "Benchmark: Shakura–Sunyaev thin-disk temperature profile and luminosity",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the steady geometrically thin, optically thick accretion-disk results: local effective temperature $T_{\\rm eff}^4(R) = \\frac{3GM\\dot M}{8\\pi\\sigma R^3}\\left[1-\\sqrt{R_{\\rm in}/R}\\right]$, total luminosity $L = \\frac{GM\\dot M}{2R_{\\rm in}}$, the maximum temperature location $R = \\frac{49}{36}R_{\\rm in}$, and the $\\nu^{1/3}$ multicolor-blackbody spectrum at intermediate frequencies.",
+    "formal": "Show $\\int_{R_{\\rm in}}^\\infty 2\\cdot\\sigma T_{\\rm eff}^4\\,2\\pi R\\,dR = \\frac{GM\\dot M}{2R_{\\rm in}}$, that $T_{\\rm eff}$ is maximized at $R/R_{\\rm in}=49/36$, and that $F_\\nu\\propto\\int B_\\nu(T(R))R\\,dR\\propto\\nu^{1/3}$ for $kT(R_{\\rm out})\\ll h\\nu\\ll kT_{\\max}$."
+  },
+  "definitions": [
+    "Zero-torque inner boundary condition."
+  ],
+  "assumptions": [
+    "Newtonian potential; steady state; local blackbody emission."
+  ],
+  "physical_interpretation": "The standard thin-disk model is the baseline for interpreting quasar and X-ray-binary spectra.",
+  "references": [
+    {
+      "citation": "N. I. Shakura and R. A. Sunyaev, Black holes in binary systems. Observational appearance, Astron. Astrophys. 24 (1973) 337",
+      "url": "https://ui.adsabs.harvard.edu/abs/1973A%26A....24..337S",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed-form integrals."
+  ],
+  "known_limitations": [
+    "Relativistic (Novikov–Thorne) corrections not included."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-079",
+    "OU-ASTRO-080"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: benchmark.",
+  "points": {
+    "value": 12,
+    "rationale": "Standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "OU-ASTRO-092",
+  "title": "Sources of the diffuse astrophysical high-energy neutrino flux",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Identify the sources of the diffuse flux of astrophysical neutrinos from TeV to PeV energies discovered by IceCube, determine the contributions of blazars, Seyfert galaxies (as suggested by NGC 1068), tidal disruption events, starburst galaxies and the Galactic plane, and explain the relation of this flux to gamma-ray and cosmic-ray backgrounds.",
+    "formal": "Find source populations with neutrino luminosity functions $\\rho(L_\\nu,z)$ whose summed flux reproduces the measured diffuse spectrum $E^2\\Phi_\\nu\\approx10^{-8}$ GeV cm$^{-2}$ s$^{-1}$ sr$^{-1}$ per flavor, while satisfying point-source stacking limits and the Fermi isotropic gamma-ray background (implying gamma-ray-opaque sources if production is $pp$ dominated at tens of TeV)."
+  },
+  "definitions": [
+    "Astrophysical neutrinos: neutrinos above atmospheric background, produced by pion decay in cosmic-ray interactions."
+  ],
+  "assumptions": [
+    "Flavor ratios near 1:1:1 after oscillation."
+  ],
+  "physical_interpretation": "Neutrinos unambiguously trace hadronic acceleration and connect to cosmic-ray origin; high-energy neutrino data also test neutrino properties.",
+  "references": [
+    {
+      "citation": "IceCube Collaboration, Evidence for high-energy extraterrestrial neutrinos at the IceCube detector, Science 342 (2013) 1242856",
+      "arxiv": "1311.5238",
+      "role": "original",
+      "arxiv_title": "Evidence for High-Energy Extraterrestrial Neutrinos at the IceCube Detector"
+    },
+    {
+      "citation": "IceCube Collaboration et al., Multimessenger observations of a flaring blazar coincident with high-energy neutrino IceCube-170922A, Science 361 (2018) eaat1378",
+      "arxiv": "1807.08816",
+      "role": "partial-result",
+      "arxiv_title": "Multi-messenger observations of a flaring blazar coincident with high-energy neutrino IceCube-170922A"
+    },
+    {
+      "citation": "IceCube Collaboration, Evidence for neutrino emission from the nearby active galaxy NGC 1068, Science 378 (2022) 538",
+      "arxiv": "2211.09972",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for neutrino emission from the nearby active galaxy NGC 1068"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; a few individual source associations exist but the bulk of the flux is unattributed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Evidence for NGC 1068 and TXS 0506+056.",
+    "Galactic-plane neutrino emission reported."
+  ],
+  "known_limitations": [
+    "Low statistics; atmospheric backgrounds."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "neutrino telescopes",
+    "multimessenger stacking",
+    "source modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-086",
+    "OU-ASTRO-090"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: cosmic accelerators reach energies far above terrestrial colliders, so cosmic-ray observations probe hadronic interactions and possible new physics at extreme energies; the source-identification problem itself is astrophysical.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major open problem of multimessenger astronomy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

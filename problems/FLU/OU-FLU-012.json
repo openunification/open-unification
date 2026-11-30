@@ -1,0 +1,111 @@
+{
+  "id": "OU-FLU-012",
+  "title": "Finite-time singularity for smooth finite-energy solutions of 3D incompressible Euler without boundaries",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether smooth, finite-energy initial data for the incompressible Euler equations on $\\mathbb{R}^3$ (or $\\mathbb{T}^3$), with no physical boundary, can develop a singularity in finite time. Blow-up is now known for $C^{1,\\alpha}$ data and, with computer assistance, for smooth data in domains with a boundary.",
+    "formal": "Does there exist $u_0\\in C^\\infty_c(\\mathbb{R}^3)$ (or $C^\\infty(\\mathbb{T}^3)$), $\\nabla\\cdot u_0=0$, such that the Euler solution satisfies $\\int_0^{T}\\|\\omega(t)\\|_{L^\\infty}dt=\\infty$ for some $T<\\infty$?"
+  },
+  "definitions": [
+    "Euler equations: $\\partial_tu+u\\cdot\\nabla u+\\nabla p=0$, $\\nabla\\cdot u=0$."
+  ],
+  "assumptions": [
+    "Inviscid incompressible fluid; no boundaries."
+  ],
+  "physical_interpretation": "Vortex stretching in ideal fluids is the mechanism thought to drive the turbulent energy cascade; a singularity would show it can produce infinite gradients in finite time.",
+  "references": [
+    {
+      "citation": "J. T. Beale, T. Kato, A. Majda, Remarks on the breakdown of smooth solutions for the 3-D Euler equations, Comm. Math. Phys. 94 (1984) 61–66",
+      "doi": "10.1007/BF01212349",
+      "role": "background"
+    },
+    {
+      "citation": "T. M. Elgindi, Finite-time singularity formation for C^{1,α} solutions to the incompressible Euler equations on R^3, Ann. of Math. (2021)",
+      "arxiv": "1904.04795",
+      "role": "partial-result",
+      "arxiv_title": "Finite-Time Singularity Formation for $C^{1,α}$ Solutions to the Incompressible Euler Equations on $\\mathbb{R}^3$"
+    },
+    {
+      "citation": "D. Córdoba, L. Martínez-Zoroa, F. Zheng, Finite time singularities to the 3D incompressible Euler equations for solutions in C^∞(R^3∖{0}) ∩ C^{1,α} ∩ L^2 (2023)",
+      "arxiv": "2308.12197",
+      "role": "partial-result",
+      "arxiv_title": "Finite time singularities to the 3D incompressible Euler equations for solutions in $C^{\\infty}(\\mathbb{R}^3 \\setminus \\{0\\})\\cap C^{1,α}\\cap L^2$"
+    },
+    {
+      "citation": "J. Chen, T. Y. Hou, Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data I: Analysis (2022)",
+      "arxiv": "2210.07191",
+      "role": "partial-result",
+      "arxiv_title": "Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data I: Analysis"
+    },
+    {
+      "citation": "T. Y. Hou, Potential singularity of the 3D Euler equations in the interior domain, Found. Comput. Math. (2022)",
+      "arxiv": "2107.05870",
+      "role": "partial-result",
+      "arxiv_title": "Potential singularity of the 3D Euler equations in the interior domain"
+    },
+    {
+      "citation": "T. D. Drivas, T. M. Elgindi, Singularity formation in the incompressible Euler equation in finite and infinite time, EMS Surv. Math. Sci. (2023)",
+      "arxiv": "2203.17221",
+      "role": "review",
+      "arxiv_title": "Singularity formation in the incompressible Euler equation in finite and infinite time"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for smooth data without boundary. Elgindi proved blow-up for $C^{1,\\alpha}$ axisymmetric data without swirl; Córdoba–Martínez-Zoroa–Zheng obtained singular solutions smooth away from the origin; Chen–Hou gave a computer-assisted proof for smooth data in a cylinder with boundary. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "$C^{1,\\alpha}$ self-similar blow-up (Elgindi; stability by Elgindi–Ghoul–Masmoudi).",
+    "Computer-assisted proof of Luo–Hou boundary blow-up (Chen–Hou).",
+    "Numerical candidates for interior blow-up (Hou 2021)."
+  ],
+  "known_limitations": [
+    "Low-regularity constructions rely on the limited smoothness; smooth data in free space lack the boundary-driven hyperbolic-point mechanism."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "self-similar analysis",
+    "computer-assisted proof",
+    "numerical simulation",
+    "physics-informed neural networks"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-001",
+    "OU-FLU-013",
+    "OU-FLU-014",
+    "OU-FLU-015",
+    "OU-FLU-011",
+    "OU-FLU-016"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: a question about classical ideal fluids; relevant to the foundations of turbulence, not to unification.",
+  "points": {
+    "value": 6000,
+    "rationale": "Central open problem of mathematical fluid mechanics, closely tied to the Millennium problem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

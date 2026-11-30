@@ -1,0 +1,83 @@
+{
+  "id": "OU-QF-035",
+  "title": "Cosmological and astrophysical constraints on collapse models",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Collapse models have been applied to the quantum-to-classical transition of primordial perturbations in inflation and constrained by the cosmic microwave background, intergalactic-medium heating and other astrophysical data. Such analyses require a formulation of collapse dynamics in an expanding spacetime and choices of the collapse operator for fields. Open: give a consistent formulation of CSL-type collapse for quantum fields in cosmological spacetimes and derive robust constraints on its parameters from cosmological data.",
+    "formal": "Specify a CSL-type stochastic dynamics for a scalar field in FLRW spacetime with collapse operator a smeared energy (or mass) density, compute the resulting corrections to the primordial power spectrum $P(k)$ and heating rates, and derive bounds on $(\\lambda,r_C)$ with explicit dependence on the choice of collapse operator."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests collapse models in the only regime where quantum fields act on cosmological scales.",
+  "references": [
+    {
+      "citation": "J. Martin, V. Vennin, Cosmic microwave background constraints cast a shadow on continuous spontaneous localization models, Phys. Rev. Lett. 124 (2020) 080402",
+      "arxiv": "1906.04405",
+      "role": "partial-result",
+      "arxiv_title": "A cosmic shadow on CSL"
+    },
+    {
+      "citation": "A. Perez, H. Sahlmann, D. Sudarsky, On the quantum origin of the seeds of cosmic structure, Class. Quant. Grav. 23 (2006) 2317",
+      "arxiv": "gr-qc/0508100",
+      "role": "original",
+      "arxiv_title": "On the quantum origin of the seeds of cosmic structure"
+    },
+    {
+      "citation": "S. L. Adler, Lower and upper bounds on CSL parameters from latent image formation and IGM heating, J. Phys. A 40 (2007) 2935",
+      "arxiv": "quant-ph/0605072",
+      "role": "partial-result",
+      "arxiv_title": "Lower and Upper Bounds on CSL Parameters from Latent Image Formation and IGM Heating"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: constraints exist but depend strongly on model choices made in the absence of a relativistic collapse theory. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "CMB constraints for specific choices of the collapse operator."
+  ],
+  "known_limitations": [
+    "Strongly model-dependent; a relativistic collapse model (OU-QF-011) would be needed for a definitive treatment."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "cosmological perturbation theory",
+    "stochastic dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-011",
+    "OU-QF-029",
+    "OU-COSMO-032"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Connects foundations of quantum theory with early-universe cosmology; no unification claim.",
+  "points": {
+    "value": 400,
+    "rationale": "Moderately precise subproblem with model dependence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

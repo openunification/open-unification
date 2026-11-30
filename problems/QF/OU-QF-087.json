@@ -1,0 +1,94 @@
+{
+  "id": "OU-QF-087",
+  "title": "Is there a fundamental limit to quantum superposition of massive objects?",
+  "category": "QF",
+  "classification": "A",
+  "statement": {
+    "informal": "Quantum superpositions have been demonstrated for molecules of tens of thousands of atomic mass units, for mechanical oscillators in their ground state and for Bose–Einstein condensates, but not for objects of masses at which collapse models (GRW, CSL, Diósi–Penrose) or proposed fundamental gravitational decoherence would cause observable deviations. Determine experimentally whether the superposition principle holds for massive objects in the regime where these proposals predict breakdown (roughly $10^{9}$ amu and beyond, depending on the model), or find a deviation not attributable to environmental decoherence.",
+    "formal": "Demonstrate interference (or entanglement) of a mass $m$ delocalized over $\\Delta x$ for time $T$ with visibility $\\mathcal V$ such that the predicted collapse-induced visibility loss $1-\\mathcal V_{\\rm model}(m,\\Delta x,T)$ exceeds the measured loss plus environmental decoherence by a statistically significant margin, for model parameters covering the GRW and Diósi–Penrose predictions; or detect excess visibility loss inconsistent with standard decoherence."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests the universality of quantum superposition, the crux of the measurement problem.",
+  "references": [
+    {
+      "citation": "M. Arndt, K. Hornberger, Testing the limits of quantum mechanical superpositions, Nat. Phys. 10 (2014) 271",
+      "arxiv": "1410.0270",
+      "role": "review",
+      "arxiv_title": "Testing the limits of quantum mechanical superpositions"
+    },
+    {
+      "citation": "O. Romero-Isart, Quantum superposition of massive objects and collapse models, Phys. Rev. A 84 (2011) 052121",
+      "arxiv": "1110.4495",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Superposition of Massive Objects and Collapse Models"
+    },
+    {
+      "citation": "H. Pino, J. Prat-Camps, K. Sinha, B. P. Venkatesh, O. Romero-Isart, On-chip quantum interference of a superconducting microsphere, Quantum Sci. Technol. 3 (2018) 025001",
+      "arxiv": "1603.01553",
+      "role": "partial-result",
+      "arxiv_title": "On-chip quantum interference of a superconducting microsphere"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "background",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: no deviation from quantum theory observed; the mass range where collapse models predict effects has not yet been reached by interferometric tests. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Matter-wave interference of very large molecules.",
+    "Non-interferometric bounds on collapse parameters (see cslspace)."
+  ],
+  "known_limitations": [
+    "Environmental decoherence must be suppressed far below collapse-model rates."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "levitated optomechanics",
+    "matter-wave interferometry",
+    "cryogenics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-001",
+    "OU-QF-029",
+    "OU-QF-034",
+    "OU-QF-088",
+    "OU-QG-041"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "A detected breakdown would require modifying quantum theory and would constrain theories combining quantum theory and gravity; current data show no breakdown.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major experimental question at the heart of quantum foundations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

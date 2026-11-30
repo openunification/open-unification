@@ -1,0 +1,118 @@
+{
+  "id": "OU-CMT-003",
+  "title": "Superconductivity in the doped two-dimensional one-band Hubbard model",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether the ground state of the square-lattice one-band Hubbard model, at moderate to strong repulsion and hole doping near $1/8$, is a d-wave superconductor, a stripe (charge and spin density wave) state, or a coexistence; and determine how the answer depends on next-nearest-neighbour hopping $t'$.",
+    "formal": "For $H=-\\sum_{ij\\sigma}t_{ij}c^\\dagger_{i\\sigma}c_{j\\sigma}+U\\sum_i n_{i\\uparrow}n_{i\\downarrow}$ on $\\mathbb{Z}^2$ with nearest hopping $t$, next-nearest $t'$, $U/t\\in[4,12]$ and density $n=1-p$, decide whether $\\lim_{|r|\\to\\infty}\\langle \\Delta^\\dagger_d(r)\\Delta_d(0)\\rangle\\neq 0$ in the thermodynamic-limit ground state, where $\\Delta_d$ is the nearest-neighbour d-wave pair operator."
+  },
+  "definitions": [
+    "Stripe state: unidirectional modulation of charge density with accompanying antiphase spin order.",
+    "$t'$: diagonal next-nearest-neighbour hopping amplitude."
+  ],
+  "assumptions": [
+    "Thermodynamic limit of the 2D lattice at zero temperature."
+  ],
+  "physical_interpretation": "The Hubbard model is the simplest model of strongly correlated electrons and the standard starting point for cuprate theory; whether it superconducts tests whether repulsion alone suffices.",
+  "references": [
+    {
+      "citation": "D. P. Arovas, E. Berg, S. A. Kivelson, S. Raghu, The Hubbard model, Annu. Rev. Condens. Matter Phys. 13 (2022) 239",
+      "arxiv": "2103.12097",
+      "role": "review",
+      "arxiv_title": "The Hubbard Model"
+    },
+    {
+      "citation": "M. Qin, T. Schäfer, S. Andergassen, P. Corboz, E. Gull, The Hubbard model: a computational perspective, Annu. Rev. Condens. Matter Phys. 13 (2022) 275",
+      "arxiv": "2104.00064",
+      "role": "review",
+      "arxiv_title": "The Hubbard model: A computational perspective"
+    },
+    {
+      "citation": "J. P. F. LeBlanc et al. (Simons Collaboration on the Many-Electron Problem), Solutions of the two-dimensional Hubbard model: benchmarks and results from a wide range of numerical algorithms, Phys. Rev. X 5 (2015) 041041",
+      "arxiv": "1505.02290",
+      "role": "partial-result",
+      "arxiv_title": "Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms"
+    },
+    {
+      "citation": "B.-X. Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358 (2017) 1155",
+      "arxiv": "1701.00054",
+      "role": "partial-result",
+      "arxiv_title": "Stripe order in the underdoped region of the two-dimensional Hubbard model"
+    },
+    {
+      "citation": "M. Qin et al., Absence of superconductivity in the pure two-dimensional Hubbard model, Phys. Rev. X 10 (2020) 031016",
+      "arxiv": "1910.08931",
+      "role": "partial-result",
+      "arxiv_title": "Absence of superconductivity in the pure two-dimensional Hubbard model"
+    },
+    {
+      "citation": "H.-C. Jiang, T. P. Devereaux, Superconductivity in the doped Hubbard model and its interplay with next-nearest hopping t', Science 365 (2019) 1424",
+      "arxiv": "1806.01465",
+      "role": "partial-result",
+      "arxiv_title": "Superconductivity in the Hubbard model and its interplay with charge stripes and next-nearest hopping t'"
+    },
+    {
+      "citation": "H. Xu et al., Coexistence of superconductivity with partially filled stripes in the Hubbard model, Science 384 (2024) eadh7691",
+      "arxiv": "2303.08376",
+      "role": "partial-result",
+      "arxiv_title": "Coexistence of superconductivity with partially filled stripes in the Hubbard model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Multi-method studies indicate that at $t'=0$ near $1/8$ doping stripes win and long-range d-wave order is absent or weak, while nonzero $t'$ appears to favour superconductivity in some doping regimes; a thermodynamic-limit consensus is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Agreement among AFQMC, DMRG, iPEPS and DMET on stripe ground states at $U/t=8$, $p=1/8$, $t'=0$.",
+    "Cylinder DMRG and AFQMC evidence for d-wave order coexisting with stripes when $t'\\neq 0$."
+  ],
+  "known_limitations": [
+    "Energy differences between competing states are of order $10^{-3}t$ per site.",
+    "Cylinder widths and cluster sizes remain small; the fermion sign problem blocks exact QMC away from half filling."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "DMRG",
+    "AFQMC",
+    "iPEPS",
+    "DMET",
+    "DCA"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-001",
+    "OU-CMT-004",
+    "OU-CMT-105",
+    "OU-CMT-106"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 4000,
+    "rationale": "Long-standing open problem of the most studied correlated-electron model."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

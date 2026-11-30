@@ -1,0 +1,87 @@
+{
+  "id": "OU-PHEN-009",
+  "title": "Benchmark: endpoint of the first-order electroweak transition line in the SU(2)–Higgs theory",
+  "category": "PHEN",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the established lattice result that in the dimensionally reduced SU(2)+Higgs theory the electroweak phase transition is first order only for Higgs masses below roughly 70–80 GeV and ends at a critical point, so that for the physical Higgs mass of 125 GeV the Standard Model transition is a smooth crossover.",
+    "formal": "In the 3D effective theory with ratio $x=\\lambda_3/g_3^2$, verify the existence of a critical endpoint $x_c\\approx 0.098$ (corresponding to $m_H^{c}\\approx 72$ GeV in the SM with stated conventions), with first-order transitions for $x<x_c$ and crossover for $x>x_c$."
+  },
+  "definitions": [
+    "Dimensional reduction: high-temperature effective 3D theory of static modes."
+  ],
+  "assumptions": [
+    "Standard Model without additional scalars; top-quark effects via matching."
+  ],
+  "physical_interpretation": "Shows that the Standard Model alone cannot produce a strong first-order transition, motivating new physics for electroweak baryogenesis.",
+  "references": [
+    {
+      "citation": "K. Kajantie, M. Laine, K. Rummukainen, M. Shaposhnikov, Is there a hot electroweak phase transition at m_H ≳ m_W?, Phys. Rev. Lett. 77 (1996) 2887",
+      "arxiv": "hep-ph/9605288",
+      "role": "original",
+      "arxiv_title": "Is There a Hot Electroweak Phase Transition at $m_H\\gsim m_W$?"
+    },
+    {
+      "citation": "F. Csikor, Z. Fodor, J. Heitger, Endpoint of the hot electroweak phase transition, Phys. Rev. Lett. 82 (1999) 21",
+      "arxiv": "hep-ph/9809291",
+      "role": "partial-result",
+      "arxiv_title": "Endpoint of the hot electroweak phase transition"
+    },
+    {
+      "citation": "K. Kajantie, M. Laine, K. Rummukainen, M. Shaposhnikov, Generic rules for high temperature dimensional reduction and their application to the Standard Model, Nucl. Phys. B 458 (1996) 90",
+      "arxiv": "hep-ph/9508379",
+      "role": "background",
+      "arxiv_title": "Generic Rules for High Temperature Dimensional Reduction and Their Application to the Standard Model"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established by independent lattice studies in the late 1990s."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Endpoint values from different groups agree within uncertainties."
+  ],
+  "known_limitations": [
+    "Reproduction requires moderate lattice Monte Carlo resources."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproduction of the stated established value with documented inputs and code, within the quoted tolerance."
+  },
+  "tools": [
+    "lattice Monte Carlo",
+    "finite-size scaling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-008",
+    "OU-PHEN-090",
+    "OU-PHEN-089"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Benchmark for nonperturbative thermal field theory of the electroweak sector.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark reproduction of an established nonperturbative result."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

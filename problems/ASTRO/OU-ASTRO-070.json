@@ -1,0 +1,89 @@
+{
+  "id": "OU-ASTRO-070",
+  "title": "Angular structure of gamma-ray-burst jets and off-axis emission",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the angular energy and Lorentz-factor profile of GRB jets (top-hat, Gaussian, power-law, or with cocoon), as established qualitatively for GW170817/GRB 170817A by superluminal motion and afterglow rise, and its universality across bursts, including consequences for observed luminosity functions and gravitational-wave-triggered rates.",
+    "formal": "Infer $\\frac{dE}{d\\Omega}(\\theta) = E_c\\,f(\\theta/\\theta_c)$ and $\\Gamma(\\theta)$ from afterglow light curves and VLBI centroid motion, e.g. for a Gaussian jet $f = e^{-\\theta^2/2\\theta_c^2}$, with viewing angle $\\theta_v$, and quantify the degeneracy between $\\theta_v/\\theta_c$ and other parameters."
+  },
+  "definitions": [
+    "Structured jet: energy varies with angle from the axis."
+  ],
+  "assumptions": [
+    "Afterglow from external forward shocks."
+  ],
+  "physical_interpretation": "Jet structure links GRBs to gravitational-wave counterparts and to jet launching physics.",
+  "references": [
+    {
+      "citation": "K. P. Mooley et al., Superluminal motion of a relativistic jet in the neutron-star merger GW170817, Nature 561 (2018) 355",
+      "arxiv": "1806.09693",
+      "role": "partial-result",
+      "arxiv_title": "Superluminal motion of a relativistic jet in the neutron star merger GW170817"
+    },
+    {
+      "citation": "A. Goldstein et al., An ordinary short gamma-ray burst with extraordinary implications: Fermi-GBM detection of GRB 170817A, Astrophys. J. Lett. 848 (2017) L14",
+      "arxiv": "1710.05446",
+      "role": "partial-result",
+      "arxiv_title": "An Ordinary Short Gamma-Ray Burst with Extraordinary Implications: Fermi-GBM Detection of GRB 170817A"
+    },
+    {
+      "citation": "P. Kumar and B. Zhang, The physics of gamma-ray bursts & relativistic jets, Phys. Rep. 561 (2015) 1",
+      "arxiv": "1410.0679",
+      "role": "review",
+      "arxiv_title": "The Physics of Gamma-Ray Bursts and Relativistic Jets"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved for GW170817 (structured jet viewed off-axis); general structure open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Superluminal motion of the GW170817 jet measured with VLBI."
+  ],
+  "known_limitations": [
+    "Degeneracies between structure parameters."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "afterglow modelling (e.g. afterglowpy)",
+    "VLBI"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-067",
+    "OU-ASTRO-071",
+    "OU-ASTRO-072",
+    "OU-ASTRO-078"
+  ],
+  "branches": [
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: astrophysical.",
+  "points": {
+    "value": 350,
+    "rationale": "Subproblem with partial resolution."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

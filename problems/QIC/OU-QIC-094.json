@@ -1,0 +1,68 @@
+{
+  "id": "OU-QIC-094",
+  "title": "Are there unconstrained non-von-Neumann-type inequalities for quantum entropy?",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Classical Shannon entropy obeys non-Shannon-type inequalities (Zhang–Yeung) beyond those implied by strong subadditivity. Determine whether the von Neumann entropy of multipartite quantum states obeys any linear inequality not implied by strong subadditivity and weak monotonicity (an unconstrained non-von-Neumann-type inequality), already for four parties, and characterize the closure of the quantum entropy cone.",
+    "formal": "Let $\\overline{\\Sigma^*_n}$ be the closure of $\\{(S(\\rho_I))_{\\emptyset\\ne I\\subseteq[n]}\\}$. Is $\\overline{\\Sigma^*_4}$ strictly smaller than the polyhedral cone cut out by strong subadditivity and weak monotonicity? Find an explicit new linear inequality valid for all four-party states."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Entropy inequalities constrain all quantum states; in holography a distinct sub-cone (the holographic entropy cone) is used to characterize states with geometric duals, so knowing the full quantum cone is relevant background.",
+  "references": [
+    {
+      "citation": "N. Linden, A. Winter, A new inequality for the von Neumann entropy, Commun. Math. Phys. 259 (2005) 129",
+      "arxiv": "quant-ph/0406162",
+      "arxiv_title": "A new inequality for the von Neumann entropy",
+      "role": "original"
+    },
+    {
+      "citation": "J. Cadney, N. Linden, A. Winter, Infinitely many constrained inequalities for the von Neumann entropy, IEEE Trans. Inf. Theory 58 (2012) 3657",
+      "arxiv": "1107.0624",
+      "arxiv_title": "Infinitely many constrained inequalities for the von Neumann entropy",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Constrained non-von-Neumann inequalities exist (Linden–Winter; Cadney–Linden–Winter); no unconstrained one is known. Whether the quantum entropy cone is polyhedral for four parties is unknown. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-010",
+    "OU-QIC-095"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: the structure of quantum entropy vectors is background for entanglement-entropy constraints used in holography (handled in BHQI/STR); the problem itself is about quantum information.",
+  "points": {
+    "value": 2000,
+    "rationale": "Fundamental open problem on quantum entropy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

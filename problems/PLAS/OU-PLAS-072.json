@@ -1,0 +1,97 @@
+{
+  "id": "OU-PLAS-072",
+  "title": "Grad's conjecture: existence of three-dimensional MHD equilibria with nested flux surfaces",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether smooth magnetohydrostatic equilibria $J\\times B=\\nabla p$ with nonconstant pressure and nested toroidal flux surfaces exist in toroidal domains without continuous symmetry. Grad conjectured that, apart from symmetric cases, such equilibria generally do not exist, because pressure must be constant on flux surfaces and rational surfaces generate singular currents.",
+    "formal": "Let $D\\subset\\mathbb R^3$ be a toroidal domain with no continuous symmetry. Do there exist smooth $B$, $p$ on $D$ with $(\\nabla\\times B)\\times B=\\nabla p$, $\\nabla\\cdot B=0$, $B\\cdot n|_{\\partial D}=0$, $\\nabla p\\neq0$, and level sets of $p$ forming nested tori? Characterize the set of such domains/equilibria."
+  },
+  "definitions": [
+    "Flux surface: surface tangent to $B$; for $\\nabla p\\neq0$ the level sets of $p$.",
+    "Rotational transform; rational surfaces."
+  ],
+  "assumptions": [
+    "Ideal magnetohydrostatics; smooth fields."
+  ],
+  "physical_interpretation": "Stellarators require 3D equilibria with good flux surfaces; the mathematical existence question underlies their design.",
+  "references": [
+    {
+      "citation": "H. Grad, Toroidal containment of a plasma, Phys. Fluids 10, 137 (1967)",
+      "doi": "10.1063/1.1761965",
+      "role": "original"
+    },
+    {
+      "citation": "A. Enciso, A. Luque, D. Peralta-Salas, MHD equilibria with nonconstant pressure in nondegenerate toroidal domains (2021)",
+      "arxiv": "2104.08149",
+      "role": "partial-result",
+      "arxiv_title": "MHD equilibria with nonconstant pressure in nondegenerate toroidal domains"
+    },
+    {
+      "citation": "P. Constantin, T. D. Drivas, D. Ginsberg, Flexibility and rigidity in steady fluid motion, Commun. Math. Phys. 385, 521 (2021)",
+      "arxiv": "2007.09103",
+      "role": "partial-result",
+      "arxiv_title": "Flexibility and rigidity in steady fluid motion"
+    },
+    {
+      "citation": "P. Helander, Theory of plasma confinement in non-axisymmetric magnetic fields, Rep. Prog. Phys. 77, 087001 (2014)",
+      "doi": "10.1088/0034-4885/77/8/087001",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Positive results: piecewise-constant-pressure (stepped) equilibria (Bruno–Laurence; Enciso–Luque–Peralta-Salas for nonconstant pressure on certain nondegenerate toroidal domains); rigidity results under quasisymmetry; smooth nonsymmetric equilibria with nested surfaces and smooth nonconstant pressure remain unknown. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Stepped-pressure equilibria (multi-region relaxed MHD).",
+    "Equilibria with nonconstant pressure on thin nondegenerate toroidal domains (Enciso et al.).",
+    "Equilibria sustained by small force (Constantin–Drivas–Ginsberg)."
+  ],
+  "known_limitations": [
+    "Small-divisor problems at rational surfaces; KAM-type techniques needed."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "nonlinear PDE",
+    "KAM theory",
+    "variational methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-073",
+    "OU-PLAS-074",
+    "OU-PLAS-076",
+    "OU-PLAS-022",
+    "OU-PLAS-012"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: existence theory for classical field equilibria; no bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Long-standing central problem of mathematical plasma physics."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

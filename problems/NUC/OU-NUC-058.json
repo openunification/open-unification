@@ -1,0 +1,69 @@
+{
+  "id": "OU-NUC-058",
+  "title": "Formalize the SU(6) quark-model prediction μ_p/μ_n = −3/2",
+  "category": "NUC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that with nucleon spin-flavour wavefunctions totally symmetric in SU(6) (spin-1/2 × flavour SU(3) octet), and quark magnetic moments proportional to quark charge with equal u and d masses, the ratio of proton to neutron magnetic moments is −3/2 (experiment: −1.46).",
+    "formal": "For the normalized symmetric spin–flavour state $|p\\uparrow\\rangle$ and the operator $\\hat\\mu=\\sum_{i=1}^3\\mu_{q_i}\\sigma_z^{(i)}$ with $\\mu_u=-2\\mu_d$, prove $\\langle p\\uparrow|\\hat\\mu|p\\uparrow\\rangle=\\tfrac43\\mu_u-\\tfrac13\\mu_d$, $\\langle n\\uparrow|\\hat\\mu|n\\uparrow\\rangle=\\tfrac43\\mu_d-\\tfrac13\\mu_u$, hence $\\mu_p/\\mu_n=-3/2$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "One of the earliest quantitative successes of the constituent quark model.",
+  "references": [
+    {
+      "citation": "S. Capstick and W. Roberts, Quark models of baryon masses and decays, Prog. Part. Nucl. Phys. 45, S241 (2000)",
+      "arxiv": "nucl-th/0008028",
+      "role": "background",
+      "arxiv_title": "Quark Models of Baryon Masses and Decays"
+    },
+    {
+      "citation": "M. A. B. Bég, B. W. Lee and A. Pais, SU(6) and electromagnetic interactions, Phys. Rev. Lett. 13, 514 (1964)",
+      "doi": "10.1103/PhysRevLett.13.514",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, with any physics definitions stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "finite-dimensional linear algebra (tensor products of C²)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-057"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Formalization only; it has no direct bearing on unification.",
+  "points": {
+    "value": 30,
+    "rationale": "Finite-dimensional linear algebra."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

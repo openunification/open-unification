@@ -1,0 +1,80 @@
+{
+  "id": "OU-MP-048",
+  "title": "Delocalization of random band matrices in two and three dimensions",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "For random band matrices indexed by a d-dimensional torus of side L with band width W, prove delocalization of bulk eigenvectors for any W ≥ L^ε when d = 3 (or W ≥ L^ε in the appropriate sense) and determine the localization length exp(W²) predicted for d = 2. These are mean-field-like analogues of the Anderson conjecture.",
+    "formal": "For $H$ on $\\ell^2((\\mathbb{Z}/L\\mathbb{Z})^d)$ with independent entries of variance $\\asymp W^{-d}$ for $|x-y|\\le W$: for $d\\ge3$, show bulk eigenvectors satisfy $\\|u\\|_\\infty^2\\le L^{-d+\\epsilon}$ whenever $W\\ge L^{\\epsilon}$; for $d=2$, show delocalization when $W\\gg\\sqrt{\\log L}$."
+  },
+  "definitions": [
+    "Higher-dimensional band matrix."
+  ],
+  "assumptions": [
+    "Hermitian, independent entries up to symmetry."
+  ],
+  "physical_interpretation": "Captures the extended phase of three-dimensional disordered conductors in a setting where random-matrix techniques apply.",
+  "references": [
+    {
+      "citation": "P. Bourgade, Random band matrices, Proc. Int. Cong. Math. 2018",
+      "arxiv": "1807.03031",
+      "role": "review",
+      "arxiv_title": "Random band matrices"
+    },
+    {
+      "citation": "M. Disertori, T. Spencer, M. R. Zirnbauer, Quasi-diffusion in a 3D supersymmetric hyperbolic sigma model, Commun. Math. Phys. 300 (2010) 435",
+      "arxiv": "0901.1652",
+      "role": "partial-result",
+      "arxiv_title": "Quasi-diffusion in a 3D Supersymmetric Hyperbolic Sigma Model"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved; recent work (Dubova, Yang, Yau, Yin and others) has proved delocalization in 2D for polynomially wide bands and in higher dimensions for W ≥ L^ε in some models. Full conjecture open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Supersymmetric results for special Gaussian band models (Disertori, Spencer, Shcherbina–Shcherbina)."
+  ],
+  "known_limitations": [
+    "Recent claims require independent verification."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "local laws",
+    "supersymmetry",
+    "T-expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-040",
+    "OU-MP-047"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: mean-field analogue of quantum transport in 3D.",
+  "points": {
+    "value": 650,
+    "rationale": "Precise subproblem with active progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

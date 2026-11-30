@@ -1,0 +1,106 @@
+{
+  "id": "OU-CMT-015",
+  "title": "Nature of quantum criticality in heavy-fermion metals: spin-density-wave versus Kondo breakdown",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the universal description of the antiferromagnetic quantum critical points of heavy-fermion metals such as YbRh$_2$Si$_2$ and CeCu$_{6-x}$Au$_x$, where experiments suggest that the Kondo screening of local moments collapses at the transition, producing a jump of the Fermi volume and strange-metal behaviour that the conventional Hertz-Millis spin-density-wave theory does not capture.",
+    "formal": "For the Kondo-Heisenberg lattice $H=\\sum_{\\mathbf k\\sigma}\\epsilon_{\\mathbf k}c^\\dagger_{\\mathbf k\\sigma}c_{\\mathbf k\\sigma}+J_K\\sum_i \\mathbf S_i\\cdot \\mathbf s_i+J_H\\sum_{\\langle ij\\rangle}\\mathbf S_i\\cdot\\mathbf S_j$, determine whether the transition between the heavy Fermi liquid and the antiferromagnet is a single continuous transition at which the Fermi volume changes discontinuously (locally critical or Kondo-breakdown scenario) and compute its critical exponents and $\\omega/T$ scaling."
+  },
+  "definitions": [
+    "Kondo breakdown: destruction of the Kondo singlet so that local moments no longer contribute to the Fermi volume.",
+    "Large versus small Fermi surface: Fermi volume counting or not counting the $f$ electrons."
+  ],
+  "assumptions": [
+    "Clean three-dimensional or quasi-two-dimensional Kondo lattices tuned by field, pressure or doping."
+  ],
+  "physical_interpretation": "Heavy-fermion quantum critical points are among the cleanest examples of quantum criticality in metals and of strange-metal behaviour.",
+  "references": [
+    {
+      "citation": "Q. Si, S. Rabello, K. Ingersent, J. L. Smith, Locally critical quantum phase transitions in strongly correlated metals, Nature 413 (2001) 804",
+      "arxiv": "cond-mat/0011477",
+      "role": "original",
+      "arxiv_title": "Locally critical quantum phase transitions in strongly correlated metals"
+    },
+    {
+      "citation": "T. Senthil, M. Vojta, S. Sachdev, Weak magnetism and non-Fermi liquids near heavy-fermion critical points, Phys. Rev. B 69 (2004) 035111",
+      "arxiv": "cond-mat/0305193",
+      "role": "original",
+      "arxiv_title": "Weak magnetism and non-Fermi liquids near heavy-fermion critical points"
+    },
+    {
+      "citation": "P. Gegenwart, Q. Si, F. Steglich, Quantum criticality in heavy-fermion metals, Nat. Phys. 4 (2008) 186",
+      "arxiv": "0712.2045",
+      "role": "review",
+      "arxiv_title": "Quantum Criticality in Heavy Fermion Metals"
+    },
+    {
+      "citation": "S. Paschen et al., Hall-effect evolution across a heavy-fermion quantum critical point, Nature 432 (2004) 881",
+      "arxiv": "cond-mat/0411074",
+      "role": "partial-result",
+      "arxiv_title": "Hall-effect evolution across a heavy-fermion quantum critical point"
+    },
+    {
+      "citation": "P. Coleman, Heavy fermions: electrons at the edge of magnetism, in Handbook of Magnetism and Advanced Magnetic Materials (Wiley, 2007)",
+      "arxiv": "cond-mat/0612006",
+      "role": "review",
+      "arxiv_title": "Heavy Fermions: electrons at the edge of magnetism"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; experimental signatures of Fermi-surface reconstruction exist in several materials, but a controlled theory of the Kondo-breakdown critical point is lacking and material dependence is significant. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Extended dynamical mean-field theory yields locally critical solutions.",
+    "Hall-coefficient crossover in YbRh$_2$Si$_2$ consistent with Fermi-volume change.",
+    "$\\omega/T$ scaling in inelastic neutron scattering of CeCu$_{5.9}$Au$_{0.1}$."
+  ],
+  "known_limitations": [
+    "Hertz-Millis theory is itself uncontrolled in two dimensions; Kondo-breakdown theories rely on gauge-theory approximations."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "extended DMFT",
+    "gauge theory",
+    "renormalization group",
+    "quantum oscillation and Hall phenomenology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-005",
+    "OU-CMT-016",
+    "OU-CMT-022",
+    "OU-CMT-023"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Central open problem in heavy-fermion physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

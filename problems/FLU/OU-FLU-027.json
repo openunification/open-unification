@@ -1,0 +1,84 @@
+{
+  "id": "OU-FLU-027",
+  "title": "Optimal well-posedness class for the Prandtl boundary-layer equations",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "The Prandtl equations are well-posed for monotone data in Sobolev spaces (Oleinik) and for general data in Gevrey class 2 (Dietert–Gérard-Varet), but ill-posed in Sobolev spaces without monotonicity. Show Gevrey-2 is optimal, and determine the long-time behaviour (singularity formation, van Dommelen–Shen blow-up) for non-monotone data.",
+    "formal": "For $\\partial_tu+u\\partial_xu+v\\partial_yu-\\partial_y^2u=-\\partial_xP$, $\\partial_xu+\\partial_yv=0$ on $\\{y>0\\}$ with $u|_{y=0}=v|_{y=0}=0$, show ill-posedness in Gevrey-$s$ for $s>2$ and prove finite-time blow-up for an open set of smooth non-monotone data."
+  },
+  "definitions": [
+    "Gevrey class $s$: functions with derivatives bounded by $C^{k+1}(k!)^s$."
+  ],
+  "assumptions": [
+    "2D boundary layers."
+  ],
+  "physical_interpretation": "The Prandtl equations are the leading-order model of laminar boundary layers; their breakdown signals separation.",
+  "references": [
+    {
+      "citation": "D. Gérard-Varet, N. Masmoudi, Well-posedness for the Prandtl system without analyticity or monotonicity, Ann. Sci. Éc. Norm. Supér. (2015)",
+      "arxiv": "1305.0221",
+      "role": "partial-result",
+      "arxiv_title": "Well-posedness for the Prandtl system without analyticity or monotonicity"
+    },
+    {
+      "citation": "H. Dietert, D. Gérard-Varet, Well-posedness of the Prandtl equations without any structural assumption, Ann. PDE (2019)",
+      "arxiv": "1809.11004",
+      "role": "partial-result",
+      "arxiv_title": "Well-posedness of the Prandtl equation without any structural assumption"
+    },
+    {
+      "citation": "C. Bardos, E. S. Titi, Mathematics and turbulence: where do we stand?, J. Turbul. (2013)",
+      "arxiv": "1301.0273",
+      "role": "review",
+      "arxiv_title": "Mathematics and Turbulence: where do we stand?"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Gevrey-2 well-posedness known; optimality and blow-up questions partly open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Gérard-Varet–Dormy: Sobolev ill-posedness.",
+    "Kukavica–Vicol–Wang and others: blow-up results for special data."
+  ],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "Gevrey energy estimates",
+    "hydrostatic trick"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-026",
+    "OU-FLU-028"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical boundary-layer theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise problem; Gevrey-2 is believed sharp."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "OU-NUC-083",
+  "title": "Location of the neutron drip line for medium-mass and heavy elements",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Predict, with quantified uncertainties, and measure the neutron drip line (the boundary beyond which adding a neutron leaves a nucleus unbound) for elements beyond neon, where it is currently unknown; determine which physics (three-nucleon forces, continuum coupling, deformation, pairing) controls its location; and establish the total number of bound nuclides (estimated at roughly 7000–8000).",
+    "formal": "For each $Z$ with $11\\le Z\\le 100$, determine $N_{\\rm drip}(Z)=\\max\\{N: S_n(Z,N)>0\\text{ and }S_{2n}(Z,N)>0\\}$, where $S_n=B(Z,N)-B(Z,N-1)$, with a posterior probability of existence for each nuclide from models calibrated with quantified uncertainty, and confirm experimentally for $Z\\le 20$."
+  },
+  "definitions": [
+    "One-/two-neutron separation energies S_n, S_2n.",
+    "Drip line: the limit of particle stability with respect to neutron emission."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The extent of the nuclear landscape constrains nuclear forces in extreme isospin and the r-process path of heavy-element nucleosynthesis.",
+  "references": [
+    {
+      "citation": "J. Erler, N. Birge, M. Kortelainen, W. Nazarewicz, E. Olsen, A. M. Perhac and M. Stoitsov, The limits of the nuclear landscape, Nature 486, 509 (2012)",
+      "doi": "10.1038/nature11188",
+      "role": "status"
+    },
+    {
+      "citation": "T. Otsuka, T. Suzuki, J. D. Holt, A. Schwenk and Y. Akaishi, Three-body forces and the limit of oxygen isotopes, Phys. Rev. Lett. 105, 032501 (2010)",
+      "arxiv": "0908.2607",
+      "role": "partial-result",
+      "arxiv_title": "Three-body forces and the limit of oxygen isotopes"
+    },
+    {
+      "citation": "L. Neufcourt, Y. Cao, W. Nazarewicz, E. Olsen and F. Viens, Neutron drip line in the Ca region from Bayesian model averaging, Phys. Rev. Lett. 122, 062502 (2019)",
+      "arxiv": "1901.07632",
+      "role": "partial-result",
+      "arxiv_title": "Neutron drip line in the Ca region from Bayesian model averaging"
+    },
+    {
+      "citation": "S. R. Stroberg, J. D. Holt, A. Schwenk and J. Simonis, Ab initio limits of atomic nuclei, Phys. Rev. Lett. 126, 022501 (2021)",
+      "arxiv": "1905.10475",
+      "role": "partial-result",
+      "arxiv_title": "Ab initio limits of atomic nuclei"
+    },
+    {
+      "citation": "D. S. Ahn et al., Location of the neutron dripline at fluorine and neon, Phys. Rev. Lett. 123, 212501 (2019)",
+      "doi": "10.1103/PhysRevLett.123.212501",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: the neutron drip line is experimentally established only up to neon (Z = 10); predictions for heavier elements differ by many neutrons between models. FRIB is expected to extend it. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Oxygen drip line at N = 16 explained by three-nucleon forces.",
+    "Ab initio valence-space predictions of drip lines up to iron.",
+    "Bayesian model averaging of density-functional predictions."
+  ],
+  "known_limitations": [
+    "Weakly bound nuclei require continuum coupling, which many methods neglect."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "density functional theory",
+    "ab initio valence-space methods",
+    "Bayesian model averaging",
+    "radioactive-beam experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-084",
+    "OU-NUC-085",
+    "OU-NUC-086",
+    "OU-NUC-087",
+    "OU-NUC-099"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: the structure and limits of nuclei are emergent consequences of QCD and electroweak forces; this problem tests nuclear many-body theory and has no direct bearing on unification.",
+  "points": {
+    "value": 2000,
+    "rationale": "Recognized open problem defining the nuclear landscape."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

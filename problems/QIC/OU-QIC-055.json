@@ -1,0 +1,81 @@
+{
+  "id": "OU-QIC-055",
+  "title": "Closing the gap between rigorous and numerical fault-tolerance thresholds",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Rigorous lower bounds on the accuracy threshold for fault-tolerant quantum computation (around 10^-4 to 10^-3 for concatenated codes and surface-code schemes) are much smaller than numerical estimates (around 10^-2 for circuit-level depolarizing noise in the surface code). Prove rigorous threshold lower bounds within a small constant factor of numerical estimates for a full universal scheme.",
+    "formal": "For the surface-code scheme with lattice surgery and magic-state injection under circuit-level depolarizing noise, prove $p^*\\ge p_{\\rm lb}$ with $p_{\\rm lb}$ within a factor 2 of the numerically estimated $p^*_{\\rm num}\\approx 10^{-2}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Threshold values set the hardware quality needed for scalable quantum computing.",
+  "references": [
+    {
+      "citation": "P. Aliferis, D. Gottesman, J. Preskill, Quantum accuracy threshold for concatenated distance-3 codes, Quantum Inf. Comput. 6 (2006) 97",
+      "arxiv": "quant-ph/0504218",
+      "arxiv_title": "Quantum accuracy threshold for concatenated distance-3 codes",
+      "role": "partial-result"
+    },
+    {
+      "citation": "E. Dennis, A. Kitaev, A. Landahl, J. Preskill, Topological quantum memory, J. Math. Phys. 43 (2002) 4452",
+      "arxiv": "quant-ph/0110143",
+      "arxiv_title": "Topological quantum memory",
+      "role": "background"
+    },
+    {
+      "citation": "R. Raussendorf, J. Harrington, Fault-tolerant quantum computation with high threshold in two dimensions, Phys. Rev. Lett. 98 (2007) 190504",
+      "arxiv": "quant-ph/0610082",
+      "arxiv_title": "Fault-tolerant quantum computation with high threshold in two dimensions",
+      "role": "background"
+    },
+    {
+      "citation": "A. G. Fowler, M. Mariantoni, J. M. Martinis, A. N. Cleland, Surface codes: towards practical large-scale quantum computation, Phys. Rev. A 86 (2012) 032324",
+      "arxiv": "1208.0928",
+      "arxiv_title": "Surface codes: Towards practical large-scale quantum computation",
+      "role": "status"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Rigorous bounds rely on counting malignant fault sets or percolation arguments and are conservative; numerical estimates rely on specific decoders and noise models. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-053",
+    "OU-QIC-056",
+    "OU-QIC-057"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: engineering-relevant quantitative theory; no direct bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Quantitative subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

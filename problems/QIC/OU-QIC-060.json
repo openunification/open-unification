@@ -1,0 +1,74 @@
+{
+  "id": "OU-QIC-060",
+  "title": "Self-correction with non-commuting or subsystem-code Hamiltonians (Bacon-type proposals)",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether local Hamiltonians built from subsystem codes or other non-commuting gauge terms, such as Bacon's 3D generalization of the Bacon–Shor code, can have a macroscopic energy barrier and a gap that make them self-correcting, thereby evading no-go theorems that apply to commuting stabilizer Hamiltonians.",
+    "formal": "For the 3D Bacon–Shor gauge Hamiltonian $H=-\\sum_{\\langle ij\\rangle_x}X_iX_j-\\sum_{\\langle ij\\rangle_z}Z_iZ_j$ on $[L]^3$, determine whether the low-energy spectrum has a gap above a $2^k$-fold quasi-degenerate subspace with an energy barrier $\\Omega(L^c)$ for logical errors."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether frustration and non-commutativity can stabilize quantum memories thermally.",
+  "references": [
+    {
+      "citation": "D. Bacon, Operator quantum error-correcting subsystems for self-correcting quantum memories, Phys. Rev. A 73 (2006) 012340",
+      "arxiv": "quant-ph/0506023",
+      "arxiv_title": "Operator Quantum Error Correcting Subsystems for Self-Correcting Quantum Memories",
+      "role": "original"
+    },
+    {
+      "citation": "B. J. Brown, D. Loss, J. K. Pachos, C. N. Self, J. R. Wootton, Quantum memories at finite temperature, Rev. Mod. Phys. 88 (2016) 045005",
+      "arxiv": "1411.6643",
+      "arxiv_title": "Quantum memories at finite temperature",
+      "role": "review"
+    },
+    {
+      "citation": "S. Bravyi, B. Terhal, A no-go theorem for a two-dimensional self-correcting quantum memory based on stabilizer codes, New J. Phys. 11 (2009) 043029",
+      "arxiv": "0810.1983",
+      "arxiv_title": "A no-go theorem for a two-dimensional self-correcting quantum memory based on stabilizer codes",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The 3D Bacon–Shor Hamiltonian's low-energy physics is not rigorously understood; numerical and perturbative results are inconclusive. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-059"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: phases of frustrated quantum matter; no direct bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Concrete subproblem of self-correction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "OU-MP-050",
+  "title": "Benchmark: counterexamples to the Kotani–Last and Schrödinger conjectures (Avila)",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce Avila's constructions showing (i) that a one-dimensional ergodic Schrödinger operator can have absolutely continuous spectrum without its potential being almost periodic, disproving the Kotani–Last conjecture, and (ii) that generalized eigenfunctions need not be bounded on the absolutely continuous spectrum, disproving the Schrödinger conjecture.",
+    "formal": "There exist ergodic, non almost periodic potentials $V_\\omega(n)=f(T^n\\omega)$ with $\\sigma_{ac}(H_\\omega)\\neq\\emptyset$; and there exist ergodic operators with a.c. spectrum for which, for a positive-measure set of energies in the a.c. spectrum, all generalized eigenfunctions are unbounded."
+  },
+  "definitions": [
+    "Ergodic Schrödinger operator; Kotani theory."
+  ],
+  "assumptions": [
+    "One dimension; discrete and continuum versions."
+  ],
+  "physical_interpretation": "Clarifies which kinds of disorder still allow ballistic quantum transport in one dimension.",
+  "references": [
+    {
+      "citation": "A. Avila, On the Kotani–Last and Schrödinger conjectures, J. Amer. Math. Soc. 28 (2015) 579",
+      "arxiv": "1210.6325",
+      "role": "original",
+      "arxiv_title": "On the Kotani-Last and Schrodinger conjectures"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Avila 2015; continuum versions by several authors). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "cocycle dynamics",
+    "slow deformation of periodic potentials",
+    "Kotani theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-037",
+    "OU-MP-031"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for spectral theory of ergodic operators.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of an established, technically demanding result."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

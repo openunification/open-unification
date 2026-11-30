@@ -1,0 +1,110 @@
+{
+  "id": "OU-XT-013",
+  "title": "Fate of local Lorentz invariance at the Planck scale in quantum gravity",
+  "category": "XT",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether quantum gravity preserves exact local Lorentz invariance, breaks it (with a preferred frame), or deforms it (with an observer-independent energy scale), and derive from at least one candidate framework a definite, calculable prediction for low-energy Lorentz-violating operators that can be confronted with existing bounds. The question is cross-theory because discreteness (loop quantum gravity, causal sets), anisotropic scaling (Hořava–Lifshitz), noncommutative geometry and string theory give different answers, while experiments constrain all of them at once.",
+    "formal": "Within a candidate quantum theory of gravity, determine the coefficients $c^{(d)}_i$ of the Lorentz-violating operators of mass dimension $d$ in the low-energy effective action $S_{\\rm eff}=S_{\\rm SM+GR}+\\sum_{d,i} c^{(d)}_i M_{\\rm P}^{4-d}\\int\\mathcal O^{(d)}_i$ (Standard-Model Extension parametrization), e.g. the coefficient $\\xi$ in a modified photon dispersion $\\omega^2=k^2+\\xi k^3/M_{\\rm P}+\\dots$, or prove that all $c^{(d)}_i=0$ (exact local Lorentz invariance) or that the symmetry is realized by a nonlinear deformation of the Poincaré group."
+  },
+  "definitions": [
+    "Standard-Model Extension (SME): the general effective field theory of Lorentz and CPT violation built from Standard-Model fields and gravity.",
+    "Doubly (deformed) special relativity: kinematics with a second observer-independent scale, usually identified with the Planck energy."
+  ],
+  "assumptions": [
+    "Low-energy physics is described by a local effective field theory, possibly with a preferred frame; the Planck mass sets the scale of any violation unless stated otherwise."
+  ],
+  "physical_interpretation": "Lorentz invariance is a pillar of both general relativity (locally) and quantum field theory. Whether a quantum theory of spacetime keeps it is one of the few questions on which different approaches make sharply different, testable claims.",
+  "references": [
+    {
+      "citation": "D. Mattingly, Modern tests of Lorentz invariance, Living Rev. Relativ. 8 (2005) 5",
+      "arxiv": "gr-qc/0502097",
+      "role": "review",
+      "arxiv_title": "Modern tests of Lorentz invariance"
+    },
+    {
+      "citation": "S. Liberati, Tests of Lorentz invariance: a 2013 update, Class. Quantum Grav. 30 (2013) 133001",
+      "arxiv": "1304.5795",
+      "role": "review",
+      "arxiv_title": "Tests of Lorentz invariance: a 2013 update"
+    },
+    {
+      "citation": "J. Collins, A. Perez, D. Sudarsky, L. Urrutia, H. Vucetich, Lorentz invariance and quantum gravity: an additional fine-tuning problem?, Phys. Rev. Lett. 93 (2004) 191301",
+      "arxiv": "gr-qc/0403053",
+      "role": "partial-result",
+      "arxiv_title": "Lorentz invariance and quantum gravity: an additional fine-tuning problem?"
+    },
+    {
+      "citation": "G. Amelino-Camelia, Quantum-spacetime phenomenology, Living Rev. Relativ. 16 (2013) 5",
+      "arxiv": "0806.0339",
+      "role": "review",
+      "arxiv_title": "Quantum Spacetime Phenomenology"
+    },
+    {
+      "citation": "D. Colladay, V. A. Kostelecký, Lorentz-violating extension of the Standard Model, Phys. Rev. D 58 (1998) 116002",
+      "arxiv": "hep-ph/9809521",
+      "role": "background",
+      "arxiv_title": "Lorentz-Violating Extension of the Standard Model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. No candidate theory has produced an accepted first-principles prediction of nonzero Lorentz-violating coefficients; astrophysical and laboratory bounds already exclude O(1) linear Planck-suppressed effects in several sectors. Causal sets keep Lorentz invariance at the price of nonlocality; spin-foam and LQG results on the issue are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bombelli–Henson–Sorkin: a Poisson sprinkling into Minkowski space defines no preferred frame (discreteness need not break Lorentz invariance).",
+    "Time-of-flight, birefringence, threshold and synchrotron bounds push linear (d = 5) photon and electron coefficients well below O(1) in Planck units in many sectors.",
+    "Radiative arguments show that Planck-suppressed violations can feed into unsuppressed dimension-4 operators unless protected (see OU-XT-014)."
+  ],
+  "known_limitations": [
+    "Many frameworks lack a controlled low-energy limit from which operator coefficients could be extracted.",
+    "Deformed (rather than broken) symmetry scenarios are hard to embed in effective field theory, so bounds on them are framework dependent."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Derivation from a stated framework, structured expert review, and comparison with current SME bounds."
+  },
+  "tools": [
+    "effective field theory",
+    "Standard-Model Extension",
+    "astroparticle phenomenology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-014",
+    "OU-XT-015",
+    "OU-XT-016",
+    "OU-XT-017",
+    "OU-XT-018",
+    "OU-QG-022",
+    "OU-QG-008"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Lorentz invariance is a constraint every unification proposal must meet or explain away; a definite prediction would make quantum-gravity approaches mutually distinguishable. It does not by itself select a theory.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-level cross-theory question with direct observational stakes; below the Millennium-level range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

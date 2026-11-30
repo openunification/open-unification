@@ -1,0 +1,89 @@
+{
+  "id": "OU-PLAS-073",
+  "title": "Existence of exactly quasisymmetric non-axisymmetric magnetic fields and equilibria",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether there exist magnetic fields (vacuum or with pressure) in a toroidal volume that are exactly quasisymmetric throughout a volume while not being axisymmetric, given that the near-axis expansion of Garren and Boozer becomes overdetermined at third order.",
+    "formal": "Find $B$ on a toroidal domain $D$ with nested flux surfaces satisfying $J\\times B=\\nabla p$ and the quasisymmetry condition $B\\times\\nabla\\psi\\cdot\\nabla|B|=F(\\psi)\\,B\\cdot\\nabla|B|$ (Boozer form $|B|=|B|(\\psi,M\\theta-N\\varphi)$) on an open set of surfaces, with $N\\neq0$ and $D$ not axisymmetric, or prove none exist."
+  },
+  "definitions": [
+    "Quasisymmetry: $|B|$ depends on only one combination of Boozer angles, giving a conserved guiding-centre momentum."
+  ],
+  "assumptions": [
+    "Smooth fields; toroidal domain."
+  ],
+  "physical_interpretation": "Quasisymmetric stellarators combine tokamak-like confinement with stellarator steady-state operation.",
+  "references": [
+    {
+      "citation": "D. A. Garren, A. H. Boozer, Existence of quasihelically symmetric stellarators, Phys. Fluids B 3, 2822 (1991)",
+      "doi": "10.1063/1.859916",
+      "role": "original"
+    },
+    {
+      "citation": "M. Landreman, E. Paul, Magnetic fields with precise quasisymmetry for plasma confinement, Phys. Rev. Lett. 128, 035001 (2022)",
+      "arxiv": "2108.03711",
+      "role": "partial-result",
+      "arxiv_title": "Magnetic fields with precise quasisymmetry for plasma confinement"
+    },
+    {
+      "citation": "J. W. Burby, N. Kallinikos, R. S. MacKay, Some mathematics for quasi-symmetry, J. Math. Phys. 61, 093503 (2020)",
+      "arxiv": "1912.06468",
+      "role": "partial-result",
+      "arxiv_title": "Some mathematics for quasi-symmetry"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Garren–Boozer showed generic overdetermination beyond second order near the axis; numerical optimization (Landreman–Paul 2022) produced fields with quasisymmetry errors at the $10^{-5}$ level; exact existence remains unproven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Near-axis expansions to second order.",
+    "Numerically precise quasisymmetric configurations.",
+    "Mathematical reformulations (Burby–Kallinikos–MacKay)."
+  ],
+  "known_limitations": [
+    "Numerical evidence cannot settle exact existence."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "near-axis expansion",
+    "PDE analysis",
+    "optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-072",
+    "OU-PLAS-080",
+    "OU-PLAS-075"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical field-geometry problem; no bearing on unification.",
+  "points": {
+    "value": 900,
+    "rationale": "Precise mathematical subproblem with strong practical motivation."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

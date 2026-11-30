@@ -1,0 +1,86 @@
+{
+  "id": "OU-MP-042",
+  "title": "Localization for the lattice Anderson–Bernoulli model throughout the spectrum at large disorder in d ≥ 2",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that the Anderson model on Z^d (d ≥ 2) with Bernoulli (two-valued) i.i.d. potential exhibits Anderson localization throughout the spectrum at sufficiently large disorder, and determine the regime of validity. Singular distributions defeat the Wegner estimate, so only band-edge results (Ding–Smart in d = 2, Li–Zhang in d = 3) are known on the lattice.",
+    "formal": "For $H=-\\Delta+\\lambda V$ on $\\mathbb{Z}^d$ with $V(x)\\in\\{0,1\\}$ i.i.d. fair, show for $\\lambda$ large that $H$ has Anderson localization on all of $\\sigma(H)$ (excluding perhaps finitely many energies), almost surely."
+  },
+  "definitions": [
+    "Bernoulli potential: values in {0,1} with probability 1/2 each."
+  ],
+  "assumptions": [
+    "d ≥ 2."
+  ],
+  "physical_interpretation": "Binary alloys are the physically most common form of disorder; singular distributions are the realistic case.",
+  "references": [
+    {
+      "citation": "L. Ding, C. K. Smart, Localization near the edge for the Anderson Bernoulli model on the two dimensional lattice, Invent. Math. 219 (2020) 467",
+      "arxiv": "1809.09041",
+      "role": "partial-result",
+      "arxiv_title": "Localization near the edge for the Anderson Bernoulli model on the two dimensional lattice"
+    },
+    {
+      "citation": "L. Li, L. Zhang, Anderson–Bernoulli localization on the three-dimensional lattice and discrete unique continuation principle, Duke Math. J. 171 (2022) 327",
+      "arxiv": "1906.04350",
+      "role": "partial-result",
+      "arxiv_title": "Anderson-Bernoulli Localization on the 3D lattice and discrete unique continuation principle"
+    },
+    {
+      "citation": "W. Kirsch, An invitation to random Schrödinger operators, Panoramas et Synthèses 25 (2008)",
+      "arxiv": "0709.3707",
+      "role": "review",
+      "arxiv_title": "An Invitation to Random Schroedinger operators"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open beyond band edges. Continuum Bernoulli localization near the bottom of the spectrum (Bourgain–Kenig) and lattice band-edge results in d = 2, 3 are known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bourgain–Kenig: continuum model near the bottom of the spectrum.",
+    "Ding–Smart (d = 2) and Li–Zhang (d = 3) near band edges via discrete unique continuation."
+  ],
+  "known_limitations": [
+    "Lattice unique continuation is weaker than continuum unique continuation; interior energies lack a Wegner estimate."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "unique continuation",
+    "multiscale analysis",
+    "Sperner-type combinatorics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-041"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: localization theory for realistic disorder.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem with recent partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

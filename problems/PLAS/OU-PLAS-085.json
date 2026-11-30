@@ -1,0 +1,83 @@
+{
+  "id": "OU-PLAS-085",
+  "title": "Numerically verify critical-balance anisotropy in reduced MHD turbulence",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Using reproducible pseudo-spectral reduced-MHD simulations with scale-dependent local mean-field diagnostics, measure the relation between parallel and perpendicular correlation lengths and test the critical-balance prediction $\\ell_\\parallel\\propto\\lambda^{2/3}$ (or $\\lambda^{1/2}$ with alignment).",
+    "formal": "Compute $\\ell_\\parallel(\\lambda)$ from second-order structure functions along the local field and fit $\\ell_\\parallel\\propto\\lambda^{\\beta}$ over a convergence-tested inertial range, reporting $\\beta$ with uncertainties at several resolutions."
+  },
+  "definitions": [
+    "Local mean field: field averaged over the scale of the increment."
+  ],
+  "assumptions": [
+    "Balanced, forced RMHD."
+  ],
+  "physical_interpretation": "Tests a central ingredient of all modern MHD turbulence theories.",
+  "references": [
+    {
+      "citation": "P. Goldreich, S. Sridhar, Toward a theory of interstellar turbulence. 2: Strong Alfvénic turbulence, Astrophys. J. 438, 763 (1995)",
+      "doi": "10.1086/175121",
+      "role": "background"
+    },
+    {
+      "citation": "S. Boldyrev, Spectrum of magnetohydrodynamic turbulence, Phys. Rev. Lett. 96, 115002 (2006)",
+      "arxiv": "astro-ph/0511290",
+      "role": "background",
+      "arxiv_title": "Spectrum of magnetohydrodynamic turbulence"
+    },
+    {
+      "citation": "C. H. K. Chen, Recent progress in astrophysical plasma turbulence from solar wind observations, J. Plasma Phys. 82, 535820602 (2016)",
+      "arxiv": "1611.03386",
+      "role": "background",
+      "arxiv_title": "Recent progress in astrophysical plasma turbulence from solar wind observations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Existing studies support critical balance; independent open reproduction with error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published simulation results."
+  ],
+  "known_limitations": [
+    "Finite resolution; numerical evidence is not proof."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "GPU pseudo-spectral codes",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-082"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: computational turbulence; no bearing on unification.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

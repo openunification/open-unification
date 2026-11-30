@@ -1,0 +1,81 @@
+{
+  "id": "OU-PHEN-094",
+  "title": "Reducing the hadronic light-by-light uncertainty in a_μ to the 10% level",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the hadronic light-by-light contribution to the muon g−2 with total uncertainty around 10% or better, by combining the dispersive (data-driven) approach — pseudoscalar poles, pion/kaon boxes, scalar/axial and short-distance constraints — with complete lattice-QCD calculations, and resolve differences between them.",
+    "formal": "Compute $a_\\mu^{\\rm HLbL}$ (expected $\\approx 10\\times10^{-10}$) with $\\delta a_\\mu^{\\rm HLbL}\\lesssim1\\times10^{-10}$ from both the dispersive framework and lattice QCD with controlled continuum and infinite-volume limits, and verify consistency."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Needed to match the final experimental precision of a_μ.",
+  "references": [
+    {
+      "citation": "E.-H. Chao et al., Hadronic light-by-light contribution to (g−2)_μ from lattice QCD: a complete calculation, Eur. Phys. J. C 81 (2021) 651",
+      "arxiv": "2104.02632",
+      "role": "partial-result",
+      "arxiv_title": "Hadronic light-by-light contribution to $(g-2)_μ$ from lattice QCD: a complete calculation"
+    },
+    {
+      "citation": "T. Aoyama et al., The anomalous magnetic moment of the muon in the Standard Model, Phys. Rept. 887 (2020) 1",
+      "arxiv": "2006.04822",
+      "role": "review",
+      "arxiv_title": "The anomalous magnetic moment of the muon in the Standard Model"
+    },
+    {
+      "citation": "R. Aliberti et al., The anomalous magnetic moment of the muon in the Standard Model: an update (2025)",
+      "arxiv": "2505.21476",
+      "role": "status",
+      "arxiv_title": "The anomalous magnetic moment of the muon in the Standard Model: an update"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Lattice and dispersive results agree within uncertainties of roughly 15–20%; reduction to 10% is in progress. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Axial-vector and short-distance contributions are hard to constrain."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "dispersion theory",
+    "lattice QCD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-091",
+    "OU-PHEN-092"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a phenomenological test of the Standard Model and its extensions; it constrains model building but does not directly address unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise hadronic subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

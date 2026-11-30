@@ -1,0 +1,71 @@
+{
+  "id": "OU-PHEN-012",
+  "title": "Formalize the Lee–Quigg–Thacker tree-level unitarity bound on the Higgs mass",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the derivation that, in the Standard Model, the J = 0 partial wave of the coupled-channel longitudinal gauge boson and Higgs scattering amplitudes at high energy is a constant matrix whose largest eigenvalue respects |Re a₀| ≤ 1/2 only if m_H² ≤ 8π√2/(3G_F), i.e. m_H ≲ 1 TeV.",
+    "formal": "Given the high-energy limit of the $J=0$ coupled-channel matrix $a_0=-\\frac{G_F m_H^2}{4\\pi\\sqrt2}M$ for channels $(W_L^+W_L^-, Z_LZ_L/\\sqrt2, HH/\\sqrt2, HZ_L)$ with $M$ the stated $4\\times4$ real symmetric matrix, prove its largest eigenvalue in modulus is $\\frac{3}{2}$ times the prefactor and hence $|{\\rm Re}\\,a_0|\\le\\frac12\\iff m_H^2\\le\\frac{8\\pi\\sqrt2}{3G_F}$."
+  },
+  "definitions": [
+    "Partial wave a_J: projection of the 2→2 amplitude onto angular momentum J."
+  ],
+  "assumptions": [
+    "Tree level, s ≫ m_H², m_W²; standard normalization of partial waves."
+  ],
+  "physical_interpretation": "Explains why a Higgs (or other new physics) had to appear below about 1 TeV to keep WW scattering unitary.",
+  "references": [
+    {
+      "citation": "B. W. Lee, C. Quigg, H. B. Thacker, Weak interactions at very high energies: The role of the Higgs-boson mass, Phys. Rev. D 16 (1977) 1519",
+      "doi": "10.1103/PhysRevD.16.1519",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classic established result; formalization target is the linear-algebra eigenvalue step and the resulting bound."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Amplitude derivation itself requires Feynman rules not available in Mathlib; first stage formalizes the matrix step."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-007"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Elementary consistency argument for the electroweak sector; formalization benchmark.",
+  "points": {
+    "value": 50,
+    "rationale": "Formalization of a short, well-defined established argument."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

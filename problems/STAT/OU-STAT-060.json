@@ -1,0 +1,79 @@
+{
+  "id": "OU-STAT-060",
+  "title": "Weak universality of the KPZ equation for general weakly asymmetric growth models",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Show that broad classes of weakly asymmetric interface models (with general, non-polynomial nonlinearities and general noise) converge, under weak-asymmetry/intermediate-disorder scaling, to the KPZ equation, extending results obtained via regularity structures and paracontrolled calculus for polynomial nonlinearities.",
+    "formal": "For $\\partial_th=\\partial_x^2h+\\sqrt\\epsilon F(\\partial_xh)+\\eta_\\epsilon$ with $F$ even and general (non-polynomial), smooth noise $\\eta_\\epsilon$, show that $\\epsilon^{1/2}h(\\epsilon^{-1}x,\\epsilon^{-2}t)-C_\\epsilon t$ converges to the Hopf–Cole solution of KPZ with an explicit effective coupling $\\lambda_{\\rm eff}(F)$."
+  },
+  "definitions": [
+    "Weak universality: convergence to the KPZ equation (not the fixed point) when the nonlinearity is tuned to vanish in the scaling limit."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explains why the KPZ equation itself (not only its fixed point) is a universal object.",
+  "references": [
+    {
+      "citation": "M. Hairer and J. Quastel, A class of growth models rescaling to KPZ, Forum Math. Pi 6 (2018) e3",
+      "arxiv": "1512.07845",
+      "arxiv_title": "A class of growth models rescaling to KPZ",
+      "role": "partial-result"
+    },
+    {
+      "citation": "I. Corwin, The Kardar–Parisi–Zhang equation and universality class, Random Matrices Theory Appl. 1 (2012) 1130001",
+      "arxiv": "1106.1596",
+      "arxiv_title": "The Kardar-Parisi-Zhang equation and universality class",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: polynomial and some general nonlinearities handled by regularity structures and related methods; general non-polynomial nonlinearities and discrete models remain partly open. As of the curator's knowledge; requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hairer–Quastel for polynomial nonlinearities.",
+    "Bertini–Giacomin for weakly asymmetric exclusion."
+  ],
+  "known_limitations": [
+    "Discrete (particle) models without a Hopf–Cole structure are harder."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "regularity structures",
+    "paracontrolled calculus",
+    "energy solutions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-059"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: renormalization of singular SPDEs shares ideas with QFT renormalization.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

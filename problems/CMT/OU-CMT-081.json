@@ -1,0 +1,84 @@
+{
+  "id": "OU-CMT-081",
+  "title": "Formalize the free-fermion spectrum of the transverse-field Ising chain",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the periodic transverse-field Ising chain $H=-J\\sum_j\\sigma^z_j\\sigma^z_{j+1}-h\\sum_j\\sigma^x_j$, in each fermion-parity sector, maps by Jordan-Wigner and Fourier/Bogoliubov transformations to free fermions with single-particle energies $\\epsilon_k=2\\sqrt{J^2+h^2-2Jh\\cos k}$, so that the gap closes exactly at $h=J$.",
+    "formal": "Prove that on $L$ sites the spectrum of $H$ in the even (odd) parity sector is $\\{\\sum_{k\\in K_\\pm}\\epsilon_k(n_k-\\tfrac12):n_k\\in\\{0,1\\},\\ \\sum n_k$ of the corresponding parity$\\}$ with $K_+$ ($K_-$) the antiperiodic (periodic) momenta, and that $\\min_k\\epsilon_k=2|J-h|$ in the limit $L\\to\\infty$."
+  },
+  "definitions": [
+    "Jordan-Wigner transformation: maps spin-1/2 operators to fermions with string operators."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The paradigmatic exactly solvable quantum phase transition.",
+  "references": [
+    {
+      "citation": "E. Lieb, T. Schultz, D. Mattis, Two soluble models of an antiferromagnetic chain, Ann. Phys. 16 (1961) 407",
+      "doi": "10.1016/0003-4916(61)90115-4",
+      "role": "original"
+    },
+    {
+      "citation": "P. Pfeuty, The one-dimensional Ising model with a transverse field, Ann. Phys. 57 (1970) 79",
+      "doi": "10.1016/0003-4916(70)90270-8",
+      "role": "original"
+    },
+    {
+      "citation": "A. Yu. Kitaev, Unpaired Majorana fermions in quantum wires, Phys.-Usp. 44 (2001) 131",
+      "arxiv": "cond-mat/0010440",
+      "role": "background",
+      "arxiv_title": "Unpaired Majorana fermions in quantum wires"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Boundary terms in the Jordan-Wigner map require careful parity-sector treatment."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "linear algebra",
+    "tensor products",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-077"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 90,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

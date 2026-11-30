@@ -1,0 +1,68 @@
+{
+  "id": "OU-PHEN-102",
+  "title": "The discrepancy between leptonic and hadronic determinations of sin²θ_eff",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Explain the long-standing ~3σ discrepancy between the effective weak mixing angle extracted from the LEP forward–backward asymmetry of b quarks, A_FB^{0,b}, and that from the SLD left–right asymmetry A_LR, using reanalysis of QCD corrections, new measurements at hadron colliders, or a future Z factory.",
+    "formal": "Test the compatibility of $\\sin^2\\theta_{\\rm eff}^\\ell$ from $A_{FB}^{0,b}$ ($0.23221\\pm0.00029$) and $A_\\ell$(SLD) ($0.23098\\pm0.00026$) including updated QCD and hadronization corrections, and determine whether new $Zb\\bar b$ couplings are required."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether the Z–b-quark coupling deviates from the Standard Model.",
+  "references": [
+    {
+      "citation": "ALEPH, DELPHI, L3, OPAL, SLD Collaborations, Precision electroweak measurements on the Z resonance, Phys. Rept. 427 (2006) 257",
+      "arxiv": "hep-ex/0509008",
+      "role": "original",
+      "arxiv_title": "Precision Electroweak Measurements on the Z Resonance"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Unresolved; awaits a future Z-pole facility. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No current experiment can remeasure at the Z pole with LEP precision."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "electroweak fits",
+    "QCD corrections"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-101",
+    "OU-PHEN-103"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a phenomenological test of the Standard Model and its extensions; it constrains model building but does not directly address unification.",
+  "points": {
+    "value": 300,
+    "rationale": "Long-standing precision tension."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

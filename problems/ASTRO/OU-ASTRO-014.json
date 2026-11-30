@@ -1,0 +1,73 @@
+{
+  "id": "OU-ASTRO-014",
+  "title": "Benchmark: the Sedov–Taylor self-similar blast wave",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Sedov–Taylor solution for a strong point explosion of energy $E$ in a uniform medium of density $\\rho_0$: the shock radius $R(t) = \\xi_0 (E t^2/\\rho_0)^{1/5}$ with $\\xi_0\\approx 1.15$ for $\\gamma=5/3$ (about 1.033 for $\\gamma=7/5$), and the self-similar profiles of density, velocity and pressure.",
+    "formal": "With similarity variable $\\eta = r(\\rho_0/Et^2)^{1/5}$, solve the ODE system obtained from the Euler equations with strong-shock Rankine–Hugoniot conditions $\\rho_2 = \\frac{\\gamma+1}{\\gamma-1}\\rho_0$, $v_2 = \\frac{2}{\\gamma+1}\\dot R$, $p_2 = \\frac{2}{\\gamma+1}\\rho_0\\dot R^2$, and determine $\\xi_0(\\gamma)$ from energy conservation $E = \\int_0^R \\left(\\frac12\\rho v^2 + \\frac{p}{\\gamma-1}\\right)4\\pi r^2 dr$."
+  },
+  "definitions": [
+    "Strong shock: upstream pressure negligible."
+  ],
+  "assumptions": [
+    "Adiabatic, non-radiative flow; point energy release; uniform ambient medium."
+  ],
+  "physical_interpretation": "Describes the energy-conserving phase of supernova remnants and is a standard test of hydrodynamics codes.",
+  "references": [
+    {
+      "citation": "G. I. Taylor, The formation of a blast wave by a very intense explosion. I. Theoretical discussion, Proc. R. Soc. Lond. A 201 (1950) 159",
+      "doi": "10.1098/rspa.1950.0049",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Sedov, Taylor, von Neumann, 1940s)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed-form solution exists (Sedov)."
+  ],
+  "known_limitations": [
+    "Valid only before radiative losses and before swept-up mass is comparable to ejecta mass in reverse sense."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks. $\\xi_0$ to three significant figures for $\\gamma=5/3$ and $\\gamma=7/5$."
+  },
+  "tools": [
+    "ODE integration",
+    "hydrodynamics codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-001"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical hydrodynamics benchmark with no direct unification relevance.",
+  "points": {
+    "value": 10,
+    "rationale": "Standard benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

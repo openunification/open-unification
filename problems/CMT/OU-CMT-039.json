@@ -1,0 +1,99 @@
+{
+  "id": "OU-CMT-039",
+  "title": "Classification of interacting symmetry-protected topological and invertible phases",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Establish a complete and physically justified classification of interacting symmetry-protected topological (SPT) and invertible phases of bosons and fermions in all dimensions and for all symmetry groups, and prove that it coincides with the proposed generalized-cohomology (e.g. cobordism) classification.",
+    "formal": "Show that deformation classes of gapped, short-range-entangled ground states of local lattice Hamiltonians in $d$ spatial dimensions with symmetry $G$ (bosonic or fermionic) are in bijection with the torsion-and-free part predicted by a generalized cohomology theory such as $[MTH,\\Sigma^{d+2}I\\mathbb{Z}]$, as conjectured by Kitaev and by Freed and Hopkins under relativistic assumptions."
+  },
+  "definitions": [
+    "SPT phase: gapped phase with unique ground state, trivial without symmetry but non-trivial when symmetry is enforced.",
+    "Invertible phase: phase with an inverse under stacking."
+  ],
+  "assumptions": [
+    "Local Hamiltonians on lattices with on-site (internal) symmetry; for crystalline symmetry see separate record."
+  ],
+  "physical_interpretation": "Classifications predict protected boundary modes and quantized responses, and connect lattice physics with anomalies in quantum field theory.",
+  "references": [
+    {
+      "citation": "X. Chen, Z.-C. Gu, Z.-X. Liu, X.-G. Wen, Symmetry protected topological orders and the group cohomology of their symmetry group, Phys. Rev. B 87 (2013) 155114",
+      "arxiv": "1106.4772",
+      "role": "original",
+      "arxiv_title": "Symmetry protected topological orders and the group cohomology of their symmetry group"
+    },
+    {
+      "citation": "A. Kapustin, Symmetry protected topological phases, anomalies, and cobordisms: beyond group cohomology, arXiv preprint (2014)",
+      "arxiv": "1403.1467",
+      "role": "partial-result",
+      "arxiv_title": "Symmetry Protected Topological Phases, Anomalies, and Cobordisms: Beyond Group Cohomology"
+    },
+    {
+      "citation": "D. S. Freed, M. J. Hopkins, Reflection positivity and invertible topological phases, Geom. Topol. 25 (2021) 1165",
+      "arxiv": "1604.06527",
+      "role": "partial-result",
+      "arxiv_title": "Reflection positivity and invertible topological phases"
+    },
+    {
+      "citation": "T. Senthil, Symmetry-protected topological phases of quantum matter, Annu. Rev. Condens. Matter Phys. 6 (2015) 299",
+      "arxiv": "1405.4015",
+      "role": "review",
+      "arxiv_title": "Symmetry Protected Topological phases of Quantum Matter"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the cobordism classification is derived for relativistic invertible field theories and agrees with many lattice constructions; a proof for lattice systems in general dimension is missing. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Group-cohomology constructions of bosonic SPTs.",
+    "Freed-Hopkins classification for invertible relativistic field theories.",
+    "Complete classification in one dimension via matrix-product states."
+  ],
+  "known_limitations": [
+    "Relation between lattice phases and continuum field theories is not rigorously established in $d\\ge 2$."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Rigorous proof reviewed by experts; partial formalization of definitions possible."
+  },
+  "tools": [
+    "algebraic topology",
+    "tensor networks",
+    "TQFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-099",
+    "OU-CMT-040",
+    "OU-CMT-043",
+    "OU-CMT-037"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 3500,
+    "rationale": "Central structural problem of topological matter."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

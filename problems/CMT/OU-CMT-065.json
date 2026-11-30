@@ -1,0 +1,101 @@
+{
+  "id": "OU-CMT-065",
+  "title": "Stability of discrete time-crystalline order in driven many-body systems",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the conditions under which discrete time-translation symmetry breaking in periodically driven (Floquet) interacting systems is a stable phase of matter at infinite times, given that MBL-based protection may fail and prethermal protection lasts only exponentially long in the drive frequency.",
+    "formal": "For a Floquet unitary $U_F=e^{-iH_{\\rm int}T}e^{-i\\frac{\\pi}{2}(1-\\epsilon)\\sum_iX_i}$, determine whether period-doubled oscillations of $\\langle Z_i(nT)\\rangle$ persist for all $n$ as $L\\to\\infty$ for some open set of $\\epsilon$ and disorder, or whether the lifetime is always finite (e.g. $\\tau\\sim e^{c\\,\\omega/J}$ prethermal)."
+  },
+  "definitions": [
+    "Discrete time crystal: phase in which observables oscillate with a period that is a multiple of the drive period, robust to perturbations."
+  ],
+  "assumptions": [
+    "Isolated periodically driven systems; no bath."
+  ],
+  "physical_interpretation": "A non-equilibrium phase with no equilibrium analogue; ruled out in equilibrium ground states.",
+  "references": [
+    {
+      "citation": "D. V. Else, B. Bauer, C. Nayak, Floquet time crystals, Phys. Rev. Lett. 117 (2016) 090402",
+      "arxiv": "1603.08001",
+      "role": "original",
+      "arxiv_title": "Floquet Time Crystals"
+    },
+    {
+      "citation": "V. Khemani, A. Lazarides, R. Moessner, S. L. Sondhi, Phase structure of driven quantum systems, Phys. Rev. Lett. 116 (2016) 250401",
+      "arxiv": "1508.03344",
+      "role": "original",
+      "arxiv_title": "On the phase structure of driven quantum systems"
+    },
+    {
+      "citation": "D. V. Else, B. Bauer, C. Nayak, Prethermal phases of matter protected by time-translation symmetry, Phys. Rev. X 7 (2017) 011026",
+      "arxiv": "1607.05277",
+      "role": "partial-result",
+      "arxiv_title": "Pre-thermal phases of matter protected by time-translation symmetry"
+    },
+    {
+      "citation": "H. Watanabe, M. Oshikawa, Absence of quantum time crystals, Phys. Rev. Lett. 114 (2015) 251603",
+      "arxiv": "1410.2143",
+      "role": "background",
+      "arxiv_title": "Absence of Quantum Time Crystals"
+    },
+    {
+      "citation": "X. Mi et al., Time-crystalline eigenstate order on a quantum processor, Nature 601 (2022) 531",
+      "arxiv": "2107.13571",
+      "role": "partial-result",
+      "arxiv_title": "Observation of Time-Crystalline Eigenstate Order on a Quantum Processor"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; prethermal stability is rigorously bounded, while infinite-time stability depends on the unresolved fate of MBL. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous exponentially long prethermal lifetimes.",
+    "Observations on quantum processors and trapped ions."
+  ],
+  "known_limitations": [
+    "Depends on MBL stability for infinite-time claims."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1,
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "Floquet theory",
+    "rigorous prethermalization bounds",
+    "quantum simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-060"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: a dynamical phase of driven quantum matter; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

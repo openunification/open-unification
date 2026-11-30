@@ -1,0 +1,84 @@
+{
+  "id": "OU-DYN-057",
+  "title": "Finiteness and value of the Hilbert number for quadratic vector fields",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that quadratic planar vector fields have a uniformly bounded number of limit cycles, and determine whether H(2) = 4 (the conjectured value, attained by Shi Songling's and Chen–Wang's examples).",
+    "formal": "Prove $H(2)<\\infty$; ideally prove $H(2)=4$."
+  },
+  "definitions": [
+    "Quadratic system: deg P, deg Q ≤ 2.",
+    "Hilbert number as in the parent record."
+  ],
+  "assumptions": [
+    "Real quadratic polynomial systems."
+  ],
+  "physical_interpretation": "Quadratic systems include Lotka–Volterra and many reduced chemical and mechanical oscillator models.",
+  "references": [
+    {
+      "citation": "Yu. Ilyashenko, Centennial history of Hilbert's 16th problem, Bull. Amer. Math. Soc. 39 (2002) 301–354",
+      "doi": "10.1090/S0273-0979-02-00946-1",
+      "role": "review"
+    },
+    {
+      "citation": "Yu. Ilyashenko, J. Llibre, A restricted version of Hilbert's 16th problem for quadratic vector fields, Moscow Math. J. 10 (2010) 317–335",
+      "arxiv": "0910.3443",
+      "role": "partial-result"
+    },
+    {
+      "citation": "G. A. Leonov, Hilbert's 16th problem for quadratic systems. New methods based on a transformation to the Liénard equation (2007)",
+      "arxiv": "math/0701869",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Finiteness program (Dumortier–Roussarie–Rousseau: reduction to 121 graphics) largely but not completely carried out; H(2) ≥ 4 known; finiteness unproven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dumortier–Roussarie–Rousseau programme reducing finiteness to cyclicity of 121 limit periodic sets.",
+    "H(2) ≥ 4."
+  ],
+  "known_limitations": [
+    "Several degenerate graphics resist cyclicity analysis."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "bifurcation theory",
+    "cyclicity of graphics",
+    "normal forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-056"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: nonlinear ODE theory.",
+  "points": {
+    "value": 1000,
+    "rationale": "Hardest well-defined subcase of Hilbert's 16th; top of class B."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

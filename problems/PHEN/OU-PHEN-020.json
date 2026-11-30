@@ -1,0 +1,89 @@
+{
+  "id": "OU-PHEN-020",
+  "title": "Prediction of the axion dark-matter mass in the post-inflationary Peccei–Quinn scenario",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "If Peccei–Quinn symmetry breaks after inflation, the axion dark-matter abundance is in principle a calculable function of the axion decay constant alone, but it depends on the dynamics of the axion string–domain wall network at physically relevant (very large) string tensions. Determine the axion mass for which axions make up all dark matter, with controlled uncertainty, including extrapolation of the string-network spectrum to log(f_a/H) ≈ 70.",
+    "formal": "Determine $m_a$ such that $\\Omega_a h^2(m_a)=0.12$, where $\\Omega_a=\\Omega_{\\rm mis}+\\Omega_{\\rm strings}+\\Omega_{\\rm walls}$ follows from the scaling solution with string density $\\xi(\\ell)$, $\\ell=\\ln(m_r/H)$, and the instantaneous emission spectrum $F(k/H;\\ell)\\propto (k/H)^{-q(\\ell)}$; establish the large-$\\ell$ behaviour of $\\xi$ and $q$."
+  },
+  "definitions": [
+    "Scaling regime: the number of strings per Hubble volume approaches a constant up to logarithms.",
+    "Spectral index q: exponent of the axion emission spectrum from strings."
+  ],
+  "assumptions": [
+    "Domain-wall number N_DW = 1; standard cosmology."
+  ],
+  "physical_interpretation": "Would give a sharp target for axion haloscope searches.",
+  "references": [
+    {
+      "citation": "M. Gorghetto, E. Hardy, G. Villadoro, Axions from Strings: the Attractive Solution, JHEP 07 (2018) 151",
+      "arxiv": "1806.04677",
+      "role": "partial-result",
+      "arxiv_title": "Axions from Strings: the Attractive Solution"
+    },
+    {
+      "citation": "M. Buschmann et al., Dark matter from axion strings with adaptive mesh refinement, Nat. Commun. 13 (2022) 1049",
+      "arxiv": "2108.05368",
+      "role": "partial-result",
+      "arxiv_title": "Dark Matter from Axion Strings with Adaptive Mesh Refinement"
+    },
+    {
+      "citation": "J. Preskill, M. B. Wise, F. Wilczek, Cosmology of the invisible axion, Phys. Lett. B 120 (1983) 127",
+      "doi": "10.1016/0370-2693(83)90637-8",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Simulations disagree on the spectral index at large ℓ; predicted masses range from roughly 40 μeV to several hundred μeV. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Logarithmic growth of string density in the scaling regime is supported by several groups."
+  ],
+  "known_limitations": [
+    "Simulations reach ℓ ≈ 8–9, far from the physical ℓ ≈ 70; extrapolation dominates the uncertainty."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "lattice field simulations",
+    "adaptive mesh refinement",
+    "high-performance computing"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-019",
+    "OU-PHEN-021",
+    "OU-PHEN-029",
+    "OU-PHEN-072"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: targets a leading dark-matter candidate motivated by strong CP.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, computationally demanding subproblem with a definite target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

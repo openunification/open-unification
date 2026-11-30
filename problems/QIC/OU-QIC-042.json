@@ -1,0 +1,72 @@
+{
+  "id": "OU-QIC-042",
+  "title": "Benchmark: unconditional quantum advantage of shallow circuits (2D hidden linear function problem)",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Bravyi–Gosset–König 2D hidden linear function problem: implement the constant-depth quantum circuit that solves it with certainty and verify, for small grids, the nonlocal-game argument that bounded fan-in classical circuits of constant depth fail on some inputs.",
+    "formal": "Given $A\\in\\mathbb F_2^{n\\times n}$ symmetric with grid-graph support and $b\\in\\mathbb F_2^n$, the quadratic form $q(x)=2b^Tx+x^TAx\\bmod4$ is linear on $\\ker A$; output $z$ with $q(x)=2z^Tx\\bmod4$ for all $x\\in\\ker A$. Verify the depth-$O(1)$ quantum solution."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Provides an unconditional (no complexity assumption) separation between shallow quantum and shallow classical circuits, rooted in quantum nonlocality.",
+  "references": [
+    {
+      "citation": "S. Bravyi, D. Gosset, R. König, Quantum advantage with shallow circuits, Science 362 (2018) 308",
+      "arxiv": "1704.00690",
+      "arxiv_title": "Quantum advantage with shallow circuits",
+      "role": "original"
+    },
+    {
+      "citation": "S. Bravyi, D. Gosset, R. König, M. Tomamichel, Quantum advantage with noisy shallow circuits, Nature Phys. 16 (2020) 1040",
+      "arxiv": "1904.01502",
+      "arxiv_title": "Quantum advantage with noisy shallow circuits in 3D",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2018; noise-tolerant version 2020)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "stabilizer simulation",
+    "linear algebra over F2"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-038"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: benchmark of a nonlocality-based advantage; no bearing on unification.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

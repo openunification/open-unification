@@ -1,0 +1,87 @@
+{
+  "id": "OU-MP-097",
+  "title": "Completeness of the Bethe ansatz for the XXZ spin chain",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that, for the periodic spin-1/2 XXZ chain of length L (for generic anisotropy Δ), the physical (admissible, suitably regular) solutions of the Bethe equations yield a complete basis of eigenvectors of the Hamiltonian, correctly accounting for singular solutions and for solutions with coinciding or infinite rapidities. For the isotropic XXX chain this was proved by Mukhin, Tarasov and Varchenko.",
+    "formal": "For $H_\\Delta=\\sum_{j=1}^L(S^x_jS^x_{j+1}+S^y_jS^y_{j+1}+\\Delta S^z_jS^z_{j+1})$, show that for generic $\\Delta$ and each $M\\le L/2$ the Bethe vectors $B(\\lambda_1)\\cdots B(\\lambda_M)|0\\rangle$ built from admissible solutions of $\\big(\\frac{\\sinh(\\lambda_j+i\\gamma/2)}{\\sinh(\\lambda_j-i\\gamma/2)}\\big)^L=\\prod_{k\\ne j}\\frac{\\sinh(\\lambda_j-\\lambda_k+i\\gamma)}{\\sinh(\\lambda_j-\\lambda_k-i\\gamma)}$, together with $\\mathfrak{sl}_2$-type descendants where applicable, span the sector with $S^z=L/2-M$."
+  },
+  "definitions": [
+    "Algebraic Bethe ansatz; admissible (physical) solutions; Δ = cos γ."
+  ],
+  "assumptions": [
+    "Periodic boundary conditions; generic anisotropy."
+  ],
+  "physical_interpretation": "Completeness justifies using the Bethe ansatz to compute thermodynamics and dynamics of a paradigmatic integrable model.",
+  "references": [
+    {
+      "citation": "L. D. Faddeev, How algebraic Bethe ansatz works for integrable model, Les Houches lectures (1996)",
+      "arxiv": "hep-th/9605187",
+      "role": "review",
+      "arxiv_title": "How Algebraic Bethe Ansatz works for integrable model"
+    },
+    {
+      "citation": "E. Mukhin, V. Tarasov, A. Varchenko, Bethe algebra of homogeneous XXX Heisenberg model has simple spectrum, Commun. Math. Phys. 288 (2009) 1",
+      "arxiv": "0706.0688",
+      "role": "partial-result",
+      "arxiv_title": "Bethe Algebra of Homogeneous XXX Heisenberg Model Has Simple Spectrum"
+    },
+    {
+      "citation": "W. Hao, R. I. Nepomechie, A. J. Sommese, On the completeness of solutions of Bethe's equations, Phys. Rev. E 88 (2013) 052113",
+      "arxiv": "1308.4645",
+      "role": "partial-result",
+      "arxiv_title": "On the completeness of solutions of Bethe's equations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for XXZ in general; XXX case settled via the Bethe algebra (Mukhin–Tarasov–Varchenko) with a precise description of admissible solutions; numerical verification for small chains (Hao–Nepomechie–Sommese). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "XXX completeness and simple spectrum (MTV).",
+    "Numerical enumeration of solutions for small L."
+  ],
+  "known_limitations": [
+    "Singular and physical-versus-unphysical solutions complicate counting; at roots of unity additional degeneracies (loop algebra symmetry) occur."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "algebraic Bethe ansatz",
+    "Bethe algebras and Q-operators",
+    "algebraic geometry of Bethe equations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-098",
+    "OU-MP-104"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: mathematical foundations of integrable models that also appear in gauge/string integrability; this problem itself does not bear on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise long-standing question."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

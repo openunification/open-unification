@@ -1,0 +1,84 @@
+{
+  "id": "OU-BHQI-029",
+  "title": "Benchmark: Page time and evaporation lifetime of a Schwarzschild black hole in the geometric-optics approximation",
+  "category": "BHQI",
+  "classification": "E",
+  "statement": {
+    "informal": "Assume a Schwarzschild black hole radiates as a black body at the Hawking temperature through the geometric-optics capture cross-section $27\\pi G^2M^2/c^4$, into photons only. Derive the mass-loss law and the total lifetime, and compute the fraction of the lifetime after which the Bekenstein–Hawking entropy has fallen to one half of its initial value; compare with Page's refined estimate of the Page time that uses greybody factors and the ratio of radiated to Bekenstein–Hawking entropy.",
+    "formal": "With $\\dot M=-\\sigma\\,T^4\\cdot27\\pi M^2$ in units $G=c=\\hbar=k_B=1$, $T=1/8\\pi M$ and $\\sigma=\\pi^2/60$, show $M(t)=M_0(1-t/\\tau)^{1/3}$ with explicit $\\tau=c_0M_0^3$, and show that $S(t)=4\\pi M(t)^2=S_0/2$ at $t/\\tau=1-2^{-3/2}\\approx0.646$."
+  },
+  "definitions": [
+    "Page time: the time at which the entanglement entropy of the radiation is maximal, roughly when the coarse-grained black-hole entropy equals the thermodynamic entropy of the radiation."
+  ],
+  "assumptions": [
+    "Quasi-static evaporation; only massless photons emitted; geometric-optics cross-section."
+  ],
+  "physical_interpretation": "Gives orders of magnitude for when information must begin to come out of an evaporating black hole.",
+  "references": [
+    {
+      "citation": "D. N. Page, Particle emission rates from a black hole: Massless particles from an uncharged, nonrotating hole, Phys. Rev. D 13 (1976) 198",
+      "doi": "10.1103/PhysRevD.13.198",
+      "role": "original"
+    },
+    {
+      "citation": "D. N. Page, Time dependence of Hawking radiation entropy, JCAP 09 (2013) 028",
+      "arxiv": "1301.4995",
+      "role": "original",
+      "arxiv_title": "Time Dependence of Hawking Radiation Entropy"
+    },
+    {
+      "citation": "D. N. Page, Information in black hole radiation, Phys. Rev. Lett. 71 (1993) 3743",
+      "arxiv": "hep-th/9306083",
+      "role": "background",
+      "arxiv_title": "Information in Black Hole Radiation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook estimate; Page's greybody-corrected values are the standard refined references."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The $(1-t/\\tau)^{1/3}$ mass law and $M^3$ lifetime are standard results."
+  ],
+  "known_limitations": [
+    "Ignores greybody factors and the radiated-to-Bekenstein–Hawking entropy ratio; the value 0.646 is not Page's refined Page time."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic derivation (SymPy) printing the lifetime coefficient and the half-entropy fraction; tier 2."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-007",
+    "OU-BHQI-025",
+    "OU-BHQI-001"
+  ],
+  "branches": [
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Pedagogical benchmark; no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "OU-QFT-067",
+  "title": "Formalize the Froissart–Martin bound from partial-wave unitarity and polynomial boundedness",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify the core of the Froissart–Martin bound: if the elastic amplitude has a partial-wave expansion with unitarity-bounded partial waves, is polynomially bounded at high energy, and is analytic in an ellipse in cos θ whose size is fixed by the mass gap (the Lehmann–Martin ellipse), then the total cross section grows at most like log² s.",
+    "formal": "Let $f(s,\\cos\\theta)=\\frac{\\sqrt s}{k}\\sum_\\ell(2\\ell+1)a_\\ell(s)P_\\ell(\\cos\\theta)$ with $0\\le|a_\\ell|^2\\le\\operatorname{Im}a_\\ell\\le1$ and $|f(s,z_0)|\\le Cs^N$ at the right end $z_0=1+\\frac{2\\mu^2}{k^2}$ of the Lehmann–Martin ellipse. Then $\\sigma_{\\mathrm{tot}}(s)=\\frac{4\\pi}{k\\sqrt s}\\operatorname{Im}f(s,1)\\le\\frac{\\pi}{\\mu^2}c\\,\\log^2(s/s_0)$ for large $s$ and a universal constant $c$ (Martin: $\\sigma_{\\mathrm{tot}}\\le\\frac{\\pi}{m_\\pi^2}\\log^2 s$ with $\\mu=2m_\\pi$ conventions as in the literature)."
+  },
+  "definitions": [
+    "Partial wave a_ℓ(s): Legendre coefficient of the elastic amplitude, constrained by unitarity to the Argand circle."
+  ],
+  "assumptions": [
+    "Analyticity in the Lehmann–Martin ellipse and polynomial boundedness are taken as hypotheses (they follow from axiomatic QFT for massive theories)."
+  ],
+  "physical_interpretation": "A rigorous high-energy constraint on total cross sections that follows from general principles; observed hadronic cross sections grow slowly, consistent with it.",
+  "references": [
+    {
+      "citation": "M. Froissart, Asymptotic behavior and subtractions in the Mandelstam representation, Phys. Rev. 123 (1961) 1053",
+      "doi": "10.1103/PhysRev.123.1053",
+      "role": "original"
+    },
+    {
+      "citation": "A. Martin and S. M. Roy, Froissart bound on total cross-section without unknown constants (2013)",
+      "arxiv": "1306.5210",
+      "role": "background",
+      "arxiv_title": "Froissart Bound on Total Cross-section without Unknown Constants"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Froissart 1961, from Mandelstam representation; Martin 1966, from axiomatic QFT). Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The key steps are bounds on Legendre functions on the ellipse and splitting the partial-wave sum at ℓ ~ (√s/μ) log s."
+  ],
+  "known_limitations": [
+    "Constants differ between formulations; the formal statement should fix one convention."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Legendre polynomials, asymptotics)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-062",
+    "OU-QFT-064"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a rigorous consequence of unitarity and locality that any UV-complete theory must satisfy; analogous statements for gravity are an active topic.",
+  "points": {
+    "value": 70,
+    "rationale": "Mid C range."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

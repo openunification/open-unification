@@ -1,0 +1,73 @@
+{
+  "id": "OU-STR-117",
+  "title": "Numerical S-matrix bootstrap bounds on the R⁴ coefficient of ten-dimensional maximal supergravity",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "Using the non-perturbative S-matrix bootstrap for $2\\to2$ graviton scattering in ten-dimensional maximal supergravity, compute lower bounds on the Wilson coefficient $\\alpha$ of the $R^4$ term (in Planck units) and compare with the string-theory value at various couplings, reproducing published results and extending the truncation.",
+    "formal": "Parametrize $A(s,t)=\\frac{8\\pi G}{stu}+\\alpha+\\ldots$ via a crossing-symmetric ansatz with unitarity $|S_\\ell(s)|\\le1$ on partial waves, and minimize $\\alpha$ by semidefinite/nonlinear optimization; report $\\alpha_{\\min}$ as a function of truncation with extrapolation."
+  },
+  "definitions": [
+    "Partial-wave unitarity; R⁴ Wilson coefficient; primal bootstrap."
+  ],
+  "assumptions": [
+    "Maximal supersymmetry fixes the amplitude up to a scalar function."
+  ],
+  "physical_interpretation": "Tests whether string theory saturates or sits inside consistency bounds of quantum gravity.",
+  "references": [
+    {
+      "citation": "A. Guerrieri, J. Penedones, P. Vieira, Where is string theory?, Phys. Rev. Lett. 127 (2021) 081601",
+      "arxiv": "2102.02847",
+      "role": "original",
+      "arxiv_title": "Where is String Theory?"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Published bounds exist; reproduction and extension task (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published lower bound on $\\alpha$ and comparison with string theory."
+  ],
+  "known_limitations": [
+    "Numerical evidence is never a proof; convergence in truncation must be documented."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code with convergence study."
+  },
+  "tools": [
+    "SDPB / nonlinear optimization",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-116",
+    "OU-QG-028"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: reproducible computational evidence on a string-theoretic question; numerical results are not proofs.",
+  "points": {
+    "value": 200,
+    "rationale": "Reproducible numerical bootstrap computation with published targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

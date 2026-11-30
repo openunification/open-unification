@@ -1,0 +1,95 @@
+{
+  "id": "OU-PLAS-009",
+  "title": "Nonthermal particle acceleration in magnetic reconnection: spectral index and maximum energy",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the mechanism(s) and resulting power-law index and cutoff energy of nonthermal particles accelerated during reconnection in relativistic and nonrelativistic plasmas, including the roles of Fermi acceleration in contracting plasmoids, direct acceleration at X-points, and 3D effects.",
+    "formal": "For reconnection with magnetization $\\sigma$ (or $\\beta$), predict the asymptotic distribution $f(\\gamma)\\propto\\gamma^{-p}$ with $p=p(\\sigma,B_g,\\ldots)$ and the high-energy cutoff $\\gamma_{\\max}(L,t)$ in the limit of large system size $L/d_e\\to\\infty$."
+  },
+  "definitions": [
+    "Fermi acceleration: energy gain from repeated reflections off converging magnetic structures."
+  ],
+  "assumptions": [
+    "Collisionless plasma; kinetic description."
+  ],
+  "physical_interpretation": "Reconnection is a candidate source of nonthermal emission in flares and high-energy astrophysical sources.",
+  "references": [
+    {
+      "citation": "L. Sironi, A. Spitkovsky, Relativistic reconnection: an efficient source of non-thermal particles, Astrophys. J. Lett. 783, L21 (2014)",
+      "arxiv": "1401.5471",
+      "role": "original",
+      "arxiv_title": "Relativistic Reconnection: an Efficient Source of Non-Thermal Particles"
+    },
+    {
+      "citation": "F. Guo, H. Li, W. Daughton, Y.-H. Liu, Formation of hard power laws in the energetic particle spectra resulting from relativistic magnetic reconnection, Phys. Rev. Lett. 113, 155005 (2014)",
+      "arxiv": "1405.4040",
+      "role": "partial-result",
+      "arxiv_title": "Formation of Hard Power-laws in the Energetic Particle Spectra Resulting from Relativistic Magnetic Reconnection"
+    },
+    {
+      "citation": "J. F. Drake, M. Swisdak, H. Che, M. A. Shay, Electron acceleration from contracting magnetic islands during reconnection, Nature 443, 553 (2006)",
+      "doi": "10.1038/nature05116",
+      "role": "original"
+    },
+    {
+      "citation": "H. Ji et al., Magnetic reconnection in the era of exascale computing and multiscale experiments, Nat. Rev. Phys. 4, 263 (2022)",
+      "arxiv": "2202.09004",
+      "role": "review",
+      "arxiv_title": "Magnetic reconnection in the era of exascale computing and multiscale experiments"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. PIC simulations show hard power laws with $p\\to 1$–2 as $\\sigma\\to\\infty$; the mechanism of power-law formation, the system-size dependence of the cutoff and nonrelativistic electron acceleration remain debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Relativistic PIC: $p$ decreases with $\\sigma$.",
+    "Contracting-island Fermi mechanism (Drake et al. 2006)."
+  ],
+  "known_limitations": [
+    "Simulation domains are far smaller than astrophysical systems.",
+    "Nonrelativistic acceleration efficiency in 2D vs 3D differs."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "PIC simulation",
+    "test-particle models",
+    "Fokker–Planck theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-008",
+    "OU-PLAS-101",
+    "OU-PLAS-001"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: particle acceleration in classical and relativistic plasmas; bears on cosmic-ray and gamma-ray observations used in astroparticle physics, not on unification itself.",
+  "points": {
+    "value": 2000,
+    "rationale": "Recognized open problem in plasma astrophysics."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

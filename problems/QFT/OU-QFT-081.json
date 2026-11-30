@@ -1,0 +1,92 @@
+{
+  "id": "OU-QFT-081",
+  "title": "Mathematically rigorous justification of supersymmetric localization on the four-sphere",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Pestun showed, by a supersymmetric localization argument, that the partition function of four-dimensional N = 2 gauge theories on the round four-sphere (and the expectation value of a circular supersymmetric Wilson loop) reduces to a finite-dimensional matrix integral with one-loop determinants and Nekrasov instanton partition functions at the poles. Give a mathematically rigorous derivation of this formula, e.g. from a lattice or other non-perturbative definition of the theory, or via a rigorous infinite-dimensional equivariant localization theorem, including control of the instanton contributions and of the absence of extra boundary contributions in field space.",
+    "formal": "For pure N = 2 $SU(N)$ SYM on $S^4$ of radius $r$ (or N = 4 SYM), prove that a non-perturbative definition of the theory gives $Z_{S^4}=\\int_{\\mathfrak{t}}da\\,\\Delta(a)^2\\,e^{-\\frac{8\\pi^2r^2}{g^2}\\mathrm{Tr}a^2}Z_{1\\text{-loop}}(ia)|Z_{\\mathrm{inst}}(ia,r^{-1},r^{-1},q)|^2$, and the corresponding formula for the circular Wilson loop."
+  },
+  "definitions": [
+    "Supersymmetric localization: the reduction of a path integral to the fixed locus of a fermionic symmetry Q, justified by Q-exact deformations of the action."
+  ],
+  "assumptions": [
+    "Existence of the underlying 4D gauge theory is itself unproven (cf. OU-QFT-001); a conditional statement relative to a stated non-perturbative definition is acceptable."
+  ],
+  "physical_interpretation": "Localization yields exact results that have been used for precision tests of AdS/CFT and of dualities; a rigorous foundation would turn these into theorems about QFT.",
+  "references": [
+    {
+      "citation": "V. Pestun, Localization of gauge theory on a four-sphere and supersymmetric Wilson loops, Commun. Math. Phys. 313 (2012) 71",
+      "arxiv": "0712.2824",
+      "role": "original",
+      "arxiv_title": "Localization of gauge theory on a four-sphere and supersymmetric Wilson loops"
+    },
+    {
+      "citation": "V. Pestun et al., Localization techniques in quantum field theories, J. Phys. A 50 (2017) 440301",
+      "arxiv": "1608.02952",
+      "role": "review",
+      "arxiv_title": "Localization techniques in quantum field theories"
+    },
+    {
+      "citation": "E. Witten, Two dimensional gauge theories revisited, J. Geom. Phys. 9 (1992) 303",
+      "arxiv": "hep-th/9204083",
+      "role": "background",
+      "arxiv_title": "Two Dimensional Gauge Theories Revisited"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a mathematical theorem. The physics derivation is widely accepted and confirmed by many consistency checks; rigorous results exist for finite-dimensional (Duistermaat–Heckman, Atiyah–Bott) and two-dimensional analogues, and the instanton factors are rigorously defined via equivariant integration on instanton moduli spaces (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Finite-dimensional localization theorems (OU-QFT-085).",
+    "Rigorous Nekrasov partition functions via equivariant cohomology of instanton moduli spaces."
+  ],
+  "known_limitations": [
+    "Depends on a non-perturbative construction of 4D gauge theory, which is unavailable.",
+    "Possible contributions from non-compact directions in field space are hard to exclude."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "equivariant cohomology",
+    "index theory",
+    "lattice supersymmetry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-001",
+    "OU-STR-123",
+    "OU-QFT-085",
+    "OU-GEO-086",
+    "OU-GAUGE-026"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: exact supersymmetric results underpin precision tests of holography, a leading framework for quantum gravity.",
+  "points": {
+    "value": 600,
+    "rationale": "Mid-high B range; partly conditional on a construction problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

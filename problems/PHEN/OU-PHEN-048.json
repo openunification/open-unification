@@ -1,0 +1,95 @@
+{
+  "id": "OU-PHEN-048",
+  "title": "Leptonic CP violation and the Dirac phase δ_CP",
+  "category": "PHEN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether CP is violated in the lepton sector, i.e. whether the Dirac phase δ of the PMNS matrix differs from 0 and π, and measure δ with precision of order 10–20°, using long-baseline accelerator neutrino and antineutrino appearance measurements.",
+    "formal": "Measure $\\delta$ in $U_{\\rm PMNS}$ (PDG parametrization) via $P(\\nu_\\mu\\to\\nu_e)-P(\\bar\\nu_\\mu\\to\\bar\\nu_e)\\propto J\\sin\\delta$, $J=c_{12}s_{12}c_{23}s_{23}c_{13}^2s_{13}$, establishing $\\sin\\delta\\neq0$ at $\\ge5\\sigma$ or excluding large $|\\sin\\delta|$."
+  },
+  "definitions": [
+    "Jarlskog invariant J (leptonic)."
+  ],
+  "assumptions": [
+    "Three-flavour unitary mixing."
+  ],
+  "physical_interpretation": "Leptonic CP violation is a necessary ingredient of many leptogenesis scenarios for the baryon asymmetry.",
+  "references": [
+    {
+      "citation": "K. Abe et al. (T2K), Constraint on the matter–antimatter symmetry-violating phase in neutrino oscillations, Nature 580 (2020) 339",
+      "arxiv": "1910.03887",
+      "role": "status",
+      "arxiv_title": "Constraint on the Matter-Antimatter Symmetry-Violating Phase in Neutrino Oscillations"
+    },
+    {
+      "citation": "M. A. Acero et al. (NOvA), Improved measurement of neutrino oscillation parameters by the NOvA experiment, Phys. Rev. D 106 (2022) 032004",
+      "arxiv": "2108.08219",
+      "role": "status",
+      "arxiv_title": "An Improved Measurement of Neutrino Oscillation Parameters by the NOvA Experiment"
+    },
+    {
+      "citation": "K. Abe et al. (Hyper-Kamiokande), Hyper-Kamiokande Design Report (2018)",
+      "arxiv": "1805.04163",
+      "role": "background",
+      "arxiv_title": "Hyper-Kamiokande Design Report"
+    },
+    {
+      "citation": "I. Esteban et al., NuFit-6.0: updated global analysis of three-flavor neutrino oscillations, JHEP 12 (2024) 216",
+      "arxiv": "2410.05380",
+      "role": "status",
+      "arxiv_title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Data disfavour some regions of δ (e.g. near π/2 for normal ordering) but CP conservation is not excluded at 3σ in global fits. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Cross-section and flux systematics; degeneracy with the ordering."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the literature; empirical claims require independent experimental confirmation. Claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "global fits",
+    "neutrino-nucleus cross-section modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-047",
+    "OU-PHEN-049",
+    "OU-PHEN-083",
+    "OU-PHEN-031",
+    "OU-PHEN-059",
+    "OU-NUC-097"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Determines a fundamental parameter of the lepton sector that bears on flavour theories and on the origin of matter.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-recognized open problem with dedicated experiments."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

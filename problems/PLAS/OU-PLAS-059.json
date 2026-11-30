@@ -1,0 +1,76 @@
+{
+  "id": "OU-PLAS-059",
+  "title": "Map zonal-flow formation versus adiabaticity in modified Hasegawa–Wakatani simulations",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Perform reproducible pseudo-spectral simulations of the modified Hasegawa–Wakatani equations across the adiabaticity parameter $\\alpha$, quantifying the transition from turbulence-dominated to zonal-flow-dominated states, its hysteresis, and the scaling of particle flux.",
+    "formal": "Integrate $\\partial_t\\zeta+\\{\\phi,\\zeta\\}=\\alpha(\\tilde\\phi-\\tilde n)-D\\nabla^4\\zeta$, $\\partial_tn+\\{\\phi,n\\}=\\alpha(\\tilde\\phi-\\tilde n)-\\kappa\\partial_y\\phi-D\\nabla^4n$ (tildes: non-zonal parts) for $\\alpha\\in[10^{-2},10]$, report $\\Gamma(\\alpha)$, zonal energy fraction and transition location with resolution studies."
+  },
+  "definitions": [
+    "Modified HW: zonal components excluded from the adiabatic coupling."
+  ],
+  "assumptions": [
+    "Doubly periodic slab."
+  ],
+  "physical_interpretation": "Provides a tractable testbed for zonal-flow saturation theories.",
+  "references": [
+    {
+      "citation": "A. Hasegawa, M. Wakatani, Plasma edge turbulence, Phys. Rev. Lett. 50, 682 (1983)",
+      "doi": "10.1103/PhysRevLett.50.682",
+      "role": "original"
+    },
+    {
+      "citation": "P. H. Diamond, S.-I. Itoh, K. Itoh, T. S. Hahm, Zonal flows in plasma—a review, Plasma Phys. Control. Fusion 47, R35 (2005)",
+      "doi": "10.1088/0741-3335/47/5/R01",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Simulations exist in the literature; a documented open reproduction with error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published bifurcation studies."
+  ],
+  "known_limitations": [
+    "Results depend on dissipation model and box size."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python / JAX pseudo-spectral code"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-058",
+    "OU-PLAS-060"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: computational nonlinear dynamics; no bearing on unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

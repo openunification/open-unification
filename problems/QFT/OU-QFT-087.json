@@ -1,0 +1,95 @@
+{
+  "id": "OU-QFT-087",
+  "title": "ADE classification of interacting six-dimensional (2,0) superconformal field theories",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that every interacting unitary six-dimensional (2,0) superconformal field theory is, up to decoupled free tensor multiplets, one of the theories labelled by a simply-laced Lie algebra of type A_n, D_n or E_{6,7,8}, using only intrinsic QFT assumptions (superconformal symmetry, locality, unitarity, a moduli space of vacua) rather than string-theoretic constructions.",
+    "formal": "Let $\\mathcal{T}$ be an interacting unitary 6D (2,0) SCFT with a tensor branch $\\mathcal{M}\\cong\\mathbb{R}^{5r}/W$. Show that the charge lattice of BPS strings on the tensor branch, with its Dirac pairing, is the root lattice of a simply-laced Lie algebra $\\mathfrak{g}$ of rank $r$ and $W=W(\\mathfrak{g})$, and that $\\mathcal{T}\\cong\\mathcal{X}_{\\mathfrak{g}}$."
+  },
+  "definitions": [
+    "Tensor branch: moduli space on which the theory flows to free tensor multiplets plus BPS strings."
+  ],
+  "assumptions": [
+    "Interacting, unitary, with a stress tensor and the standard (2,0) moduli space."
+  ],
+  "physical_interpretation": "Would show that the ADE pattern of M5-brane and singularity constructions is forced by consistency of quantum field theory alone.",
+  "references": [
+    {
+      "citation": "E. Witten, Some comments on string dynamics (1995)",
+      "arxiv": "hep-th/9507121",
+      "role": "original",
+      "arxiv_title": "Some Comments On String Dynamics"
+    },
+    {
+      "citation": "M. Henningson, Self-dual strings in six dimensions: anomalies, the ADE-classification, and the world-sheet WZW-model, Commun. Math. Phys. 257 (2005) 291",
+      "arxiv": "hep-th/0405056",
+      "role": "partial-result",
+      "arxiv_title": "Self-dual strings in six dimensions: Anomalies, the ADE-classification, and the world-sheet WZW-model"
+    },
+    {
+      "citation": "C. Córdova, T. T. Dumitrescu and K. Intriligator, Deformations of superconformal theories, JHEP 11 (2016) 135",
+      "arxiv": "1602.01217",
+      "role": "background",
+      "arxiv_title": "Deformations of Superconformal Theories"
+    },
+    {
+      "citation": "J. J. Heckman, D. R. Morrison, T. Rudelius and C. Vafa, Atomic classification of 6D SCFTs, Fortsch. Phys. 63 (2015) 468",
+      "arxiv": "1502.05405",
+      "role": "background",
+      "arxiv_title": "Atomic Classification of 6D SCFTs"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as an intrinsic theorem. Consistency arguments on the tensor branch (e.g. anomaly cancellation on self-dual string worldsheets, Henningson 2004) and F-theory classification support ADE; an argument from QFT axioms alone is not complete (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "ADE lattice from anomaly arguments on self-dual strings (2004).",
+    "F-theory geometric classification (2015)."
+  ],
+  "known_limitations": [
+    "Without a definition of the theories (OU-STR-055), statements must be phrased in terms of assumed low-energy data."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "anomaly matching",
+    "lattice theory",
+    "superconformal representation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-055",
+    "OU-QFT-088",
+    "OU-STR-128"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: concerns whether string-theoretic structures (ADE singularities, M5-branes) are forced by QFT consistency.",
+  "points": {
+    "value": 500,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

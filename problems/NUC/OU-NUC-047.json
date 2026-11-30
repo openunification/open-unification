@@ -1,0 +1,103 @@
+{
+  "id": "OU-NUC-047",
+  "title": "The internal structure of exotic hadrons: compact multiquark states versus hadronic molecules",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine, from QCD and data, the internal structure of the many exotic hadrons observed since 2003 (XYZ charmonium-like states, charged Z_c and Z_b, pentaquarks P_c, the doubly charmed T_cc⁺, fully charmed tetraquarks): whether each is a compact tetraquark/pentaquark, a hadronic molecule, a hybrid, a kinematic (threshold/triangle-singularity) effect, or a mixture, and develop a unifying framework predicting the spectrum.",
+    "formal": "For each state, determine the pole positions of the coupled-channel $S$-matrix on the appropriate Riemann sheets and quantities such as the compositeness $1-Z=\\sum_i|g_i|^2|\\partial G_i/\\partial E|$ (Weinberg criterion and its extensions), from lattice QCD finite-volume spectra and experimental line shapes, with uncertainties allowing discrimination between molecular ($1-Z\\approx1$) and compact ($Z\\approx1$) structures."
+  },
+  "definitions": [
+    "Hadronic molecule: a state dominantly composed of two (or more) color-singlet hadrons bound by residual interactions.",
+    "Compositeness: the probability of finding the two-hadron component in the state, defined model-independently only for near-threshold S-wave states."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Exotic hadrons are a new laboratory for confinement; their pattern reveals which colour configurations QCD binds.",
+  "references": [
+    {
+      "citation": "S.-K. Choi et al. (Belle), Observation of a narrow charmonium-like state in exclusive B±→K±π+π−J/ψ decays, Phys. Rev. Lett. 91, 262001 (2003)",
+      "arxiv": "hep-ex/0309032",
+      "role": "original",
+      "arxiv_title": "Observation of a narrow charmonium-like state in exclusive B+ -&gt; K+ pi+pi- J/psi decays"
+    },
+    {
+      "citation": "F.-K. Guo, C. Hanhart, U.-G. Meißner, Q. Wang, Q. Zhao and B.-S. Zou, Hadronic molecules, Rev. Mod. Phys. 90, 015004 (2018)",
+      "arxiv": "1705.00141",
+      "role": "review",
+      "arxiv_title": "Hadronic molecules"
+    },
+    {
+      "citation": "A. Esposito, A. Pilloni and A. D. Polosa, Multiquark resonances, Phys. Rept. 668, 1 (2017)",
+      "arxiv": "1611.07920",
+      "role": "review",
+      "arxiv_title": "Multiquark Resonances"
+    },
+    {
+      "citation": "R. F. Lebed, R. E. Mitchell and E. S. Swanson, Heavy-quark QCD exotica, Prog. Part. Nucl. Phys. 93, 143 (2017)",
+      "arxiv": "1610.04528",
+      "role": "review",
+      "arxiv_title": "Heavy-Quark QCD Exotica"
+    },
+    {
+      "citation": "N. Brambilla et al., The XYZ states: experimental and theoretical status and perspectives, Phys. Rept. 873, 1 (2020)",
+      "arxiv": "1907.07583",
+      "role": "review",
+      "arxiv_title": "The $XYZ$ states: experimental and theoretical status and perspectives"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: dozens of exotic candidates are established; the community has not agreed on a single framework. Near-threshold states (X(3872), T_cc⁺, Z_b) are widely regarded as having large molecular components; others remain contested. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lattice QCD scattering calculations for T_cc and several Z channels.",
+    "Effective-field-theory frameworks with heavy-quark spin symmetry predicting partner states."
+  ],
+  "known_limitations": [
+    "Compositeness is only sharply defined for shallow S-wave bound states.",
+    "Many states are seen in single channels with limited statistics."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "coupled-channel amplitude analysis",
+    "lattice QCD",
+    "heavy-quark EFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-048",
+    "OU-NUC-049",
+    "OU-NUC-050",
+    "OU-NUC-051",
+    "OU-NUC-034"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: the hadron spectrum is a non-perturbative prediction of QCD; understanding it tests confinement dynamics but has no direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Field-defining open question of hadron spectroscopy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

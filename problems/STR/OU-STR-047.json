@@ -1,0 +1,89 @@
+{
+  "id": "OU-STR-047",
+  "title": "Existence of classical de Sitter solutions of type II supergravity with O-planes",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The Maldacena–Núñez theorem forbids de Sitter compactifications of two-derivative supergravity without negative-tension sources. With orientifold planes allowed, determine whether type II supergravity admits de Sitter solutions $dS_4\\times M_6$ with smeared or localized O-planes in a regime of parametric control (large volume, weak coupling, quantized fluxes), or prove a no-go theorem.",
+    "formal": "Find $(M_6,g,F_p,H,\\phi,\\text{O}p/\\text{D}p)$ solving the type II equations with $R_4>0$, quantized fluxes, $g_s\\to0$ and $\\mathrm{vol}(M_6)\\to\\infty$ in string units along a family, including localized source backreaction; or prove $R_4\\le0$ (or loss of control) under stated assumptions."
+  },
+  "definitions": [
+    "Classical solution: a solution of two-derivative supergravity plus brane sources, without quantum corrections."
+  ],
+  "assumptions": [
+    "Type IIA/IIB supergravity with Dp-branes and Op-planes."
+  ],
+  "physical_interpretation": "Classical dS solutions would be the cleanest controlled de Sitter vacua; their absence would strengthen swampland arguments.",
+  "references": [
+    {
+      "citation": "J. M. Maldacena, C. Núñez, Supergravity description of field theories on curved manifolds and a no go theorem, Int. J. Mod. Phys. A 16 (2001) 822",
+      "arxiv": "hep-th/0007018",
+      "role": "original",
+      "arxiv_title": "Supergravity description of field theories on curved manifolds and a no go theorem"
+    },
+    {
+      "citation": "D. Andriot, On classical de Sitter and Minkowski solutions with intersecting branes, JHEP 03 (2018) 054",
+      "arxiv": "1710.08886",
+      "role": "partial-result",
+      "arxiv_title": "On classical de Sitter and Minkowski solutions with intersecting branes"
+    },
+    {
+      "citation": "U. H. Danielsson, T. Van Riet, What if string theory has no de Sitter vacua?, Int. J. Mod. Phys. D 27 (2018) 1830007",
+      "arxiv": "1804.01120",
+      "role": "review",
+      "arxiv_title": "What if string theory has no de Sitter vacua?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Candidate solutions with intersecting O-planes exist in smeared approximations but typically have flux-quantization or control problems (small volume, strong coupling) and tachyons. Neither a controlled solution nor a general no-go is known (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Generalized no-go theorems excluding many classes (e.g. with only O6-planes and specific curvature).",
+    "Smeared solutions with intersecting O-planes, generally unstable."
+  ],
+  "known_limitations": [
+    "Smearing of O-planes is not a valid approximation in general."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit construction with control checks, or no-go theorem, reviewed by experts."
+  },
+  "tools": [
+    "type II supergravity",
+    "group manifolds/solvmanifolds",
+    "numerical solving"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-048",
+    "OU-STR-006",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Bears on whether string theory accommodates positive vacuum energy at the classical level.",
+  "points": {
+    "value": 500,
+    "rationale": "Sharp question in classical supergravity, with no-go theorems that leave loopholes."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

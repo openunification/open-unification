@@ -1,0 +1,83 @@
+{
+  "id": "OU-STAT-003",
+  "title": "Scale invariance implies conformal invariance at three-dimensional critical points",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Show that, for a broad class of short-range, reflection-positive (unitary) statistical models in three dimensions, scale invariance at a continuous phase transition implies full conformal invariance of the scaling limit, as Zamolodchikov and Polchinski showed in two dimensions. Identify precise sufficient conditions.",
+    "formal": "For a local, rotation-invariant, reflection-positive Euclidean field theory in $d=3$ with a conserved symmetric stress tensor $T_{\\mu\\nu}$, show that scale invariance (the existence of a virial current $V_\\mu$ with $T^\\mu{}_\\mu=\\partial^\\mu V_\\mu$) implies $V_\\mu=\\partial^\\nu L_{\\nu\\mu}$, so that the theory is conformally invariant."
+  },
+  "definitions": [
+    "Virial current: a local vector operator whose divergence equals the trace of the stress tensor in a scale-invariant theory."
+  ],
+  "assumptions": [
+    "Unitarity/reflection positivity, locality, existence of a stress tensor; compact symmetry groups."
+  ],
+  "physical_interpretation": "Conformal invariance at critical points underpins the conformal bootstrap determination of critical exponents; without it, bootstrap results for 3D critical phenomena rest on an assumption.",
+  "references": [
+    {
+      "citation": "Y. Nakayama, Scale invariance vs conformal invariance, Phys. Rept. 569 (2015) 1",
+      "arxiv": "1302.0884",
+      "arxiv_title": "Scale invariance vs conformal invariance",
+      "role": "review"
+    },
+    {
+      "citation": "B. Delamotte, M. Tissier and N. Wschebor, Scale invariance implies conformal invariance for the three-dimensional Ising model, Phys. Rev. E 93 (2016) 012144",
+      "arxiv": "1501.01776",
+      "arxiv_title": "Scale invariance implies conformal invariance for the three-dimensional Ising model",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Proven in d = 2 under standard assumptions; in d = 4 perturbative arguments exist; in d = 3 there are model-specific non-rigorous arguments (e.g. for Ising via the absence of suitable virial current candidates). As of the curator's knowledge; requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Zamolodchikov–Polchinski theorem in two dimensions.",
+    "Argument for the 3D Ising universality class based on the absence of a candidate virial current of the right dimension."
+  ],
+  "known_limitations": [
+    "Known counterexamples (e.g. free Maxwell theory in d ≠ 4) show that some hypotheses are required."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "conformal field theory",
+    "renormalization group",
+    "operator product expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-004",
+    "OU-QFT-011",
+    "OU-QFT-054"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: the scale-versus-conformal question is shared with high-energy QFT and affects how renormalization-group fixed points are classified.",
+  "points": {
+    "value": 2000,
+    "rationale": "Recognized structural open problem; narrower than full constructive control."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

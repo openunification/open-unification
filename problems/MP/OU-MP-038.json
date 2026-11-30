@@ -1,0 +1,75 @@
+{
+  "id": "OU-MP-038",
+  "title": "Benchmark: Anderson localization at large disorder via the fractional moment method",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Aizenman–Molchanov theorem that the lattice Anderson model H = −Δ + λV_ω on Z^d with i.i.d. potential of bounded density has, for large disorder λ (and at extreme energies), pure point spectrum with exponentially decaying eigenfunctions and dynamical localization, proved by bounding fractional moments E|G(x,y;E+i0)|^s.",
+    "formal": "For $0<s<1$ and $\\lambda$ large: $\\sup_{\\eta>0}\\mathbb{E}|\\langle\\delta_x,(H_\\omega-E-i\\eta)^{-1}\\delta_y\\rangle|^s\\le Ce^{-\\mu|x-y|}$ for all $E$, implying $\\mathbb{E}\\sup_t|\\langle\\delta_x,e^{-itH_\\omega}\\delta_y\\rangle|\\le C_1e^{-\\mu_1|x-y|}$."
+  },
+  "definitions": [
+    "Dynamical localization: uniform-in-time exponential decay of transition amplitudes."
+  ],
+  "assumptions": [
+    "i.i.d. single-site potential with bounded density (regularity of the distribution)."
+  ],
+  "physical_interpretation": "Strong disorder halts quantum transport: the mathematical form of Anderson's 1958 prediction.",
+  "references": [
+    {
+      "citation": "W. Kirsch, An invitation to random Schrödinger operators, Panoramas et Synthèses 25 (2008)",
+      "arxiv": "0709.3707",
+      "role": "review",
+      "arxiv_title": "An Invitation to Random Schroedinger operators"
+    },
+    {
+      "citation": "M. Aizenman, S. Warzel, Resonant delocalization for random Schrödinger operators on tree graphs, J. Eur. Math. Soc. 15 (2013) 1167",
+      "arxiv": "1104.0969",
+      "role": "background",
+      "arxiv_title": "Resonant delocalization for random Schrödinger operators on tree graphs"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Fröhlich–Spencer 1983 multiscale analysis; Aizenman–Molchanov 1993). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "fractional moment method",
+    "multiscale analysis",
+    "Combes–Thomas estimate"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-039"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for localization theory.",
+  "points": {
+    "value": 12,
+    "rationale": "Benchmark of a classic theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

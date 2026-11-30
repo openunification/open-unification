@@ -1,0 +1,81 @@
+{
+  "id": "OU-ASTRO-108",
+  "title": "Acceleration of the fast solar wind and the origin of magnetic switchbacks",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the mechanism that accelerates the fast solar wind to 700–800 km/s (Alfvén-wave pressure and turbulent heating versus interchange reconnection), and the origin of the magnetic-field reversals ('switchbacks') observed by Parker Solar Probe close to the Sun.",
+    "formal": "Find heating and momentum-deposition profiles $Q(r)$, $F_A(r)$ such that solutions of the 1D wind equations with wave-pressure terms reproduce $v(r)$, $T_p(r)$, $T_e(r)$ and mass flux from coronal holes; and test whether switchback statistics (radial deflection distributions, patchiness at supergranular scales) favor in-situ turbulent generation or coronal interchange reconnection."
+  },
+  "definitions": [
+    "Switchback: localized S-shaped reversal of the radial magnetic field."
+  ],
+  "assumptions": [
+    "Parker-type wind with additional wave forces."
+  ],
+  "physical_interpretation": "Determines the structure of the heliosphere and conditions for space weather.",
+  "references": [
+    {
+      "citation": "E. N. Parker, Dynamics of the interplanetary gas and magnetic fields, Astrophys. J. 128 (1958) 664",
+      "doi": "10.1086/146579",
+      "role": "original"
+    },
+    {
+      "citation": "S. R. Cranmer and A. R. Winebarger, The properties of the solar corona and its connection to the solar wind, Ann. Rev. Astron. Astrophys. 57 (2019) 157",
+      "arxiv": "1811.00461",
+      "role": "review",
+      "arxiv_title": "The Properties of the Solar Corona and Its Connection to the Solar Wind"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Parker Solar Probe in-situ data down to $\\sim10$ solar radii."
+  ],
+  "known_limitations": [
+    "Kinetic effects (ion-cyclotron heating) beyond MHD."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "MHD turbulence models",
+    "in-situ data analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-107",
+    "OU-ASTRO-116"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: solar physics is plasma astrophysics with no direct bearing on unification; the Sun is, however, a calibrated laboratory for neutrino physics and stellar-structure inputs.",
+  "points": {
+    "value": 500,
+    "rationale": "Subproblem with in-situ data."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

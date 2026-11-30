@@ -1,0 +1,86 @@
+{
+  "id": "OU-GAUGE-086",
+  "title": "Benchmark: conformal window of N=1 SU(N_c) SQCD from R-charges and unitarity",
+  "category": "GAUGE",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: verify Seiberg's conformal window 3N_c/2 < N_f < 3N_c for N=1 SU(N_c) SQCD: the anomaly-free R-charge of the quarks at the fixed point is R(Q) = 1 − N_c/N_f, the meson M = QQ̃ has dimension Δ_M = (3/2)R(M) = 3(1 − N_c/N_f), the unitarity bound Δ ≥ 1 for scalars is saturated at N_f = 3N_c/2, and asymptotic freedom (b₀ = 3N_c − N_f > 0) fails at N_f = 3N_c; check also that the dual theory's analogous bounds map the window to itself.",
+    "formal": "Verify: (i) $U(1)_R$ anomaly freedom $N_c+N_f(R_Q-1)=0\\Rightarrow R_Q=1-N_c/N_f$; (ii) $\\Delta_M=\\frac32\\cdot2R_Q\\ge1\\iff N_f\\ge\\frac32N_c$; (iii) $b_0=3N_c-N_f>0\\iff N_f<3N_c$; (iv) under $N_c\\mapsto\\tilde N_c=N_f-N_c$ the interval $(\\frac32N_c,3N_c)$ maps to $(\\frac32\\tilde N_c,3\\tilde N_c)$ in terms of $N_f$."
+  },
+  "definitions": [
+    "Superconformal R-symmetry: the R-symmetry in the superconformal algebra, fixing Δ = (3/2)R for chiral primaries."
+  ],
+  "assumptions": [
+    "N=1 supersymmetry; no accidental symmetries in the window."
+  ],
+  "physical_interpretation": "The cleanest known determination of a four-dimensional conformal window; benchmark for non-supersymmetric estimates.",
+  "references": [
+    {
+      "citation": "N. Seiberg, Electric-magnetic duality in supersymmetric non-Abelian gauge theories, Nucl. Phys. B 435 (1995) 129",
+      "arxiv": "hep-th/9411149",
+      "role": "original",
+      "arxiv_title": "Electric-Magnetic Duality in Supersymmetric Non-Abelian Gauge Theories"
+    },
+    {
+      "citation": "K. Intriligator, N. Seiberg, Lectures on supersymmetric gauge theories and electric-magnetic duality, Nucl. Phys. Proc. Suppl. 45BC (1996) 1",
+      "arxiv": "hep-th/9509066",
+      "role": "review",
+      "arxiv_title": "Lectures on supersymmetric gauge theories and electric-magnetic duality"
+    },
+    {
+      "citation": "V. A. Novikov, M. A. Shifman, A. I. Vainshtein, V. I. Zakharov, Exact Gell-Mann-Low function of supersymmetric Yang-Mills theories from instanton calculus, Nucl. Phys. B 229 (1983) 381",
+      "doi": "10.1016/0550-3213(83)90338-3",
+      "role": "background"
+    },
+    {
+      "citation": "G. Mack, All unitary ray representations of the conformal group SU(2,2) with positive energy, Commun. Math. Phys. 55 (1977) 1",
+      "doi": "10.1007/BF01613145",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a benchmark, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation matching the stated established values within stated tolerances."
+  },
+  "tools": [
+    "SymPy",
+    "Lean 4 (arithmetic)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-027",
+    "OU-GAUGE-030",
+    "OU-GAUGE-059"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark of exact supersymmetric gauge dynamics; no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary algebra benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

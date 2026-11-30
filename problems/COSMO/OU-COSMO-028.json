@@ -1,0 +1,112 @@
+{
+  "id": "OU-COSMO-028",
+  "title": "The cosmological lithium problem",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Standard big-bang nucleosynthesis (BBN), with the baryon density fixed by the CMB, predicts a primordial $^7$Li/H abundance about three times larger than the lithium plateau measured in the atmospheres of old, metal-poor halo stars (the Spite plateau). Deuterium and helium-4 predictions agree well with observation. Determine whether the discrepancy comes from stellar physics (depletion in stellar atmospheres), nuclear physics (reaction rates affecting $^7$Be destruction), or physics beyond the standard model acting during BBN.",
+    "formal": "With $\\eta_{10}=10^{10}n_b/n_\\gamma\\approx6.1$ from Planck, standard BBN gives $(^7{\\rm Li/H})_p\\approx(4.7$–$5.6)\\times10^{-10}$, while halo dwarfs give $(1.6\\pm0.3)\\times10^{-10}$. Find a mechanism that reduces the prediction (or raises the inferred primordial value) by a factor $\\approx3$ while keeping $D/H=(2.53\\pm0.03)\\times10^{-5}$ and $Y_p\\approx0.245$ within their uncertainties."
+  },
+  "definitions": [
+    "Spite plateau: approximately constant Li abundance of warm metal-poor dwarf stars.",
+    "$^7$Li in BBN is produced mainly as $^7$Be at $\\eta_{10}\\approx6$."
+  ],
+  "assumptions": [
+    "Standard BBN with three neutrino species and Planck-determined baryon density."
+  ],
+  "physical_interpretation": "BBN tests physics at MeV temperatures. A real lithium discrepancy would point either to poorly understood stellar mixing or to new particles or interactions in the first minutes.",
+  "references": [
+    {
+      "citation": "B. D. Fields, The primordial lithium problem, Ann. Rev. Nucl. Part. Sci. 61 (2011) 47",
+      "arxiv": "1203.3551",
+      "role": "review",
+      "arxiv_title": "The Primordial Lithium Problem"
+    },
+    {
+      "citation": "R. H. Cyburt, B. D. Fields, K. A. Olive, T.-H. Yeh, Big bang nucleosynthesis: 2015, Rev. Mod. Phys. 88 (2016) 015004",
+      "arxiv": "1505.01076",
+      "role": "review",
+      "arxiv_title": "Big Bang Nucleosynthesis: 2015"
+    },
+    {
+      "citation": "B. D. Fields, K. A. Olive, T.-H. Yeh, C. Young, Big-bang nucleosynthesis after Planck, JCAP 03 (2020) 010",
+      "arxiv": "1912.01132",
+      "role": "status",
+      "arxiv_title": "Big-Bang Nucleosynthesis After Planck"
+    },
+    {
+      "citation": "C. Pitrou, A. Coc, J.-P. Uzan, E. Vangioni, Precision big bang nucleosynthesis with improved Helium-4 predictions, Phys. Rept. 754 (2018) 1",
+      "arxiv": "1801.08023",
+      "role": "status",
+      "arxiv_title": "Precision big bang nucleosynthesis with improved Helium-4 predictions"
+    },
+    {
+      "citation": "L. Sbordone et al., The metal-poor end of the Spite plateau. I. Stellar parameters, metallicities and lithium abundances, Astron. Astrophys. 522 (2010) A26",
+      "arxiv": "1003.4510",
+      "role": "partial-result",
+      "arxiv_title": "The metal-poor end of the Spite plateau. 1: Stellar parameters, metallicities and lithium abundances"
+    },
+    {
+      "citation": "M. Pospelov, J. Pradler, Big bang nucleosynthesis as a probe of new physics, Ann. Rev. Nucl. Part. Sci. 60 (2010) 539",
+      "arxiv": "1011.1054",
+      "role": "review",
+      "arxiv_title": "Big Bang Nucleosynthesis as a Probe of New Physics"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Nuclear-physics solutions have largely been excluded by improved measurements of key $^7$Be destruction rates. Stellar depletion models can reduce lithium but have difficulty explaining the thin, flat plateau. New-physics solutions (decaying particles, varying constants) are constrained by deuterium and other data. Lithium measurements in other environments (e.g. the Small Magellanic Cloud interstellar medium) are broadly consistent with the stellar value. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Precision BBN codes (PRIMAT, PArthENoPE, AlterBBN) agree on the standard prediction.",
+    "Laboratory measurements of $^7$Be$(n,p)$ and $^7$Be$(n,\\alpha)$ rates excluding large nuclear resonant enhancements.",
+    "Stellar models with atomic diffusion and turbulent mixing that reduce surface lithium."
+  ],
+  "known_limitations": [
+    "A melt-down of the plateau at the lowest metallicities complicates the inference of a primordial value.",
+    "New-physics solutions often overproduce or destroy deuterium."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "A proposed solution must be computed with a precision BBN code, include updated nuclear rates and uncertainties, and be checked against D/H, $Y_p$, $^3$He and CMB constraints."
+  },
+  "tools": [
+    "BBN codes (PRIMAT, PArthENoPE, AlterBBN)",
+    "stellar evolution codes",
+    "nuclear reaction databases"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-097",
+    "OU-COSMO-072",
+    "OU-COSMO-092"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: BBN constrains new light particles and the time variation of constants, which are inputs to any fundamental theory. Most likely the resolution lies in stellar or nuclear physics.",
+  "points": {
+    "value": 1500,
+    "rationale": "A long-standing, well-documented discrepancy. It may well have a conventional astrophysical explanation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

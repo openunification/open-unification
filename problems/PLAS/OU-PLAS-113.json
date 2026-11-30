@@ -1,0 +1,78 @@
+{
+  "id": "OU-PLAS-113",
+  "title": "Nonlinear ablative Rayleigh–Taylor growth, mix and feedthrough in ICF",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Predict the nonlinear evolution of ablative Rayleigh–Taylor instability during ICF implosions—including bubble saturation, mix of ablator into the hot spot and feedthrough to the inner surface—from seeds such as surface roughness, fill tubes and laser imprint, beyond the linear dispersion relation.",
+    "formal": "Starting from the linear growth $\\gamma\\approx\\alpha\\sqrt{kg/(1+kL)}-\\beta kV_a$ (Takabe/Betti–Goncharov form), predict the nonlinear mix-layer width and the mass of mix in the hot spot as a function of the perturbation spectrum, validated against implosion data."
+  },
+  "definitions": [
+    "Ablation velocity $V_a$; density-gradient scale length $L$."
+  ],
+  "assumptions": [
+    "Ablatively driven implosion with known drive."
+  ],
+  "physical_interpretation": "Mix degrades hot-spot temperature and yield; it is a main limit to ICF gain.",
+  "references": [
+    {
+      "citation": "R. Betti, V. N. Goncharov, R. L. McCrory, C. P. Verdon, Growth rates of the ablative Rayleigh–Taylor instability in inertial confinement fusion, Phys. Plasmas 5, 1446 (1998)",
+      "doi": "10.1063/1.872802",
+      "role": "partial-result"
+    },
+    {
+      "citation": "R. Betti, O. A. Hurricane, Inertial-confinement fusion with lasers, Nat. Phys. 12, 435 (2016)",
+      "doi": "10.1038/nphys3736",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Linear theory established; nonlinear and 3D mix predictions require calibration and remain uncertain. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear ablative stabilization theory.",
+    "Nonlinear bubble-competition models."
+  ],
+  "known_limitations": [
+    "Mix at very high convergence is hard to diagnose."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "radiation-hydrodynamics",
+    "experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-110"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: high-energy-density hydrodynamics; no bearing on unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Major subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

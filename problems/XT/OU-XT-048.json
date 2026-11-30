@@ -1,0 +1,84 @@
+{
+  "id": "OU-XT-048",
+  "title": "Benchmark: first post-Minkowskian scattering angle from the tree-level graviton exchange amplitude",
+  "category": "XT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the classical gravitational scattering angle of two massive bodies at first order in G from the eikonal (Fourier transform to impact-parameter space) of the tree-level one-graviton exchange amplitude between massive scalars, and check that it agrees with the GR result obtained from geodesics in Schwarzschild in the test-mass limit, including the light-bending limit 4GM/b.",
+    "formal": "From $\\mathcal M_{\\rm tree}\\propto\\frac{G\\,m_1^2m_2^2(2\\sigma^2-1)}{q^2}+(\\text{terms analytic in }q^2)$ with $\\sigma=p_1\\cdot p_2/(m_1m_2)$, compute the eikonal phase and show $\\chi^{(1)}=\\frac{2GE(2\\sigma^2-1)}{b(\\sigma^2-1)}$, with $E$ the total centre-of-mass energy, and that for $m_1\\ll m_2=M$ this reduces to $\\frac{2GM(1+v^2)}{bv^2}$ (and to $4GM/b$ as $v\\to1$)."
+  },
+  "definitions": [
+    "Eikonal approximation; impact parameter; post-Minkowskian expansion."
+  ],
+  "assumptions": [
+    "Spinless bodies; leading order in G; classical limit ħ → 0 with fixed impact parameter."
+  ],
+  "physical_interpretation": "Shows explicitly how classical GR emerges from the quantum scattering amplitudes of the gravitational EFT — the same classical limit any UV completion must reproduce.",
+  "references": [
+    {
+      "citation": "Z. Bern, C. Cheung, R. Roiban, C.-H. Shen, M. P. Solon, M. Zeng, Scattering amplitudes and the conservative Hamiltonian for binary systems at third post-Minkowskian order, Phys. Rev. Lett. 122 (2019) 201603",
+      "arxiv": "1901.04424",
+      "role": "background",
+      "arxiv_title": "Scattering Amplitudes and the Conservative Hamiltonian for Binary Systems at Third Post-Minkowskian Order"
+    },
+    {
+      "citation": "D. A. Kosower, B. Maybee, D. O’Connell, Amplitudes, observables, and classical scattering, JHEP 02 (2019) 137",
+      "arxiv": "1811.10950",
+      "role": "background",
+      "arxiv_title": "Amplitudes, Observables, and Classical Scattering"
+    },
+    {
+      "citation": "T. Damour, Gravitational scattering, post-Minkowskian approximation and effective one-body theory, Phys. Rev. D 94 (2016) 104015",
+      "arxiv": "1609.00354",
+      "role": "background",
+      "arxiv_title": "Gravitational scattering, post-Minkowskian approximation and Effective One-Body theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Westpfahl and others for 1PM; amplitude derivations widely reproduced). Benchmark."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Leading order only; higher PM orders involve radiation-reaction subtleties."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy derivation of the eikonal Fourier transform and the test-mass limit printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-002",
+    "OU-QG-031",
+    "OU-XT-047"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark of the classical-GR limit of quantum gravitational amplitudes; no discovery credit.",
+  "points": {
+    "value": 12,
+    "rationale": "Short symbolic benchmark with a Fourier transform."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

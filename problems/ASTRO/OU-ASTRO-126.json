@@ -1,0 +1,83 @@
+{
+  "id": "OU-ASTRO-126",
+  "title": "Extreme-mass-ratio inspiral rates and their astrophysical uncertainties",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Predict the rate at which compact objects (stellar black holes, neutron stars, white dwarfs) inspiral into massive black holes in galactic nuclei, as needed for LISA science, by determining the relevant nuclear dynamics (two-body relaxation, resonant relaxation, mass segregation, binary tidal separation, AGN-disk migration) and the massive-black-hole mass function at $10^4$–$10^7M_\\odot$.",
+    "formal": "Compute $\\mathcal{R}_{\\rm EMRI}(M_\\bullet)$ per galaxy and the detectable LISA event rate $N = \\int dM_\\bullet dz\\,\\frac{dn}{dM_\\bullet}\\frac{dV}{dz}\\frac{\\mathcal{R}_{\\rm EMRI}}{1+z}\\,p_{\\rm det}(M_\\bullet,z)$, and quantify the spread (currently orders of magnitude) arising from the black-hole mass function, cusp structure, plunge-to-inspiral ratio $N_p$ and spin, identifying which observations would reduce it."
+  },
+  "definitions": [
+    "EMRI: inspiral of a stellar-mass compact object into a massive black hole with mass ratio $\\lesssim10^{-4}$."
+  ],
+  "assumptions": [
+    "Newtonian nuclear dynamics with relativistic loss cone."
+  ],
+  "physical_interpretation": "EMRIs are prime LISA sources for precision tests of the Kerr metric; their rates determine the scientific return.",
+  "references": [
+    {
+      "citation": "S. Babak et al., Science with the space-based interferometer LISA. V. Extreme mass-ratio inspirals, Phys. Rev. D 95 (2017) 103012",
+      "arxiv": "1703.09722",
+      "role": "original",
+      "arxiv_title": "Science with the space-based interferometer LISA. V: Extreme mass-ratio inspirals"
+    },
+    {
+      "citation": "P. Amaro-Seoane et al., Laser Interferometer Space Antenna (2017)",
+      "arxiv": "1702.00786",
+      "role": "background",
+      "arxiv_title": "Laser Interferometer Space Antenna"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Predicted LISA rates span from a few to thousands per year depending on astrophysical assumptions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Population models with varied assumptions published."
+  ],
+  "known_limitations": [
+    "Low-mass massive-black-hole demographics poorly known."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Fokker–Planck and Monte Carlo nuclear dynamics",
+    "population models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-050",
+    "OU-ASTRO-083",
+    "OU-ASTRO-125",
+    "OU-GR-087"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: EMRIs will enable precision tests of the Kerr metric; rate prediction itself is astrophysical.",
+  "points": {
+    "value": 450,
+    "rationale": "Well-defined subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "OU-COSMO-084",
+  "title": "Formalize the relic neutrino temperature (4/11)^{1/3} and the radiation density in terms of N_eff",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the entropy-conservation argument: if neutrinos decouple before electron–positron annihilation and the entropy of the e± plasma is transferred to photons, then g_s a³T³ is conserved with g_s changing from 2 + (7/8)·4 = 11/2 to 2. Hence T_ν/T_γ = (4/11)^{1/3} afterwards, and the radiation energy density is ρ_r = ρ_γ[1 + (7/8)(4/11)^{4/3} N_eff].",
+    "formal": "Given $s\\propto g_sT^3$, conservation $g_s^{\\rm before}(aT_\\gamma)^3_{\\rm before}=g_s^{\\rm after}(aT_\\gamma)^3_{\\rm after}$ with $g_s^{\\rm before}=\\frac{11}{2}$, $g_s^{\\rm after}=2$, and $aT_\\nu$ constant, prove $T_\\nu/T_\\gamma=(4/11)^{1/3}$ after annihilation, and $\\rho_\\nu/\\rho_\\gamma=\\frac78\\left(\\frac4{11}\\right)^{4/3}N_{\\rm eff}$ for $N_{\\rm eff}$ species with $\\rho_\\nu=N_{\\rm eff}\\frac78\\frac{\\pi^2}{15}T_\\nu^4$ and $\\rho_\\gamma=\\frac{\\pi^2}{15}T_\\gamma^4$."
+  },
+  "definitions": [
+    "$g_s$: effective entropy degrees of freedom; fermions weighted by 7/8."
+  ],
+  "assumptions": [
+    "Instantaneous neutrino decoupling; equilibrium e± annihilation."
+  ],
+  "physical_interpretation": "Basis of the standard value $N_{\\rm eff}=3$ (3.044 including non-instantaneous decoupling, OU-COSMO-104).",
+  "references": [
+    {
+      "citation": "G. Mangano, G. Miele, S. Pastor, T. Pinto, O. Pisanti, P. D. Serpico, Relic neutrino decoupling including flavour oscillations, Nucl. Phys. B 729 (2005) 221",
+      "arxiv": "hep-ph/0506164",
+      "role": "background",
+      "arxiv_title": "Relic neutrino decoupling including flavour oscillations"
+    },
+    {
+      "citation": "J. Lesgourgues, S. Pastor, Massive neutrinos and cosmology, Phys. Rept. 429 (2006) 307",
+      "arxiv": "astro-ph/0603494",
+      "role": "review",
+      "arxiv_title": "Massive neutrinos and cosmology"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Idealized instantaneous decoupling."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof with real-power arithmetic."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real.rpow)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-104",
+    "OU-COSMO-072"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Infrastructure: formalized cosmology results support verification of more advanced claims. It has no direct bearing on unification.",
+  "points": {
+    "value": 25,
+    "rationale": "Formalization of an established textbook result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

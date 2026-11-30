@@ -1,0 +1,82 @@
+{
+  "id": "OU-GR-095",
+  "title": "Maximum radiated energy in ultrarelativistic black-hole collisions",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Numerical simulations of head-on collisions of black holes boosted to near light speed find that about 14% of the centre-of-mass energy is radiated, well below the area-theorem bound and trapped-surface bounds. Extend these simulations (head-on and with impact parameter, including spinning holes) towards the ultrarelativistic limit with controlled errors, and determine the limiting radiated fraction and its dependence on impact parameter, compared with perturbative (zero-frequency limit) and trapped-surface estimates.",
+    "formal": "For equal-mass collisions with boost velocity $v\\to1$ and impact parameter $b$, compute $E_{\\rm rad}/M_{\\rm ADM}$ with numerical error bars and extrapolate to $\\gamma\\to\\infty$; compare with the Eardley–Giddings/Penrose trapped-surface upper bound (about 29% head-on) and with the zero-frequency-limit estimate (about 25%)."
+  },
+  "definitions": [
+    "Zero-frequency limit: a perturbative estimate of the radiation spectrum from the instantaneous change in particle momenta."
+  ],
+  "assumptions": [
+    "Vacuum; boosted puncture initial data with junk radiation subtracted."
+  ],
+  "physical_interpretation": "High-energy black-hole collisions model trans-Planckian scattering in classical gravity and were motivated by scenarios of black-hole production in particle collisions.",
+  "references": [
+    {
+      "citation": "U. Sperhake, V. Cardoso, F. Pretorius, E. Berti, J. A. González, The high-energy collision of two black holes, Phys. Rev. Lett. 101 (2008) 161101",
+      "arxiv": "0806.1738",
+      "role": "original",
+      "arxiv_title": "The high-energy collision of two black holes"
+    },
+    {
+      "citation": "D. M. Eardley, S. B. Giddings, Classical black hole production in high-energy collisions, Phys. Rev. D 66 (2002) 044011",
+      "arxiv": "gr-qc/0201034",
+      "role": "background",
+      "arxiv_title": "Classical Black Hole Production in High-Energy Collisions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Head-on result of about 14% is established; extrapolation to the ultrarelativistic limit and the grazing-collision maximum remain uncertain because of junk radiation and resolution limits (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Head-on ultrarelativistic simulations (Sperhake et al. 2008); grazing collisions with radiated fractions up to around a third or more reported in later work."
+  ],
+  "known_limitations": [
+    "Spurious initial radiation grows with boost, limiting accessible Lorentz factors."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code and data, convergence or error analysis, comparison with published values, and independent reproducibility; numerical evidence is never a proof."
+  },
+  "tools": [
+    "numerical relativity",
+    "boosted initial data",
+    "waveform extraction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-031",
+    "OU-GR-027",
+    "OU-GR-007"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Trans-Planckian scattering is expected to be dominated by classical black-hole formation; accurate classical results provide a benchmark against which amplitude-based quantum-gravity calculations of high-energy scattering are compared.",
+  "points": {
+    "value": 180,
+    "rationale": "Demanding computational investigation with an unsettled limit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

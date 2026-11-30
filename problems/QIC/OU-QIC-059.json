@@ -1,0 +1,114 @@
+{
+  "id": "OU-QIC-059",
+  "title": "Existence of a self-correcting quantum memory in three dimensions",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether there exists a local Hamiltonian on a three-dimensional lattice of finite-dimensional particles (with bounded interaction strength and range) whose ground space encodes at least one qubit and which, when coupled weakly to a thermal bath at some fixed nonzero temperature, preserves the encoded information for a time growing without bound (ideally exponentially) in the system size, without active error correction. Kitaev's 4D toric code achieves this in four dimensions; no 2D commuting stabilizer model can.",
+    "formal": "Find a family of geometrically local Hamiltonians $H_L$ on $[L]^3$ and a recovery map $\\mathcal R_L$ such that for Davies dynamics $e^{t\\mathcal L_\\beta}$ at some $\\beta<\\infty$, $\\|\\mathcal R_L\\circ e^{t\\mathcal L_\\beta}(\\rho)-\\rho\\|_1\\le\\epsilon$ for all encoded $\\rho$ and all $t\\le\\tau(L)$ with $\\tau(L)\\to\\infty$ (strong form: $\\tau(L)=e^{\\Omega(L^c)}$)."
+  },
+  "definitions": [
+    "Davies generator: Markovian weak-coupling thermal dynamics satisfying detailed balance with respect to $e^{-\\beta H}$."
+  ],
+  "assumptions": [
+    "Weak-coupling Markovian thermal bath; Hamiltonian independent of system size apart from L; no active feedback."
+  ],
+  "physical_interpretation": "A self-correcting memory is a quantum analogue of a ferromagnet storing a bit: it would show that quantum information can be thermally stable in realistic three-dimensional matter, connecting topological order, glassiness and thermodynamics.",
+  "references": [
+    {
+      "citation": "B. J. Brown, D. Loss, J. K. Pachos, C. N. Self, J. R. Wootton, Quantum memories at finite temperature, Rev. Mod. Phys. 88 (2016) 045005",
+      "arxiv": "1411.6643",
+      "arxiv_title": "Quantum memories at finite temperature",
+      "role": "review"
+    },
+    {
+      "citation": "E. Dennis, A. Kitaev, A. Landahl, J. Preskill, Topological quantum memory, J. Math. Phys. 43 (2002) 4452",
+      "arxiv": "quant-ph/0110143",
+      "arxiv_title": "Topological quantum memory",
+      "role": "background"
+    },
+    {
+      "citation": "R. Alicki, M. Horodecki, P. Horodecki, R. Horodecki, On thermal stability of topological qubit in Kitaev's 4D model, Open Syst. Inf. Dyn. 17 (2010) 1",
+      "arxiv": "0811.0033",
+      "arxiv_title": "On thermal stability of topological qubit in Kitaev's 4D model",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Bravyi, B. Terhal, A no-go theorem for a two-dimensional self-correcting quantum memory based on stabilizer codes, New J. Phys. 11 (2009) 043029",
+      "arxiv": "0810.1983",
+      "arxiv_title": "A no-go theorem for a two-dimensional self-correcting quantum memory based on stabilizer codes",
+      "role": "partial-result"
+    },
+    {
+      "citation": "J. Haah, Local stabilizer codes in three dimensions without string logical operators, Phys. Rev. A 83 (2011) 042330",
+      "arxiv": "1101.1962",
+      "arxiv_title": "Local stabilizer codes in three dimensions without string logical operators",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Bravyi, J. Haah, Quantum self-correction in the 3D cubic code model, Phys. Rev. Lett. 111 (2013) 200501",
+      "arxiv": "1112.3252",
+      "arxiv_title": "Analytic and numerical demonstration of quantum self-correction in the 3D Cubic Code",
+      "role": "partial-result"
+    },
+    {
+      "citation": "B. Yoshida, Feasibility of self-correcting quantum memory and thermal stability of topological order, Ann. Phys. 326 (2011) 2566",
+      "arxiv": "1103.1885",
+      "arxiv_title": "Feasibility of self-correcting quantum memory and thermal stability of topological order",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. 2D stabilizer Hamiltonians cannot be self-correcting (Bravyi–Terhal); translation- and scale-invariant 3D stabilizer codes face no-go results (Yoshida); Haah's cubic code shows partial self-correction with lifetime growing polynomially in L only up to a temperature-dependent size. Non-stabilizer, subsystem or long-range-assisted proposals remain inconclusive. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Energy-barrier arguments are necessary but not sufficient (entropic effects matter).",
+    "Most constructions with polynomial barriers in 3D have only logarithmic barriers."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "stabilizer formalism",
+    "Davies generators",
+    "Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-060",
+    "OU-QIC-061",
+    "OU-QIC-062",
+    "OU-QIC-016",
+    "OU-QIC-004",
+    "OU-QIC-020"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: thermal stability of topological quantum order in 3D matter; no direct bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Major open problem at the interface of quantum information and statistical physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

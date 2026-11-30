@@ -1,0 +1,84 @@
+{
+  "id": "OU-BHQI-090",
+  "title": "Reproduce Srednicki's area law for the entanglement entropy of a free scalar field",
+  "category": "BHQI",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce Srednicki's computation: discretize a free massless scalar field in three spatial dimensions on a radial lattice with spacing $a$ (partial-wave decomposition), trace out the field outside a sphere of radius $R$, compute the entanglement entropy from the Gaussian reduced state, and show $S\\approx\\kappa\\,(R/a)^2$ with $\\kappa\\approx0.30$. Extend to massive fields and extract the subleading logarithmic term.",
+    "formal": "For $H=\\frac12\\sum_{l,m}\\sum_{j}[\\pi_{lm,j}^2+(j+\\frac12)^2(\\frac{\\phi_{lm,j}}{j}-\\frac{\\phi_{lm,j+1}}{j+1})^2+\\frac{l(l+1)}{j^2}\\phi_{lm,j}^2]$ with $N$ sites, compute $S(n)=\\sum_l(2l+1)S_l(n)$ for a sphere of $n$ sites from the symplectic eigenvalues of the reduced covariance matrices, fit $S=\\kappa n^2+\\gamma\\log n+c$, and report $\\kappa$, $\\gamma$ with errors from varying $N$ and the $l$ cutoff."
+  },
+  "definitions": [
+    "Gaussian state entropy from symplectic eigenvalues."
+  ],
+  "assumptions": [
+    "Free scalar; lattice regularization; $N\\gg n$."
+  ],
+  "physical_interpretation": "The basic computation showing that entanglement entropy across a surface scales with its area, like black-hole entropy.",
+  "references": [
+    {
+      "citation": "M. Srednicki, Entropy and area, Phys. Rev. Lett. 71 (1993) 666",
+      "arxiv": "hep-th/9303048",
+      "role": "original",
+      "arxiv_title": "Entropy and Area"
+    },
+    {
+      "citation": "L. Bombelli, R. K. Koul, J. Lee, R. D. Sorkin, Quantum source of entropy for black holes, Phys. Rev. D 34 (1986) 373",
+      "doi": "10.1103/PhysRevD.34.373",
+      "role": "original"
+    },
+    {
+      "citation": "S. N. Solodukhin, Entanglement entropy of black holes, Living Rev. Rel. 14 (2011) 8",
+      "arxiv": "1104.3712",
+      "role": "review",
+      "arxiv_title": "Entanglement entropy of black holes"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerical result; reproduction with error analysis is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Original value $\\kappa\\approx0.30$; the logarithmic coefficient for a sphere is known analytically ($-1/90$ for a conformally coupled scalar), though lattice extraction is delicate."
+  ],
+  "known_limitations": [
+    "Numerical evidence is never a proof; lattice coefficient $\\kappa$ is non-universal."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code with convergence in $N$ and $l_{\\max}$; tier 3."
+  },
+  "tools": [
+    "NumPy/SciPy",
+    "Gaussian state methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-089"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect benchmark of entanglement-area scaling.",
+  "points": {
+    "value": 60,
+    "rationale": "Standard numerical reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

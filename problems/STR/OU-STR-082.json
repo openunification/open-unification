@@ -1,0 +1,88 @@
+{
+  "id": "OU-STR-082",
+  "title": "Equivalence of pure spinor and RNS superstring amplitudes at all loops",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The pure spinor formalism gives manifestly super-Poincaré covariant superstring amplitudes and has been used for multi-loop computations. Prove that its multi-loop amplitudes (with a consistently regularized composite $b$-ghost and pure spinor measure) agree with RNS amplitudes defined on supermoduli space to all genera, or identify discrepancies.",
+    "formal": "Show that for each $g$ and each set of massless vertex operators, the non-minimal pure spinor amplitude $\\mathcal{A}_g^{\\rm PS}$ (with the Berkovits–Nekrasov regulator) equals $\\mathcal{A}_g^{\\rm RNS}$ computed by integration over $\\mathfrak{M}_g$ (supermoduli space), including normalization."
+  },
+  "definitions": [
+    "Pure spinor: $\\lambda^\\alpha$ with $\\lambda\\gamma^m\\lambda=0$; non-minimal formalism; composite $b$-ghost."
+  ],
+  "assumptions": [
+    "Flat ten-dimensional background; type II or heterotic."
+  ],
+  "physical_interpretation": "A covariant, proven-equivalent formalism would make higher-loop superstring computations and Ramond-sector backgrounds (e.g. AdS) more accessible.",
+  "references": [
+    {
+      "citation": "N. Berkovits, Super-Poincaré covariant quantization of the superstring, JHEP 04 (2000) 018",
+      "arxiv": "hep-th/0001035",
+      "role": "original",
+      "arxiv_title": "Super-Poincare Covariant Quantization of the Superstring"
+    },
+    {
+      "citation": "N. Berkovits, N. Nekrasov, Multiloop superstring amplitudes from non-minimal pure spinor formalism, JHEP 12 (2006) 029",
+      "arxiv": "hep-th/0609012",
+      "role": "partial-result",
+      "arxiv_title": "Multiloop Superstring Amplitudes from Non-Minimal Pure Spinor Formalism"
+    },
+    {
+      "citation": "H. Gomez, C. R. Mafra, The closed-string 3-loop amplitude and S-duality, JHEP 10 (2013) 217",
+      "arxiv": "1308.6567",
+      "role": "partial-result",
+      "arxiv_title": "The closed-string 3-loop amplitude and S-duality"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Equivalence at tree level and agreement of low-energy limits at one and two loops are established; the three-loop low-energy limit matches S-duality predictions. A general all-genus equivalence proof and regularization beyond a few loops are open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Tree-level equivalence; two-loop agreement with RNS low-energy limit.",
+    "Three-loop $D^6R^4$ coefficient consistent with S-duality (Gomez–Mafra)."
+  ],
+  "known_limitations": [
+    "Regularization of the $b$-ghost at higher loops is subtle."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof reviewed by experts."
+  },
+  "tools": [
+    "pure spinor formalism",
+    "superspace",
+    "Riemann surfaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-081",
+    "OU-STR-004",
+    "OU-STR-108"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise foundational question about a widely used covariant formalism."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

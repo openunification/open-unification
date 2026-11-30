@@ -1,0 +1,84 @@
+{
+  "id": "OU-STAT-053",
+  "title": "Long-time fate of periodically driven interacting many-body systems",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Generic periodically driven (Floquet) interacting systems are expected to absorb energy and heat up to infinite temperature, but at high driving frequency heating is exponentially slow (prethermalization). Determine sharply when infinite-temperature heating is inevitable, establish optimal bounds on heating rates, and decide whether non-heating phases (e.g. Floquet MBL, discrete time crystals) are stable.",
+    "formal": "For $H(t)=H_0+V(t)$ with period $T=2\\pi/\\omega$ and local terms of norm $\\le J$, prove that the energy absorption rate obeys $\\Gamma\\le C e^{-c\\,\\omega/J}$ with optimal $c$, and determine whether for generic local $H(t)$ in $d\\ge1$ every local observable relaxes to its infinite-temperature value as $t\\to\\infty$."
+  },
+  "definitions": [
+    "Floquet prethermalization: long-lived quasi-steady state described by an effective static Hamiltonian."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Relevant to Floquet engineering in cold atoms and to stability of time-crystalline order.",
+  "references": [
+    {
+      "citation": "D. A. Abanin, W. De Roeck, W. W. Ho and F. Huveneers, Effective Hamiltonians, prethermalization, and slow energy absorption in periodically driven many-body systems, Phys. Rev. B 95 (2017) 014112",
+      "arxiv": "1510.03405",
+      "arxiv_title": "Effective Hamiltonians, prethermalization and slow energy absorption in periodically driven many-body systems",
+      "role": "partial-result"
+    },
+    {
+      "citation": "L. D'Alessio and M. Rigol, Long-time behavior of isolated periodically driven interacting lattice systems, Phys. Rev. X 4 (2014) 041048",
+      "arxiv": "1402.5141",
+      "arxiv_title": "Long-time behavior of periodically driven isolated interacting lattice systems",
+      "role": "original"
+    },
+    {
+      "citation": "A. Lazarides, A. Das and R. Moessner, Equilibrium states of generic quantum systems subject to periodic driving, Phys. Rev. E 90 (2014) 012110",
+      "arxiv": "1401.0164",
+      "arxiv_title": "Periodic thermodynamics of isolated systems",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: rigorous exponential-in-frequency bounds on heating exist; the eventual fate and the stability of non-heating phases depend on unresolved questions such as MBL stability."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous prethermalization bounds."
+  ],
+  "known_limitations": [
+    "Fate of Floquet MBL inherits the uncertainties of static MBL."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Magnus/van Vleck expansions",
+    "Lieb–Robinson bounds",
+    "numerics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-060",
+    "OU-CMT-063"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental interactions.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-defined subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

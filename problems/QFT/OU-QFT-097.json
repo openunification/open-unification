@@ -1,0 +1,75 @@
+{
+  "id": "OU-QFT-097",
+  "title": "Benchmark: Wilson–Fisher fixed point and critical exponents of the O(N) model to leading order in ε",
+  "category": "QFT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce, from the one-loop beta function of O(N)-symmetric φ⁴ theory in d = 4 − ε dimensions, the Wilson–Fisher fixed point and the leading-order critical exponents ν and η and γ.",
+    "formal": "With $V=\\frac{\\lambda}{4!}(\\phi\\cdot\\phi)^2$ and $\\beta(\\lambda)=-\\epsilon\\lambda+\\frac{N+8}{48\\pi^2}\\lambda^2+O(\\lambda^3)$: $\\lambda_*=\\frac{48\\pi^2\\epsilon}{N+8}$, $\\frac1\\nu=2-\\frac{N+2}{N+8}\\epsilon+O(\\epsilon^2)$, $\\gamma=1+\\frac{N+2}{2(N+8)}\\epsilon+O(\\epsilon^2)$, $\\eta=\\frac{N+2}{2(N+8)^2}\\epsilon^2+O(\\epsilon^3)$."
+  },
+  "definitions": [
+    "Wilson–Fisher fixed point: the non-trivial zero of the beta function for 0 < ε ≪ 1."
+  ],
+  "assumptions": [
+    "Minimal subtraction; one-loop (two-loop for η) computation."
+  ],
+  "physical_interpretation": "The first quantitative derivation of non-mean-field critical exponents, establishing the renormalization-group explanation of universality.",
+  "references": [
+    {
+      "citation": "K. G. Wilson and M. E. Fisher, Critical exponents in 3.99 dimensions, Phys. Rev. Lett. 28 (1972) 240",
+      "doi": "10.1103/PhysRevLett.28.240",
+      "role": "original"
+    },
+    {
+      "citation": "S. Rychkov and Z. M. Tan, The ε-expansion from conformal field theory, J. Phys. A 48 (2015) 29FT01",
+      "arxiv": "1505.00963",
+      "role": "background",
+      "arxiv_title": "The Epsilon-Expansion from Conformal Field Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rychkov–Tan derive the leading anomalous dimensions from conformal symmetry and equations of motion alone, an alternative route to check."
+  ],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation printing explicit checks against the stated established values."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-060",
+    "OU-QFT-025"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: canonical RG benchmark.",
+  "points": {
+    "value": 8,
+    "rationale": "Low E range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

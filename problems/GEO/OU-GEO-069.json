@@ -1,0 +1,85 @@
+{
+  "id": "OU-GEO-069",
+  "title": "Reconstruction conjecture: every modular tensor category arises from a rational vertex operator algebra",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Moore and Seiberg showed that rational conformal field theories give modular tensor categories, and Huang proved that representation categories of suitable rational C_2-cofinite VOAs are modular. The converse—that every (unitary) modular tensor category is the representation category of some rational (unitary) vertex operator algebra or conformal net, equivalently that every 2+1D topological order has a gapless chiral edge described by a rational CFT—is open. Prove or disprove it, in particular for categories from exotic subfactors such as the Drinfeld centre of the Haagerup category.",
+    "formal": "For every modular tensor category $\\mathcal{C}$, does there exist a simple, rational, $C_2$-cofinite, self-contragredient VOA $V$ of CFT type with $\\mathrm{Rep}(V)\\simeq\\mathcal{C}$ as modular tensor categories (possibly with a prescribed central charge $c\\equiv c_{top}\\pmod 8$)? Unitary version: with $V$ unitary or a completely rational conformal net $\\mathcal{A}$ with $\\mathrm{Rep}(\\mathcal{A})\\simeq\\mathcal{C}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Equivalent physically to the existence of a chiral edge conformal field theory for every bosonic 2+1D topological order; tests whether all TQFTs come from Chern–Simons-like constructions.",
+  "references": [
+    {
+      "citation": "G. Moore and N. Seiberg, Classical and quantum conformal field theory, Commun. Math. Phys. 123, 177 (1989)",
+      "doi": "10.1007/BF01238857",
+      "role": "original"
+    },
+    {
+      "citation": "D. E. Evans and T. Gannon, The exoticness and realisability of twisted Haagerup–Izumi modular data, Commun. Math. Phys. 307, 463 (2011)",
+      "arxiv": "1006.1326",
+      "role": "partial-result",
+      "arxiv_title": "The exoticness and realisability of twisted Haagerup-Izumi modular data"
+    },
+    {
+      "citation": "E. Rowell, R. Stong and Z. Wang, On classification of modular tensor categories, Commun. Math. Phys. 292, 343 (2009)",
+      "arxiv": "0712.1377",
+      "role": "partial-result",
+      "arxiv_title": "On classification of modular tensor categories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Established for pointed categories, many quantum-group categories and their cosets/orbifolds; the Haagerup-type examples remain the key test cases (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Realizations for all modular categories of low rank that have been classified (as of the curator's knowledge)."
+  ],
+  "known_limitations": [
+    "No general construction method; exotic examples resist coset and orbifold techniques."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "vertex operator algebras",
+    "conformal nets",
+    "subfactors",
+    "fusion categories"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-089",
+    "OU-GEO-066",
+    "OU-GEO-070",
+    "OU-QFT-042"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Bears on the classification of topological phases and of 2D conformal field theories used in string theory; indirect.",
+  "points": {
+    "value": 800,
+    "rationale": "Foundational, well-recognized conjecture in mathematical CFT."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

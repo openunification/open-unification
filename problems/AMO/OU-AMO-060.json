@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-060",
+  "title": "Equilibrium Z₂ spin liquid in Rydberg blockade models on the ruby and kagome lattices",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the ground state of the Rydberg blockade Hamiltonian on the ruby (links of kagome) lattice hosts an equilibrium Z₂ topological spin liquid in some parameter region, and distinguish the equilibrium phase from the dynamically prepared quasi-adiabatic state in which topological string-order signatures were observed.",
+    "formal": "For $H = \\frac\\Omega2\\sum_i\\sigma^x_i - \\Delta\\sum_i n_i + \\sum_{i<j}V(|\\mathbf r_i-\\mathbf r_j|)n_in_j$ on the ruby lattice, establish (e.g. via topological entanglement entropy $\\gamma = \\ln 2$ and fourfold torus degeneracy) whether a $\\mathbb Z_2$ phase exists in the thermodynamic limit."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would realize a toric-code topological order with programmable atoms.",
+  "references": [
+    {
+      "citation": "R. Verresen, M. D. Lukin, A. Vishwanath, Prediction of toric code topological order from Rydberg blockade, Phys. Rev. X 11, 031005 (2021)",
+      "arxiv": "2011.12310",
+      "role": "original",
+      "arxiv_title": "Prediction of Toric Code Topological Order from Rydberg Blockade"
+    },
+    {
+      "citation": "G. Semeghini et al., Probing topological spin liquids on a programmable quantum simulator, Science 374, 1242 (2021)",
+      "arxiv": "2104.04119",
+      "role": "partial-result",
+      "arxiv_title": "Probing Topological Spin Liquids on a Programmable Quantum Simulator"
+    },
+    {
+      "citation": "R. Samajdar, W. W. Ho, H. Pichler, M. D. Lukin, S. Sachdev, Quantum phases of Rydberg atoms on a kagome lattice, Proc. Natl. Acad. Sci. 118, e2015785118 (2021)",
+      "arxiv": "2011.12295",
+      "role": "partial-result",
+      "arxiv_title": "Quantum phases of Rydberg atoms on a kagome lattice"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. DMRG on cylinders gives evidence for a spin liquid in the PXP limit, but the full van der Waals model and the nature of the experimental state are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "DMRG",
+    "quantum Monte Carlo",
+    "Rydberg arrays"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-061",
+    "OU-CMT-064"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: topological order is relevant to emergent gauge fields, conceptually but not directly related to fundamental gauge theories.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

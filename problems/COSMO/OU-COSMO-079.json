@@ -1,0 +1,88 @@
+{
+  "id": "OU-COSMO-079",
+  "title": "Formalize the slow-roll predictions n_s and r for monomial inflaton potentials",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the leading-order slow-roll algebra for V ∝ φ^p: with ε = (M²/2)(V'/V)² and η = M²V''/V (M the reduced Planck mass), and the field value N e-folds before the end of inflation approximated by φ² = 2pN M², one obtains ε = p/(4N), η = (p−1)/(2N), n_s − 1 = 2η − 6ε = −(p+2)/(2N) and r = 16ε = 4p/N.",
+    "formal": "For $V(\\phi)=\\lambda\\phi^p$ with $p>0$ and $\\phi>0$, define $\\epsilon(\\phi)=\\frac{M^2}{2}(V'/V)^2$ and $\\eta(\\phi)=M^2V''/V$. Prove $\\epsilon=\\frac{p^2M^2}{2\\phi^2}$, $\\eta=\\frac{p(p-1)M^2}{\\phi^2}$, and with $\\phi^2=2pNM^2$: $2\\eta-6\\epsilon=-\\frac{p+2}{2N}$ and $16\\epsilon=\\frac{4p}{N}$."
+  },
+  "definitions": [
+    "Slow-roll parameters in terms of the potential."
+  ],
+  "assumptions": [
+    "Leading order in slow roll; approximation $\\phi_{\\rm end}\\ll\\phi_N$."
+  ],
+  "physical_interpretation": "Gives the familiar predictions (e.g. $r=8/N$ for $m^2\\phi^2$) that Planck and BICEP/Keck now exclude for $p\\ge2$.",
+  "references": [
+    {
+      "citation": "D. Baumann, TASI lectures on inflation (2009)",
+      "arxiv": "0907.5424",
+      "role": "background",
+      "arxiv_title": "TASI Lectures on Inflation"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. X. Constraints on inflation, Astron. Astrophys. 641 (2020) A10",
+      "arxiv": "1807.06211",
+      "role": "background",
+      "arxiv_title": "Planck 2018 results. X. Constraints on inflation"
+    },
+    {
+      "citation": "D. H. Lyth, A. Riotto, Particle physics models of inflation and the cosmological density perturbation, Phys. Rept. 314 (1999) 1",
+      "arxiv": "hep-ph/9807278",
+      "role": "review",
+      "arxiv_title": "Particle Physics Models of Inflation and the Cosmological Density Perturbation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact e-fold count $N=\\frac{\\phi^2-\\phi_{\\rm end}^2}{2pM^2}$."
+  ],
+  "known_limitations": [
+    "Leading-order slow roll only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof (real-power derivatives and field algebra); SymPy cross-check."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-018",
+    "OU-COSMO-080",
+    "OU-COSMO-089"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Infrastructure: formalized cosmology results support verification of more advanced claims. It has no direct bearing on unification.",
+  "points": {
+    "value": 30,
+    "rationale": "Formalization of an established textbook result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

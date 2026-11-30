@@ -1,0 +1,75 @@
+{
+  "id": "OU-QF-051",
+  "title": "Anomalous weak values are proofs of contextuality (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Pusey's theorem: in a scenario with preselection, a weak measurement of a projector and postselection, if the real part of the weak value lies outside $[0,1]$ then the operational statistics (in the weak-coupling limit) cannot be reproduced by any preparation- and measurement-noncontextual ontological model, under stated operational assumptions.",
+    "formal": "For pre-selected $\\psi$, post-selected $\\phi$ with $\\langle\\phi,\\psi\\rangle\\neq0$ and projector $P$, with weak value $P_w=\\langle\\phi,P\\psi\\rangle/\\langle\\phi,\\psi\\rangle$: if $\\mathrm{Re}\\,P_w\\notin[0,1]$ then no generalized-noncontextual model reproduces the weak-measurement statistics to first order in the coupling, in the scenario defined by Pusey."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Connects the debated anomalous weak values to a precise notion of nonclassicality.",
+  "references": [
+    {
+      "citation": "M. F. Pusey, Anomalous weak values are proofs of contextuality, Phys. Rev. Lett. 113 (2014) 200401",
+      "arxiv": "1409.1535",
+      "role": "original",
+      "arxiv_title": "Anomalous Weak Values Are Proofs of Contextuality"
+    },
+    {
+      "citation": "Y. Aharonov, D. Z. Albert, L. Vaidman, How the result of a measurement of a component of the spin of a spin-1/2 particle can turn out to be 100, Phys. Rev. Lett. 60 (1988) 1351",
+      "doi": "10.1103/PhysRevLett.60.1351",
+      "role": "background"
+    },
+    {
+      "citation": "R. W. Spekkens, Contextuality for preparations, transformations, and unsharp measurements, Phys. Rev. A 71 (2005) 052108",
+      "arxiv": "quant-ph/0406166",
+      "role": "original",
+      "arxiv_title": "Contextuality for preparations, transformations, and unsharp measurements"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "ontological models framework"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-050"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 60,
+    "rationale": "Requires formal definitions of ontological models."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

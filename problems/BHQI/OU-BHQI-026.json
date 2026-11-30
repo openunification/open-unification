@@ -1,0 +1,97 @@
+{
+  "id": "OU-BHQI-026",
+  "title": "Reconciling the island picture with the holography of information in theories with long-range gravity",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "In gravity with a long-range (massless) graviton, the Gauss law ties the energy of a state to boundary data, and Laddha, Prabhu, Raju and Shrivastava argued that, as a result, all information about a state on a Cauchy slice is already available near its boundary (at null infinity in asymptotically flat space). Island computations, by contrast, are usually performed with a non-gravitating bath, in which radiation is a separate tensor factor. Determine whether a consistent notion of an entanglement island and of the fine-grained entropy of radiation exists when the radiation region itself gravitates and no tensor factorization between interior and radiation is available, and how the Page curve should be defined in that setting.",
+    "formal": "Construct, for asymptotically flat gravity coupled to matter in $d=4$, an algebra $\\mathcal A_R$ of observables accessible in a far region $R$ (or near $\\mathscr I^+$) and a state-dependent entropy $S(\\rho|_{\\mathcal A_R})$ such that (i) $S$ is well defined despite the gravitational constraints, (ii) for an evaporating black hole $S$ follows a Page curve, and (iii) it agrees with $\\min\\,\\mathrm{ext}_I\\,[\\mathrm{Area}(\\partial I)/4G\\hbar+S_{\\rm bulk}(R\\cup I)]$ when gravity in $R$ is switched off; or show that no such construction exists."
+  },
+  "definitions": [
+    "Holography of information: the claim that in gravity, information in the bulk of a Cauchy slice is encoded in observables near its asymptotic boundary.",
+    "Island: a region $I$, disconnected from the radiation region $R$, whose interior degrees of freedom are counted in the entropy of $R$ in the quantum extremal surface prescription."
+  ],
+  "assumptions": [
+    "Perturbative quantum gravity around asymptotically flat backgrounds; long-range gravitational constraints imposed."
+  ],
+  "physical_interpretation": "Clarifies whether islands are a property of gravity itself or an artefact of coupling a gravitating region to a non-gravitating bath, and what the Page curve means when the radiation is gravitationally dressed.",
+  "references": [
+    {
+      "citation": "A. Laddha, S. G. Prabhu, S. Raju, P. Shrivastava, The Holographic Nature of Null Infinity, SciPost Phys. 10 (2021) 041",
+      "arxiv": "2002.02448",
+      "role": "original",
+      "arxiv_title": "The Holographic Nature of Null Infinity"
+    },
+    {
+      "citation": "S. Raju, Lessons from the information paradox, Phys. Rept. 943 (2022) 1",
+      "arxiv": "2012.05770",
+      "role": "review",
+      "arxiv_title": "Lessons from the Information Paradox"
+    },
+    {
+      "citation": "H. Geng, A. Karch, Massive islands, JHEP 09 (2020) 121",
+      "arxiv": "2006.02438",
+      "role": "partial-result",
+      "arxiv_title": "Massive Islands"
+    },
+    {
+      "citation": "A. Almheiri, T. Hartman, J. Maldacena, E. Shaghoulian, A. Tajdini, The entropy of Hawking radiation, Rev. Mod. Phys. 93 (2021) 035002",
+      "arxiv": "2006.06872",
+      "role": "review",
+      "arxiv_title": "The entropy of Hawking radiation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open and actively debated. Islands are well understood with non-gravitating baths; whether and how they survive when the bath gravitates (in particular with a massless graviton) is contested. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Argument that boundary observables in gravity determine bulk states (holography of information) in perturbation theory.",
+    "Observation that islands in AdS setups require a transparent coupling to a bath, which gives the graviton a small mass (Geng–Karch)."
+  ],
+  "known_limitations": [
+    "The papers disagree on what counts as the relevant entropy; the problem requires agreeing on the observable algebra first.",
+    "Perturbative arguments may not capture non-perturbative effects that the island formula encodes."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic construction or no-go theorem with explicit assumptions about the observable algebra and constraints, reviewed by experts."
+  },
+  "tools": [
+    "perturbative quantum gravity",
+    "algebraic QFT",
+    "quantum extremal surfaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-002",
+    "OU-BHQI-001",
+    "OU-BHQI-003"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Bears directly on whether information recovery in gravitational systems is a universal property of quantum gravity or depends on auxiliary non-gravitating systems.",
+  "points": {
+    "value": 800,
+    "rationale": "Sharply posed conceptual subproblem of the information problem with active disagreement."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

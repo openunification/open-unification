@@ -1,0 +1,78 @@
+{
+  "id": "OU-GAUGE-084",
+  "title": "Benchmark: Lüscher term and Arvis potential of the Nambu–Goto string",
+  "category": "GAUGE",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: verify that the ground-state energy of a Nambu–Goto string with fixed (Dirichlet) ends at separation r in D dimensions, E₀(r) = σr √(1 − π(D−2)/(12σr²)) (Arvis), expands at large r as σr − π(D−2)/(24r) − (π(D−2))²/(1152 σ r³) + O(r⁻⁵), reproducing the universal Lüscher term, and compare the leading correction with lattice static potentials in D = 4.",
+    "formal": "Show $\\sigma r\\sqrt{1-\\frac{\\pi(D-2)}{12\\sigma r^2}}=\\sigma r-\\frac{\\pi(D-2)}{24r}-\\frac{\\pi^2(D-2)^2}{1152\\,\\sigma r^3}+O(r^{-5})$ and evaluate the Lüscher coefficient $-\\pi/12$ for $D=4$."
+  },
+  "definitions": [
+    "Arvis potential: exact light-cone quantized ground-state energy of the open Nambu–Goto string."
+  ],
+  "assumptions": [
+    "Nambu–Goto string; the light-cone spectrum is used as an effective description outside D = 26."
+  ],
+  "physical_interpretation": "The Lüscher term is a universal prediction for confining flux tubes, confirmed by lattice gauge theory.",
+  "references": [
+    {
+      "citation": "J. F. Arvis, The exact q q̄ potential in Nambu string theory, Phys. Lett. B 127 (1983) 106",
+      "doi": "10.1016/0370-2693(83)91640-4",
+      "role": "original"
+    },
+    {
+      "citation": "M. Lüscher, K. Symanzik, P. Weisz, Anomalies of the free loop wave equation in the WKB approximation, Nucl. Phys. B 173 (1980) 365",
+      "doi": "10.1016/0550-3213(80)90009-7",
+      "role": "original"
+    },
+    {
+      "citation": "O. Aharony, Z. Komargodski, The effective theory of long strings, JHEP 05 (2013) 118",
+      "arxiv": "1302.6257",
+      "role": "review",
+      "arxiv_title": "The Effective Theory of Long Strings"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a benchmark, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation matching the stated established values within stated tolerances."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-036",
+    "OU-GAUGE-020"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark of the effective-string description of confinement; no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Short series expansion benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

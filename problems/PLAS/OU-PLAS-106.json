@@ -1,0 +1,79 @@
+{
+  "id": "OU-PLAS-106",
+  "title": "Formalize the test-particle DSA spectral index",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the elementary test-particle result that diffusive shock acceleration at a shock of compression ratio $r$ yields a momentum distribution $f(p)\\propto p^{-q}$ with $q=3r/(r-1)$, i.e. $N(E)\\propto E^{-(r+2)/(r-1)}$ for relativistic particles, and that $r=4$ gives $N\\propto E^{-2}$.",
+    "formal": "Given probability of return $P_{\\rm ret}=1-4u_2/v$ per cycle and mean fractional momentum gain $\\Delta p/p=\\frac{4}{3}(u_1-u_2)/v$ with $u_1/u_2=r$, prove $q=3r/(r-1)$ (as the limit of the discrete-cycle argument) and the algebraic identity $q-2=(r+2)/(r-1)$."
+  },
+  "definitions": [
+    "Compression ratio $r=u_1/u_2$.",
+    "Phase-space distribution $f(p)$; energy spectrum $N(E)\\propto p^2f$."
+  ],
+  "assumptions": [
+    "Test particles, isotropic scattering, $v\\gg u_1$."
+  ],
+  "physical_interpretation": "The universal $E^{-2}$ benchmark of shock acceleration.",
+  "references": [
+    {
+      "citation": "A. R. Bell, The acceleration of cosmic rays in shock fronts – I, Mon. Not. R. Astron. Soc. 182, 147 (1978)",
+      "doi": "10.1093/mnras/182.2.147",
+      "role": "original"
+    },
+    {
+      "citation": "L. O'C. Drury, An introduction to the theory of diffusive shock acceleration of energetic particles in tenuous plasmas, Rep. Prog. Phys. 46, 973 (1983)",
+      "doi": "10.1088/0034-4885/46/8/002",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bell's probabilistic derivation; Krymskii/Axford–Leer–Skadron/Blandford–Ostriker diffusion derivations."
+  ],
+  "known_limitations": [
+    "The physical step from cycle statistics to a power law involves a limit that should be stated precisely."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib (real analysis, limits)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-101",
+    "OU-PLAS-107",
+    "OU-PLAS-105"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: classical result; no bearing on unification.",
+  "points": {
+    "value": 35,
+    "rationale": "Good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

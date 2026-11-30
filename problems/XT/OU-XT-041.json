@@ -1,0 +1,99 @@
+{
+  "id": "OU-XT-041",
+  "title": "Formulation and tests of the equivalence principle for quantum systems",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "The Einstein equivalence principle is formulated for classical point particles and fields. Give a precise operational formulation for quantum systems — including particles in superpositions of internal energy states (where mass–energy equivalence implies superposed gravitational masses), delocalized wave packets, and superpositions of gravitational fields — that is (i) logically independent of a specific quantum-gravity theory, (ii) recovers the classical principle in the appropriate limit, and (iii) yields distinct testable predictions; and determine which existing experiments test which parts of it.",
+    "formal": "For a composite particle with internal Hamiltonian $H_{\\rm int}$ in a weak gravitational field, write the most general coupling $H=M_{\\rm rest}c^2+\\frac{p^2}{2M_i}+M_g\\,\\Phi(x)$ with operator-valued $M_i=m_i+H_{\\rm int}^{(i)}/c^2$ and $M_g=m_g+H_{\\rm int}^{(g)}/c^2$, and formulate the quantum equivalence principle as $[M_i,M_g]=0$ and $M_i=M_g=M_{\\rm rest}$ as operators; determine its relation to the universality of free fall, local position invariance and local Lorentz invariance for superpositions, and the bounds on $M_i-M_g$ from atom-interferometry tests."
+  },
+  "definitions": [
+    "Weak equivalence principle (universality of free fall); local position invariance; operator-valued mass."
+  ],
+  "assumptions": [
+    "Weak-field, slow-motion limit; internal dynamics treated quantum mechanically."
+  ],
+  "physical_interpretation": "The equivalence principle is the foundation of GR; its status for quantum superpositions is where the two theories meet experimentally.",
+  "references": [
+    {
+      "citation": "M. Zych, Č. Brukner, Quantum formulation of the Einstein equivalence principle, Nat. Phys. 14 (2018) 1027",
+      "arxiv": "1502.00971",
+      "role": "original",
+      "arxiv_title": "Quantum formulation of the Einstein Equivalence Principle"
+    },
+    {
+      "citation": "G. Rosi et al., Quantum test of the equivalence principle for atoms in superpositions of internal energy eigenstates, Nat. Commun. 8 (2017) 15529",
+      "arxiv": "1704.02296",
+      "role": "partial-result",
+      "arxiv_title": "Quantum test of the equivalence principle for atoms in superpositions of internal energy eigenstates"
+    },
+    {
+      "citation": "F. Giacomini, Č. Brukner, Einstein’s equivalence principle for superpositions of gravitational fields and quantum reference frames",
+      "arxiv": "2012.13754",
+      "role": "partial-result",
+      "arxiv_title": "Einstein's Equivalence principle for superpositions of gravitational fields and quantum reference frames"
+    },
+    {
+      "citation": "I. Pikovski, M. Zych, F. Costa, Č. Brukner, Universal decoherence due to gravitational time dilation, Nat. Phys. 11 (2015) 668",
+      "arxiv": "1311.1095",
+      "role": "background",
+      "arxiv_title": "Universal decoherence due to gravitational time dilation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several inequivalent quantum formulations exist; some aspects (superposition of internal energies) have been tested at modest precision; formulation for superposed gravitational fields relies on quantum reference frames and is not settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Operator-mass formulation and its relation to time dilation in superposition (Zych–Brukner).",
+    "First atom-interferometric tests with internal-state superpositions."
+  ],
+  "known_limitations": [
+    "Claims about decoherence from gravitational time dilation are debated (dependence on the reference frame of the observer)."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Written framework with explicit assumptions and stated experimental consequences; expert review."
+  },
+  "tools": [
+    "quantum mechanics in weak gravity",
+    "quantum reference frames",
+    "atom interferometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-042",
+    "OU-XT-043",
+    "OU-QF-010",
+    "OU-QG-042",
+    "OU-QG-039"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Clarifies which GR principles survive in quantum regimes, a precondition for any coherent quantum theory of gravity.",
+  "points": {
+    "value": 400,
+    "rationale": "Recognized foundational subproblem with experimental contact."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

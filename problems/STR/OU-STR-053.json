@@ -1,0 +1,82 @@
+{
+  "id": "OU-STR-053",
+  "title": "The tameness (o-minimality) conjecture for effective theories coupled to gravity",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Grimm conjectured that all effective field theories that can be coupled consistently to quantum gravity are 'tame': their couplings, as functions on field space and of the parameters, are definable in an o-minimal structure, implying strong finiteness properties (finitely many vacua, finitely many connected components of parameter space). Prove this for broad classes of string compactifications and determine the right o-minimal structure.",
+    "formal": "Show that for every effective theory in a class $\\mathcal{C}$ of string compactifications, the scalar potential, gauge kinetic functions and Kähler potential, restricted to the moduli space, are definable in $\\mathbb{R}_{\\rm an,exp}$ (or a specified o-minimal structure), uniformly in the discrete data."
+  },
+  "definitions": [
+    "O-minimal structure: a collection of subsets of $\\mathbb{R}^n$ closed under Boolean operations and projections, whose definable subsets of $\\mathbb{R}$ are finite unions of points and intervals.",
+    "$\\mathbb{R}_{\\rm an,exp}$: real field with restricted analytic functions and the exponential."
+  ],
+  "assumptions": [
+    "Effective theories derived from string compactifications with finite cutoff."
+  ],
+  "physical_interpretation": "Tameness would explain the finiteness of the landscape and forbid many pathological effective theories.",
+  "references": [
+    {
+      "citation": "T. W. Grimm, Taming the landscape of effective theories, JHEP 11 (2022) 003",
+      "arxiv": "2112.08383",
+      "role": "original",
+      "arxiv_title": "Taming the Landscape of Effective Theories"
+    },
+    {
+      "citation": "B. Bakker, T. W. Grimm, C. Schnell, J. Tsimerman, Finiteness for self-dual classes in integral variations of Hodge structure",
+      "arxiv": "2112.06995",
+      "role": "partial-result",
+      "arxiv_title": "Finiteness for self-dual classes in integral variations of Hodge structure"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Definability of period maps (Bakker–Klingler–Tsimerman) yields tameness of flux-vacuum loci in type IIB/F-theory; general effective theories remain conjectural (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Finiteness of self-dual flux vacua via o-minimality (Bakker–Grimm–Schnell–Tsimerman).",
+    "Tameness of period maps in Hodge theory."
+  ],
+  "known_limitations": [
+    "Perturbative and non-perturbative corrections beyond Hodge-theoretic data are not known to be definable."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical proof reviewed by experts in o-minimality and string compactification."
+  },
+  "tools": [
+    "o-minimal geometry",
+    "Hodge theory",
+    "string compactification"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-005",
+    "OU-STR-054"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise conjecture with partial mathematical proofs."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

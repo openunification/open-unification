@@ -1,0 +1,73 @@
+{
+  "id": "OU-QIC-127",
+  "title": "Formalize the Mandelstam–Tamm and Margolus–Levitin quantum speed limits",
+  "category": "QIC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Mandelstam–Tamm bound: the time for a pure state evolving under a time-independent Hamiltonian to reach an orthogonal state is at least pi hbar / (2 Delta E), and the Margolus–Levitin bound pi hbar / (2 (E - E_0)), with the general Bures-angle form for non-orthogonal targets.",
+    "formal": "For $|\\psi(t)\\rangle=e^{-iHt}|\\psi\\rangle$ ($\\hbar=1$), $\\arccos|\\langle\\psi|\\psi(t)\\rangle|\\le\\Delta E\\,t$, hence $t_\\perp\\ge\\frac{\\pi}{2\\Delta E}$; and $t_\\perp\\ge\\frac{\\pi}{2(\\langle H\\rangle-E_0)}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Fundamental bounds on the rate of quantum evolution, relevant to computation speed and metrology.",
+  "references": [
+    {
+      "citation": "S. Deffner, S. Campbell, Quantum speed limits: from Heisenberg's uncertainty principle to optimal quantum control, J. Phys. A 50 (2017) 453001",
+      "arxiv": "1705.08023",
+      "arxiv_title": "Quantum speed limits: from Heisenberg's uncertainty principle to optimal quantum control",
+      "role": "review"
+    },
+    {
+      "citation": "N. Margolus, L. B. Levitin, The maximum speed of dynamical evolution, Physica D 120 (1998) 188",
+      "arxiv": "quant-ph/9710043",
+      "arxiv_title": "The maximum speed of dynamical evolution",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (1945; 1998)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Mandelstam–Tamm is elementary given the spectral theorem in finite dimensions; Margolus–Levitin needs a trigonometric inequality; both are accessible Lean targets."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib, with the definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-126"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: formal verification; no bearing on unification.",
+  "points": {
+    "value": 40,
+    "rationale": "Accessible formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

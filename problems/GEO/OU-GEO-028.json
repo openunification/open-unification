@@ -1,0 +1,93 @@
+{
+  "id": "OU-GEO-028",
+  "title": "All-genus Gromov–Witten invariants of the quintic from the holomorphic anomaly equations",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the Gromov–Witten invariants of the quintic threefold in every genus. The BCOV holomorphic anomaly equations, finite generation by a ring of quasi-modular-type generators, and boundary conditions at the conifold (gap condition) and orbifold points fix the genus-g free energies only up to some genus (about 51 in the work of Huang–Klemm–Quackenbush); beyond that the number of unknown constants exceeds the available conditions. Find additional conditions or a different method that determines F_g for all g, and prove the resulting structure.",
+    "formal": "Let $F_g(t)$ be the genus-$g$ Gromov–Witten potential of the quintic. Prove that $F_g$ is given, after the mirror map, by a polynomial of bounded weight in the finitely many BCOV generators, satisfying the BCOV holomorphic anomaly equations and the conifold gap condition $F_g=\\frac{B_{2g}}{2g(2g-2)t_c^{2g-2}}+O(1)$, and give a procedure that fixes the holomorphic ambiguity for every $g$."
+  },
+  "definitions": [
+    "Holomorphic ambiguity: the part of $F_g$ not determined by the anomaly recursion, a rational function on the moduli space with poles bounded at special points.",
+    "Gap condition: absence of subleading singular terms at the conifold locus."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The F_g are higher-genus topological string amplitudes that compute gravitational F-terms ($R^2F^{2g-2}$ couplings) in four-dimensional N=2 compactifications of type II strings.",
+  "references": [
+    {
+      "citation": "M. Bershadsky, S. Cecotti, H. Ooguri and C. Vafa, Kodaira–Spencer theory of gravity and exact results for quantum string amplitudes, Commun. Math. Phys. 165, 311 (1994)",
+      "arxiv": "hep-th/9309140",
+      "role": "original",
+      "arxiv_title": "Kodaira-Spencer Theory of Gravity and Exact Results for Quantum String Amplitudes"
+    },
+    {
+      "citation": "M.-x. Huang, A. Klemm and S. Quackenbush, Topological string theory on compact Calabi–Yau: modularity and boundary conditions, Lect. Notes Phys. 757, 45 (2009)",
+      "arxiv": "hep-th/0612125",
+      "role": "partial-result",
+      "arxiv_title": "Topological String Theory on Compact Calabi-Yau: Modularity and Boundary Conditions"
+    },
+    {
+      "citation": "S. Guo, F. Janda and Y. Ruan, Structure of higher genus Gromov–Witten invariants of quintic 3-folds (2018)",
+      "arxiv": "1812.11908",
+      "role": "partial-result",
+      "arxiv_title": "Structure of Higher Genus Gromov-Witten Invariants of Quintic 3-folds"
+    },
+    {
+      "citation": "H.-L. Chang, S. Guo and J. Li, BCOV's Feynman rule of quintic 3-folds (2018)",
+      "arxiv": "1810.00394",
+      "role": "partial-result",
+      "arxiv_title": "BCOV's Feynman rule of quintic $3$-folds"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially resolved. The finite-generation property and the BCOV holomorphic anomaly equations for the quintic have been proved (Guo–Janda–Ruan; Chang–Guo–Li and coworkers); boundary conditions are not known to fix all ambiguities in every genus (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Genus one: Zinger proved the BCOV genus-one prediction.",
+    "Physics computations fix F_g up to about genus 51 using gap and regularity conditions."
+  ],
+  "known_limitations": [
+    "The number of unknowns in the holomorphic ambiguity grows faster than the number of known boundary conditions."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "holomorphic anomaly equations",
+    "quasimap theory",
+    "mixed-spin-P fields",
+    "modular forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-026",
+    "OU-GEO-018"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Higher-genus topological string amplitudes are protected quantities in string compactifications; complete knowledge would sharpen non-perturbative tests of string theory but is not itself a unification step.",
+  "points": {
+    "value": 800,
+    "rationale": "Long-standing, sharply posed problem with major recent partial proofs."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

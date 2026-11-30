@@ -1,0 +1,97 @@
+{
+  "id": "OU-QF-093",
+  "title": "Minimal assumptions for ψ-ontology theorems",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "The Pusey–Barrett–Rudolph theorem shows that, within the ontological-models framework, the quantum state is ontic if independently prepared systems have independent ontic states (preparation independence). Without such an assumption ψ-epistemic models exist in every finite dimension (Lewis–Jennings–Barrett–Rudolph; Aaronson et al.). Other ψ-ontology results use different auxiliary assumptions (Hardy's restricted ontic indifference; Colbeck–Renner's free choice). Open: identify the weakest physically motivated assumptions that imply ψ-ontology, establish implication relations between them, and give noise-robust versions.",
+    "formal": "Within the ontological-models framework, find an assumption $\\mathcal A$ strictly weaker than preparation independence (in the sense that there are models satisfying $\\mathcal A$ but not preparation independence) such that every model satisfying $\\mathcal A$ and reproducing quantum statistics is ψ-ontic; and map the implication order among preparation independence, restricted ontic indifference and the Colbeck–Renner assumptions."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines what one must assume to conclude that the wave function is physically real.",
+  "references": [
+    {
+      "citation": "M. F. Pusey, J. Barrett, T. Rudolph, On the reality of the quantum state, Nat. Phys. 8 (2012) 475",
+      "arxiv": "1111.3328",
+      "role": "original",
+      "arxiv_title": "On the reality of the quantum state"
+    },
+    {
+      "citation": "P. G. Lewis, D. Jennings, J. Barrett, T. Rudolph, Distinct quantum states can be compatible with a single state of reality, Phys. Rev. Lett. 109 (2012) 150404",
+      "arxiv": "1201.6554",
+      "role": "partial-result",
+      "arxiv_title": "Distinct Quantum States Can Be Compatible with a Single State of Reality"
+    },
+    {
+      "citation": "L. Hardy, Are quantum states real?, Int. J. Mod. Phys. B 27 (2013) 1345012",
+      "arxiv": "1205.1439",
+      "role": "partial-result",
+      "arxiv_title": "Are quantum states real?"
+    },
+    {
+      "citation": "R. Colbeck, R. Renner, Is a system's wave function in one-to-one correspondence with its elements of reality?, Phys. Rev. Lett. 108 (2012) 150402",
+      "arxiv": "1111.6597",
+      "role": "partial-result",
+      "arxiv_title": "Is a system's wave function in one-to-one correspondence with its elements of reality?"
+    },
+    {
+      "citation": "S. Aaronson, A. Bouland, L. Chua, G. Lowther, ψ-epistemic theories: the role of symmetry, Phys. Rev. A 88 (2013) 032111",
+      "arxiv": "1303.2834",
+      "role": "partial-result",
+      "arxiv_title": "Psi-Epistemic Theories: The Role of Symmetry"
+    },
+    {
+      "citation": "M. S. Leifer, Is the quantum state real? An extended review of ψ-ontology theorems, Quanta 3 (2014) 67",
+      "arxiv": "1409.1570",
+      "role": "review",
+      "arxiv_title": "Is the quantum state real? An extended review of $ψ$-ontology theorems"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: several theorems with distinct assumptions; minimal assumptions not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "ontological models framework",
+    "measure theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-008",
+    "OU-QF-094",
+    "OU-QF-061",
+    "OU-QF-068"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Concerns the reality of the quantum state, relevant to interpreting the wave function of the universe; no unification claim.",
+  "points": {
+    "value": 550,
+    "rationale": "Precise conceptual-mathematical subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

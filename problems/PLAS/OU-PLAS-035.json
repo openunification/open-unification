@@ -1,0 +1,79 @@
+{
+  "id": "OU-PLAS-035",
+  "title": "Formalize the statement of nonlinear Landau damping (Mouhot–Villani)",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize, at the level of a precise statement in a proof assistant, the Mouhot–Villani theorem: small analytic or Gevrey perturbations of Penrose-stable homogeneous equilibria of Vlasov–Poisson on the torus converge weakly to a spatially homogeneous state and the force field decays exponentially (or Gevrey-fast).",
+    "formal": "State: for $f^0$ Penrose stable and analytic, there is $\\varepsilon_0>0$ such that $\\|f_i-f^0\\|_{\\mathcal A}<\\varepsilon_0$ implies $\\|E(t)\\|\\le Ce^{-\\lambda|t|}$ and $f(t,x+vt,v)\\to f_\\pm(v)$ as $t\\to\\pm\\infty$."
+  },
+  "definitions": [
+    "Analytic norms on $\\mathbb T^d\\times\\mathbb R^d$; Penrose stability criterion."
+  ],
+  "assumptions": [
+    "Periodic spatial domain; interaction no more singular than Coulomb."
+  ],
+  "physical_interpretation": "Rigorous foundation for collisionless damping of plasma waves.",
+  "references": [
+    {
+      "citation": "C. Mouhot, C. Villani, On Landau damping, Acta Math. 207, 29 (2011)",
+      "arxiv": "0904.2760",
+      "role": "original",
+      "arxiv_title": "On Landau damping"
+    },
+    {
+      "citation": "J. Bedrossian, N. Masmoudi, C. Mouhot, Landau damping: paraproducts and Gevrey regularity, Ann. PDE 2, 4 (2016)",
+      "arxiv": "1311.2870",
+      "role": "background",
+      "arxiv_title": "Landau damping: paraproducts and Gevrey regularity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Mouhot–Villani 2011, Fields Medal 2010 citation)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear Landau damping statement as a first milestone."
+  ],
+  "known_limitations": [
+    "Full proof formalization is far beyond current libraries; the task targets the statement and the linear result."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-030",
+    "OU-PLAS-037"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of a classical-physics theorem; no bearing on unification.",
+  "points": {
+    "value": 90,
+    "rationale": "Statement-level formalization of a deep theorem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "OU-CMT-097",
+  "title": "Benchmark: Luttinger parameter of the XXZ chain",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Bethe-ansatz Luttinger parameter of the spin-1/2 XXZ chain, $K=\\frac{\\pi}{2(\\pi-\\arccos\\Delta)}$ for $-1<\\Delta\\le1$, from numerically computed correlation functions or finite-size spectra.",
+    "formal": "For $H=J\\sum_i(S^x_iS^x_{i+1}+S^y_iS^y_{i+1}+\\Delta S^z_iS^z_{i+1})$, extract $K$ from the static structure factor slope or from finite-size energies (compressibility and spin stiffness) for $\\Delta\\in\\{-0.5,0,0.5\\}$, and compare with the formula (with $K=1$ at $\\Delta=0$ in this convention)."
+  },
+  "definitions": [
+    "Luttinger parameter: dimensionless coupling controlling power-law correlations in a Luttinger liquid."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "Benchmark of Luttinger-liquid theory, the universal description of 1D gapless systems.",
+  "references": [
+    {
+      "citation": "F. D. M. Haldane, General relation of correlation exponents and spectral properties of one-dimensional Fermi systems: application to the anisotropic S=1/2 Heisenberg chain, Phys. Rev. Lett. 45 (1980) 1358",
+      "doi": "10.1103/PhysRevLett.45.1358",
+      "role": "original"
+    },
+    {
+      "citation": "A. W. Sandvik, Computational studies of quantum spin systems, AIP Conf. Proc. 1297 (2010) 135",
+      "arxiv": "1101.3281",
+      "role": "background",
+      "arxiv_title": "Computational Studies of Quantum Spin Systems"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Exact result. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Convention for $K$ differs between references; state the convention."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "DMRG",
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-088"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

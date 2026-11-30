@@ -1,0 +1,81 @@
+{
+  "id": "OU-GEO-082",
+  "title": "Symbolic verification that BCFW recursion reproduces Parke–Taylor and NMHV gluon amplitudes",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the BCFW on-shell recursion relations for tree-level gluon amplitudes in spinor-helicity variables and verify symbolically (or with exact rational kinematics) that they reproduce the Parke–Taylor MHV formula for n ≤ 10 and agree with independent Feynman-diagram or Berends–Giele computations for NMHV amplitudes for n ≤ 8, including all helicity configurations.",
+    "formal": "Verify $A_n(1^-,2^+,\\dots,i^-,\\dots,n^+)=\\frac{\\langle1i\\rangle^4}{\\langle12\\rangle\\langle23\\rangle\\cdots\\langle n1\\rangle}$ for all $n\\le10$ from BCFW recursion with exact random rational momentum twistors, and compare NMHV amplitudes with Berends–Giele recursion for $n\\le8$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "MHV amplitudes are supported on lines in twistor space (Witten), and BCFW recursion underlies twistor-string, Grassmannian and amplituhedron formulations.",
+  "references": [
+    {
+      "citation": "S. J. Parke and T. R. Taylor, An amplitude for n gluon scattering, Phys. Rev. Lett. 56, 2459 (1986)",
+      "doi": "10.1103/PhysRevLett.56.2459",
+      "role": "original"
+    },
+    {
+      "citation": "R. Britto, F. Cachazo, B. Feng and E. Witten, Direct proof of tree-level recursion relation in Yang–Mills theory, Phys. Rev. Lett. 94, 181602 (2005)",
+      "arxiv": "hep-th/0501052",
+      "role": "original",
+      "arxiv_title": "Direct Proof Of Tree-Level Recursion Relation In Yang-Mills Theory"
+    },
+    {
+      "citation": "E. Witten, Perturbative gauge theory as a string theory in twistor space, Commun. Math. Phys. 252, 189 (2004)",
+      "arxiv": "hep-th/0312171",
+      "role": "background",
+      "arxiv_title": "Perturbative Gauge Theory As A String Theory In Twistor Space"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a reproducible computational objective; the underlying results are established."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Numerical agreement at random kinematic points is strong evidence but not a symbolic proof unless done with exact arithmetic and sufficient points (Schwartz–Zippel bound)."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision, error analysis and independent reproduction; numerical evidence is not a proof."
+  },
+  "tools": [
+    "SymPy / FORM",
+    "momentum twistors",
+    "exact rational arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-081",
+    "OU-QG-029"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Computational benchmark for on-shell methods used for gauge theory and gravity amplitudes; indirect.",
+  "points": {
+    "value": 60,
+    "rationale": "Standard reproducible symbolic computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

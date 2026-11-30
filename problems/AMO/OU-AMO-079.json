@@ -1,0 +1,72 @@
+{
+  "id": "OU-AMO-079",
+  "title": "Braak's conjecture on the spectral distribution of the quantum Rabi model",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove Braak's conjecture that, in each parity subspace of the quantum Rabi model, every interval [n, n+1) of the scaled energy E/ω + g²/ω contains at most two eigenvalues, with intervals containing two eigenvalues never adjacent and the first interval containing at most three eigenvalues, for all coupling g and qubit splitting Δ.",
+    "formal": "For $H = \\omega a^\\dagger a + g\\sigma_x(a+a^\\dagger) + \\Delta\\sigma_z$ restricted to parity $\\pm$, with $x_k = E_k/\\omega + g^2/\\omega$, show $\\#\\{k: x_k\\in[n,n+1)\\}\\le 2$ for all $n\\ge1$, $\\#\\{k : x_k\\in[0,1)\\}\\le3$, and no two consecutive intervals contain two eigenvalues."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The Rabi model is the fundamental model of a two-level system coupled to a quantized mode, relevant in the ultrastrong-coupling regime.",
+  "references": [
+    {
+      "citation": "D. Braak, Integrability of the Rabi model, Phys. Rev. Lett. 107, 100401 (2011)",
+      "arxiv": "1103.2461",
+      "role": "original",
+      "arxiv_title": "On the Integrability of the Rabi Model"
+    },
+    {
+      "citation": "Z. Rudnick, The quantum Rabi model: towards Braak's conjecture (2023)",
+      "arxiv": "2311.12622",
+      "role": "partial-result",
+      "arxiv_title": "The Quantum Rabi model: Towards Braak's conjecture"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Proved for a density-one set of n (Rudnick); later claims extend it, but a complete proof for all n and parameters is not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "spectral asymptotics",
+    "G-functions",
+    "number theory (uniform distribution)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-087"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum-optics results underpin the experimental tools (lasers, cavities, detectors) used in precision tests of fundamental physics; no direct unification relevance.",
+  "points": {
+    "value": 350,
+    "rationale": "Precise mathematical conjecture from quantum optics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

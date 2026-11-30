@@ -1,0 +1,87 @@
+{
+  "id": "OU-PHEN-029",
+  "title": "Experimental coverage of the QCD axion dark-matter band from μeV to meV masses",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Achieve sensitivity to the QCD axion photon coupling (at least the DFSZ band) across the mass range where axions could constitute dark matter, from below 1 μeV to above 1 meV, by developing detection concepts (resonant cavities, dielectric haloscopes, plasma haloscopes, LC circuits, NMR) whose sensitivity and systematics are theoretically understood.",
+    "formal": "Exclude or detect $|g_{a\\gamma\\gamma}|\\ge |g_{a\\gamma\\gamma}^{\\rm DFSZ}(m_a)|$ with $g_{a\\gamma\\gamma}=\\frac{\\alpha}{2\\pi f_a}(E/N-1.92)$ for $m_a\\in[10^{-7},10^{-2}]$ eV assuming $\\rho_a=\\rho_{\\rm DM}$ locally."
+  },
+  "definitions": [
+    "Haloscope: detector converting halo axions into photons in a magnetic field.",
+    "KSVZ/DFSZ: benchmark axion models."
+  ],
+  "assumptions": [
+    "Axions constitute the local dark matter with a standard halo velocity distribution."
+  ],
+  "physical_interpretation": "Direct experimental test of whether dark matter is the QCD axion.",
+  "references": [
+    {
+      "citation": "P. Sikivie, Experimental Tests of the Invisible Axion, Phys. Rev. Lett. 51 (1983) 1415",
+      "doi": "10.1103/PhysRevLett.51.1415",
+      "role": "original"
+    },
+    {
+      "citation": "I. G. Irastorza, J. Redondo, New experimental approaches in the search for axion-like particles, Prog. Part. Nucl. Phys. 102 (2018) 89",
+      "arxiv": "1801.08127",
+      "role": "review",
+      "arxiv_title": "New experimental approaches in the search for axion-like particles"
+    },
+    {
+      "citation": "N. Du et al. (ADMX), A Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment, Phys. Rev. Lett. 120 (2018) 151301",
+      "arxiv": "1804.05750",
+      "role": "status",
+      "arxiv_title": "A Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "DFSZ sensitivity has been achieved only in narrow ranges near a few μeV; most of the band is unexplored. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "ADMX and other cavity experiments reached DFSZ sensitivity at 2.7–4.2 μeV."
+  ],
+  "known_limitations": [
+    "Scan rates scale unfavourably with frequency for cavity haloscopes."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "quantum-limited amplifiers",
+    "resonant detectors"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-020",
+    "OU-PHEN-028",
+    "OU-PHEN-072",
+    "OU-PHEN-023"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: tests a dark-matter candidate tied to strong CP.",
+  "points": {
+    "value": 800,
+    "rationale": "Major experimental-theoretical subproblem of dark matter identity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

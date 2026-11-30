@@ -1,0 +1,80 @@
+{
+  "id": "OU-STAT-055",
+  "title": "Formalization: canonical typicality for random pure states",
+  "category": "STAT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the canonical typicality theorem: for a pure state drawn uniformly from a high-dimensional subspace of a bipartite Hilbert space (system ⊗ bath), the reduced state of a small system is, with overwhelming probability, close in trace distance to the reduced state of the maximally mixed state on that subspace.",
+    "formal": "Let $\\mathcal{H}_R\\subseteq\\mathcal{H}_S\\otimes\\mathcal{H}_B$ with $d_R=\\dim\\mathcal{H}_R$ and $\\Omega_S=\\mathrm{Tr}_B(\\Pi_R/d_R)$. For $\\psi$ Haar-random in $\\mathcal{H}_R$, $\\mathbb{P}\\big(\\|\\mathrm{Tr}_B|\\psi\\rangle\\langle\\psi|-\\Omega_S\\|_1\\ge\\eta\\big)\\le\\eta'$ with $\\eta=\\epsilon+\\sqrt{d_S/d_B^{\\rm eff}}$, $\\eta'=4\\exp(-Cd_R\\epsilon^2)$ (Popescu–Short–Winter form)."
+  },
+  "definitions": [
+    "Effective bath dimension d_B^eff = 1/Tr(Tr_S Π_R/d_R)^2."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Justifies the canonical ensemble from quantum entanglement without ensemble averaging.",
+  "references": [
+    {
+      "citation": "S. Popescu, A. J. Short and A. Winter, Entanglement and the foundations of statistical mechanics, Nat. Phys. 2 (2006) 754",
+      "arxiv": "quant-ph/0511225",
+      "arxiv_title": "The foundations of statistical mechanics from entanglement: Individual states vs. averages",
+      "role": "original"
+    },
+    {
+      "citation": "S. Goldstein, J. L. Lebowitz, R. Tumulka and N. Zanghì, Canonical typicality, Phys. Rev. Lett. 96 (2006) 050403",
+      "arxiv": "cond-mat/0511091",
+      "arxiv_title": "Canonical Typicality",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; formalization target."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "A weaker expectation-value version (bound on E‖·‖₁) is a natural first milestone."
+  ],
+  "known_limitations": [
+    "Requires Haar measure on spheres and Lévy's lemma, partly beyond current Mathlib."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; any new definitions must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "concentration of measure",
+    "matrix analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-063",
+    "OU-STAT-056",
+    "OU-STAT-054"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: formal verification of a foundational result of quantum statistical mechanics.",
+  "points": {
+    "value": 60,
+    "rationale": "Moderate formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "OU-XT-014",
+  "title": "The fine-tuning problem for Planck-suppressed Lorentz violation",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Collins, Perez, Sudarsky, Urrutia and Vucetich argued that if Lorentz invariance is broken at the Planck scale, loop corrections in an interacting quantum field theory generate dimension-four Lorentz-violating operators (e.g. different limiting speeds for different species) that are not Planck-suppressed, contradicting precision bounds unless an unnatural fine tuning occurs. Determine precisely which mechanisms (supersymmetry, a large separation between the Lorentz-violation scale and the Planck scale, custodial symmetries, or the specific structure of discrete quantum-gravity models) avoid this percolation, and whether any proposed quantum-gravity model with Planck-scale Lorentz violation passes the test.",
+    "formal": "For a field theory with UV regulator breaking boosts at scale $\\Lambda$ and a preferred unit timelike vector $u^\\mu$, compute the induced coefficient $\\delta c$ of the dimension-4 operator $\\delta c\\,(u^\\mu\\partial_\\mu\\phi)^2$ (or its fermion/gauge analogues). Show either $\\delta c = O(g^2)$ independent of $\\Lambda$ (percolation) or identify the conditions (symmetries, scale hierarchies $M_{\\rm LV}\\ll M_{\\rm P}$) under which $\\delta c \\lesssim 10^{-20}$ follows without tuning."
+  },
+  "definitions": [
+    "Percolation of Lorentz violation: radiative transmission of UV symmetry breaking into relevant or marginal operators.",
+    "Limiting speed $c_i$ of species $i$; bounds on $|c_i-c_j|$ from astrophysics and laboratory tests."
+  ],
+  "assumptions": [
+    "Interacting quantum field theory with a Lorentz-violating regulator or UV completion; effective field theory valid below the Lorentz-violation scale."
+  ],
+  "physical_interpretation": "If radiative effects make tiny Planck-scale Lorentz violation unacceptably large at low energies, then quantum-gravity theories with a preferred frame need a protective mechanism, which is a stringent and general consistency condition.",
+  "references": [
+    {
+      "citation": "J. Collins, A. Perez, D. Sudarsky, L. Urrutia, H. Vucetich, Lorentz invariance and quantum gravity: an additional fine-tuning problem?, Phys. Rev. Lett. 93 (2004) 191301",
+      "arxiv": "gr-qc/0403053",
+      "role": "original",
+      "arxiv_title": "Lorentz invariance and quantum gravity: an additional fine-tuning problem?"
+    },
+    {
+      "citation": "S. Groot Nibbelink, M. Pospelov, Lorentz violation in supersymmetric field theories, Phys. Rev. Lett. 94 (2005) 081601",
+      "arxiv": "hep-ph/0404271",
+      "role": "partial-result",
+      "arxiv_title": "Lorentz Violation in Supersymmetric Field Theories"
+    },
+    {
+      "citation": "M. Pospelov, Y. Shang, Lorentz violation in Hořava–Lifshitz-type theories, Phys. Rev. D 85 (2012) 105001",
+      "arxiv": "1010.5249",
+      "role": "partial-result",
+      "arxiv_title": "On Lorentz violation in Horava-Lifshitz type theories"
+    },
+    {
+      "citation": "R. Gambini, S. Rastgoo, J. Pullin, Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?, Class. Quantum Grav. 28 (2011) 155005",
+      "arxiv": "1106.1417",
+      "role": "partial-result",
+      "arxiv_title": "Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?"
+    },
+    {
+      "citation": "J. Polchinski, Comment on \"Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?\", Class. Quantum Grav. 29 (2012) 088001",
+      "arxiv": "1106.6346",
+      "role": "partial-result",
+      "arxiv_title": "Comment on [arXiv:1106.1417] \"Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?\""
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "The percolation mechanism is well understood in effective field theory; supersymmetry (softly broken) and a hierarchy between the Lorentz-violation scale and the scale where gravity becomes strong can suppress it. Whether a specific quantum-gravity model (e.g. Hořava–Lifshitz with matter, or discrete approaches) evades it without tuning is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Supersymmetry forbids the dangerous dimension-4 operators; soft SUSY breaking reintroduces them suppressed by $(m_{\rm soft}/M)^2$.",
+    "In Hořava–Lifshitz-type matter couplings, a separation of scales between the Lorentz-violation scale and the Planck scale can suppress the effect (Pospelov–Shang)."
+  ],
+  "known_limitations": [
+    "Results depend on how the regulator or the quantum-gravity cutoff couples to matter, which is usually not derived from a full theory."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit loop computation with stated regulator and power counting, plus structured expert review."
+  },
+  "tools": [
+    "perturbative QFT",
+    "effective field theory",
+    "power counting"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-013",
+    "OU-QG-022",
+    "OU-XT-016"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "A sharp consistency check that links quantum-gravity model building to precision tests of special relativity; it constrains, rather than produces, unified theories.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, recognized subproblem with model-dependent open cases."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

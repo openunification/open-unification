@@ -1,0 +1,80 @@
+{
+  "id": "OU-GAUGE-089",
+  "title": "Benchmark: NSVZ beta function of N=1 SQCD reproduces the two-loop coefficient",
+  "category": "GAUGE",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: verify that expanding the Novikov–Shifman–Vainshtein–Zakharov beta function of N=1 SU(N_c) SQCD with N_f flavours, β(g) = −(g³/16π²)[3N_c − N_f(1 − γ_Q)]/(1 − N_c g²/8π²), using the one-loop quark anomalous dimension γ_Q = −(g²/4π²)C_F (in the convention where it enters as shown), reproduces the two-loop coefficient b₁ = 6N_c² − 2N_cN_f − 4C_F N_f of β = −(g³/16π²)(b₀ + b₁ g²/16π²), with b₀ = 3N_c − N_f, and that at a fixed point γ_Q = 1 − 3N_c/N_f.",
+    "formal": "Expand to $O(g^5)$ and check $b_1=6N_c^2-2N_cN_f-4C_FN_f$, $C_F=\\frac{N_c^2-1}{2N_c}$, stating the anomalous-dimension convention explicitly; verify $\\beta=0\\Rightarrow\\gamma_Q=1-3N_c/N_f$ and hence $\\Delta_M=2+\\gamma_Q=3(1-N_c/N_f)$ for $M=Q\\tilde Q$."
+  },
+  "definitions": [
+    "NSVZ beta function: an all-orders expression for the gauge beta function of N=1 theories in a particular (holomorphic-related) scheme."
+  ],
+  "assumptions": [
+    "NSVZ scheme; massless flavours."
+  ],
+  "physical_interpretation": "Links exact supersymmetric results to perturbative running and fixes operator dimensions at Seiberg fixed points.",
+  "references": [
+    {
+      "citation": "V. A. Novikov, M. A. Shifman, A. I. Vainshtein, V. I. Zakharov, Exact Gell-Mann-Low function of supersymmetric Yang-Mills theories from instanton calculus, Nucl. Phys. B 229 (1983) 381",
+      "doi": "10.1016/0550-3213(83)90338-3",
+      "role": "original"
+    },
+    {
+      "citation": "K. Intriligator, N. Seiberg, Lectures on supersymmetric gauge theories and electric-magnetic duality, Nucl. Phys. Proc. Suppl. 45BC (1996) 1",
+      "arxiv": "hep-th/9509066",
+      "role": "review",
+      "arxiv_title": "Lectures on supersymmetric gauge theories and electric-magnetic duality"
+    },
+    {
+      "citation": "N. Seiberg, Electric-magnetic duality in supersymmetric non-Abelian gauge theories, Nucl. Phys. B 435 (1995) 129",
+      "arxiv": "hep-th/9411149",
+      "role": "background",
+      "arxiv_title": "Electric-Magnetic Duality in Supersymmetric Non-Abelian Gauge Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a benchmark, not an open problem. Sign conventions for γ_Q differ between references and must be stated."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation matching the stated established values within stated tolerances."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-086",
+    "OU-GAUGE-019",
+    "OU-GAUGE-059"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark of exact supersymmetric gauge-theory results; no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Short series expansion benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

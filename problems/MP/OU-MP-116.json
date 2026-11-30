@@ -1,0 +1,88 @@
+{
+  "id": "OU-MP-116",
+  "title": "Derivation of the quantum Boltzmann (Uehling–Uhlenbeck) equation from many-body quantum dynamics",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that for a weakly interacting quantum gas of fermions or bosons in the kinetic (weak-coupling, van Hove) scaling, the Wigner function of the one-body density matrix of a translation-invariant or slowly varying initial quasi-free state converges to a solution of the quantum Boltzmann equation (with Uehling–Uhlenbeck cubic collision terms), for a positive kinetic time.",
+    "formal": "For $H_N=\\sum_i-\\frac12\\Delta_i+\\lambda\\sum_{i<j}v(x_i-x_j)$ with $\\lambda\\to0$, times $t=\\tau\\lambda^{-2}$, and quasi-free initial states with momentum density $f_0(p)$, show $f_t(p)\\to F_\\tau(p)$ solving $\\partial_\\tau F=Q_{UU}(F)$ for $\\tau\\in[0,\\tau_0]$."
+  },
+  "definitions": [
+    "Uehling–Uhlenbeck collision operator; van Hove (weak-coupling) limit."
+  ],
+  "assumptions": [
+    "Weak coupling; quasi-free initial states."
+  ],
+  "physical_interpretation": "Quantum Boltzmann equations govern relaxation in electron gases, cold atoms and the early universe; their derivation parallels Lanford's theorem for classical gases.",
+  "references": [
+    {
+      "citation": "L. Erdős, M. Salmhofer, H.-T. Yau, On the quantum Boltzmann equation, J. Stat. Phys. 116 (2004) 367",
+      "arxiv": "math-ph/0302034",
+      "role": "original",
+      "arxiv_title": "On the quantum Boltzmann equation"
+    },
+    {
+      "citation": "Y. Deng, Z. Hani, Full derivation of the wave kinetic equation, Invent. Math. 233 (2023) 543",
+      "arxiv": "2104.11204",
+      "role": "background",
+      "arxiv_title": "Full derivation of the wave kinetic equation"
+    },
+    {
+      "citation": "Y. Deng, Z. Hani, X. Ma, Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory (2025)",
+      "arxiv": "2503.01800",
+      "role": "background",
+      "arxiv_title": "Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Formal derivations and term-by-term convergence results (Benedetto–Castella–Esposito–Pulvirenti; Erdős–Salmhofer–Yau) exist; the analogous classical (Lanford, recently long-time) and wave-kinetic (Deng–Hani) derivations have been achieved, but the quantum many-body case remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Term-by-term convergence of Duhamel expansions in the weak-coupling limit.",
+    "Linear Boltzmann from random Schrödinger dynamics (Spohn; Erdős–Yau)."
+  ],
+  "known_limitations": [
+    "Controlling all Feynman diagrams (including recollisions) at kinetic times is the crux."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Duhamel expansions",
+    "Feynman diagrams",
+    "kinetic theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-043",
+    "OU-MP-113"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: emergence of irreversibility from unitary quantum dynamics; no direct bearing on unification.",
+  "points": {
+    "value": 3000,
+    "rationale": "Major open derivation problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

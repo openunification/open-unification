@@ -1,0 +1,96 @@
+{
+  "id": "OU-QF-037",
+  "title": "A Lorentz-invariant pilot-wave theory for interacting systems",
+  "category": "QF",
+  "classification": "A",
+  "statement": {
+    "informal": "Bohmian mechanics reproduces nonrelativistic quantum predictions with definite particle trajectories, but its nonlocal guidance law for entangled systems requires a preferred foliation of spacetime (as in hypersurface Bohm–Dirac models). Proposals determine the foliation covariantly from the wave function itself. Open: construct a pilot-wave (or other hidden-variable) theory for interacting relativistic systems that is fundamentally Lorentz invariant (no extra unobservable spacetime structure, or such structure fixed covariantly by the dynamics), reproduces quantum field theory predictions in quantum equilibrium, and has a well-defined dynamics; or prove a no-go theorem under clearly stated assumptions.",
+    "formal": "Construct, for an interacting relativistic quantum theory, a law for beables (particle world-lines or field configurations) and a foliation $\\mathcal F[\\Psi]$ such that (i) the joint law is invariant under the Poincaré group acting on $(\\Psi,\\text{beables})$, (ii) $|\\Psi|^2$-distributed configurations on every leaf are equivariant, and (iii) empirical predictions coincide with those of the QFT; or prove that (i)–(iii) are incompatible under stated regularity assumptions."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether a realist theory with definite configurations can be reconciled with relativity without a hidden preferred frame.",
+  "references": [
+    {
+      "citation": "D. Bohm, A suggested interpretation of the quantum theory in terms of \"hidden\" variables I, Phys. Rev. 85 (1952) 166",
+      "doi": "10.1103/PhysRev.85.166",
+      "role": "original"
+    },
+    {
+      "citation": "D. Dürr, S. Goldstein, K. Münch-Berndl, N. Zanghì, Hypersurface Bohm–Dirac models, Phys. Rev. A 60 (1999) 2729",
+      "arxiv": "quant-ph/9801070",
+      "role": "partial-result",
+      "arxiv_title": "Hypersurface Bohm-Dirac models"
+    },
+    {
+      "citation": "D. Dürr, S. Goldstein, T. Norsen, W. Struyve, N. Zanghì, Can Bohmian mechanics be made relativistic?, Proc. R. Soc. A 470 (2014) 20130699",
+      "arxiv": "1307.1714",
+      "role": "partial-result",
+      "arxiv_title": "Can Bohmian mechanics be made relativistic?"
+    },
+    {
+      "citation": "W. Struyve, Pilot-wave theory and quantum fields, Rep. Prog. Phys. 73 (2010) 106001",
+      "arxiv": "0707.3685",
+      "role": "review",
+      "arxiv_title": "Pilot-wave theory and quantum fields"
+    },
+    {
+      "citation": "L. Hardy, Quantum mechanics, local realistic theories, and Lorentz-invariant realistic theories, Phys. Rev. Lett. 68 (1992) 2981",
+      "doi": "10.1103/PhysRevLett.68.2981",
+      "role": "status"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: foliation-dependent relativistic pilot-wave models exist; covariant determination of the foliation has been proposed but a fully satisfactory interacting theory is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hypersurface Bohm–Dirac models with a given foliation.",
+    "Covariant foliations defined from the wave function."
+  ],
+  "known_limitations": [
+    "Hardy-type arguments show that Lorentz-invariant realistic theories must reject certain intuitive assumptions."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "relativistic quantum mechanics",
+    "quantum field theory",
+    "differential geometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-001",
+    "OU-QF-011",
+    "OU-QF-038"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "A realist theory compatible with relativity would clarify the ontology underlying quantum field theory; it is not itself a unification.",
+  "points": {
+    "value": 2000,
+    "rationale": "Long-standing central problem of hidden-variable approaches."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

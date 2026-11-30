@@ -1,0 +1,76 @@
+{
+  "id": "OU-STAT-034",
+  "title": "Existence of a de Almeida–Thouless line in finite-dimensional spin glasses",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "In mean-field spin glasses a phase transition persists in a magnetic field along the de Almeida–Thouless (AT) line. Determine whether short-range Ising spin glasses in d = 3 (and in d below the upper critical dimension 6) have a transition in a non-zero uniform or random field.",
+    "formal": "For $H=-\\sum J_{xy}\\sigma_x\\sigma_y-h\\sum_x\\sigma_x$ on $\\mathbb{Z}^d$, determine whether there exists $h>0$ and $T_c(h)>0$ at which the spin-glass susceptibility $\\chi_{SG}=\\frac1N\\sum_{x,y}\\mathbb{E}[(\\langle\\sigma_x\\sigma_y\\rangle-\\langle\\sigma_x\\rangle\\langle\\sigma_y\\rangle)^2]$ diverges, for $d=3$ and $d=4,5$."
+  },
+  "definitions": [
+    "AT line: boundary of stability of the replica-symmetric solution in the (h, T) plane."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Distinguishes RSB from droplet theory: the droplet picture predicts no transition in any non-zero field.",
+  "references": [
+    {
+      "citation": "J. R. L. de Almeida and D. J. Thouless, Stability of the Sherrington–Kirkpatrick solution of a spin glass model, J. Phys. A 11 (1978) 983",
+      "doi": "10.1088/0305-4470/11/5/028",
+      "role": "original"
+    },
+    {
+      "citation": "A. P. Young and H. G. Katzgraber, Absence of an Almeida–Thouless line in three-dimensional spin glasses, Phys. Rev. Lett. 93 (2004) 207203",
+      "arxiv": "cond-mat/0407031",
+      "arxiv_title": "Absence of an Almeida-Thouless line in Three-Dimensional Spin Glasses",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; numerical results are conflicting and depend on finite-size analysis."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Numerical evidence against an AT line in 3D from several groups; other studies report signatures of a transition."
+  ],
+  "known_limitations": [
+    "Finite-size effects are severe in a field."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Monte Carlo",
+    "one-dimensional long-range proxy models",
+    "renormalization group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-071"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no direct bearing on fundamental interactions.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise, decisive subproblem of the RSB controversy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

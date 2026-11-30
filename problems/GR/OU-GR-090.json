@@ -1,0 +1,81 @@
+{
+  "id": "OU-GR-090",
+  "title": "Reproduce Detweiler's first-order self-force redshift invariant for circular orbits in Schwarzschild",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the first-order self-force correction to the redshift invariant (the Killing-energy-normalized time component of the four-velocity, u^t) for circular orbits in Schwarzschild as a function of orbital frequency, using a mode-sum or effective-source code, and compare with Detweiler's original values and with the post-Newtonian series to high order.",
+    "formal": "For circular orbits with $y=(M\\Omega)^{2/3}$, compute $\\Delta U(y)$ in $U=u^t=U_0(y)+\\frac{m}{M}\\Delta U(y)+O(m^2)$, where $U_0=(1-3y)^{-1/2}$, at $y\\in\\{1/10,1/8,\\dots,1/6\\}$ with relative error below $10^{-6}$, and compare with $\\Delta U=-y-2y^2-5y^3+(-\\frac{121}{3}+\\frac{41}{32}\\pi^2)y^4+O(y^5\\log y)$."
+  },
+  "definitions": [
+    "Redshift invariant: a gauge-invariant quantity for circular orbits introduced by Detweiler."
+  ],
+  "assumptions": [
+    "Lorenz or Regge–Wheeler gauge with helically symmetric perturbations."
+  ],
+  "physical_interpretation": "A standard cross-check between self-force, post-Newtonian and numerical-relativity approaches to the two-body problem.",
+  "references": [
+    {
+      "citation": "S. Detweiler, A consequence of the gravitational self-force for circular orbits of the Schwarzschild geometry, Phys. Rev. D 77 (2008) 124026",
+      "arxiv": "0804.3529",
+      "role": "original",
+      "arxiv_title": "A consequence of the gravitational self-force for circular orbits of the Schwarzschild geometry"
+    },
+    {
+      "citation": "L. Barack, A. Pound, Self-force and radiation reaction in general relativity, Rep. Prog. Phys. 82 (2019) 016904",
+      "arxiv": "1805.10385",
+      "role": "review",
+      "arxiv_title": "Self-force and radiation reaction in general relativity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically and analytically to high post-Newtonian order; the objective is an open, reproducible implementation."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "High-precision numerical and analytic post-Newtonian results in the literature."
+  ],
+  "known_limitations": [
+    "The post-Newtonian coefficients quoted must be checked against the literature conventions used."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code and data, convergence or error analysis, comparison with published values, and independent reproducibility; numerical evidence is never a proof."
+  },
+  "tools": [
+    "mode-sum regularization",
+    "frequency-domain ODE solvers",
+    "Python/Julia"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-089",
+    "OU-GR-087",
+    "OU-GR-096"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Computational infrastructure for the relativistic two-body problem; minimal direct unification relevance.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate computational reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

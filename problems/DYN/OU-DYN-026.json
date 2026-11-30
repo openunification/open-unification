@@ -1,0 +1,85 @@
+{
+  "id": "OU-DYN-026",
+  "title": "Independent ensemble estimate of Mercury's destabilization probability over 5 Gyr",
+  "category": "DYN",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce, with an independent integrator and open data, the statistics of Mercury's orbital destabilization (eccentricity exceeding ~0.7 or close encounters) in ensembles of Solar System integrations over 5 Gyr, including general-relativistic corrections, and quantify statistical and integrator errors.",
+    "formal": "Estimate $P(\\max_{t\\le5\\,\\mathrm{Gyr}} e_{\\rm Mercury}(t)>0.7)$ with a confidence interval from $N\\gtrsim 2000$ integrations with initial data sampled from observational uncertainties, comparing Wisdom–Holman and higher-order schemes and Newtonian vs 1PN dynamics."
+  },
+  "definitions": [
+    "Destabilization threshold; 1PN (Einstein–Infeld–Hoffmann or secular precession) correction."
+  ],
+  "assumptions": [
+    "Sun plus eight planets; no Moon, asteroids or tides unless stated."
+  ],
+  "physical_interpretation": "Tests the robustness of the ~1% instability estimate central to discussions of Solar System stability.",
+  "references": [
+    {
+      "citation": "J. Laskar, M. Gastineau, Existence of collisional trajectories of Mercury, Mars and Venus with the Earth, Nature 459 (2009) 817–819",
+      "doi": "10.1038/nature08096",
+      "role": "partial-result"
+    },
+    {
+      "citation": "D. S. Abbot, D. M. Hernandez, S. Hadden, R. J. Webber, G. P. Afentakis, J. Weare, Simple physics and integrators accurately reproduce Mercury instability statistics, Astrophys. J. 944 (2023) 190",
+      "arxiv": "2212.14844",
+      "role": "partial-result"
+    },
+    {
+      "citation": "R. E. Zeebe, Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System, Astrophys. J. 811 (2015) 9",
+      "arxiv": "1508.04518",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Published ensembles agree on roughly 1% probability with GR and much higher without GR; independent reproduction with quantified errors remains valuable."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rare-event methods (Abbot, Weare et al.) reduce cost of estimating small probabilities."
+  ],
+  "known_limitations": [
+    "Each 5 Gyr integration is costly; integrator step-size artifacts must be controlled."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis and independent rerun; numerical evidence is never a proof."
+  },
+  "tools": [
+    "REBOUND",
+    "WHFast",
+    "symplectic integrators",
+    "rare-event sampling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-023",
+    "OU-DYN-027"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: computational celestial mechanics; the GR correction gives a small classical-limit test of relativistic gravity.",
+  "points": {
+    "value": 200,
+    "rationale": "Large but straightforward computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

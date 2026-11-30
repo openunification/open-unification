@@ -1,0 +1,91 @@
+{
+  "id": "OU-BHQI-034",
+  "title": "Fuzzball proposal: do horizonless microstate geometries account for black-hole entropy?",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "The fuzzball programme posits that black-hole microstates in string theory are horizonless configurations differing from the classical geometry at the horizon scale. Large families of supersymmetric microstate geometries (bubbling solutions, superstrata) have been constructed. Determine whether supergravity microstate solutions, together with identified stringy states, account for the entropy of the corresponding black hole, including its parametric dependence on the charges, and whether a comparable description exists for non-supersymmetric, non-extremal black holes.",
+    "formal": "For the D1–D5–P system with charges $(Q_1,Q_5,N_P)$, let $\\mathcal N_{\\rm geo}$ be the number of states obtained by quantizing smooth horizonless supergravity solutions with these charges. Determine whether $\\log\\mathcal N_{\\rm geo}\\sim2\\pi\\sqrt{Q_1Q_5N_P}$ (the Strominger–Vafa entropy) or grows parametrically more slowly, and characterize the additional stringy states needed to make up any difference."
+  },
+  "definitions": [
+    "Microstate geometry: a smooth horizonless solution of supergravity with the same asymptotic charges as a black hole.",
+    "Superstratum: a family of D1–D5–P microstate geometries depending on functions of two variables."
+  ],
+  "assumptions": [
+    "Type IIB string theory on $T^4$ or $K3$; supersymmetric sector first."
+  ],
+  "physical_interpretation": "If true, the black hole would be replaced by an ensemble of horizon-scale structures, changing the terms of the information problem and of the firewall debate.",
+  "references": [
+    {
+      "citation": "S. D. Mathur, The fuzzball proposal for black holes: an elementary review, Fortsch. Phys. 53 (2005) 793",
+      "arxiv": "hep-th/0502050",
+      "role": "review",
+      "arxiv_title": "The fuzzball proposal for black holes: an elementary review"
+    },
+    {
+      "citation": "I. Bena, N. P. Warner, Black holes, black rings and their microstates, Lect. Notes Phys. 755 (2008) 1",
+      "arxiv": "hep-th/0701216",
+      "role": "review",
+      "arxiv_title": "Black Holes, Black Rings and their Microstates"
+    },
+    {
+      "citation": "I. Bena, S. Giusto, E. J. Martinec, R. Russo, M. Shigemori, D. Turton, N. P. Warner, Smooth horizonless geometries deep inside the black-hole regime, Phys. Rev. Lett. 117 (2016) 201601",
+      "arxiv": "1607.03908",
+      "role": "partial-result",
+      "arxiv_title": "Smooth horizonless geometries deep inside the black-hole regime"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Known supergravity families appear to capture a parametrically smaller entropy than the black hole; stringy states are believed necessary. Non-extremal constructions are few. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Superstrata with arbitrarily deep throats and estimates of their entropy.",
+    "Non-supersymmetric microstate geometries in special cases."
+  ],
+  "known_limitations": [
+    "Supergravity may be inadequate where curvatures become stringy.",
+    "Relation to the smooth-horizon expectation of infalling observers is unclear."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit constructions and controlled counting, reviewed by experts."
+  },
+  "tools": [
+    "supergravity",
+    "string theory",
+    "geometric quantization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-005",
+    "OU-BHQI-004",
+    "OU-BHQI-006"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Tests whether string theory describes black-hole microstates geometrically; relevant to string theory as a candidate quantum gravity.",
+  "points": {
+    "value": 900,
+    "rationale": "Long-standing programme with a sharp counting question."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

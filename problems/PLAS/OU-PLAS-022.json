@@ -1,0 +1,86 @@
+{
+  "id": "OU-PLAS-022",
+  "title": "Moffatt's magnetic relaxation: magnetostatic equilibria of arbitrary topology",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that for every divergence-free magnetic field of prescribed topology in a bounded domain, the dissipative magnetic relaxation process (viscous fluid, perfectly conducting) converges to a magnetostatic equilibrium with the same field-line topology, possibly containing current sheets.",
+    "formal": "Given $B_0$ on $D\\subset\\mathbb R^3$, consider $\\partial_tB=\\nabla\\times(u\\times B)$, $u=(\\nabla\\times B)\\times B-\\nabla p$ (or Stokes-regularized versions). Show $B(t)\\to B_\\infty$ with $(\\nabla\\times B_\\infty)\\times B_\\infty=\\nabla p_\\infty$ and $B_\\infty$ topologically equivalent (in a weak sense) to $B_0$."
+  },
+  "definitions": [
+    "Magnetic relaxation: energy-decreasing, topology-preserving flow."
+  ],
+  "assumptions": [
+    "Perfect conductivity; bounded domain."
+  ],
+  "physical_interpretation": "Would establish existence of complex knotted magnetostatic equilibria and, by analogy, of steady Euler flows.",
+  "references": [
+    {
+      "citation": "H. K. Moffatt, Magnetostatic equilibria and analogous Euler flows of arbitrarily complex topology. Part 1. Fundamentals, J. Fluid Mech. 159, 359 (1985)",
+      "doi": "10.1017/S0022112085003251",
+      "role": "original"
+    },
+    {
+      "citation": "V. I. Arnold, B. A. Khesin, Topological Methods in Hydrodynamics, Springer (1998)",
+      "doi": "10.1007/b97593",
+      "role": "background"
+    },
+    {
+      "citation": "D. I. Pontin, G. Hornig, The Parker problem: existence of smooth force-free fields and coronal heating, Living Rev. Sol. Phys. 17, 5 (2020)",
+      "doi": "10.1007/s41116-020-00026-5",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Energy decreases and is bounded below by the Arnold inequality for nonzero helicity, but convergence and the regularity of limits are unproven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Energy lower bound via helicity (Arnold).",
+    "Some well-posedness results for regularized relaxation models."
+  ],
+  "known_limitations": [
+    "Limits may be singular; the topology may change in the limit."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "PDE analysis",
+    "topology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-012",
+    "OU-PLAS-024",
+    "OU-PLAS-072",
+    "OU-PLAS-021"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: topological fluid dynamics; no direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Well-known mathematical conjecture."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

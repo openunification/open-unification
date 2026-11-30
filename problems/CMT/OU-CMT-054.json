@@ -1,0 +1,99 @@
+{
+  "id": "OU-CMT-054",
+  "title": "Mechanism and stability of fractional quantum anomalous Hall states at zero magnetic field",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain the fractional quantum anomalous Hall (fractional Chern insulator) states observed at zero magnetic field in twisted MoTe$_2$ and rhombohedral multilayer graphene aligned with hBN, including which band-geometric and interaction properties stabilize them, the role of the moiré potential, and the nature of neighbouring states (such as anomalous Hall crystals and 'extended' integer states at low temperature).",
+    "formal": "For continuum models of twisted MoTe$_2$ and rhombohedral pentalayer graphene/hBN with Coulomb interactions, determine the ground-state phase diagram as a function of filling, twist angle and displacement field, establishing which fillings host fractional Chern insulators with $\\sigma_{xy}=\\nu e^2/h$ and spontaneous valley polarization."
+  },
+  "definitions": [
+    "Fractional Chern insulator: lattice analogue of a fractional quantum Hall state in a partially filled Chern band.",
+    "Anomalous Hall crystal: state breaking translation symmetry with a quantized Hall response."
+  ],
+  "assumptions": [
+    "Spontaneous valley polarization; zero external magnetic field."
+  ],
+  "physical_interpretation": "Lattice-scale fractional topological phases at zero field may enable anyon experiments without magnets.",
+  "references": [
+    {
+      "citation": "J. Cai et al., Signatures of fractional quantum anomalous Hall states in twisted MoTe2, Nature 622 (2023) 63",
+      "arxiv": "2304.08470",
+      "role": "partial-result",
+      "arxiv_title": "Signatures of Fractional Quantum Anomalous Hall States in Twisted MoTe2 Bilayer"
+    },
+    {
+      "citation": "H. Park et al., Observation of fractionally quantized anomalous Hall effect, Nature 622 (2023) 74",
+      "arxiv": "2308.02657",
+      "role": "partial-result",
+      "arxiv_title": "Observation of Fractionally Quantized Anomalous Hall Effect"
+    },
+    {
+      "citation": "Z. Lu et al., Fractional quantum anomalous Hall effect in multilayer graphene, Nature 626 (2024) 759",
+      "arxiv": "2309.17436",
+      "role": "partial-result",
+      "arxiv_title": "Fractional Quantum Anomalous Hall Effect in a Graphene Moire Superlattice"
+    },
+    {
+      "citation": "Z. Lu et al., Extended quantum anomalous Hall states in graphene/hBN moiré superlattices, Nature 637 (2025) 1090",
+      "arxiv": "2408.10203",
+      "role": "partial-result",
+      "arxiv_title": "Extended Quantum Anomalous Hall States in Graphene/hBN Moiré Superlattices"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open and rapidly evolving; the role of the moiré potential in rhombohedral graphene and the low-temperature competing states are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Transport and optical evidence for FQAH at several fractional fillings.",
+    "Numerical evidence for FCIs in continuum models."
+  ],
+  "known_limitations": [
+    "Hartree-Fock band renormalization and model parameters strongly affect predictions."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "exact diagonalization",
+    "DMRG",
+    "Hartree-Fock",
+    "continuum models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-056",
+    "OU-CMT-055",
+    "OU-CMT-116"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 2000,
+    "rationale": "Major recent open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

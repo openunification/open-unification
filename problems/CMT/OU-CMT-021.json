@@ -1,0 +1,97 @@
+{
+  "id": "OU-CMT-021",
+  "title": "Antiferromagnetic quantum critical point in two-dimensional metals and hot-spot physics",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the universal properties of the spin-density-wave quantum critical point of a two-dimensional metal, where the order-parameter wavevector connects 'hot spots' on the Fermi surface, including the fate of the fermion self-energy, the dynamical critical exponent and the strength of the resulting d-wave pairing instability.",
+    "formal": "For the spin-fermion model $\\mathcal L=\\psi^\\dagger(\\partial_\\tau+\\epsilon_{\\mathbf k})\\psi+\\frac12(\\partial\\vec\\phi)^2+\\lambda\\vec\\phi\\cdot\\psi^\\dagger\\vec\\sigma\\psi$ with ordering wavevector $(\\pi,\\pi)$, establish the infrared fixed point and its exponents, extending results such as the exact solution in the strong nesting limit to the physical case."
+  },
+  "definitions": [
+    "Hot spots: points on the Fermi surface connected by the ordering wavevector."
+  ],
+  "assumptions": [
+    "Commensurate SU(2)-symmetric antiferromagnetism; $C_4$ lattice symmetry."
+  ],
+  "physical_interpretation": "A candidate route to strange-metal behaviour and pairing in cuprates, pnictides and heavy fermions.",
+  "references": [
+    {
+      "citation": "Ar. Abanov, A. V. Chubukov, J. Schmalian, Quantum-critical theory of the spin-fermion model and its application to cuprates: normal state analysis, Adv. Phys. 52 (2003) 119",
+      "arxiv": "cond-mat/0107421",
+      "role": "review",
+      "arxiv_title": "Quantum-critical theory of the spin-fermion model and its application to cuprates. Normal state analysis"
+    },
+    {
+      "citation": "M. A. Metlitski, S. Sachdev, Quantum phase transitions of metals in two spatial dimensions: II. Spin density wave order, Phys. Rev. B 82 (2010) 075128",
+      "arxiv": "1005.1288",
+      "role": "original",
+      "arxiv_title": "Quantum phase transitions of metals in two spatial dimensions: II. Spin density wave order"
+    },
+    {
+      "citation": "A. Schlief, P. Lunts, S.-S. Lee, Exact critical exponents for the antiferromagnetic quantum critical metal in two dimensions, Phys. Rev. X 7 (2017) 021010",
+      "arxiv": "1608.06927",
+      "role": "partial-result",
+      "arxiv_title": "Exact critical exponents for the antiferromagnetic quantum critical metal in two dimensions"
+    },
+    {
+      "citation": "E. Berg, M. A. Metlitski, S. Sachdev, Sign-problem-free quantum Monte Carlo of the onset of antiferromagnetism in metals, Science 338 (2012) 1606",
+      "arxiv": "1206.0742",
+      "role": "partial-result",
+      "arxiv_title": "Sign-problem-free quantum Monte Carlo of the onset of antiferromagnetism in metals"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; strong-coupling flows and quasi-local strange metals emerge in certain limits, but the physical fixed point is not established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exponents in a controlled interpolation $\\epsilon$-expansion and a nesting-dominated limit.",
+    "Sign-problem-free QMC shows enhanced d-wave pairing near the critical point."
+  ],
+  "known_limitations": [
+    "Results depend on how the nesting angle flows; a strong-coupling problem in general."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "renormalization group",
+    "quantum Monte Carlo",
+    "Eliashberg theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-020",
+    "OU-CMT-022",
+    "OU-CMT-001"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 900,
+    "rationale": "Precise subproblem of metallic quantum criticality."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

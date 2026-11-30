@@ -1,0 +1,80 @@
+{
+  "id": "OU-ASTRO-096",
+  "title": "Formalize the test-particle spectral index of diffusive shock acceleration",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally derive the Rankine–Hugoniot compression ratio $r = \\frac{(\\gamma+1)M^2}{(\\gamma-1)M^2+2}$ for a hydrodynamic shock with upstream Mach number $M$ (so $r\\to4$ for $\\gamma=5/3$, $M\\to\\infty$), and the test-particle result that diffusive shock acceleration yields a momentum spectrum $f(p)\\propto p^{-q}$ with $q = \\frac{3r}{r-1}$, i.e. $N(E)\\propto E^{-s}$ with $s = \\frac{r+2}{r-1}\\to2$.",
+    "formal": "(i) From conservation of mass, momentum and energy across a planar shock for an ideal gas, prove $\\rho_2/\\rho_1 = \\frac{(\\gamma+1)M^2}{(\\gamma-1)M^2+2}$ and $\\lim_{M\\to\\infty}=\\frac{\\gamma+1}{\\gamma-1}$. (ii) For the steady 1D transport equation $u\\partial_xf = \\partial_x(D\\partial_xf) + \\frac{1}{3}\\frac{du}{dx}p\\partial_pf$ with $u$ jumping from $u_1$ to $u_2=u_1/r$, prove that the downstream solution is $f\\propto p^{-3r/(r-1)}$."
+  },
+  "definitions": [
+    "Compression ratio $r = u_1/u_2$."
+  ],
+  "assumptions": [
+    "Planar steady shock; test particles; isotropic diffusion; relativistic particles."
+  ],
+  "physical_interpretation": "This is why cosmic-ray source spectra near $E^{-2}$ are expected from strong shocks.",
+  "references": [
+    {
+      "citation": "R. D. Blandford and J. P. Ostriker, Particle acceleration by astrophysical shocks, Astrophys. J. Lett. 221 (1978) L29",
+      "doi": "10.1086/182658",
+      "role": "original"
+    },
+    {
+      "citation": "P. Blasi, The origin of galactic cosmic rays, Astron. Astrophys. Rev. 21 (2013) 70",
+      "arxiv": "1311.7346",
+      "role": "review",
+      "arxiv_title": "The Origin of Galactic Cosmic Rays"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Krymskii; Axford, Leer, Skadron; Bell; Blandford–Ostriker, 1977–78)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Part (i) is algebra; part (ii) solves a linear ODE in each region with matching conditions."
+  ],
+  "known_limitations": [
+    "Nonlinear (cosmic-ray-modified) shocks steepen or flatten the spectrum."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-090",
+    "OU-ASTRO-097"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of a classical plasma-astrophysics result.",
+  "points": {
+    "value": 50,
+    "rationale": "Formalization with ODE matching."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

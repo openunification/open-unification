@@ -1,0 +1,76 @@
+{
+  "id": "OU-PHEN-078",
+  "title": "Testability of freeze-in (feebly interacting) dark matter",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine which feebly interacting massive particle (FIMP) dark-matter scenarios, produced by freeze-in with couplings ~10⁻¹¹–10⁻¹², can be tested, e.g. through long-lived particle searches at colliders, light-mediator direct detection, or cosmological signatures, and how predictions depend on the unknown reheating history.",
+    "formal": "For freeze-in via decays $B\\to A\\,\\chi$ with coupling $\\lambda$, $Y_\\chi\\propto\\lambda^2M_P/m_B$, map $\\Omega_\\chi h^2=0.12$ onto lifetimes $c\\tau_B$ and determine the fraction of parameter space accessible to displaced-vertex searches, for reheating temperatures $T_R$ above and below $m_B$."
+  },
+  "definitions": [
+    "Freeze-in: production of a never-thermalized relic by slow leakage from the thermal bath."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explores dark matter with extremely weak couplings to the Standard Model.",
+  "references": [
+    {
+      "citation": "L. J. Hall, K. Jedamzik, J. March-Russell, S. M. West, Freeze-In Production of FIMP Dark Matter, JHEP 03 (2010) 080",
+      "arxiv": "0911.1120",
+      "role": "original",
+      "arxiv_title": "Freeze-In Production of FIMP Dark Matter"
+    },
+    {
+      "citation": "N. Bernal et al., The Dawn of FIMP Dark Matter: A Review of Models and Constraints, Int. J. Mod. Phys. A 32 (2017) 1730023",
+      "arxiv": "1706.07442",
+      "role": "review",
+      "arxiv_title": "The Dawn of FIMP Dark Matter: A Review of Models and Constraints"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "A broad class of models; a subset is testable via long-lived particles and light-mediator scattering. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Dependence on unknown early-universe history."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "Boltzmann equations",
+    "collider simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-072",
+    "OU-PHEN-074"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a phenomenological test of the Standard Model and its extensions; it constrains model building but does not directly address unification.",
+  "points": {
+    "value": 300,
+    "rationale": "Well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

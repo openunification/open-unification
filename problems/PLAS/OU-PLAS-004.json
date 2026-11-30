@@ -1,0 +1,85 @@
+{
+  "id": "OU-PLAS-004",
+  "title": "Ideal tearing and the maximum aspect ratio of forming current sheets",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish whether thinning current sheets in high-S plasmas generically disrupt by fast tearing once their aspect ratio reaches $L/a\\sim S^{1/3}$ ('ideal tearing'), before ever reaching the Sweet–Parker aspect ratio $S^{1/2}$, and derive the resulting nonlinear evolution.",
+    "formal": "For a Harris-like sheet of thickness $a$ and length $L$, the fastest tearing growth rate scales as $\\gamma_{\\max}\\tau_A\\sim S^{-1/2}(L/a)^{3/2}$; show that a sheet thinning dynamically saturates at $a/L\\sim S^{-1/3}$, where $\\gamma_{\\max}\\tau_A=O(1)$, and characterize the subsequent nonlinear cascade."
+  },
+  "definitions": [
+    "Ideal tearing: tearing whose growth rate becomes independent of S when the aspect ratio is rescaled with S."
+  ],
+  "assumptions": [
+    "Resistive MHD, quasi-static thinning."
+  ],
+  "physical_interpretation": "Sets a universal limit on how thin current sheets can become in the solar corona and in turbulence before disrupting.",
+  "references": [
+    {
+      "citation": "F. Pucci, M. Velli, Reconnection of quasi-singular current sheets: the 'ideal' tearing mode, Astrophys. J. Lett. 780, L19 (2014)",
+      "doi": "10.1088/2041-8205/780/2/L19",
+      "role": "original"
+    },
+    {
+      "citation": "L. Comisso, M. Lingam, Y.-M. Huang, A. Bhattacharjee, General theory of the plasmoid instability, Phys. Plasmas 23, 100702 (2016)",
+      "arxiv": "1608.04692",
+      "role": "partial-result",
+      "arxiv_title": "General Theory of the Plasmoid Instability"
+    },
+    {
+      "citation": "N. F. Loureiro, D. A. Uzdensky, Magnetic reconnection: from the Sweet-Parker model to stochastic plasmoid chains, Plasma Phys. Control. Fusion 58, 014021 (2016)",
+      "arxiv": "1507.07756",
+      "role": "review",
+      "arxiv_title": "Magnetic reconnection: from the Sweet-Parker model to stochastic plasmoid chains"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially supported by linear theory and simulations; whether real sheets follow this pathway and what happens nonlinearly remain debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear scaling established for static sheets.",
+    "Simulations show recursive 'ideal tearing' collapse in some setups."
+  ],
+  "known_limitations": [
+    "Static-equilibrium analysis neglects flows and dynamic thinning history."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "linear stability",
+    "MHD simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-002",
+    "OU-PLAS-010"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical MHD; no direct bearing on unification.",
+  "points": {
+    "value": 350,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

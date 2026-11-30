@@ -1,0 +1,86 @@
+{
+  "id": "OU-BHQI-052",
+  "title": "Spectral form factor of the SYK model by exact diagonalization: slope, dip, ramp and plateau",
+  "category": "BHQI",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute by exact diagonalization the spectral form factor $g(\\beta,t)=\\langle|Z(\\beta+it)|^2\\rangle_J/\\langle Z(\\beta)\\rangle_J^2$ of the Majorana SYK model for $N$ up to the largest accessible sizes, identify the slope, dip, ramp and plateau regimes, check the random-matrix ensemble (GOE, GUE or GSE) predicted by $N\\bmod 8$, and measure the dip and plateau times as functions of $N$ and $\\beta$.",
+    "formal": "For $H=\\sum_{i<j<k<l}J_{ijkl}\\chi_i\\chi_j\\chi_k\\chi_l$ with Gaussian $J$ of variance $3!J^2/N^3$, compute $g(\\beta,t)$ averaged over disorder, fit the ramp to the random-matrix form within each charge-parity sector, and verify the ensemble assignment $N\\bmod8\\in\\{0\\}\\to$ GOE, $\\{2,6\\}\\to$ GUE, $\\{4\\}\\to$ GSE; extract $t_{\\rm dip}$ and $t_{\\rm plateau}$ scaling."
+  },
+  "definitions": [
+    "Spectral form factor; Gaussian orthogonal, unitary and symplectic ensembles."
+  ],
+  "assumptions": [
+    "Disorder average over many realizations; finite $N$."
+  ],
+  "physical_interpretation": "Illustrates random-matrix statistics expected of black-hole microstates in a model with a nearly-AdS2 gravity sector.",
+  "references": [
+    {
+      "citation": "J. S. Cotler et al., Black Holes and Random Matrices, JHEP 05 (2017) 118",
+      "arxiv": "1611.04650",
+      "role": "original",
+      "arxiv_title": "Black Holes and Random Matrices"
+    },
+    {
+      "citation": "A. M. García-García, J. J. M. Verbaarschot, Spectral and thermodynamic properties of the Sachdev-Ye-Kitaev model, Phys. Rev. D 94 (2016) 126010",
+      "arxiv": "1610.03816",
+      "role": "partial-result",
+      "arxiv_title": "Spectral and thermodynamic properties of the Sachdev-Ye-Kitaev model"
+    },
+    {
+      "citation": "J. Maldacena, D. Stanford, Comments on the Sachdev-Ye-Kitaev model, Phys. Rev. D 94 (2016) 106002",
+      "arxiv": "1604.07818",
+      "role": "background",
+      "arxiv_title": "Comments on the Sachdev-Ye-Kitaev model"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerical phenomenology; systematic reproduction with error analysis is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published exact-diagonalization results up to moderate N."
+  ],
+  "known_limitations": [
+    "Finite-size effects; numerical evidence is never a proof."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code with disorder statistics and finite-size analysis; tier 3."
+  },
+  "tools": [
+    "exact diagonalization",
+    "Python/Julia"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-051",
+    "OU-BHQI-021"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect benchmark of black-hole-like spectral statistics.",
+  "points": {
+    "value": 80,
+    "rationale": "Standard but non-trivial numerical study."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

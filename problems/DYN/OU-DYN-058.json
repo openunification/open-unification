@@ -1,0 +1,84 @@
+{
+  "id": "OU-DYN-058",
+  "title": "Smale's 13th problem: maximum number of limit cycles of classical Liénard equations",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "For the classical Liénard equation x'' + f(x) x' + x = 0 with f a real polynomial, determine the maximum number of limit cycles as a function of the degree. The Lins–de Melo–Pugh conjecture for this maximum was disproved in higher degrees (Dumortier–Panazzolo–Roussarie 2007; De Maesschalck–Dumortier).",
+    "formal": "Let $L(m)$ be the maximum number of limit cycles of $\\dot x=y-F(x)$, $\\dot y=-x$ with $F$ a real polynomial of degree $m$. Prove $L(m)<\\infty$ for all $m$ and determine $L(m)$ (Lins–de Melo–Pugh conjectured $[(m-1)/2]$; examples show this is exceeded for larger $m$)."
+  },
+  "definitions": [
+    "Classical Liénard system; relaxation oscillations."
+  ],
+  "assumptions": [
+    "Real polynomial damping f."
+  ],
+  "physical_interpretation": "Liénard equations model electrical oscillators (van der Pol), heartbeat models and many self-excited mechanical oscillators.",
+  "references": [
+    {
+      "citation": "S. Smale, Mathematical problems for the next century, Math. Intelligencer 20 (1998) 7–15",
+      "doi": "10.1007/BF03025291",
+      "role": "problem-list"
+    },
+    {
+      "citation": "F. Dumortier, D. Panazzolo, R. Roussarie, More limit cycles than expected in Liénard equations, Proc. Amer. Math. Soc. 135 (2007) 1895–1904",
+      "doi": "10.1090/S0002-9939-07-08688-1",
+      "role": "partial-result"
+    },
+    {
+      "citation": "Yu. Ilyashenko, Centennial history of Hilbert's 16th problem, Bull. Amer. Math. Soc. 39 (2002) 301–354",
+      "doi": "10.1090/S0273-0979-02-00946-1",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The conjectured Lins–de Melo–Pugh value is proved only in the lowest degrees, and counterexamples with more cycles exist from moderate degree on (Dumortier–Panazzolo–Roussarie; De Maesschalck–Dumortier); finiteness of the maximum for general degree is open. Degree-indexing conventions differ between papers and should be checked. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The Lins–de Melo–Pugh bound has been verified only for the lowest degrees (Lins–de Melo–Pugh; Li–Llibre for F of degree 4).",
+    "Dumortier–Panazzolo–Roussarie 2007: degree-6 example with 4 cycles; De Maesschalck–Dumortier: [(n−1)/2]+2 cycles for n ≥ 6."
+  ],
+  "known_limitations": [
+    "Slow–fast (canard) mechanisms produce extra cycles that perturbative methods miss."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "geometric singular perturbation theory",
+    "Abelian integrals",
+    "bifurcation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-056",
+    "OU-DYN-060"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: nonlinear oscillator theory.",
+  "points": {
+    "value": 800,
+    "rationale": "Smale problem; precisely posed."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

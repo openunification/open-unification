@@ -1,0 +1,64 @@
+{
+  "id": "OU-AMO-086",
+  "title": "Formalize the Hong–Ou–Mandel effect for a balanced beam splitter",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize two bosonic modes with a 50:50 beam-splitter unitary acting on the two-photon Fock space, and prove that the input state |1,1⟩ of identical single photons is mapped to (|2,0⟩ − |0,2⟩)/√2, so the coincidence probability vanishes; and that for photons in orthogonal internal states the coincidence probability is 1/2.",
+    "formal": "With $U a_1^\\dagger U^\\dagger = (a_1^\\dagger + a_2^\\dagger)/\\sqrt2$, $U a_2^\\dagger U^\\dagger = (a_1^\\dagger - a_2^\\dagger)/\\sqrt2$, prove $U a_1^\\dagger a_2^\\dagger|0\\rangle = \\frac{1}{2}(a_1^{\\dagger2} - a_2^{\\dagger2})|0\\rangle$, hence $|\\langle1,1|U|1,1\\rangle|^2 = 0$; and for distinguishable photons $P_{\\rm coinc}=\\tfrac12$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Two-photon interference is the basic test of photon indistinguishability used in quantum optics and photonic quantum technologies.",
+  "references": [
+    {
+      "citation": "C. K. Hong, Z. Y. Ou, L. Mandel, Measurement of subpicosecond time intervals between two photons by interference, Phys. Rev. Lett. 59, 2044 (1987)",
+      "doi": "10.1103/PhysRevLett.59.2044",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "finite-dimensional linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-080",
+    "OU-AMO-094"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum-optics results underpin the experimental tools (lasers, cavities, detectors) used in precision tests of fundamental physics; no direct unification relevance.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary Lean candidate (4-dimensional two-photon subspace)."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

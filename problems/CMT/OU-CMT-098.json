@@ -1,0 +1,85 @@
+{
+  "id": "OU-CMT-098",
+  "title": "Benchmark: first magic angle of the chiral continuum model of twisted bilayer graphene",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the first magic value $\\alpha_1\\approx0.586$ of the dimensionless coupling $\\alpha=w_1/(v_0k_\\theta)$ at which the chiral Bistritzer-MacDonald model of twisted bilayer graphene has exactly flat bands at zero energy, and the sequence of subsequent magic values with spacing approaching $\\approx 1.5$.",
+    "formal": "For the chiral limit ($w_0=0$) continuum Hamiltonian, compute the bandwidth of the two central bands as a function of $\\alpha$ on a plane-wave basis with convergence checks, and locate the zeros $\\alpha_1,\\alpha_2,\\dots$ of the Dirac velocity; verify $\\alpha_1=0.586$ to three digits."
+  },
+  "definitions": [
+    "Chiral limit: model with vanishing AA interlayer tunnelling, possessing chiral symmetry."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "Benchmark for moiré band-structure calculations.",
+  "references": [
+    {
+      "citation": "G. Tarnopolsky, A. J. Kruchkov, A. Vishwanath, Origin of magic angles in twisted bilayer graphene, Phys. Rev. Lett. 122 (2019) 106405",
+      "arxiv": "1808.05250",
+      "role": "original",
+      "arxiv_title": "Origin of Magic Angles in Twisted Bilayer Graphene"
+    },
+    {
+      "citation": "S. Becker, M. Embree, J. Wittsten, M. Zworski, Mathematics of magic angles in a model of twisted bilayer graphene, Probab. Math. Phys. 3 (2022) 69",
+      "arxiv": "2008.08489",
+      "role": "partial-result",
+      "arxiv_title": "Mathematics of magic angles in a model of twisted bilayer graphene"
+    },
+    {
+      "citation": "R. Bistritzer, A. H. MacDonald, Moiré bands in twisted double-layer graphene, Proc. Natl. Acad. Sci. 108 (2011) 12233",
+      "arxiv": "1009.4203",
+      "role": "background",
+      "arxiv_title": "Moire bands in twisted double-layer graphene"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically, with rigorous spectral characterization. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Plane-wave truncation must be converged."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "plane-wave band structure"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-057",
+    "OU-CMT-058"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

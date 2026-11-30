@@ -1,0 +1,84 @@
+{
+  "id": "OU-DYN-003",
+  "title": "Finiteness of spatial five-body central configurations for all positive masses",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Hampton and Jensen proved that the spatial (three-dimensional, non-planar) five-body problem has finitely many central configurations apart from an explicitly given set of special mass values. Prove finiteness for all positive masses.",
+    "formal": "For $q\\in(\\mathbb{R}^3)^5$ affinely spanning $\\mathbb{R}^3$, the spatial central configuration equations (Dziobek-type equations for $n=d+2$) have finitely many solutions modulo similarity for every $m\\in\\mathbb{R}^5_{>0}$."
+  },
+  "definitions": [
+    "Dziobek configuration: n = d + 2 bodies spanning d dimensions, for which the CC equations take a special form in terms of mutual distances and oriented volumes."
+  ],
+  "assumptions": [
+    "Newtonian five-body problem in R^3; configurations not contained in a plane."
+  ],
+  "physical_interpretation": "Spatial central configurations govern non-planar homographic motions and total collapse shapes in three dimensions.",
+  "references": [
+    {
+      "citation": "M. Hampton, A. N. Jensen, Finiteness of spatial central configurations in the five-body problem, Celest. Mech. Dyn. Astron. 109 (2011) 321–332 (authors' copy)",
+      "url": "https://users-math.au.dk/jensen/papers/HamptonJensen-CentralConfigurations.pdf",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Hampton, A. N. Jensen, Finiteness of spatial central configurations in the five-body problem, Celest. Mech. Dyn. Astron. 109 (2011) 321–332",
+      "doi": "10.1007/s10569-010-9328-9",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
+      "arxiv": "1305.3191",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Finite except for explicitly listed mass values (2011); some exceptional cases have since been addressed by computer-assisted methods. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hampton–Jensen: tropical/Gröbner computations giving finiteness outside explicit exceptional masses.",
+    "Moeckel: generic finiteness for Dziobek configurations."
+  ],
+  "known_limitations": [
+    "Exceptional cases require either new algebraic arguments or rigorous numerics on positive-dimensional families."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "tropical geometry",
+    "Gröbner bases",
+    "interval arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-001",
+    "OU-DYN-002"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: structural question about classical Newtonian gravity only.",
+  "points": {
+    "value": 600,
+    "rationale": "Narrow, well-posed subcase of Smale's sixth problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

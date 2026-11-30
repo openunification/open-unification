@@ -1,0 +1,76 @@
+{
+  "id": "OU-QF-056",
+  "title": "Inflation-technique bounds for distributions in the triangle network",
+  "category": "QF",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement classical and quantum inflation hierarchies for the triangle network, reproduce known results (e.g. that the W-type distribution is incompatible with the classical triangle), and compute noise-robustness thresholds for the Renou et al. distribution and for candidate few-output quantum distributions, publishing certificates (infeasibility witnesses).",
+    "formal": "For inflation level $k$, solve the feasibility LP (classical) or SDP (quantum inflation) for $p(a,b,c)$; for families $p_v=vp+(1-v)p_{\\rm noise}$ find the largest $v$ certified incompatible at level $k$, with dual witnesses."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Provides computational evidence on the structure of network correlations.",
+  "references": [
+    {
+      "citation": "E. Wolfe, R. W. Spekkens, T. Fritz, The inflation technique for causal inference with latent variables, J. Causal Inference 7 (2019) 20170020",
+      "arxiv": "1609.00672",
+      "role": "original",
+      "arxiv_title": "The Inflation Technique for Causal Inference with Latent Variables"
+    },
+    {
+      "citation": "M. Navascués, E. Wolfe, The inflation technique completely solves the causal compatibility problem, J. Causal Inference 8 (2020) 70",
+      "arxiv": "1707.06476",
+      "role": "partial-result",
+      "arxiv_title": "The Inflation Technique Completely Solves the Causal Compatibility Problem"
+    },
+    {
+      "citation": "E. Wolfe, A. Pozas-Kerstjens, M. Grinberg, D. Rosset, A. Acín, M. Navascués, Quantum inflation: a general approach to quantum causal compatibility, Phys. Rev. X 11 (2021) 021043",
+      "arxiv": "1909.10519",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Inflation: A General Approach to Quantum Causal Compatibility"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective (partial results in the literature). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "linear and semidefinite programming",
+    "symmetry reduction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-055"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: a structural question in quantum foundations with no direct bearing on unifying the interactions.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial but standard computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

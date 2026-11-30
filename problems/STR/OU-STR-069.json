@@ -1,0 +1,88 @@
+{
+  "id": "OU-STR-069",
+  "title": "Existence of holomorphic extremal CFTs with c = 24k for k ≥ 2",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "A holomorphic (meromorphic) extremal CFT of central charge $c=24k$ has partition function equal to the polar part needed for modular invariance with no Virasoro primaries of dimension $1\\le h\\le k$ other than descendants of the identity; the $k=1$ case is realized by the Monster (moonshine) module. Determine whether such vertex operator algebras exist for any $k\\ge2$.",
+    "formal": "For $k\\ge2$, does there exist a holomorphic $C_2$-cofinite unitary VOA $V$ of central charge $24k$ whose character $\\chi_V(q)=q^{-k}\\prod_{n\\ge2}(1-q^n)^{-1}+O(q)$, i.e. $V_n$ for $n\\le k$ is spanned by Virasoro descendants of the vacuum?"
+  },
+  "definitions": [
+    "Holomorphic VOA: vertex operator algebra with a unique irreducible module (itself).",
+    "Extremal partition function: unique modular-invariant $q$-series with prescribed polar terms."
+  ],
+  "assumptions": [
+    "Unitary holomorphic CFTs; partition function a polynomial in the $j$-function."
+  ],
+  "physical_interpretation": "Witten proposed these as duals of pure chiral 3D gravity; their existence or non-existence constrains 3D quantum gravity.",
+  "references": [
+    {
+      "citation": "E. Witten, Three-dimensional gravity revisited",
+      "arxiv": "0706.3359",
+      "role": "original",
+      "arxiv_title": "Three-Dimensional Gravity Revisited"
+    },
+    {
+      "citation": "M. R. Gaberdiel, Constraints on extremal self-dual CFTs, JHEP 11 (2007) 087",
+      "arxiv": "0707.4073",
+      "role": "partial-result",
+      "arxiv_title": "Constraints on extremal self-dual CFTs"
+    },
+    {
+      "citation": "G. Höhn, Selbstduale Vertexoperatorsuperalgebren und das Babymonster (Doktorarbeit, 1995)",
+      "arxiv": "0706.0236",
+      "role": "background",
+      "arxiv_title": "Selbstduale Vertexoperatorsuperalgebren und das Babymonster (Self-dual Vertex Operator Super Algebras and the Baby Monster)"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Non-existence results are known for some $k$ under additional assumptions on the symmetry algebra; the general question is open for all $k\\ge2$ (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "$k=1$: moonshine module (Frenkel–Lepowsky–Meurman).",
+    "Constraints from Zhu's algebra and from $\\mathcal{N}=1$ extremal SCFTs."
+  ],
+  "known_limitations": [
+    "Classification of holomorphic VOAs beyond $c=24$ is out of reach."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical construction or proof, reviewed by VOA experts."
+  },
+  "tools": [
+    "vertex operator algebras",
+    "modular forms",
+    "representation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-068",
+    "OU-STR-018"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 700,
+    "rationale": "Sharp mathematical question; the k=1 case is the moonshine module."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

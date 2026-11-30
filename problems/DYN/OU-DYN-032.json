@@ -1,0 +1,90 @@
+{
+  "id": "OU-DYN-032",
+  "title": "Rigorous justification of Greene's residue criterion for the breakup of invariant circles",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Greene (1979) proposed that an invariant circle of rotation number ω of an area-preserving twist map exists if and only if the residues of the periodic orbits with rotation numbers given by the continued-fraction convergents of ω remain bounded. Prove the criterion in full generality (both directions) for analytic twist maps, or for the standard map.",
+    "formal": "For the standard map $T_K(x,y)=(x+y',y')$, $y'=y+\\tfrac{K}{2\\pi}\\sin 2\\pi x$, and $\\omega$ of constant type, let $R_n$ be the residue of the Birkhoff periodic orbit of type $p_n/q_n$. Show: an analytic invariant circle of rotation number $\\omega$ exists iff $R_n\\to0$, and none exists if $|R_n|\\to\\infty$."
+  },
+  "definitions": [
+    "Residue R = (2 − tr DT^q)/4 of a q-periodic orbit; Birkhoff minimizing and minimax orbits."
+  ],
+  "assumptions": [
+    "Analytic area-preserving monotone twist maps; Diophantine or constant-type rotation numbers."
+  ],
+  "physical_interpretation": "Greene's criterion is the standard practical tool for locating the onset of global chaos (stochastic transition) in Hamiltonian systems.",
+  "references": [
+    {
+      "citation": "J. M. Greene, A method for determining a stochastic transition, J. Math. Phys. 20 (1979) 1183–1201",
+      "doi": "10.1063/1.524170",
+      "role": "original"
+    },
+    {
+      "citation": "C. Falcolini, R. de la Llave, A rigorous partial justification of Greene's criterion, J. Stat. Phys. 67 (1992) 609–643",
+      "doi": "10.1007/BF01049722",
+      "role": "partial-result"
+    },
+    {
+      "citation": "R. S. MacKay, Greene's residue criterion, Nonlinearity 5 (1992) 161–187",
+      "doi": "10.1088/0951-7715/5/1/007",
+      "role": "partial-result"
+    },
+    {
+      "citation": "B. V. Chirikov, A universal instability of many-dimensional oscillator systems, Phys. Rep. 52 (1979) 263–379",
+      "doi": "10.1016/0370-1573(79)90023-1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partial results: existence of a smooth invariant circle implies decay of residues (Falcolini–de la Llave, MacKay); the converse is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Invariant analytic circle ⇒ residues tend to zero exponentially.",
+    "Renormalization-group picture (MacKay) explains criticality at the golden circle."
+  ],
+  "known_limitations": [
+    "The 'non-existence when residues grow' direction lacks a general mechanism."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "renormalization",
+    "Aubry–Mather theory",
+    "KAM theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-033",
+    "OU-DYN-034",
+    "OU-DYN-035"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical Hamiltonian chaos.",
+  "points": {
+    "value": 600,
+    "rationale": "Classic well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

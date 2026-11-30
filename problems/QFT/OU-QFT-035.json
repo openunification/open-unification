@@ -1,0 +1,88 @@
+{
+  "id": "OU-QFT-035",
+  "title": "Formalize the marginal triviality of critical four-dimensional Ising and φ⁴ models (Aizenman–Duminil-Copin)",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify the theorem of Aizenman and Duminil-Copin: for the nearest-neighbour Ising model on Z⁴, and for lattice φ⁴ models on Z⁴ in the Griffiths–Simon class, every scaling limit of the spin (field) correlation functions at or approaching the critical point from the high-temperature side is Gaussian. The proof rests on an improved tree-diagram bound for the four-point Ursell function with a logarithmic gain, obtained from the random current representation.",
+    "formal": "Let $\\langle\\cdot\\rangle_\\beta$ be the infinite-volume state of the n.n. Ising model on $\\mathbb{Z}^4$ with $\\beta\\le\\beta_c$, and for $f\\in C_c(\\mathbb{R}^4)$ let $T_L(f)=\\Sigma_L^{-1/2}\\sum_{x}f(x/L)\\sigma_x$ with $\\Sigma_L=\\langle(\\sum_{x\\in\\Lambda_L}\\sigma_x)^2\\rangle_\\beta$. Then every subsequential limit in distribution of $(T_L(f_1),\\dots,T_L(f_n))$ as $L\\to\\infty$ (with $\\beta=\\beta_L\\uparrow\\beta_c$ allowed) is jointly Gaussian; equivalently the rescaled four-point Ursell function $U_4$ tends to zero. The key input is $|U_4^\\beta(x_1,..,x_4)|\\le \\frac{C}{B_L(\\beta)^c}\\sum_{z}\\prod_{i=1}^4 \\langle\\sigma_{x_i}\\sigma_z\\rangle_\\beta$ for points at mutual distance $\\ge L$, where $B_L$ is the bubble diagram truncated at scale $L$ (which diverges logarithmically at $\\beta_c$ in $d=4$) and $c>0$."
+  },
+  "definitions": [
+    "Ursell function U₄: the fully truncated four-point function ⟨σ₁σ₂σ₃σ₄⟩ − ⟨σ₁σ₂⟩⟨σ₃σ₄⟩ − ⟨σ₁σ₃⟩⟨σ₂σ₄⟩ − ⟨σ₁σ₄⟩⟨σ₂σ₃⟩.",
+    "Griffiths–Simon class: single-site measures obtainable as weak limits of block-averaged ferromagnetic Ising spins; it includes φ⁴ single-site densities exp(−λφ⁴ − μφ²).",
+    "Random current representation: expansion of Ising correlations as sums over integer-valued edge weights with prescribed sources, with the switching lemma relating products of correlations."
+  ],
+  "assumptions": [
+    "Reflection-positive nearest-neighbour interactions on Z⁴ (used for the infrared bound).",
+    "Scaling limits taken from the high-temperature side or at β_c."
+  ],
+  "physical_interpretation": "This is the rigorous form of the long-standing expectation that φ⁴ theory in four dimensions is trivial: any attempt to remove the lattice cutoff while keeping the theory critical yields a free field, so φ⁴₄ cannot be a fundamental interacting continuum QFT.",
+  "references": [
+    {
+      "citation": "M. Aizenman and H. Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models, Ann. of Math. 194 (2021) 163",
+      "arxiv": "1912.07973",
+      "role": "original",
+      "arxiv_title": "Marginal triviality of the scaling limits of critical 4D Ising and $φ_4^4$ models"
+    },
+    {
+      "citation": "M. Aizenman, Proof of the triviality of φ⁴_d field theory and some mean-field features of Ising models for d > 4, Phys. Rev. Lett. 47, 1 (1981)",
+      "doi": "10.1103/PhysRevLett.47.1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (Aizenman–Duminil-Copin 2019, published 2021), settling the one-component case of the triviality question. Not formalized in any proof assistant (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The switching lemma for random currents is purely combinatorial and is a natural first formalization target.",
+    "The deduction \"improved tree bound + divergent bubble ⇒ vanishing rescaled U₄\" is an elementary estimate once the bound is given.",
+    "Gaussianity in d > 4 (OU-QFT-036) is a strictly easier companion result."
+  ],
+  "known_limitations": [
+    "The proof does not cover N-component O(N) models with N ≥ 2 at general coupling (OU-QFT-006).",
+    "A full formalization requires the infinite-volume Ising state, the infrared bound via reflection positivity, and weak convergence of measures."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "random current representation",
+    "correlation inequalities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-002",
+    "OU-QFT-006",
+    "OU-QFT-032",
+    "OU-QFT-036"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Clarifies which candidate four-dimensional field theories cannot be fundamental; the scalar sector of the Standard Model is affected only in the sense that it must be viewed as an effective theory or embedded in a larger one.",
+  "points": {
+    "value": 100,
+    "rationale": "Upper end of the C range: a deep recent theorem requiring substantial probabilistic infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

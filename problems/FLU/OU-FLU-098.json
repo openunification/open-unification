@@ -1,0 +1,99 @@
+{
+  "id": "OU-FLU-098",
+  "title": "Shock formation and shock development for multidimensional compressible Euler flows",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Christodoulou proved shock formation for irrotational relativistic fluids in 3D, and later works describe formation with vorticity and entropy and the maximal development. The shock development problem—continuing the solution past the first singularity as a weak solution with a propagating shock hypersurface, uniquely and stably—remains open in multiple dimensions without symmetry. Solve it for compressible (relativistic or non-relativistic) Euler.",
+    "formal": "For smooth data of 3D compressible Euler leading to shock formation, construct the unique (in a natural class) entropy-admissible weak solution beyond the first singular time, consisting of smooth regions separated by a shock hypersurface satisfying Rankine–Hugoniot and Lax conditions, together with the associated characteristic singular hypersurface."
+  },
+  "definitions": [
+    "Maximal (globally hyperbolic) development: the largest region where the classical solution is determined."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Describes how sonic booms, astrophysical shocks and blast waves form and propagate from smooth initial states.",
+  "references": [
+    {
+      "citation": "D. Christodoulou, The Formation of Shocks in 3-Dimensional Fluids, EMS Monographs in Mathematics (European Mathematical Society, 2007)",
+      "doi": "10.4171/031",
+      "role": "original"
+    },
+    {
+      "citation": "J. Luk, J. Speck, Shock formation in solutions to the 2D compressible Euler equations in the presence of non-zero vorticity, Invent. Math. (2018)",
+      "arxiv": "1610.00737",
+      "role": "partial-result",
+      "arxiv_title": "Shock formation in solutions to the $2D$ compressible Euler equations in the presence of non-zero vorticity"
+    },
+    {
+      "citation": "T. Buckmaster, S. Shkoller, V. Vicol, Formation of shocks for 2D isentropic compressible Euler, Comm. Pure Appl. Math. (2022)",
+      "arxiv": "1907.03784",
+      "role": "partial-result",
+      "arxiv_title": "Formation of shocks for 2D isentropic compressible Euler"
+    },
+    {
+      "citation": "L. Abbrescia, J. Speck, The emergence of the singular boundary from the crease in 3D compressible Euler flow (2022)",
+      "arxiv": "2207.07107",
+      "role": "partial-result",
+      "arxiv_title": "The emergence of the singular boundary from the crease in $3D$ compressible Euler flow"
+    },
+    {
+      "citation": "S. Shkoller, V. Vicol, The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions (2023)",
+      "arxiv": "2310.08564",
+      "role": "partial-result",
+      "arxiv_title": "The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions"
+    },
+    {
+      "citation": "M. M. Disconzi, J. Speck, The relativistic Euler equations: remarkable null structures and regularity properties, Ann. Henri Poincaré (2019)",
+      "arxiv": "1809.06204",
+      "role": "background",
+      "arxiv_title": "The relativistic Euler equations: Remarkable null structures and regularity properties"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Formation well understood; development solved in spherical symmetry (Christodoulou–Lisibach) and in restricted settings; general multidimensional case open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "geometric analysis",
+    "acoustical geometry",
+    "hyperbolic PDE"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-099",
+    "OU-FLU-095",
+    "OU-FLU-038"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical relativistic continuum dynamics; geometric methods shared with general relativity.",
+  "points": {
+    "value": 2000,
+    "rationale": "Major programme with recent breakthroughs; full development open."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

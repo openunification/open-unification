@@ -1,0 +1,92 @@
+{
+  "id": "OU-CMT-022",
+  "title": "Validity and breakdown of Hertz-Millis theory of itinerant quantum criticality",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine under which conditions the Hertz-Millis description of metallic quantum critical points, in which fermions are integrated out to give an overdamped order-parameter field theory above its upper critical dimension, is asymptotically correct in three dimensions and in two dimensions, accounting for non-analytic corrections from soft particle-hole modes.",
+    "formal": "For an order parameter $\\phi$ with action $S=\\sum_{\\mathbf q,\\omega}(r+q^2+|\\omega|/\\Gamma_q)|\\phi|^2+u\\int\\phi^4$, determine whether fermion-induced non-analytic terms (e.g. $|q|^{d-1}$ or $|q|^2\\ln q$ corrections and higher-order vertices) change the universality class at $r=r_c$, for $\\mathbf q=0$ and finite-$\\mathbf Q$ ordering in $d=2,3$."
+  },
+  "definitions": [
+    "Hertz-Millis theory: effective bosonic action with Landau damping obtained by integrating out fermions."
+  ],
+  "assumptions": [
+    "Clean metals; the order parameter couples to a single Fermi surface."
+  ],
+  "physical_interpretation": "The default theory of metallic quantum criticality; its breakdown motivates non-Fermi-liquid approaches.",
+  "references": [
+    {
+      "citation": "J. A. Hertz, Quantum critical phenomena, Phys. Rev. B 14 (1976) 1165",
+      "doi": "10.1103/PhysRevB.14.1165",
+      "role": "original"
+    },
+    {
+      "citation": "A. J. Millis, Effect of a nonzero temperature on quantum critical points in itinerant fermion systems, Phys. Rev. B 48 (1993) 7183",
+      "doi": "10.1103/PhysRevB.48.7183",
+      "role": "original"
+    },
+    {
+      "citation": "H. v. Löhneysen, A. Rosch, M. Vojta, P. Wölfle, Fermi-liquid instabilities at magnetic quantum phase transitions, Rev. Mod. Phys. 79 (2007) 1015",
+      "arxiv": "cond-mat/0606317",
+      "role": "review",
+      "arxiv_title": "Fermi-liquid instabilities at magnetic quantum phase transitions"
+    },
+    {
+      "citation": "D. Belitz, T. R. Kirkpatrick, T. Vojta, How generic scale invariance influences quantum and classical phase transitions, Rev. Mod. Phys. 77 (2005) 579",
+      "arxiv": "cond-mat/0403182",
+      "role": "review",
+      "arxiv_title": "Influence of Generic Scale Invariance on Classical and Quantum Phase Transitions"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: breakdown is understood in several cases (e.g. ferromagnets, two-dimensional metals), but a full classification of when the theory is correct is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Identification of fermion-induced non-analyticities that drive ferromagnetic transitions first order."
+  ],
+  "known_limitations": [
+    "Two-dimensional cases are strongly coupled."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "renormalization group",
+    "diagrammatic perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-021",
+    "OU-CMT-023",
+    "OU-CMT-015"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise theoretical subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}
