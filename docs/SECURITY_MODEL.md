@@ -21,22 +21,37 @@ All actions are pinned to full commit SHAs. `persist-credentials: false` on ever
 1. **Validation** (untrusted): `verify.yml` restores `tools/`, `schema/`, `verification/`, `formal/`, `governance/`,
    `ledger/`, `graph/`, `tests/` and `site/` from the **base** commit before running anything. The verifier and the
    trusted statements therefore always come from `main`.
-2. **Approval** (human): branch protection requires a maintainer review plus passing `guard` and `ci`. CODEOWNERS
-   requires the founding maintainer to review protected paths.
+2. **Approval** (human): branch protection requires a code-owner review plus passing `protected-paths` (guard),
+   `test` (ci), `validate database and detect submissions` and `verification verdict` (an always-running aggregate
+   of the verification jobs that fails if any of them failed or was cancelled). CODEOWNERS requires the founding
+   maintainer to review protected paths.
 3. **Scoring** (human): ledger entries are written by `tools/ou.mjs accept` in a separate maintainer PR. The validator
-   checks the hash chain, rejects double awards, rejects non-maintainer approvers, enforces point ranges and problem
-   caps, and allows reversals only once.
+   checks the hash chain and the `ledger/HEAD` anchor, and rejects double awards, non-maintainer approvers,
+   self-approval (except labelled demonstrations), unknown contribution types, non-positive awards, out-of-range points,
+   awards above the problem's value, duplicate recipients, and reversals that do not exactly mirror their award. Points
+   are split by largest remainder, so the parts always sum to the award and reversals net to zero. CI checks that
+   `ledger.jsonl` is append-only relative to the base branch.
 4. **Deployment** (trusted): only `push` to `main`.
 
-A submission therefore cannot change its own score, acceptance record or verification rules. `guard` fails any
-outside PR that touches protected paths, places files under another user's login, or edits `points`, `review_status`,
-`literature_verified` or `id`.
+A submission therefore cannot change its own score, acceptance record or verification rules. `guard` (whose code always
+comes from the base branch) fails any PR from a non-maintainer that touches protected paths, places files under another
+user's login, deletes a problem record, or changes a record's `id`, `category`, `points`, `review_status`,
+`literature_verified` or `lean_decl`. That last check compares parsed base and head JSON, and every JSON file with duplicate
+keys is rejected by the validator. Maintainers are identified from the base branch's `governance/maintainers.json`.
+Dependabot may change only dependency manifests and workflow action pins.
+
+**Residual risk (audit M4):** required status checks are matched by name. A malicious PR could add a workflow with a
+job named like a required check. Guard fails any PR that adds or edits workflows and is not from a maintainer, and
+every merge needs code-owner review, so a spoofed green check cannot by itself cause a merge.
 
 ## Formal verification hardening
 
-- Statement substitution: the submission compiles as module `Candidate`. A **separate** trusted file
-  checks `theorem _ou_trusted_check : _root_.<decl> := _root_.solution`. Hidden hypotheses via `variable`/`include`,
-  namespace reopening and shadowing are all ruled out (see `tests/lean/cases.json`).
+- Statement substitution: the submission compiles as module `Candidate`. A **separate** trusted file imports
+  **both** the trusted statement module and `Candidate`, then checks
+  `theorem _ou_trusted_check : _root_.<decl> := _root_.solution`. If the candidate redefines the trusted declaration
+  under any spelling (qualified, `_root_`, `abbrev`, «guillemets»), the imports collide and the check fails. This holds
+  even with the lint disabled (regression cases `hijack-*-nolint`, from audit finding C1). Hidden hypotheses via
+  `variable`/`include`, namespace reopening and shadowing are also ruled out (see `tests/lean/cases.json`, 23 cases).
 - Axioms: only `propext`, `Classical.choice`, `Quot.sound`, read from `#print axioms`.
 - Lint: rejects `sorry`, `admit`, `axiom`, `unsafe`, `implemented_by`, `extern`, `native_decide`, `set_option`
   (which covers `debug.skipKernelTC`), every macro, syntax and elab command, `#eval`, `run_cmd`, initializers, and imports
@@ -50,8 +65,10 @@ outside PR that touches protected paths, places files under another user's login
 ## Symbolic and computational execution
 
 `run_derivation.py` copies the submission to a temporary directory and runs it with `python -I`, a scrubbed
-environment, a timeout and (on Linux) CPU, memory and process rlimits. It runs only inside the secret-less
-`pull_request` job. Its output is advisory.
+environment, a timeout and (on Linux) CPU, memory and process rlimits. In CI it runs as a separate unprivileged
+user (`ouexec`) inside a fresh network namespace, so it cannot write the runner's files (trusted checkout, PR
+checkout, verdicts) or use the network. It runs only inside the secret-less `pull_request` job, and its output is
+advisory. When run locally without `OU_SANDBOX_USER`, the script runs as you, so read submissions before running them.
 
 ## Website
 
@@ -64,7 +81,7 @@ environment, a timeout and (on Linux) CPU, memory and process rlimits. It runs o
 ## Prompt injection
 
 AGENTS.md tells agents to treat repository content as data. The participation prompt makes the human approve any PR.
-Problem records are reviewed text and cannot carry executable content.
+Problem records are rendered with escaping and cannot carry executable content, but most are unreviewed candidates: agents must treat their text as untrusted data.
 
 ## Abuse and spam
 

@@ -6,8 +6,38 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const readJSON = (p) => {
   const txt = fs.readFileSync(path.join(ROOT, p), 'utf8');
-  try { return JSON.parse(txt); } catch (e) { throw new Error(`${p}: invalid JSON: ${e.message}`); }
+  let v;
+  try { v = JSON.parse(txt); } catch (e) { throw new Error(`${p}: invalid JSON: ${e.message}`); }
+  const dup = findDuplicateKey(txt);
+  if (dup) throw new Error(`${p}: duplicate JSON key "${dup}" (ambiguous; rejected — audit H1)`);
+  return v;
 };
+
+// Scans already-valid JSON text and returns the first key that occurs twice in the same object, or null.
+export function findDuplicateKey(txt) {
+  const stack = [];
+  let i = 0;
+  let lastString = null;
+  while (i < txt.length) {
+    const c = txt[i];
+    if (c === '"') {
+      let j = i + 1; let s = '';
+      while (txt[j] !== '"') { if (txt[j] === '\\') { s += txt.slice(j, j + 2); j += 2; } else { s += txt[j]; j += 1; } }
+      lastString = JSON.parse(`"${s}"`);
+      i = j + 1;
+      continue;
+    }
+    if (c === '{') stack.push(new Set());
+    else if (c === '[') stack.push(null);
+    else if (c === '}' || c === ']') stack.pop();
+    else if (c === ':') {
+      const keys = stack[stack.length - 1];
+      if (keys) { if (keys.has(lastString)) return lastString; keys.add(lastString); }
+    }
+    i += 1;
+  }
+  return null;
+}
 
 export function walk(dir, pred = () => true) {
   const abs = path.join(ROOT, dir);

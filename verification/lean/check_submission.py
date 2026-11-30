@@ -37,9 +37,10 @@ FORBIDDEN = [
     r"\bsorry\b", r"\badmit\b", r"\baxiom\b", r"\baxioms\b", r"\bunsafe\b",
     r"\bimplemented_by\b", r"\bextern\b", r"\bnative_decide\b", r"\bofReduceBool\b", r"\btrustCompiler\b",
     r"\bset_option\b", r"\bmacro\b", r"\bmacro_rules\b", r"\bsyntax\b", r"\belab\b", r"\belab_rules\b",
-    r"\bdeclare_syntax_cat\b", r"\brun_cmd\b", r"\brun_tac\b", r"\brun_elab\b", r"#eval\b", r"#exit\b",
+    r"\bdeclare_syntax_cat\b", r"\brun_cmd\b", r"\brun_tac\b", r"\brun_elab\b", r"#eval\b", r"#exit\b", r"#reduce\b", r"#guard\b",
     r"\binitialize\b", r"\bbuiltin_initialize\b", r"\bLean\.Elab\b", r"\bLean\.Meta\b", r"\baddDecl\b",
-    r"\bdebug\.", r"\bnamespace\s+OpenUnification\b", r"\bnamespace\s+_root_\b", r"@\[\s*(?:extern|implemented_by|csimp|init)\b",
+    r"\bdebug\.", r"\bnamespace\s+OpenUnification\b", r"\bnamespace\s+_root_\b", r"«\s*OpenUnification",
+    r"\b(?:def|abbrev|theorem|lemma|instance|structure|inductive|class|opaque|noncomputable\s+def)\s+(?:_root_\.)?OpenUnification\b", r"@\[\s*(?:extern|implemented_by|csimp|init)\b",
     r"\bstd_sorry\b", r"\bsorryAx\b", r"\blocal\s+instance\b.*\bDecidable\b",
 ]
 IMPORT_RE = re.compile(r"^\s*import\s+(.+)$", re.M)
@@ -79,7 +80,8 @@ def lake_lean_path(formal: Path, lake: str) -> str:
     return out.strip().splitlines()[-1]
 
 
-def check(sub_dir: Path, trusted: Path) -> dict:
+def check(sub_dir: Path, trusted: Path, _lint: bool = True) -> dict:
+    """`_lint=False` exists only so tests can prove the kernel-level defenses hold without the lint layer."""
     result = {"submission": str(sub_dir.as_posix()), "tier": 1, "passed": False, "errors": [], "axioms": None}
     manifest_p = sub_dir / "submission.json"
     if not manifest_p.is_file():
@@ -102,12 +104,16 @@ def check(sub_dir: Path, trusted: Path) -> dict:
         return result
     result["statement"] = decl
     art = (manifest.get("verification") or {}).get("artifact", "Proof.lean")
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+\.lean", str(art)):
+        result["errors"].append("verification.artifact must be a plain .lean file name inside the submission directory")
+        return result
     proof_p = sub_dir / art
     if proof_p.suffix != ".lean" or not proof_p.is_file():
         result["errors"].append(f"Lean artifact {art} missing")
         return result
     src = proof_p.read_text(encoding="utf-8")
-    result["errors"].extend(lint(src))
+    if _lint:
+        result["errors"].extend(lint(src))
     if result["errors"]:
         return result
 
@@ -116,7 +122,10 @@ def check(sub_dir: Path, trusted: Path) -> dict:
     with tempfile.TemporaryDirectory(prefix="ou-lean-") as tmp:
         work = Path(tmp)
         (work / "Candidate.lean").write_text(src, encoding="utf-8")
+        # The trusted statement module is imported explicitly. If the candidate (re)defines the trusted
+        # declaration under any spelling, the two imports collide and the check fails (audit finding C1).
         (work / "Check.lean").write_text(
+            f"import {decl}\n"
             "import Candidate\n"
             f"theorem _ou_trusted_check : _root_.{decl} := _root_.solution\n"
             "#print axioms _ou_trusted_check\n",
