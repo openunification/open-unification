@@ -6,14 +6,70 @@
     "note": "A guiding aim, not a precisely posed problem. No framework is presumed correct."
   },
   "branches": [
-    { "id": "B-QGRAV", "title": "Quantum consistency of gravity", "description": "UV completion, background independence, and consistent quantization of gravity across competing frameworks (string theory, loop quantum gravity, asymptotic safety, causal sets, CDT, and others)." },
-    { "id": "B-NPQFT", "title": "Nonperturbative quantum field theory", "description": "Rigorous construction of interacting QFTs in four dimensions, renormalization, and the mathematical status of the Standard Model." },
-    { "id": "B-GAUGE", "title": "Mathematical consistency of gauge theories", "description": "Existence, mass gap, confinement, anomalies and the structure of non-abelian gauge theory." },
-    { "id": "B-SPACETIME", "title": "Emergence and quantization of spacetime", "description": "Spacetime from entanglement, holography, discrete structures; the classical geometry of spacetime and its singularities." },
-    { "id": "B-BHINFO", "title": "Black hole information and entropy", "description": "Microscopic origin of black hole entropy, unitarity of evaporation, islands and the Page curve." },
-    { "id": "B-FOUND", "title": "Quantum foundations", "description": "Measurement, the status of the wavefunction, and the interface of quantum theory with gravity." },
-    { "id": "B-CLASSICAL", "title": "Recovery of classical physical laws", "description": "Stability, well-posedness and the classical limit: general relativity and field equations as mathematically controlled limits." },
-    { "id": "B-UNIFY", "title": "Unification of fundamental interactions", "description": "Grand unification, flavour, hierarchy and naturalness problems, and the embedding of the Standard Model in a larger framework." },
-    { "id": "B-EMPIRICAL", "title": "Empirical and observational constraints", "description": "Cosmological constant, dark sector, inflation, and tests that any unified proposal must pass." }
+    {
+      "id": "B-QGRAV",
+      "title": "Quantum consistency of gravity",
+      "description": "UV completion, background independence, and consistent quantization of gravity across competing frameworks (string theory, loop quantum gravity, asymptotic safety, causal sets, CDT, and others)."
+    },
+    {
+      "id": "B-NPQFT",
+      "title": "Nonperturbative quantum field theory",
+      "description": "Rigorous construction of interacting QFTs in four dimensions, renormalization, and the mathematical status of the Standard Model."
+    },
+    {
+      "id": "B-GAUGE",
+      "title": "Mathematical consistency of gauge theories",
+      "description": "Existence, mass gap, confinement, anomalies and the structure of non-abelian gauge theory."
+    },
+    {
+      "id": "B-SPACETIME",
+      "title": "Emergence and quantization of spacetime",
+      "description": "Spacetime from entanglement, holography, discrete structures; the classical geometry of spacetime and its singularities."
+    },
+    {
+      "id": "B-BHINFO",
+      "title": "Black hole information and entropy",
+      "description": "Microscopic origin of black hole entropy, unitarity of evaporation, islands and the Page curve."
+    },
+    {
+      "id": "B-FOUND",
+      "title": "Quantum foundations",
+      "description": "Measurement, the status of the wavefunction, and the interface of quantum theory with gravity."
+    },
+    {
+      "id": "B-CLASSICAL",
+      "title": "Recovery of classical physical laws",
+      "description": "Stability, well-posedness and the classical limit: general relativity and field equations as mathematically controlled limits."
+    },
+    {
+      "id": "B-UNIFY",
+      "title": "Unification of fundamental interactions",
+      "description": "Grand unification, flavour, hierarchy and naturalness problems, and the embedding of the Standard Model in a larger framework."
+    },
+    {
+      "id": "B-EMPIRICAL",
+      "title": "Empirical and observational constraints",
+      "description": "Cosmological constant, dark sector, inflation, and tests that any unified proposal must pass."
+    },
+    {
+      "id": "B-MANYBODY",
+      "title": "Emergent and collective phenomena",
+      "description": "How macroscopic behaviour (phases, order, transport, criticality) emerges from many interacting degrees of freedom, in matter, nuclei and quantum systems."
+    },
+    {
+      "id": "B-NONLINEAR",
+      "title": "Nonlinear dynamics, fluids and plasmas",
+      "description": "Regularity, turbulence, chaos and stability in classical and continuum systems, from fluids and plasmas to celestial mechanics."
+    },
+    {
+      "id": "B-QINFO",
+      "title": "Quantum information and computation",
+      "description": "Limits and structure of quantum information processing, error correction, complexity, and entanglement in many-body systems."
+    },
+    {
+      "id": "B-ASTRO",
+      "title": "Astrophysical and nuclear phenomena",
+      "description": "Physics of stars, compact objects, cosmic rays and dense nuclear matter, and what observations of them reveal about fundamental physics."
+    }
   ]
 }

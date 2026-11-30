@@ -1,45 +1,120 @@
 {
   "$comment": "Controlled vocabularies for the Open Unification problem database. Changes require maintainer review (see CODEOWNERS).",
+  "sections": {
+    "unification": {
+      "name": "Unification core",
+      "description": "Problems directly about reconciling gravity and quantum theory, the structure of the fundamental interactions, and the consistency of candidate unified frameworks."
+    },
+    "broader": {
+      "name": "Wider theoretical physics",
+      "description": "Open problems across the rest of theoretical physics. Any complete theory must also account for these phenomena, so they bear on unification, usually less directly."
+    }
+  },
   "categories": {
     "QG": {
       "name": "Quantum gravity",
-      "target": 40
+      "target": 40,
+      "section": "unification"
     },
     "GR": {
       "name": "General relativity",
-      "target": 35
+      "target": 35,
+      "section": "unification"
     },
     "QFT": {
       "name": "Mathematical quantum field theory",
-      "target": 35
+      "target": 35,
+      "section": "unification"
     },
     "GAUGE": {
       "name": "Gauge theories and particle physics",
-      "target": 30
+      "target": 30,
+      "section": "unification"
     },
     "BHQI": {
       "name": "Black hole physics and quantum information",
-      "target": 25
+      "target": 25,
+      "section": "unification"
     },
     "GEO": {
       "name": "Geometry, topology and symmetry",
-      "target": 25
+      "target": 25,
+      "section": "unification"
     },
     "COSMO": {
       "name": "Cosmology and vacuum energy",
-      "target": 20
+      "target": 20,
+      "section": "unification"
     },
     "STR": {
       "name": "String theory and holography",
-      "target": 20
+      "target": 20,
+      "section": "unification"
     },
     "QF": {
       "name": "Quantum foundations",
-      "target": 10
+      "target": 10,
+      "section": "unification"
     },
     "XT": {
       "name": "Cross-theory consistency",
-      "target": 10
+      "target": 10,
+      "section": "unification"
+    },
+    "CMT": {
+      "name": "Condensed matter and many-body physics",
+      "target": 60,
+      "section": "broader"
+    },
+    "STAT": {
+      "name": "Statistical mechanics and critical phenomena",
+      "target": 45,
+      "section": "broader"
+    },
+    "FLU": {
+      "name": "Fluids, turbulence and nonlinear waves",
+      "target": 35,
+      "section": "broader"
+    },
+    "PHEN": {
+      "name": "Particle phenomenology and physics beyond the Standard Model",
+      "target": 50,
+      "section": "broader"
+    },
+    "NUC": {
+      "name": "Nuclear and hadronic physics",
+      "target": 35,
+      "section": "broader"
+    },
+    "ASTRO": {
+      "name": "Astrophysics and gravitational-wave physics",
+      "target": 45,
+      "section": "broader"
+    },
+    "PLAS": {
+      "name": "Plasma physics",
+      "target": 25,
+      "section": "broader"
+    },
+    "QIC": {
+      "name": "Quantum information and computation",
+      "target": 45,
+      "section": "broader"
+    },
+    "AMO": {
+      "name": "Atomic, molecular and optical physics",
+      "target": 25,
+      "section": "broader"
+    },
+    "DYN": {
+      "name": "Classical mechanics, dynamical systems and chaos",
+      "target": 30,
+      "section": "broader"
+    },
+    "MP": {
+      "name": "Mathematical physics: spectral theory, stability and integrability",
+      "target": 45,
+      "section": "broader"
     }
   },
   "classifications": {

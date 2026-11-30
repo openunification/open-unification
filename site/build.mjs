@@ -244,7 +244,8 @@ page('problems/index.html', {
 <details class="legend"><summary>What the problem types mean</summary><dl>${Object.entries(tax.classifications).map(([k, v]) => `<dt><span class="badge cls-${k}">${esc(v.short)}</span> ${esc(v.name)}</dt><dd>${esc(v.description)} Points: ${v.points[0] === v.points[1] ? v.points[0] : `${v.points[0]}–${v.points[1]}`}.</dd>`).join('')}</dl></details>
 <form class="filters" id="filters" role="search" aria-label="Filter problems">
   <label>Search <input type="search" name="q" placeholder="title, id, keyword…" autocomplete="off"></label>
-  <label>Category <select name="category"><option value="">All</option>${opt(tax.categories)}</select></label>
+  <label>Section <select name="section"><option value="">All</option>${Object.entries(tax.sections).map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}</option>`).join('')}</select></label>
+  <label>Category <select name="category"><option value="">All</option>${Object.entries(tax.sections).map(([sk, sv]) => `<optgroup label="${esc(sv.name)}">${opt(Object.fromEntries(Object.entries(tax.categories).filter(([, c]) => c.section === sk)))}</optgroup>`).join('')}</select></label>
   <label>Type <select name="classification"><option value="">All</option>${Object.entries(tax.classifications).map(([k, v]) => `<option value="${esc(k)}">${esc(v.short)}</option>`).join('')}</select></label>
   <label>Difficulty <select name="difficulty"><option value="">All</option>${Object.entries(tax.difficulty_bands).map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}</option>`).join('')}</select></label>
   <label>Review <select name="review"><option value="">All</option>${opt(tax.review_status)}</select></label>
@@ -255,7 +256,7 @@ page('problems/index.html', {
 <table class="ptable" id="ptable">
 <thead><tr><th scope="col">ID</th><th scope="col">Problem</th><th scope="col">Type</th><th scope="col">Difficulty</th><th scope="col">Points</th><th scope="col">Formal</th><th scope="col">Review</th></tr></thead>
 <tbody>
-${problems.map((p) => { const done = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration); return `<tr data-id="${esc(p.id)}" data-category="${esc(p.category)}" data-classification="${esc(p.classification)}" data-difficulty="${diffBand(p.difficulty)}" data-review="${esc(p.review_status)}" data-formal="${esc(p.formalization.status)}" data-progress="${done ? 'done' : 'open'}" data-text="${esc(`${p.id} ${p.title} ${catName(p.category)} ${p.tools.join(' ')}`.toLowerCase())}">
+${problems.map((p) => { const done = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration); return `<tr data-id="${esc(p.id)}" data-section="${esc(tax.categories[p.category].section)}" data-category="${esc(p.category)}" data-classification="${esc(p.classification)}" data-difficulty="${diffBand(p.difficulty)}" data-review="${esc(p.review_status)}" data-formal="${esc(p.formalization.status)}" data-progress="${done ? 'done' : 'open'}" data-text="${esc(`${p.id} ${p.title} ${catName(p.category)} ${p.tools.join(' ')}`.toLowerCase())}">
 <td><a href="${url(`problems/${p.id}/`)}">${esc(p.id)}</a></td><td><a href="${url(`problems/${p.id}/`)}">${text(p.title)}</a><br><span class="muted small">${esc(catName(p.category))} · ${esc(p.status.state)}</span></td><td>${badge(p)}</td><td>${diffMeter(p.difficulty)}</td><td>${p.points.value}</td><td>${esc(p.formalization.status)}</td><td>${reviewBadge(p.review_status)}</td></tr>`; }).join('\n')}
 </tbody></table>`,
   scripts: ['problems.js'],

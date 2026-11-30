@@ -21,14 +21,34 @@ const ids = [...new Set(recs.flatMap(({ rec }) => (rec.references || []).map((r)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const titles = new Map();
 
+// Machine-wide courtesy pacing: several checkers may run at once (for example parallel curation), so every arXiv
+// request first takes a lock in the OS temp dir and waits until 3.5 s have passed since the last request by ANY run.
+const os = await import('node:os');
+const LOCK = path.join(os.tmpdir(), 'ou-arxiv.lock'), STAMP = path.join(os.tmpdir(), 'ou-arxiv.last');
+async function paced(fn) {
+  for (;;) {
+    try { fs.mkdirSync(LOCK); break; } catch {
+      try { if (Date.now() - fs.statSync(LOCK).mtimeMs > 60000) fs.rmSync(LOCK, { recursive: true, force: true }); } catch { /* raced */ }
+      await sleep(250);
+    }
+  }
+  try {
+    const last = fs.existsSync(STAMP) ? Number(fs.readFileSync(STAMP, 'utf8')) || 0 : 0;
+    const wait = last + 3500 - Date.now(); if (wait > 0) await sleep(wait);
+    const out = await fn();
+    fs.writeFileSync(STAMP, String(Date.now()));
+    return out;
+  } finally { fs.rmSync(LOCK, { recursive: true, force: true }); }
+}
+
 for (let i = 0; i < ids.length; i += 50) {
   const batch = ids.slice(i, i + 50);
   const url = `https://export.arxiv.org/api/query?id_list=${batch.map(encodeURIComponent).join(',')}&max_results=${batch.length}`;
   let xml = '';
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': 'open-unification-reference-checker/1.0' } });
-      if (res.ok) { xml = await res.text(); break; }
+      const got = await paced(async () => { const res = await fetch(url, { headers: { 'User-Agent': 'open-unification-reference-checker/1.0' } }); return res.ok ? res.text() : null; });
+      if (got != null) { xml = got; break; }
     } catch { /* retry */ }
     await sleep(5000 * (attempt + 1));
   }
@@ -37,7 +57,6 @@ for (let i = 0; i < ids.length; i += 50) {
     const tm = entry.match(/<title>([\s\S]*?)<\/title>/);
     if (idm && tm) titles.set(idm[1], tm[1].replace(/\s+/g, ' ').trim());
   }
-  if (i + 50 < ids.length) await sleep(3500);
 }
 
 let missing = 0;
