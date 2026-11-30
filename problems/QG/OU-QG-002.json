@@ -48,7 +48,7 @@
     "The potential is not an observable; different definitions (e.g. including vertex or one-particle-reducible diagrams) change the quantum coefficient.",
     "The quantum coefficient is definition dependent; benchmarks must specify the definition."
   ],
-  "difficulty": 3,
+  "difficulty": 6,
   "verification": {
     "tiers": [
       2,
@@ -96,6 +96,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Pre-launch integration: merged duplicate record OU-XT-008 (Benchmark: leading quantum correction to the Newtonian potential in general relativity as an EFT) into this record; references, partial results and limitations combined. OU-XT-008 is retired.",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }

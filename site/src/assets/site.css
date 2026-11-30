@@ -107,3 +107,6 @@ main { overflow-x: clip; }
 .g-legend .arrow { display: inline-block; width: 1.6rem; height: 2px; background: var(--A); vertical-align: middle; margin-right: .35rem; position: relative; }
 .g-legend .arrow::after { content: ""; position: absolute; right: -2px; top: -4px; border: 5px solid transparent; border-left: 7px solid var(--A); border-right: 0; }
 .ptable td:first-child { white-space: nowrap; }
+.diff { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
+.diff-bar { display: inline-block; width: 3.2rem; height: .45rem; border-radius: 999px; background: linear-gradient(90deg, var(--accent) calc(var(--d) * 10%), var(--line) 0); }
+.diff-num { font-variant-numeric: tabular-nums; font-size: .88rem; }

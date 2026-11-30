@@ -15,10 +15,12 @@
   const SIZE = { A: 7, B: 5.5, C: 4.5, D: 4.5, E: 4, F: 4 };
   const radius = (n) => n.kind === 'mission' ? 14 : n.kind === 'branch' ? 9 : SIZE[n.classification] || 4;
   const ORDER = 'ABCDEF';
+  let CLS = {};
 
   fetch(base + 'api/graph.json').then((r) => r.json()).then(init).catch(() => { info.textContent = 'Could not load graph data.'; });
 
   function init(data) {
+    CLS = data.classifications || {};
     const nodes = data.nodes.map((n) => ({ ...n, x: 0, y: 0 }));
     const idx = new Map(nodes.map((n) => [n.id, n]));
     const edges = data.edges.filter((e) => idx.has(e.source) && idx.has(e.target)).map((e) => ({ ...e, s: idx.get(e.source), t: idx.get(e.target) }));
@@ -91,7 +93,7 @@
     for (const n of nodes) {
       const g = el('g', { class: `node ${n.kind}${n.progress ? ' progress' : ''}`, transform: `translate(${n.x},${n.y})`, tabindex: '0', role: 'button', 'aria-label': `${n.id}: ${n.title}` });
       g.appendChild(el('circle', { r: radius(n), fill: color(n) }));
-      const title = el('title'); title.textContent = n.kind === 'problem' ? `${n.id} [${n.classification}]: ${n.title}` : n.title; g.appendChild(title);
+      const title = el('title'); title.textContent = n.kind === 'problem' ? `${n.id} (${n.class_name}): ${n.title}` : n.title; g.appendChild(title);
       g.addEventListener('click', (ev) => { ev.stopPropagation(); select(n); });
       g.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(n); } });
       n.el = g; gN.appendChild(g);
@@ -166,11 +168,11 @@
       const link = (x) => x.kind === 'problem' ? `<a href="${base}problems/${esc(x.id)}/">${esc(x.id)}</a> ${esc(x.title)}` : esc(x.title);
       const ul = (a) => a.length ? `<ul>${a.map((x) => `<li>${link(x)}</li>`).join('')}</ul>` : '<p class="muted">none</p>';
       if (n.kind === 'problem') {
-        info.innerHTML = `<h3>${esc(n.id)}</h3><p>${esc(n.title)}</p><p><span class="badge cls-${esc(n.classification)}">${esc(n.classification)}</span> <span class="badge">${esc(n.status)}</span> <span class="badge">${esc(n.review)}</span>${n.progress ? ' <span class="badge">verified progress</span>' : ''}</p>${n.description ? `<p>${esc(n.description)}</p>` : ''}${n.status_summary ? `<h4>Current status</h4><p class="small">${esc(n.status_summary)}</p>` : ''}<p><a class="btn" href="${base}problems/${esc(n.id)}/">Open problem page</a></p><h4>Branches</h4>${ul(n.branchIds.map((id) => idx.get(id)))}<h4>Prerequisites</h4>${ul(pre)}<h4>Required by</h4>${ul(req)}<h4>Related</h4>${ul(rel)}`;
+        info.innerHTML = `<h3>${esc(n.id)}</h3><p>${esc(n.title)}</p><p><span class="badge cls-${esc(n.classification)}">${esc(n.class_name)}</span> <span class="badge" title="${esc(n.difficulty_label)}">Difficulty ${n.difficulty}/10</span> <span class="badge">${esc(n.status)}</span> <span class="badge">${esc(n.review)}</span>${n.progress ? ' <span class="badge">verified progress</span>' : ''}</p>${n.description ? `<p>${esc(n.description)}</p>` : ''}${n.status_summary ? `<h4>Current status</h4><p class="small">${esc(n.status_summary)}</p>` : ''}<p><a class="btn" href="${base}problems/${esc(n.id)}/">Open problem page</a></p><h4>Branches</h4>${ul(n.branchIds.map((id) => idx.get(id)))}<h4>Prerequisites</h4>${ul(pre)}<h4>Required by</h4>${ul(req)}<h4>Related</h4>${ul(rel)}`;
       } else if (n.kind === 'branch') {
         const all = problems.filter((p) => p.branchIds.includes(n.id));
         const counts = ORDER.split('').map((c) => [c, all.filter((p) => p.classification === c).length]).filter(([, k]) => k);
-        info.innerHTML = `<h3>${esc(n.title)}</h3><p class="muted">Research branch</p>${n.description ? `<p>${esc(n.description)}</p>` : ''}<p>${all.length} problems bear on this branch (${members.get(n.id).length} have it as their main branch and are shown in its cluster).</p><p>${counts.map(([c, k]) => `<span class="badge cls-${c}">${c}: ${k}</span>`).join(' ')}</p><p><button type="button" class="btn btn-ghost" id="g-zoom">Zoom to this branch</button></p>`;
+        info.innerHTML = `<h3>${esc(n.title)}</h3><p class="muted">Research branch</p>${n.description ? `<p>${esc(n.description)}</p>` : ''}<p>${all.length} problems bear on this branch (${members.get(n.id).length} have it as their main branch and are shown in its cluster).</p><p>${counts.map(([c, k]) => `<span class="badge cls-${c}">${esc(CLS[c] || c)}: ${k}</span>`).join(' ')}</p><p><button type="button" class="btn btn-ghost" id="g-zoom">Zoom to this branch</button></p>`;
         document.getElementById('g-zoom').addEventListener('click', () => fitTo([n, ...members.get(n.id)]));
       } else {
         info.innerHTML = `<h3>${esc(n.title)}</h3><p class="muted">Overall mission: a guiding aim, not a posed problem. Every branch is motivated by it.</p>`;

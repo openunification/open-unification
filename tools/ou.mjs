@@ -47,7 +47,7 @@ const commands = {
     const id = positional[0] || die('usage: ou show <ID>');
     const p = (await problems()).find((x) => x.id === id) || die(`unknown problem ${id}`);
     if (flag('json')) return console.log(JSON.stringify(p, null, 2));
-    console.log(`${p.id} — ${p.title}\nclass ${p.classification} | ${p.category} | difficulty ${p.difficulty}/5 | ${p.points.value} pts | review: ${p.review_status}\n`);
+    console.log(`${p.id} — ${p.title}\nclass ${p.classification} | ${p.category} | difficulty ${p.difficulty}/10 | ${p.points.value} pts | review: ${p.review_status}\n`);
     console.log(`STATEMENT\n${p.statement.informal}\n${p.statement.formal ? `\nFORMAL\n${p.statement.formal}\n` : ''}`);
     console.log(`STATUS (${p.status.state})\n${p.status.summary}\n\nREFERENCES`);
     for (const r of p.references) console.log(` - ${r.citation}${r.arxiv ? ` arXiv:${r.arxiv}` : ''}${r.doi ? ` doi:${r.doi}` : ''}${r.url ? ` ${r.url}` : ''}`);

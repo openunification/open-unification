@@ -41,7 +41,7 @@
     "Fermions make random-current/correlation-inequality techniques used for φ⁴ unavailable.",
     "The Landau pole lies far above the Planck scale for physical couplings, so the question is of mathematical rather than direct phenomenological significance."
   ],
-  "difficulty": 5,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4,
@@ -81,6 +81,11 @@
       "actor": "open-unification-curation",
       "change": "Initial record created (AI-assisted curation; pending human review).",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }

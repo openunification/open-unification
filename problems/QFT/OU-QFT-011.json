@@ -59,7 +59,7 @@
   "known_limitations": [
     "Forward-limit positivity is unavailable in 6D; non-forward or higher-point positivity is needed."
   ],
-  "difficulty": 4,
+  "difficulty": 7,
   "verification": {
     "tiers": [
       4
@@ -99,6 +99,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Status corrected after AI pre-launch audit (docs/AUDIT.md L10): the 6D obstruction is that the a-anomaly enters at O(s^3), not a vanishing forward amplitude; added the 2015 (1,0) a-theorem reference.",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }

@@ -51,7 +51,7 @@
     "Large model space and few sharp predictions; numerical coincidences are prone to look-elsewhere effects.",
     "No precise criterion distinguishes an explanation from a reparametrization."
   ],
-  "difficulty": 4,
+  "difficulty": 7,
   "verification": {
     "tiers": [
       4,
@@ -88,6 +88,11 @@
       "actor": "open-unification-curation",
       "change": "Initial record created (AI-assisted curation; pending human review).",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }
