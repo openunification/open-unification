@@ -134,6 +134,8 @@ if (fs.existsSync(katexDir)) {
   for (const f of ['katex.min.js', 'katex.min.css']) fs.copyFileSync(path.join(katexDir, f), path.join(OUT, 'assets', 'katex', f));
   fs.copyFileSync(path.join(katexDir, 'contrib', 'auto-render.min.js'), path.join(OUT, 'assets', 'katex', 'auto-render.min.js'));
   fs.cpSync(path.join(katexDir, 'fonts'), path.join(OUT, 'assets', 'katex', 'fonts'), { recursive: true });
+  // MIT license: the copyright and permission notice must accompany every copy, including the deployed site.
+  fs.copyFileSync(path.join(katexDir, '..', 'LICENSE'), path.join(OUT, 'assets', 'katex', 'LICENSE'));
 } else console.warn('warning: KaTeX not installed (npm ci); math will display as source.');
 write('.nojekyll', '');
 
@@ -149,10 +151,10 @@ write('api/results.json', JSON.stringify({ generated_at: builtAt, results: resul
 // graph
 const nodes = [{ id: branchDoc.root.id, kind: 'mission', title: branchDoc.root.title }];
 const edges = [];
-for (const b of branchDoc.branches) { nodes.push({ id: b.id, kind: 'branch', title: b.title }); edges.push({ source: b.id, target: branchDoc.root.id, type: 'motivates' }); }
+for (const b of branchDoc.branches) { nodes.push({ id: b.id, kind: 'branch', title: b.title, description: b.description }); edges.push({ source: b.id, target: branchDoc.root.id, type: 'motivates' }); }
 for (const p of problems) {
   const solved = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration);
-  nodes.push({ id: p.id, kind: 'problem', title: p.title, classification: p.classification, category: p.category, status: p.status.state, review: p.review_status, difficulty: p.difficulty, progress: solved });
+  nodes.push({ id: p.id, kind: 'problem', title: p.title, description: p.statement.informal, status_summary: p.status.summary, classification: p.classification, category: p.category, status: p.status.state, review: p.review_status, difficulty: p.difficulty, progress: solved });
   for (const b of p.branches) edges.push({ source: p.id, target: b, type: 'contributes' });
   for (const q of p.prerequisites) edges.push({ source: q, target: p.id, type: 'prerequisite' });
   for (const q of p.related) if (p.id < q) edges.push({ source: p.id, target: q, type: 'related' });
@@ -301,18 +303,19 @@ page('graph/index.html', {
   description: 'Interactive dependency graph of research objectives: research branches, strict prerequisites, soft relations and verified progress.',
   body: `
 <h1>Research graph</h1>
-<p class="lede">How the problems relate to each other and to broad research branches. <strong>Solid arrows</strong> are strict logical prerequisites. <strong>Dashed lines</strong> are soft scientific relations. Branch links are soft too. They mean a problem bears on a branch, not that solving it would complete the branch.</p>
+<p class="lede">Each cluster is a research branch, and each dot is a problem, placed in the cluster of its main branch, with open problems (A) at the centre. Select a problem to see the other branches it bears on and its related problems (dashed). <strong>Solid arrows</strong> are strict logical prerequisites. Branch links are soft: they mean a problem bears on a branch, not that solving it would complete the branch.</p>
 <div class="graph-controls">
   <label>Branch <select id="g-branch"><option value="">All branches</option>${branchDoc.branches.map((b) => `<option value="${esc(b.id)}">${esc(b.title)}</option>`).join('')}</select></label>
   <label>Classification <select id="g-cls"><option value="">All</option>${opt(tax.classifications)}</select></label>
-  <label><input type="checkbox" id="g-related" checked> soft relations</label>
+  <label><input type="checkbox" id="g-related"> show all soft relations</label>
   <label><input type="checkbox" id="g-unresolved"> major unresolved only (A)</label>
   <button type="button" id="g-reset" class="btn btn-ghost">Reset view</button>
 </div>
-<div class="graph-wrap"><svg id="graph" role="img" aria-label="Research dependency graph; use the list below for an accessible alternative"></svg><aside id="g-info" class="g-info" aria-live="polite"><p class="muted">Select a node to see details. Drag to pan, scroll to zoom.</p></aside></div>
+<div class="graph-wrap"><svg id="graph" role="img" aria-label="Research dependency graph; use the list below for an accessible alternative"></svg><aside id="g-info" class="g-info" aria-live="polite"><p class="muted">Select a problem or branch to see details. Drag to pan, scroll or pinch to zoom.</p></aside></div>
 <div class="g-legend"><span><i class="dot mission"></i>Mission</span><span><i class="dot branch"></i>Branch</span>${Object.keys(tax.classifications).map((c) => `<span><i class="dot cls-${c}"></i>${c}</span>`).join('')}<span><i class="dot progress"></i>verified progress</span></div>
 <details><summary>Accessible list view</summary>${branchDoc.branches.map((b) => `<h3>${esc(b.title)}</h3><p>${esc(b.description)}</p><ul>${problems.filter((p) => p.branches.includes(b.id)).map((p) => `<li>${pid(p.id)} [${p.classification}]</li>`).join('')}</ul>`).join('')}</details>`,
   scripts: ['graph.js'],
+  math: true,
 });
 
 // Leaderboard
