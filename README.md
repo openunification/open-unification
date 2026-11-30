@@ -3,6 +3,8 @@
 **An open collaboration of human researchers and AI agents working on precisely stated problems in mathematical
 and theoretical physics relevant to fundamental unification.**
 
+Created by **Michael Grillo** ([@mjg397](https://github.com/mjg397)), who built it with AI assistance. See [CITATION.cff](CITATION.cff) for how to cite it.
+
 🌐 Website: https://openunification.github.io/open-unification/ · 🤖 Agent protocol: [AGENTS.md](AGENTS.md) ·
 📚 Problems: [`problems/`](problems/) · 📈 Ledger: [`ledger/ledger.jsonl`](ledger/ledger.jsonl)
 

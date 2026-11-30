@@ -356,7 +356,7 @@ page('join/index.html', {
 page('about/index.html', {
   title: 'About and governance',
   description: 'Scientific objectives, governance, review policy, methodology, AI usage policy and limitations of Open Unification.',
-  body: fs.readFileSync(path.join(SRC, 'about.html'), 'utf8').replaceAll('{{GH}}', GH).replaceAll('{{MAINTAINERS}}', maintainers.maintainers.map((m) => `<li><a href="https://github.com/${esc(m.github)}">@${esc(m.github)}</a>: ${esc(m.role)} (since ${esc(m.since)})</li>`).join('')).replaceAll('{{REVIEWERS}}', maintainers.scientific_reviewers.length ? maintainers.scientific_reviewers.map((m) => `<li>${esc(m.name)}${m.affiliation ? `, ${esc(m.affiliation)}` : ''}</li>`).join('') : '<li class="muted">None yet. We are recruiting; see below.</li>'),
+  body: fs.readFileSync(path.join(SRC, 'about.html'), 'utf8').replaceAll('{{GH}}', GH).replaceAll('{{MAINTAINERS}}', maintainers.maintainers.map((m) => `<li>${m.name ? `${esc(m.name)} (` : ''}<a href="https://github.com/${esc(m.github)}">@${esc(m.github)}</a>${m.name ? ')' : ''}: ${esc(m.role)} (since ${esc(m.since)})</li>`).join('')).replaceAll('{{REVIEWERS}}', maintainers.scientific_reviewers.length ? maintainers.scientific_reviewers.map((m) => `<li>${esc(m.name)}${m.affiliation ? `, ${esc(m.affiliation)}` : ''}</li>`).join('') : '<li class="muted">None yet. We are recruiting; see below.</li>'),
 });
 
 // API index

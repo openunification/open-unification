@@ -3,6 +3,9 @@ message: "If you use the Open Unification problem database or tools, please cite
 title: "Open Unification: an open problem database and verification infrastructure for mathematical physics"
 type: dataset
 authors:
+  - given-names: Michael
+    family-names: Grillo
+    alias: mjg397
   - name: "Open Unification contributors"
 repository-code: "https://github.com/openunification/open-unification"
 url: "https://openunification.github.io/open-unification/"

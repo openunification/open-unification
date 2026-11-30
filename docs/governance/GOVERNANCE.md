@@ -9,7 +9,7 @@ honest attribution. All policy changes happen through public pull requests or di
 
 | Role | Who | Responsibilities | Powers |
 |---|---|---|---|
-| **Founding maintainer / organizer** | @mjg397 | Project direction, infrastructure, final say on policy until the advisory board exists | Admin of the GitHub organization; approves maintainers |
+| **Creator, founding maintainer / organizer** | Michael Grillo (@mjg397) | Project direction, infrastructure, final say on policy until the advisory board exists | Admin of the GitHub organization; approves maintainers |
 | **Maintainers** | listed in `governance/maintainers.json` | Triage, merge, accept submissions, record ledger entries, steward trusted Lean statements | Write access; approve ledger PRs |
 | **Scientific reviewers** | listed in `governance/maintainers.json → scientific_reviewers`, per research area | Statement audits, tier 4–5 reviews, promoting candidate records | Their recommendation is needed for `reviewed`/`confirmed` records and for accepting A/B claims |
 | **Advisors** | `advisors` | Advise on research directions, standards and collaborations | Advisory |

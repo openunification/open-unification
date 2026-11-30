@@ -1,7 +1,12 @@
 {
-  "$comment": "Maintainers may approve ledger entries. Organisational roles only; this does not confer authorship of any scientific result. Changes require founding-maintainer approval.",
+  "$comment": "Maintainers may approve ledger entries. Organisational roles only; this does not confer authorship of any scientific result (platform creation is credited in CITATION.cff). Changes require founding-maintainer approval.",
   "maintainers": [
-    { "github": "mjg397", "role": "Founding maintainer and project organizer", "since": "2026-11-29" }
+    {
+      "github": "mjg397",
+      "name": "Michael Grillo",
+      "role": "Creator, founding maintainer and project organizer",
+      "since": "2026-11-29"
+    }
   ],
   "scientific_reviewers": [],
   "advisors": []
