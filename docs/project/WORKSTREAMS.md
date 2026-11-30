@@ -14,10 +14,10 @@ Living document, maintained by the coordinator (A0). Dates are UTC. "Implemented
 | A6 | Verification and literature audit | Provenance check, duplicate removal | every arXiv id resolves; duplicates merged | **Done (automated part).** 473 arXiv ids resolved, and agents checked titles by hand. 9 cross-workstream duplicates merged (governance/retired-ids.json). **Human expert audit outstanding:** all AI-curated records remain `candidate`. |
 | A7 | Website and UX | Static site with all required pages | every page renders; filters, graph, leaderboard | **Done.** site/build.mjs. Tested by tests/js. |
 | A8 | GitHub infrastructure | Organization, repo, templates, protection | repo live, protections on | See WORKSTREAMS log below. |
-| A9 | Lean verification | Pinned environment, checker, trusted statements | valid proof accepted, 12 attacks rejected | **Done.** 13/13 cases correct. 5 trusted statements, each audit-proved privately. |
+| A9 | Lean verification | Pinned environment, checker, trusted statements | valid proof accepted, attacks rejected | **Done.** 23/23 adversarial cases correct, including the audit C1 hijack variants with the lint disabled. 5 trusted statements, each audit-proved privately. |
 | A10 | Security and integrity | Threat model, guard, ledger integrity | tests for tampering, XSS, double counting | **Done.** docs/SECURITY_MODEL.md. tests/js, tests/lean. |
-| A11 | Deployment and release | Pages deployment, HTTPS | site live over HTTPS, auto-deploy | See log. |
-| A12 | Independent audit | Pre-launch audit | docs/AUDIT.md | See docs/AUDIT.md. |
+| A11 | Deployment and release | Pages deployment, HTTPS | site live over HTTPS, auto-deploy | **Done.** Live over HTTPS, and push-triggered deploys succeed (merges of #1, #2 and #6). |
+| A12 | Independent audit | Pre-launch audit | docs/AUDIT.md | **Done.** Independent audit found 1 critical, 1 high, 8 medium and 10 low issues. All are fixed with regression tests except M4 (a documented residual risk); see the remediation table. |
 
 Agents were used only where the work parallelizes (literature curation by area). All other workstreams were done
 by the coordinator directly.
@@ -31,6 +31,10 @@ by the coordinator directly.
   duplicates, giving 252 records, and added 36 cross-category soft links.
 - 2026-11-29: Attribution correction. History entries made by AI tooling are now labelled "maintainer tooling (AI, at
   the direction of @mjg397)" rather than as the maintainer's personal actions.
+- 2026-11-29: End-to-end demonstration. PR #2 (Lean proof of the class-E benchmark OU-GR-901, labelled DEMONSTRATION)
+  passed the CI kernel check and was merged by the maintainer. PR #5 (weakened statement) was rejected by CI as expected.
+- 2026-11-30: Independent pre-launch audit (docs/AUDIT.md). Remediation in PR #7. Found and fixed a CI break caused by
+  the mpmath 1.4.1 Dependabot bump, which is incompatible with sympy 1.13.3.
 
 ## Known blockers and items needing a human
 
@@ -40,3 +44,6 @@ by the coordinator directly.
    Weinberg no-go statement).
 3. **Second maintainer**: until one exists, the founding maintainer cannot accept their own non-demonstration
    submissions (GOVERNANCE.md).
+4. **Demonstration ledger entry**: after PR #7 merges, record the labelled demonstration award for PR #2 in a ledger PR
+   (excluded from rankings).
+5. **lean4checker replay** of accepted proofs, before any award above 100 points.
