@@ -55,14 +55,18 @@ const stats = {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const url = (p = '') => BASE + p.replace(/^\//, '');
 const clsName = (c) => tax.classifications[c]?.name || c;
+const clsShort = (c) => tax.classifications[c]?.short || clsName(c);
+const diffLabel = (d) => tax.difficulty[String(d)] || '';
+const diffBand = (d) => Object.entries(tax.difficulty_bands).find(([, b]) => d >= b.range[0] && d <= b.range[1])?.[0] || '';
+const diffMeter = (d) => `<span class="diff" title="Difficulty ${d}/10: ${esc(diffLabel(d))}"><span class="diff-bar" style="--d:${d}"></span><span class="diff-num">${d}/10</span></span>`;
 const catName = (c) => tax.categories[c]?.name || c;
-const badge = (p) => `<span class="badge cls-${esc(p.classification)}" title="${esc(clsName(p.classification))}">${esc(p.classification)} · ${esc(clsName(p.classification))}</span>`;
+const badge = (p) => `<span class="badge cls-${esc(p.classification)}" title="${esc(clsName(p.classification))} (class ${esc(p.classification)})">${esc(clsShort(p.classification))}</span>`;
 const reviewBadge = (r) => `<span class="badge review-${esc(r)}">${esc(r === 'candidate' ? 'Candidate — unreviewed' : r)}</span>`;
 const refLink = (r) => {
   const links = [];
   if (r.arxiv) links.push(`<a href="https://arxiv.org/abs/${esc(r.arxiv)}" rel="noopener">arXiv:${esc(r.arxiv)}</a>`);
   if (r.doi) links.push(`<a href="https://doi.org/${esc(r.doi)}" rel="noopener">doi:${esc(r.doi)}</a>`);
-  if (r.url) links.push(`<a href="${esc(r.url)}" rel="noopener">link</a>`);
+  if (r.url) { let host = 'link'; try { host = new URL(r.url).hostname.replace(/^www\./, ''); } catch { /* keep generic label */ } links.push(`<a href="${esc(r.url)}" rel="noopener">${esc(host)}</a>`); }
   return links.join(' · ');
 };
 // Allow-listed inline math only: text is escaped, then $...$ segments are left for KaTeX (trust:false) client-side.
@@ -134,6 +138,8 @@ if (fs.existsSync(katexDir)) {
   for (const f of ['katex.min.js', 'katex.min.css']) fs.copyFileSync(path.join(katexDir, f), path.join(OUT, 'assets', 'katex', f));
   fs.copyFileSync(path.join(katexDir, 'contrib', 'auto-render.min.js'), path.join(OUT, 'assets', 'katex', 'auto-render.min.js'));
   fs.cpSync(path.join(katexDir, 'fonts'), path.join(OUT, 'assets', 'katex', 'fonts'), { recursive: true });
+  // MIT license: the copyright and permission notice must accompany every copy, including the deployed site.
+  fs.copyFileSync(path.join(katexDir, '..', 'LICENSE'), path.join(OUT, 'assets', 'katex', 'LICENSE'));
 } else console.warn('warning: KaTeX not installed (npm ci); math will display as source.');
 write('.nojekyll', '');
 
@@ -149,15 +155,15 @@ write('api/results.json', JSON.stringify({ generated_at: builtAt, results: resul
 // graph
 const nodes = [{ id: branchDoc.root.id, kind: 'mission', title: branchDoc.root.title }];
 const edges = [];
-for (const b of branchDoc.branches) { nodes.push({ id: b.id, kind: 'branch', title: b.title }); edges.push({ source: b.id, target: branchDoc.root.id, type: 'motivates' }); }
+for (const b of branchDoc.branches) { nodes.push({ id: b.id, kind: 'branch', title: b.title, description: b.description }); edges.push({ source: b.id, target: branchDoc.root.id, type: 'motivates' }); }
 for (const p of problems) {
   const solved = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration);
-  nodes.push({ id: p.id, kind: 'problem', title: p.title, classification: p.classification, category: p.category, status: p.status.state, review: p.review_status, difficulty: p.difficulty, progress: solved });
+  nodes.push({ id: p.id, kind: 'problem', class_name: clsShort(p.classification), difficulty_label: diffLabel(p.difficulty), title: p.title, description: p.statement.informal, status_summary: p.status.summary, classification: p.classification, category: p.category, status: p.status.state, review: p.review_status, difficulty: p.difficulty, progress: solved });
   for (const b of p.branches) edges.push({ source: p.id, target: b, type: 'contributes' });
   for (const q of p.prerequisites) edges.push({ source: q, target: p.id, type: 'prerequisite' });
   for (const q of p.related) if (p.id < q) edges.push({ source: p.id, target: q, type: 'related' });
 }
-write('api/graph.json', JSON.stringify({ generated_at: builtAt, legend: { prerequisite: 'Strict logical dependency (source must be resolved first)', related: 'Soft scientific relation', contributes: 'Problem bears on research branch (soft)', motivates: 'Branch motivated by the overall mission (soft)' }, nodes, edges }));
+write('api/graph.json', JSON.stringify({ generated_at: builtAt, classifications: Object.fromEntries(Object.entries(tax.classifications).map(([k, v]) => [k, v.short])), legend: { prerequisite: 'Strict logical dependency (source must be resolved first)', related: 'Soft scientific relation', contributes: 'Problem bears on research branch (soft)', motivates: 'Branch motivated by the overall mission (soft)' }, nodes, edges }));
 for (const f of ['problem.schema.json', 'submission.schema.json', 'ledger-entry.schema.json', 'taxonomy.json']) fs.copyFileSync(path.join(ROOT, 'schema', f), path.join(OUT, 'api', f));
 for (const f of ['problem.schema.json', 'submission.schema.json', 'ledger-entry.schema.json']) write(`schema/${f}`, fs.readFileSync(path.join(ROOT, 'schema', f)));
 fs.copyFileSync(path.join(ROOT, 'AGENTS.md'), path.join(OUT, 'AGENTS.md'));
@@ -166,7 +172,7 @@ write('api/index.html', ''); // replaced below by a page
 
 // ---------------- pages ----------------
 const stat = (n, label, href) => `<a class="stat" href="${href}"><span class="stat-n">${esc(n)}</span><span class="stat-l">${esc(label)}</span></a>`;
-const clsCounts = Object.keys(tax.classifications).map((c) => `<li><span class="badge cls-${c}">${c}</span> ${esc(clsName(c))}: <strong>${stats.by_classification[c] || 0}</strong></li>`).join('');
+const clsCounts = Object.keys(tax.classifications).map((c) => `<li><span class="badge cls-${c}">${esc(clsShort(c))}</span> ${esc(tax.classifications[c].description.split('.')[0])}: <strong>${stats.by_classification[c] || 0}</strong></li>`).join('');
 const resultCard = (r) => {
   const m = r.manifest; const p = byId.get(r.problem);
   return `<article class="result${r.demonstration ? ' demo' : ''}${r.reversed ? ' reversed' : ''}">
@@ -235,23 +241,23 @@ page('problems/index.html', {
   body: `
 <h1>Research problems</h1>
 <p class="lede">${problems.length} records. Use the filters to narrow the list. ${stats.by_review_status.candidate || 0} records are <strong>candidates</strong>: they were curated with AI assistance and have <em>not yet been reviewed</em> by qualified human scientists. Treat their status summaries as provisional.</p>
-<details class="legend"><summary>What the classifications mean</summary><dl>${Object.entries(tax.classifications).map(([k, v]) => `<dt><span class="badge cls-${k}">${k}</span> ${esc(v.name)}</dt><dd>${esc(v.description)} Points: ${v.points[0] === v.points[1] ? v.points[0] : `${v.points[0]}–${v.points[1]}`}.</dd>`).join('')}</dl></details>
+<details class="legend"><summary>What the problem types mean</summary><dl>${Object.entries(tax.classifications).map(([k, v]) => `<dt><span class="badge cls-${k}">${esc(v.short)}</span> ${esc(v.name)}</dt><dd>${esc(v.description)} Points: ${v.points[0] === v.points[1] ? v.points[0] : `${v.points[0]}–${v.points[1]}`}.</dd>`).join('')}</dl></details>
 <form class="filters" id="filters" role="search" aria-label="Filter problems">
   <label>Search <input type="search" name="q" placeholder="title, id, keyword…" autocomplete="off"></label>
   <label>Section <select name="section"><option value="">All</option>${Object.entries(tax.sections).map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}</option>`).join('')}</select></label>
   <label>Category <select name="category"><option value="">All</option>${Object.entries(tax.sections).map(([sk, sv]) => `<optgroup label="${esc(sv.name)}">${opt(Object.fromEntries(Object.entries(tax.categories).filter(([, c]) => c.section === sk)))}</optgroup>`).join('')}</select></label>
-  <label>Classification <select name="classification"><option value="">All</option>${opt(tax.classifications)}</select></label>
-  <label>Difficulty <select name="difficulty"><option value="">All</option>${opt(tax.difficulty)}</select></label>
+  <label>Type <select name="classification"><option value="">All</option>${Object.entries(tax.classifications).map(([k, v]) => `<option value="${esc(k)}">${esc(v.short)}</option>`).join('')}</select></label>
+  <label>Difficulty <select name="difficulty"><option value="">All</option>${Object.entries(tax.difficulty_bands).map(([k, v]) => `<option value="${esc(k)}">${esc(v.name)}</option>`).join('')}</select></label>
   <label>Review <select name="review"><option value="">All</option>${opt(tax.review_status)}</select></label>
   <label>Formalization <select name="formal"><option value="">All</option>${tax.formalization_status.map((s) => `<option>${s}</option>`).join('')}</select></label>
   <label>Progress <select name="progress"><option value="">All</option><option value="open">Open (no accepted result)</option><option value="done">Has accepted result</option></select></label>
 </form>
 <p id="count" class="muted" aria-live="polite"></p>
 <table class="ptable" id="ptable">
-<thead><tr><th scope="col">ID</th><th scope="col">Problem</th><th scope="col">Class</th><th scope="col">Difficulty</th><th scope="col">Points</th><th scope="col">Formal</th><th scope="col">Review</th></tr></thead>
+<thead><tr><th scope="col">ID</th><th scope="col">Problem</th><th scope="col">Type</th><th scope="col">Difficulty</th><th scope="col">Points</th><th scope="col">Formal</th><th scope="col">Review</th></tr></thead>
 <tbody>
-${problems.map((p) => { const done = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration); return `<tr data-id="${esc(p.id)}" data-section="${esc(tax.categories[p.category].section)}" data-category="${esc(p.category)}" data-classification="${esc(p.classification)}" data-difficulty="${p.difficulty}" data-review="${esc(p.review_status)}" data-formal="${esc(p.formalization.status)}" data-progress="${done ? 'done' : 'open'}" data-text="${esc(`${p.id} ${p.title} ${catName(p.category)} ${p.tools.join(' ')}`.toLowerCase())}">
-<td><a href="${url(`problems/${p.id}/`)}">${esc(p.id)}</a></td><td><a href="${url(`problems/${p.id}/`)}">${text(p.title)}</a><br><span class="muted small">${esc(catName(p.category))} · ${esc(p.status.state)}</span></td><td>${badge(p)}</td><td>${p.difficulty}/5</td><td>${p.points.value}</td><td>${esc(p.formalization.status)}</td><td>${reviewBadge(p.review_status)}</td></tr>`; }).join('\n')}
+${problems.map((p) => { const done = (resultsByProblem.get(p.id) || []).some((r) => !r.reversed && !r.demonstration); return `<tr data-id="${esc(p.id)}" data-section="${esc(tax.categories[p.category].section)}" data-category="${esc(p.category)}" data-classification="${esc(p.classification)}" data-difficulty="${diffBand(p.difficulty)}" data-review="${esc(p.review_status)}" data-formal="${esc(p.formalization.status)}" data-progress="${done ? 'done' : 'open'}" data-text="${esc(`${p.id} ${p.title} ${catName(p.category)} ${p.tools.join(' ')}`.toLowerCase())}">
+<td><a href="${url(`problems/${p.id}/`)}">${esc(p.id)}</a></td><td><a href="${url(`problems/${p.id}/`)}">${text(p.title)}</a><br><span class="muted small">${esc(catName(p.category))} · ${esc(p.status.state)}</span></td><td>${badge(p)}</td><td>${diffMeter(p.difficulty)}</td><td>${p.points.value}</td><td>${esc(p.formalization.status)}</td><td>${reviewBadge(p.review_status)}</td></tr>`; }).join('\n')}
 </tbody></table>`,
   scripts: ['problems.js'],
   math: true,
@@ -271,7 +277,7 @@ ${p.review_status === 'candidate' ? '<div class="banner warn" role="note"><stron
 ${p.classification === 'F' ? '<div class="banner spec" role="note"><strong>Speculative research question.</strong> This is not an established scientific conjecture. It is listed as a possible direction of investigation.</div>' : ''}
 ${['C', 'E'].includes(p.classification) ? `<div class="banner info" role="note"><strong>${esc(clsName(p.classification))}.</strong> This concerns an established result. Contributions earn ${p.classification === 'C' ? 'formalization' : 'benchmark'} credit, not original-discovery credit.</div>` : ''}
 <h1>${text(p.title)}</h1>
-<p class="meta">${badge(p)} ${reviewBadge(p.review_status)} <span class="badge">${esc(catName(p.category))}</span> <span class="badge">Difficulty ${p.difficulty}/5 — ${esc(tax.difficulty[p.difficulty])}</span> <span class="badge">${p.points.value} points</span> <span class="badge">Formalization: ${esc(p.formalization.status)}</span></p>
+<p class="meta">${badge(p)} ${reviewBadge(p.review_status)} <span class="badge">${esc(catName(p.category))}</span> <span class="badge">Difficulty ${p.difficulty}/10 — ${esc(diffLabel(p.difficulty))}</span> <span class="badge">${p.points.value} points</span> <span class="badge">Formalization: ${esc(p.formalization.status)}</span></p>
 <div class="actions"><a class="btn" href="${GH}/issues/new?template=claim.yml&amp;title=${encodeURIComponent(`Claim: ${p.id}`)}">Claim / discuss on GitHub</a> <a class="btn btn-ghost" href="${url(`api/problems/${p.id}.json`)}">Machine-readable JSON</a> <a class="btn btn-ghost" href="${GH}/edit/main/problems/${p.category}/${p.id}.json">Propose a correction</a></div>
 <section><h2>Statement</h2><p>${text(p.statement.informal)}</p>${p.statement.formal ? `<div class="formal"><h3>Formulation</h3><p>${text(p.statement.formal)}</p></div>` : '<p class="muted">No precise mathematical formulation is currently recorded.</p>'}
 ${p.formalization.lean_decl ? `<p>Trusted Lean statement: <a href="${GH}/blob/main/formal/${p.formalization.lean_decl.split('.').slice(0, -1).join('/')}/${p.formalization.lean_decl.split('.').pop()}.lean"><code>${esc(p.formalization.lean_decl)}</code></a></p>` : ''}</section>
@@ -302,18 +308,19 @@ page('graph/index.html', {
   description: 'Interactive dependency graph of research objectives: research branches, strict prerequisites, soft relations and verified progress.',
   body: `
 <h1>Research graph</h1>
-<p class="lede">How the problems relate to each other and to broad research branches. <strong>Solid arrows</strong> are strict logical prerequisites. <strong>Dashed lines</strong> are soft scientific relations. Branch links are soft too. They mean a problem bears on a branch, not that solving it would complete the branch.</p>
+<p class="lede">Each cluster is a research branch, and each dot is a problem, placed in the cluster of its main branch, with open problems at the centre. Select a problem to see the other branches it bears on and its related problems (dashed). <strong>Solid arrows</strong> are strict logical prerequisites. Branch links are soft: they mean a problem bears on a branch, not that solving it would complete the branch.</p>
 <div class="graph-controls">
   <label>Branch <select id="g-branch"><option value="">All branches</option>${branchDoc.branches.map((b) => `<option value="${esc(b.id)}">${esc(b.title)}</option>`).join('')}</select></label>
-  <label>Classification <select id="g-cls"><option value="">All</option>${opt(tax.classifications)}</select></label>
-  <label><input type="checkbox" id="g-related" checked> soft relations</label>
-  <label><input type="checkbox" id="g-unresolved"> major unresolved only (A)</label>
+  <label>Type <select id="g-cls"><option value="">All</option>${Object.entries(tax.classifications).map(([k, v]) => `<option value="${esc(k)}">${esc(v.short)}</option>`).join('')}</select></label>
+  <label><input type="checkbox" id="g-related"> show all soft relations</label>
+  <label><input type="checkbox" id="g-unresolved"> open problems only</label>
   <button type="button" id="g-reset" class="btn btn-ghost">Reset view</button>
 </div>
-<div class="graph-wrap"><svg id="graph" role="img" aria-label="Research dependency graph; use the list below for an accessible alternative"></svg><aside id="g-info" class="g-info" aria-live="polite"><p class="muted">Select a node to see details. Drag to pan, scroll to zoom.</p></aside></div>
-<div class="g-legend"><span><i class="dot mission"></i>Mission</span><span><i class="dot branch"></i>Branch</span>${Object.keys(tax.classifications).map((c) => `<span><i class="dot cls-${c}"></i>${c}</span>`).join('')}<span><i class="dot progress"></i>verified progress</span></div>
+<div class="graph-wrap"><svg id="graph" role="img" aria-label="Research dependency graph; use the list below for an accessible alternative"></svg><aside id="g-info" class="g-info" aria-live="polite"><p class="muted">Select a problem or branch to see details. Drag to pan, scroll or pinch to zoom.</p></aside></div>
+<div class="g-legend"><span><i class="dot mission"></i>Mission</span><span><i class="dot branch"></i>Branch</span>${Object.keys(tax.classifications).map((c) => `<span><i class="dot cls-${c}"></i>${esc(clsShort(c))}</span>`).join('')}<span><i class="dot progress"></i>verified progress</span><span><i class="arrow"></i>prerequisite (must be resolved first)</span></div>
 <details><summary>Accessible list view</summary>${branchDoc.branches.map((b) => `<h3>${esc(b.title)}</h3><p>${esc(b.description)}</p><ul>${problems.filter((p) => p.branches.includes(b.id)).map((p) => `<li>${pid(p.id)} [${p.classification}]</li>`).join('')}</ul>`).join('')}</details>`,
   scripts: ['graph.js'],
+  math: true,
 });
 
 // Leaderboard

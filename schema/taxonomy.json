@@ -125,7 +125,8 @@
         1000,
         10000
       ],
-      "discovery_credit": true
+      "discovery_credit": true,
+      "short": "Open problem"
     },
     "B": {
       "name": "Open research subproblem",
@@ -134,7 +135,8 @@
         250,
         1000
       ],
-      "discovery_credit": true
+      "discovery_credit": true,
+      "short": "Open subproblem"
     },
     "C": {
       "name": "Formalization task",
@@ -143,7 +145,8 @@
         20,
         100
       ],
-      "discovery_credit": false
+      "discovery_credit": false,
+      "short": "Formalization"
     },
     "D": {
       "name": "Computational investigation",
@@ -152,7 +155,8 @@
         50,
         250
       ],
-      "discovery_credit": false
+      "discovery_credit": false,
+      "short": "Computation"
     },
     "E": {
       "name": "Benchmark",
@@ -161,7 +165,8 @@
         5,
         20
       ],
-      "discovery_credit": false
+      "discovery_credit": false,
+      "short": "Benchmark"
     },
     "F": {
       "name": "Speculative research question",
@@ -170,7 +175,8 @@
         0,
         0
       ],
-      "discovery_credit": false
+      "discovery_credit": false,
+      "short": "Speculative"
     }
   },
   "status_states": [
@@ -247,10 +253,45 @@
     ]
   },
   "difficulty": {
-    "1": "Exercise / benchmark",
-    "2": "Graduate-level, well-understood techniques",
-    "3": "Research-level, plausibly tractable",
-    "4": "Hard open problem; substantial new ideas needed",
-    "5": "Major open problem of the field"
+    "1": "Textbook exercise",
+    "2": "Standard known calculation",
+    "3": "Graduate level, well-understood techniques",
+    "4": "Demanding, but routine for specialists",
+    "5": "Research level, plausibly tractable",
+    "6": "Research level, needs a new technique",
+    "7": "Hard open problem: substantial new ideas needed",
+    "8": "Very hard: long-standing in its subfield",
+    "9": "Major open problem of the field",
+    "10": "Field-defining (Millennium-level)"
+  },
+  "difficulty_bands": {
+    "easier": {
+      "name": "Easier (1–3)",
+      "range": [
+        1,
+        3
+      ]
+    },
+    "intermediate": {
+      "name": "Intermediate (4–6)",
+      "range": [
+        4,
+        6
+      ]
+    },
+    "hard": {
+      "name": "Hard (7–8)",
+      "range": [
+        7,
+        8
+      ]
+    },
+    "major": {
+      "name": "Major (9–10)",
+      "range": [
+        9,
+        10
+      ]
+    }
   }
 }

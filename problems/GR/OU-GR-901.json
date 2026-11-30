@@ -73,6 +73,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Review status returned to candidate: literature-checked requires a maintainer check, which has not yet happened (docs/AUDIT.md L9).",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }
