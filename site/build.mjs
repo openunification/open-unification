@@ -62,7 +62,7 @@ const refLink = (r) => {
   const links = [];
   if (r.arxiv) links.push(`<a href="https://arxiv.org/abs/${esc(r.arxiv)}" rel="noopener">arXiv:${esc(r.arxiv)}</a>`);
   if (r.doi) links.push(`<a href="https://doi.org/${esc(r.doi)}" rel="noopener">doi:${esc(r.doi)}</a>`);
-  if (r.url) links.push(`<a href="${esc(r.url)}" rel="noopener">link</a>`);
+  if (r.url) { let host = 'link'; try { host = new URL(r.url).hostname.replace(/^www\./, ''); } catch { /* keep generic label */ } links.push(`<a href="${esc(r.url)}" rel="noopener">${esc(host)}</a>`); }
   return links.join(' · ');
 };
 // Allow-listed inline math only: text is escaped, then $...$ segments are left for KaTeX (trust:false) client-side.
