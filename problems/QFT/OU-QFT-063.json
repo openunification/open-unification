@@ -1,0 +1,94 @@
+{
+  "id": "OU-QFT-063",
+  "title": "S-matrix bootstrap in four dimensions with full multi-particle unitarity",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Numerical S-matrix bootstrap bounds on four-dimensional gapped theories (e.g. on the maximal cubic coupling, or on pion scattering) currently impose unitarity only on 2→2 partial waves. Incorporate multi-particle unitarity (2→n production amplitudes and the associated positivity of the full S-matrix) into a tractable bootstrap and determine how the resulting bounds change; in particular decide whether the extremal amplitudes of the 2→2-only bootstrap can be realized in theories with particle production.",
+    "formal": "Formulate a positive-semidefinite constraint on the matrix of amplitudes $\\{S_{2\\to2},S_{2\\to3},S_{3\\to3},\\dots\\}$ restricted to a finite-dimensional ansatz such that the optimal bound on a coupling $g$ (e.g. the residue of a bound-state pole in $S_{2\\to2}$) is provably stronger than or equal to the $2\\to2$-only bound, and compute it to stated precision."
+  },
+  "definitions": [
+    "Multi-particle unitarity: SS† = 1 on the full multi-particle Hilbert space, coupling 2→2 to production amplitudes."
+  ],
+  "assumptions": [
+    "Gapped theory in d = 4 with a single lightest particle (or pions with chiral symmetry)."
+  ],
+  "physical_interpretation": "Production is generic at high energy; including it is necessary for bootstrap bounds to apply sharply to realistic theories such as QCD.",
+  "references": [
+    {
+      "citation": "M. F. Paulos, J. Penedones, J. Toledo, B. C. van Rees and P. Vieira, The S-matrix bootstrap III: higher dimensional amplitudes, JHEP 12 (2019) 040",
+      "arxiv": "1708.06765",
+      "role": "original",
+      "arxiv_title": "The S-matrix Bootstrap III: Higher Dimensional Amplitudes"
+    },
+    {
+      "citation": "A. L. Guerrieri, J. Penedones and P. Vieira, Bootstrapping QCD: the lake, the peninsula and the kink (2018; published as Bootstrapping QCD using pion scattering amplitudes, Phys. Rev. Lett. 122 (2019) 241604)",
+      "arxiv": "1810.12849",
+      "role": "background",
+      "arxiv_title": "Bootstrapping QCD: the Lake, the Peninsula and the Kink"
+    },
+    {
+      "citation": "M. Kruczenski, J. Penedones and B. C. van Rees, Snowmass white paper: S-matrix bootstrap (2022)",
+      "arxiv": "2203.02421",
+      "role": "problem-list",
+      "arxiv_title": "Snowmass White Paper: S-matrix Bootstrap"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Bounds with 2→2 unitarity are established; incorporation of multi-particle states has begun in lower dimensions and in limited form, but no general 4D framework exists (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "2→2 primal and dual bootstraps in d = 4 (2017–2019).",
+    "Pion bootstrap with chiral symmetry inputs (2019)."
+  ],
+  "known_limitations": [
+    "Multi-particle amplitudes depend on many variables, making numerical ansätze expensive."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "semidefinite programming",
+    "dispersion relations",
+    "partial waves"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-062",
+    "OU-QFT-066",
+    "OU-QFT-064"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: S-matrix bootstrap methods are also applied to quantum gravity amplitudes; extending them to full unitarity strengthens those applications.",
+  "points": {
+    "value": 500,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

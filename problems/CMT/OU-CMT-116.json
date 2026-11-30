@@ -1,0 +1,84 @@
+{
+  "id": "OU-CMT-116",
+  "title": "Exact-diagonalization phase diagram of fractional Chern insulators in the twisted MoTe2 continuum model",
+  "category": "CMT",
+  "classification": "D",
+  "statement": {
+    "informal": "Map, by exact diagonalization of a projected continuum model of twisted MoTe$_2$ with Coulomb interactions, the fillings and twist angles at which fractional Chern insulators (FQAH states) are the ground state, and quantify the sensitivity to the continuum-model parameters and to band mixing.",
+    "formal": "For twist angles $\\theta\\in[2^\\circ,4^\\circ]$ and fillings $\\nu=-1/3,-2/3,-1/2$, compute spectra on clusters with up to 27 or more unit cells, spectral-flow Chern numbers and particle-entanglement-spectrum counting, for at least two published parameter sets, including one-band and multi-band projections."
+  },
+  "definitions": [
+    "Spectral flow: evolution of low-energy states under flux insertion, used to identify FCIs."
+  ],
+  "assumptions": [
+    "Model, parameters and observables exactly as stated; all code and data released."
+  ],
+  "physical_interpretation": "Connects microscopic models to observed FQAH states.",
+  "references": [
+    {
+      "citation": "T. Devakul, V. Crépel, Y. Zhang, L. Fu, Magic in twisted transition metal dichalcogenide bilayers, Nat. Commun. 12 (2021) 6730",
+      "arxiv": "2106.11954",
+      "role": "original",
+      "arxiv_title": "Magic in twisted transition metal dichalcogenide bilayers"
+    },
+    {
+      "citation": "J. Cai et al., Signatures of fractional quantum anomalous Hall states in twisted MoTe2, Nature 622 (2023) 63",
+      "arxiv": "2304.08470",
+      "role": "background",
+      "arxiv_title": "Signatures of Fractional Quantum Anomalous Hall States in Twisted MoTe2 Bilayer"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in detail. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "FCI ground states found at $-2/3$ for a range of parameters."
+  ],
+  "known_limitations": [
+    "Band-mixing and parameter uncertainty."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-054",
+    "OU-CMT-056"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: a reproducible computation on a many-body model that informs an open condensed-matter question; no bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Computational investigation; credit for reproducible, error-controlled results, not for resolving the parent problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "OU-STR-108",
+  "title": "Exact quantization of the type IIB superstring on AdS5 × S5",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The Green–Schwarz superstring on $AdS_5\\times S^5$ (Metsaev–Tseytlin) is a non-linear sigma model on a supercoset with Ramond–Ramond flux. Give an exact (all-orders in $\\alpha'$) quantization of this worldsheet theory as a two-dimensional CFT (or in covariant form, e.g. via pure spinors), establish its conformal invariance and BRST cohomology at the quantum level, and compute its spectrum independently of integrability assumptions.",
+    "formal": "Construct the quantum worldsheet theory on $PSU(2,2|4)/(SO(4,1)\\times SO(5))$ with vanishing beta function to all orders, a nilpotent BRST charge and a well-defined Hilbert space, and show its physical spectrum matches single-trace operators of $\\mathcal{N}=4$ SYM."
+  },
+  "definitions": [
+    "Metsaev–Tseytlin action; supercoset sigma model; pure spinor formalism in AdS."
+  ],
+  "assumptions": [
+    "Free strings (genus zero) as a first step."
+  ],
+  "physical_interpretation": "Needed for a first-principles worldsheet derivation of the AdS/CFT spectrum and of quantum corrections in the bulk.",
+  "references": [
+    {
+      "citation": "R. R. Metsaev, A. A. Tseytlin, Type IIB superstring action in AdS5×S5 background, Nucl. Phys. B 533 (1998) 109",
+      "arxiv": "hep-th/9805028",
+      "role": "original",
+      "arxiv_title": "Type IIB superstring action in AdS_5 x S^5 background"
+    },
+    {
+      "citation": "N. Berkovits, Quantum consistency of the superstring in AdS5×S5 background, JHEP 03 (2005) 041",
+      "arxiv": "hep-th/0411170",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Consistency of the Superstring in AdS_5 x S^5 Background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Classical integrability and one-loop (and some two-loop) consistency are known; pure-spinor arguments establish quantum conformal invariance to all orders in a formal sense, but an explicit solvable quantization is lacking (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Classical integrability (Bena–Polchinski–Roiban).",
+    "All-order conformal invariance arguments in the pure spinor formalism (Berkovits)."
+  ],
+  "known_limitations": [
+    "RR flux precludes standard RNS methods."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Construction reviewed by experts."
+  },
+  "tools": [
+    "sigma models",
+    "pure spinors",
+    "integrability"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-082",
+    "OU-STR-090",
+    "OU-STR-001"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 800,
+    "rationale": "Long-standing technical problem: the RR background has no known solvable worldsheet CFT."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

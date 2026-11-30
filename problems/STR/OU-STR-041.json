@@ -1,0 +1,88 @@
+{
+  "id": "OU-STR-041",
+  "title": "The tadpole conjecture: limits on flux stabilization of many moduli",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Bena, Blåbäck, Graña and Lüst conjectured that the flux contribution to the D3 tadpole needed to stabilize $n_{\\rm stab}$ complex-structure moduli at generic points grows at least linearly, $Q_{\\rm flux}>\\alpha\\,n_{\\rm stab}$ with $\\alpha>1/3$, so that fluxes cannot stabilize all moduli of Calabi–Yau fourfolds (or orientifolds) with many moduli within the tadpole bound. Prove or disprove, and determine the sharp constant.",
+    "formal": "For F-theory on an elliptic Calabi–Yau fourfold $Y$ with flux $G_4$ satisfying $\\tfrac12\\int G_4\\wedge G_4\\le\\chi(Y)/24$, show that the number of complex-structure moduli given a mass by a self-dual flux at a generic point of moduli space satisfies $n_{\\rm stab}<\\tfrac{1}{\\alpha}\\cdot\\tfrac12\\int G_4\\wedge G_4$ with $\\alpha>1/3$, asymptotically for $h^{3,1}(Y)\\to\\infty$."
+  },
+  "definitions": [
+    "Tadpole bound: cancellation of D3/M2 charge restricts flux quanta.",
+    "Self-dual flux: $G_4=\\star G_4$, condition for supersymmetric Minkowski vacua."
+  ],
+  "assumptions": [
+    "Flux compactifications of F-theory/type IIB orientifolds; massive moduli counted at generic (not symmetric) points."
+  ],
+  "physical_interpretation": "If true, models with many moduli (typical of the landscape) cannot be fully stabilized by fluxes alone, undermining standard KKLT/LVS starting points.",
+  "references": [
+    {
+      "citation": "I. Bena, J. Blåbäck, M. Graña, S. Lüst, The tadpole problem, JHEP 11 (2021) 223",
+      "arxiv": "2010.10519",
+      "role": "original",
+      "arxiv_title": "The Tadpole Problem"
+    },
+    {
+      "citation": "S. Lüst, Large complex structure flux vacua of IIB and the tadpole conjecture",
+      "arxiv": "2109.05033",
+      "role": "partial-result",
+      "arxiv_title": "Large complex structure flux vacua of IIB and the Tadpole Conjecture"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Supported by systematic studies of K3×K3 and sextic fourfold examples and asymptotic regimes; counterexamples have been proposed at special points with enhanced symmetry, which the conjecture excludes. A general proof is lacking (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Evidence in K3×K3 compactifications and at large complex structure.",
+    "Asymptotic Hodge theory arguments in strict asymptotic regimes."
+  ],
+  "known_limitations": [
+    "'Generic point' must be made precise; symmetric points can evade the bound."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof in a stated class or explicit counterexample with full mass matrix analysis."
+  },
+  "tools": [
+    "Hodge theory",
+    "lattice theory",
+    "flux compactification"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-005",
+    "OU-STR-006",
+    "OU-STR-040"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Constrains how string vacua with stabilized moduli can arise; indirect bearing on unification phenomenology.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise conjecture with direct consequences for moduli stabilization at large Hodge numbers."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

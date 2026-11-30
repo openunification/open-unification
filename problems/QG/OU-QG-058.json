@@ -1,0 +1,88 @@
+{
+  "id": "OU-QG-058",
+  "title": "Racah formula, symmetries, orthogonality and Biedenharn–Elliott identity of SU(2) 6j symbols (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the algebraic identities of SU(2) Wigner 6j symbols that underpin the Ponzano–Regge and Turaev–Viro state sums of three-dimensional quantum gravity: the Racah single-sum formula as definition, tetrahedral symmetry (invariance under the 24 permutations of the tetrahedron), the orthogonality relation, and the Biedenharn–Elliott (pentagon) identity, which encodes invariance under the 2–3 Pachner move.",
+    "formal": "Define $\\{j_1\\,j_2\\,j_3;\\,j_4\\,j_5\\,j_6\\}$ by the Racah formula (a finite sum of ratios of factorials times triangle coefficients $\\Delta(abc)$) for half-integer spins satisfying the triangle conditions. Prove (i) tetrahedral symmetry; (ii) $\\sum_{x}(2x+1)(2j+1)\\{a\\,b\\,x;c\\,d\\,j\\}\\{a\\,b\\,x;c\\,d\\,j'\\}=\\delta_{jj'}$ on admissible triples; (iii) the Biedenharn–Elliott identity."
+  },
+  "definitions": [
+    "Admissible triple: $a+b+c\\in\\mathbb{Z}$ and triangle inequalities; $\\Delta(abc)=\\sqrt{(a+b-c)!(a-b+c)!(-a+b+c)!/(a+b+c+1)!}$."
+  ],
+  "assumptions": [
+    "Standard Racah normalization."
+  ],
+  "physical_interpretation": "These identities are the algebraic reason the Ponzano–Regge amplitude is triangulation independent (up to divergences), the basic exactly solvable model of quantum gravity.",
+  "references": [
+    {
+      "citation": "J. Roberts, Classical 6j-symbols and the tetrahedron, Geom. Topol. 3 (1999) 21",
+      "arxiv": "math-ph/9812013",
+      "role": "background",
+      "arxiv_title": "Classical 6j-symbols and the tetrahedron"
+    },
+    {
+      "citation": "J. W. Barrett and I. Naish-Guzman, The Ponzano–Regge model, Class. Quant. Grav. 26 (2009) 155014",
+      "arxiv": "0803.3319",
+      "role": "background",
+      "arxiv_title": "The Ponzano-Regge model"
+    },
+    {
+      "citation": "A. Perez, The spin foam approach to quantum gravity, Living Rev. Rel. 16 (2013) 3",
+      "arxiv": "1205.2019",
+      "role": "review",
+      "arxiv_title": "The Spin Foam Approach to Quantum Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical, established identities of angular-momentum recoupling theory."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard proofs exist via recoupling of tensor products or via generating functions."
+  ],
+  "known_limitations": [
+    "Mathlib lacks SU(2) representation theory with explicit Clebsch–Gordan coefficients; defining via the Racah formula avoids this but makes (ii)–(iii) combinatorially heavy."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proofs of (i)–(iii) from the Racah-formula definition, without sorry."
+  },
+  "tools": [
+    "Lean 4 with Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-013"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formalization of a basic structure of 3D quantum gravity; no bearing on unification beyond infrastructure.",
+  "points": {
+    "value": 40,
+    "rationale": "Self-contained finite algebraic formalization; good Lean candidate."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

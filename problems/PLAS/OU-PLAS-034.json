@@ -1,0 +1,79 @@
+{
+  "id": "OU-PLAS-034",
+  "title": "Global smooth solutions of the spatially inhomogeneous Landau equation with Coulomb interaction",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove existence of global smooth solutions of the spatially inhomogeneous Landau–Fokker–Planck equation with Coulomb potential for general (large) smooth initial data, given that the homogeneous case has been resolved.",
+    "formal": "For $\\partial_tf+v\\cdot\\nabla_xf=Q_L(f,f)$ on $\\mathbb T^3\\times\\mathbb R^3$, $Q_L(f,f)=\\nabla_v\\cdot\\int a(v-w)[f(w)\\nabla_vf(v)-f(v)\\nabla_wf(w)]dw$, $a(z)=|z|^{-1}(I-\\hat z\\otimes\\hat z)$, prove global existence of smooth solutions for all smooth positive data with finite mass, energy and entropy."
+  },
+  "definitions": [
+    "Landau collision operator: grazing-collision limit of Boltzmann for Coulomb interactions."
+  ],
+  "assumptions": [
+    "Torus or whole space; smooth initial data with moments."
+  ],
+  "physical_interpretation": "The Landau equation is the standard collisional kinetic model of plasmas.",
+  "references": [
+    {
+      "citation": "N. Guillen, L. Silvestre, The Landau equation does not blow up (2023)",
+      "arxiv": "2311.09420",
+      "role": "partial-result",
+      "arxiv_title": "The Landau equation does not blow up"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for large inhomogeneous data. Guillen–Silvestre proved that the space-homogeneous Coulomb Landau equation does not blow up; near-equilibrium and conditional results exist in the inhomogeneous case. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Homogeneous case: global smooth solutions (Guillen–Silvestre 2023).",
+    "Global solutions near Maxwellian (Guo and others)."
+  ],
+  "known_limitations": [
+    "Transport term breaks the monotonicity used in the homogeneous proof."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "kinetic PDE",
+    "hypoelliptic estimates"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-033",
+    "OU-PLAS-044"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: rigorous collisional kinetic theory; no bearing on unification.",
+  "points": {
+    "value": 900,
+    "rationale": "Recognized open subproblem following a recent breakthrough."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

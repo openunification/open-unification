@@ -1,0 +1,87 @@
+{
+  "id": "OU-GAUGE-045",
+  "title": "Scalable contour-deformation (Lefschetz thimble) methods for lattice gauge theories",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Develop contour-deformation methods for lattice gauge theories with a sign problem (Lefschetz thimbles, generalized thimbles, path optimization or learned manifolds) whose residual sign problem and computational cost scale at most polynomially with lattice volume, and demonstrate this for a four-dimensional gauge theory at finite density, including a consistent treatment of the contributing set of thimbles.",
+    "formal": "By Cauchy's theorem $\\int_{\\mathbb{R}^n}e^{-S(x)}O(x)\\,dx = \\int_{\\mathcal{M}}e^{-S(z)}O(z)\\,dz$ for any $\\mathcal M$ homologous to $\\mathbb{R}^n$ in a region where the integrand decays. Find a family $\\mathcal{M}_V$ computable in polynomial time such that the average phase $\\big|\\int_{\\mathcal M_V}e^{-S}dz\\big|/\\int_{\\mathcal M_V}|e^{-S}dz|$ is bounded below by $V^{-c}$ for lattice QCD at nonzero $\\mu$."
+  },
+  "definitions": [
+    "Lefschetz thimble: steepest-descent manifold attached to a critical point of the complexified action, on which Im S is constant."
+  ],
+  "assumptions": [
+    "Holomorphic action; finite lattice volumes with continuum and thermodynamic limits to be studied."
+  ],
+  "physical_interpretation": "Contour deformation is an exact rewriting of the path integral; if scalable it would give controlled access to dense matter and real-time dynamics.",
+  "references": [
+    {
+      "citation": "M. Cristoforetti, F. Di Renzo, L. Scorzato, New approach to the sign problem in quantum field theories: high density QCD on a Lefschetz thimble, Phys. Rev. D 86 (2012) 074506",
+      "arxiv": "1205.3996",
+      "role": "original",
+      "arxiv_title": "High density QCD on a Lefschetz thimble?"
+    },
+    {
+      "citation": "A. Alexandru, G. Başar, P. F. Bedaque, N. C. Warrington, Complex paths around the sign problem, Rev. Mod. Phys. 94 (2022) 015006",
+      "arxiv": "2007.05436",
+      "role": "review",
+      "arxiv_title": "Complex Paths Around The Sign Problem"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Effective in low-dimensional models and small lattices; the number of contributing thimbles and the cost of the Jacobian grow rapidly with volume, and no four-dimensional gauge-theory demonstration with controlled scaling exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Thimble simulations of one- and two-dimensional models and small Thirring/Hubbard lattices.",
+    "Machine-learned and path-optimized manifolds reducing the sign problem in models."
+  ],
+  "known_limitations": [
+    "Jacobian evaluation costs O(V³) per step; multi-thimble sampling suffers from ergodicity problems."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Picard–Lefschetz theory",
+    "Monte Carlo",
+    "machine learning"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-064",
+    "OU-GAUGE-044"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Methodological; indirect relevance to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Concrete algorithmic subproblem of the sign problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

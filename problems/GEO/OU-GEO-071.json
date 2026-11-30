@@ -1,0 +1,90 @@
+{
+  "id": "OU-GEO-071",
+  "title": "Four-dimensional topological quantum field theories sensitive to exotic smooth structure",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Donaldson and Seiberg–Witten invariants arise from twisted N=2 gauge theories but are not known to extend to fully functorial (Atiyah–Segal) 4D TQFTs. Reutter proved that semisimple 4D TQFTs, including all state-sum constructions such as Crane–Yetter and Douglas–Reutter theories, cannot distinguish homotopy-equivalent simply connected smooth 4-manifolds obtained by exotic structures (they factor through h-cobordism / stable diffeomorphism data). Construct a functorial 4D TQFT (necessarily non-semisimple or of a new kind) that distinguishes some pair of homeomorphic but non-diffeomorphic closed 4-manifolds, or prove a no-go theorem for broad classes.",
+    "formal": "Find a symmetric monoidal functor $Z:\\mathrm{Bord}_4^{or}\\to\\mathcal{V}$ (into vector spaces, or a suitable non-semisimple target, possibly extended) and closed smooth simply connected 4-manifolds $X\\cong_{top}X'$ with $Z(X)\\ne Z(X')$; or prove that every such $Z$ in a stated class satisfies $Z(X)=Z(X')$ whenever $X\\cong_{top}X'$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Donaldson–Witten theory is a physical TQFT whose correlation functions detect smooth structure; a functorial version would put four-dimensional topological gauge theory on the same axiomatic footing as Chern–Simons theory.",
+  "references": [
+    {
+      "citation": "D. Reutter, Semisimple 4-dimensional topological field theories cannot detect exotic smooth structure, J. Topol. 16, 542 (2023)",
+      "arxiv": "2001.02288",
+      "role": "partial-result",
+      "arxiv_title": "Semisimple 4-dimensional topological field theories cannot detect exotic smooth structure"
+    },
+    {
+      "citation": "E. Witten, Topological quantum field theory, Commun. Math. Phys. 117, 353 (1988)",
+      "doi": "10.1007/BF01223371",
+      "role": "original"
+    },
+    {
+      "citation": "C. L. Douglas and D. J. Reutter, Fusion 2-categories and a state-sum invariant for 4-manifolds (2018)",
+      "arxiv": "1812.11933",
+      "role": "background",
+      "arxiv_title": "Fusion 2-categories and a state-sum invariant for 4-manifolds"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Reutter's no-go theorem covers all semisimple theories; non-semisimple candidates and Floer-theoretic constructions are under development (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "No-go for semisimple 4D TQFTs (Reutter).",
+    "Floer homologies give partial (3+1)-dimensional functoriality with restrictions (e.g. b^+ conditions)."
+  ],
+  "known_limitations": [
+    "Gauge-theoretic invariants require b^+ > 0 and fail the gluing axioms in general."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "higher categories",
+    "Floer theory",
+    "non-semisimple TQFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-052",
+    "OU-GEO-053",
+    "OU-GEO-013",
+    "OU-GEO-088"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Axiomatic status of four-dimensional topological gauge theories; indirect.",
+  "points": {
+    "value": 2500,
+    "rationale": "Recognized open problem at the interface of TQFT and smooth 4-manifold topology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

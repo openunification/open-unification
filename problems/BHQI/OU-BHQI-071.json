@@ -1,0 +1,89 @@
+{
+  "id": "OU-BHQI-071",
+  "title": "Benchmark: Gibbons–Hawking temperature and entropy of de Sitter and of Schwarzschild–de Sitter horizons",
+  "category": "BHQI",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the temperature and entropy of the de Sitter cosmological horizon and, for Schwarzschild–de Sitter, the surface gravities of the black-hole and cosmological horizons; show that the two temperatures differ for $0<9M^2\\Lambda<1$ (so the spacetime is not in equilibrium), and that both vanish in the standard Killing normalization at the Nariai limit $9M^2\\Lambda=1$, whereas the Bousso–Hawking normalization gives a finite common temperature.",
+    "formal": "For $f(r)=1-\\frac{2M}{r}-\\frac{\\Lambda r^2}{3}$ (units $G=\\hbar=c=k_B=1$), show $T_{dS}=\\frac1{2\\pi}\\sqrt{\\Lambda/3}$ and $S_{dS}=3\\pi/\\Lambda$ for $M=0$; for $M>0$ compute $\\kappa_{b,c}=\\tfrac12|f'(r_{b,c})|$, show $\\kappa_b>\\kappa_c$ when $0<9M^2\\Lambda<1$, $\\kappa_{b,c}\\to0$ as $9M^2\\Lambda\\to1$, and that the normalized temperatures $\\kappa/(2\\pi\\sqrt{f(r_0)})$ with $r_0$ the static radius ($f'(r_0)=0$) tend to $\\frac{\\sqrt\\Lambda}{2\\pi}$."
+  },
+  "definitions": [
+    "Surface gravity; Nariai limit; Bousso–Hawking normalization of the time-like Killing vector."
+  ],
+  "assumptions": [
+    "Euclidean or Bogoliubov derivation of horizon temperatures taken as known."
+  ],
+  "physical_interpretation": "Basic thermodynamics of cosmological horizons, relevant to de Sitter entropy and black-hole nucleation.",
+  "references": [
+    {
+      "citation": "G. W. Gibbons, S. W. Hawking, Cosmological event horizons, thermodynamics, and particle creation, Phys. Rev. D 15 (1977) 2738",
+      "doi": "10.1103/PhysRevD.15.2738",
+      "role": "original"
+    },
+    {
+      "citation": "R. Bousso, S. W. Hawking, Pair creation of black holes during inflation, Phys. Rev. D 54 (1996) 6312",
+      "arxiv": "gr-qc/9606052",
+      "role": "partial-result",
+      "arxiv_title": "Pair Creation of Black Holes During Inflation"
+    },
+    {
+      "citation": "R. Bousso, Adventures in de Sitter space",
+      "arxiv": "hep-th/0205177",
+      "role": "review",
+      "arxiv_title": "Adventures in de Sitter space"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results; benchmark."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Temperatures depend on the normalization of the Killing vector in the absence of an asymptotic region."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy verification of surface gravities and the limits; tier 2."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-067",
+    "OU-BHQI-072",
+    "OU-BHQI-007",
+    "OU-COSMO-085"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Benchmark; no direct bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Short but careful computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

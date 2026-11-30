@@ -1,0 +1,100 @@
+{
+  "id": "OU-QG-089",
+  "title": "Clock dependence of relational quantum dynamics: the multiple-choice and global-time problems",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "In relational approaches to the problem of time, dynamics is described relative to a chosen internal clock. Determine conditions under which quantum theories constructed with different relational clocks are unitarily equivalent (or related by a well-defined clock-change map), how to treat clocks that are not monotonic along all trajectories (non-global clocks, turning points), and whether the predictions of the physical Hilbert space are clock independent.",
+    "formal": "For a constrained system with constraint $\\hat C$ and two candidate clock subsystems $T_1,T_2$, construct the reduced (Page–Wootters or relational Schrödinger) theories $\\mathcal H_{T_i}$ and determine necessary and sufficient conditions for the existence of a unitary (or isometric) map $\\mathcal H_{T_1}\\to\\mathcal H_{T_2}$ intertwining the relational observables, including systems where $T_i$ is not monotonic."
+  },
+  "definitions": [
+    "Multiple-choice problem: different choices of internal time may give inequivalent quantum theories (Kuchař, Isham)."
+  ],
+  "assumptions": [
+    "Finite-dimensional or minisuperspace models as testing grounds."
+  ],
+  "physical_interpretation": "If quantum predictions depend on the choice of clock, relational quantum gravity lacks a unique physical content.",
+  "references": [
+    {
+      "citation": "C. J. Isham, Canonical quantum gravity and the problem of time, in Integrable Systems, Quantum Groups, and Quantum Field Theories (1993)",
+      "arxiv": "gr-qc/9210011",
+      "role": "review",
+      "arxiv_title": "Canonical Quantum Gravity and the Problem of Time"
+    },
+    {
+      "citation": "E. Anderson, Problem of time in quantum gravity, Annalen Phys. 524 (2012) 757",
+      "arxiv": "1206.2403",
+      "role": "review",
+      "arxiv_title": "Problem of Time in Quantum Gravity"
+    },
+    {
+      "citation": "P. A. Höhn, A. R. H. Smith, M. P. E. Lock, The trinity of relational quantum dynamics, Phys. Rev. D 104 (2021) 066001",
+      "arxiv": "1912.00033",
+      "role": "partial-result",
+      "arxiv_title": "The Trinity of Relational Quantum Dynamics"
+    },
+    {
+      "citation": "M. Bojowald, P. A. Höhn, A. Tsobanjan, An effective approach to the problem of time, Class. Quant. Grav. 28 (2011) 035006",
+      "arxiv": "1009.5953",
+      "role": "partial-result",
+      "arxiv_title": "An effective approach to the problem of time"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved for models with global monotonic clocks; non-global clocks and field-theoretic settings are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Equivalence of Dirac, Page–Wootters and reduced formalisms for ideal clocks.",
+    "Effective (semiclassical) clock-change transformations."
+  ],
+  "known_limitations": [
+    "Gribov-type obstructions to global clocks in generic systems."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Theorems in stated model classes, possibly formalized, and review."
+  },
+  "tools": [
+    "functional analysis",
+    "quantum reference frames"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-032",
+    "OU-QG-033",
+    "OU-QF-010"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Foundational issue for canonical quantum gravity; indirect bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise conceptual-mathematical subproblem of the problem of time."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-056",
+  "title": "From consistent CFT data to a Wightman conformal field theory",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "The conformal bootstrap starts from CFT data — the spectrum of primaries and their OPE coefficients — satisfying crossing symmetry and unitarity. Prove that such data, if crossing-symmetric for all n-point functions, define correlation functions that are tempered distributions satisfying the Osterwalder–Schrader (or Wightman) axioms, so that bootstrap solutions are bona fide QFTs. Four-point functions have been analysed; the general n-point case is open.",
+    "formal": "Given data $\\{(\\Delta_i,\\ell_i),\\lambda_{ijk}\\}$ such that all $n$-point functions built by iterated OPE converge, are independent of the OPE channel, and satisfy reflection positivity, show that the Euclidean correlators extend to tempered distributions on $\\mathbb{R}^{dn}$ satisfying the OS axioms with the linear growth condition, and therefore define a Wightman CFT on $\\mathbb{R}^{1,d-1}$."
+  },
+  "definitions": [
+    "CFT data: scaling dimensions, spins and OPE coefficients of primary operators."
+  ],
+  "assumptions": [
+    "Unitarity, convergence of the OPE in its natural domain."
+  ],
+  "physical_interpretation": "Closes the logical loop between the bootstrap (an algebraic consistency approach) and the axiomatic definition of QFT, so that numerical bootstrap results become statements about genuine QFTs.",
+  "references": [
+    {
+      "citation": "P. Kravchuk, J. Qiao and S. Rychkov, Distributions in CFT. Part I. Cross-ratio space, JHEP 05 (2020) 137",
+      "arxiv": "2001.08778",
+      "role": "partial-result",
+      "arxiv_title": "Distributions in CFT I. Cross-Ratio Space"
+    },
+    {
+      "citation": "P. Kravchuk, J. Qiao and S. Rychkov, Distributions in CFT. Part II. Minkowski space, JHEP 08 (2021) 094",
+      "arxiv": "2104.02090",
+      "role": "partial-result",
+      "arxiv_title": "Distributions in CFT II. Minkowski Space"
+    },
+    {
+      "citation": "D. Poland, S. Rychkov and A. Vichi, The conformal bootstrap: theory, numerical techniques, and applications, Rev. Mod. Phys. 91 (2019) 015002",
+      "arxiv": "1805.04405",
+      "role": "review",
+      "arxiv_title": "The Conformal Bootstrap: Theory, Numerical Techniques, and Applications"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: Kravchuk, Qiao and Rychkov established that CFT four-point functions are tempered distributions in cross-ratio space and derived Wightman properties for them in Minkowski space. The extension to all n-point functions and a full reconstruction theorem appear open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Four-point functions (2020–2021).",
+    "OPE convergence in Euclidean CFT (Mack 1977; Pappadopulo et al. 2012)."
+  ],
+  "known_limitations": [
+    "Higher-point OPE convergence domains are complicated, and temperedness near all coincident-point configurations must be controlled."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "distribution theory",
+    "representation theory of the conformal group",
+    "OS reconstruction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-016",
+    "OU-QFT-046",
+    "OU-QFT-054"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: places bootstrap methods, used also for holographic quantum gravity, on an axiomatic footing.",
+  "points": {
+    "value": 450,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

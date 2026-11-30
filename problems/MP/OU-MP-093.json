@@ -1,0 +1,89 @@
+{
+  "id": "OU-MP-093",
+  "title": "Computer-assisted finite-size gap criteria for 2D AKLT and PVBS models",
+  "category": "MP",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement finite-size spectral-gap criteria for frustration-free Hamiltonians (Knabe-type and Gosset–Mozgunov-type criteria and their 2D generalizations) and verify the required finite-volume gap thresholds numerically for the spin-2 square-lattice AKLT model and related decorated lattices, using exact diagonalization or DMRG with rigorous error control, aiming for a computer-assisted gap proof.",
+    "formal": "For a frustration-free $H$ on $\\mathbb{Z}^2$ and a family of finite patches $P$, compute lower bounds on $\\operatorname{gap}(H_P)$ certified to exceed the criterion threshold $\\gamma_*(|P|)$ that implies $\\inf_\\Lambda\\operatorname{gap}(H_\\Lambda)>0$."
+  },
+  "definitions": [
+    "Finite-size criterion: a local gap above a size-dependent threshold implies a global gap."
+  ],
+  "assumptions": [
+    "Frustration-free Hamiltonians; certified numerical linear algebra."
+  ],
+  "physical_interpretation": "Supports or proves the AKLT gap conjecture (OU-MP-087).",
+  "references": [
+    {
+      "citation": "M. Lemm, A. W. Sandvik, L. Wang, Existence of a spectral gap in the Affleck–Kennedy–Lieb–Tasaki model on the hexagonal lattice, Phys. Rev. Lett. 124 (2020) 177204",
+      "arxiv": "1910.11810",
+      "role": "partial-result",
+      "arxiv_title": "Existence of a Spectral Gap in the Affleck-Kennedy-Lieb-Tasaki Model on the Hexagonal Lattice"
+    },
+    {
+      "citation": "D. Gosset, E. Mozgunov, Local gap threshold for frustration-free spin systems, J. Math. Phys. 57 (2016) 091901",
+      "arxiv": "1512.00088",
+      "role": "partial-result",
+      "arxiv_title": "Local gap threshold for frustration-free spin systems"
+    },
+    {
+      "citation": "N. Pomata, T.-C. Wei, AKLT models on decorated square lattices are gapped, Phys. Rev. B 100 (2019) 094429",
+      "arxiv": "1905.01275",
+      "role": "partial-result",
+      "arxiv_title": "AKLT models on decorated square lattices are gapped"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Successful for hexagonal and decorated lattices; open for the square lattice as of the curator's knowledge. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Exact diagonalization size limits; certified error bounds are essential for a proof."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis, independently reproduced; numerical evidence is never a proof."
+  },
+  "tools": [
+    "exact diagonalization with symmetry reduction",
+    "DMRG",
+    "interval arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-087"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: computational route to spectral gap theorems.",
+  "points": {
+    "value": 220,
+    "rationale": "Computational objective that could yield a rigorous result."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

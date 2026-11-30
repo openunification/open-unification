@@ -1,0 +1,89 @@
+{
+  "id": "OU-GEO-038",
+  "title": "Thomas–Yau conjecture: special Lagrangians and long-time Lagrangian mean curvature flow",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Thomas and Yau conjectured that a graded Lagrangian in a Calabi–Yau manifold satisfying a stability condition is Hamiltonian isotopic to a special Lagrangian, and that Lagrangian mean curvature flow starting from it exists for all time and converges. Joyce reformulated the conjecture in terms of Bridgeland stability on the Fukaya category, allowing finite-time singularities and surgeries. Prove a version of this conjecture.",
+    "formal": "Let $(X,\\omega,\\Omega)$ be Calabi–Yau and $L$ a compact, graded, unobstructed Lagrangian. If $L$ is stable (in the sense of Thomas–Yau, or $\\sigma$-semistable for a Bridgeland stability condition $\\sigma$ on $D^\\pi\\mathcal{F}(X)$ as in Joyce's formulation), show that $L$ is Hamiltonian isotopic to a (possibly immersed) special Lagrangian $L_\\infty$ with $\\operatorname{Im}(e^{-i\\theta}\\Omega)|_{L_\\infty}=0$, obtained as the limit of Lagrangian mean curvature flow with surgeries."
+  },
+  "definitions": [
+    "Lagrangian mean curvature flow: the mean curvature flow of a Lagrangian submanifold, which preserves the Lagrangian condition in Kähler–Einstein manifolds."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Special Lagrangians are supersymmetric A-branes; the conjecture states that a stable brane relaxes to a BPS brane, a mathematical form of Π-stability.",
+  "references": [
+    {
+      "citation": "R. P. Thomas and S.-T. Yau, Special Lagrangians, stable bundles and mean curvature flow, Commun. Anal. Geom. 10, 1075 (2002)",
+      "arxiv": "math/0104197",
+      "role": "original",
+      "arxiv_title": "Special Lagrangians, stable bundles and mean curvature flow"
+    },
+    {
+      "citation": "D. Joyce, Conjectures on Bridgeland stability for Fukaya categories of Calabi–Yau manifolds, special Lagrangians, and Lagrangian mean curvature flow, EMS Surv. Math. Sci. 2, 1 (2015)",
+      "arxiv": "1401.4949",
+      "role": "original",
+      "arxiv_title": "Conjectures on Bridgeland stability for Fukaya categories of Calabi-Yau manifolds, special Lagrangians, and Lagrangian mean curvature flow"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Special cases (e.g. some cotangent bundles of low-dimensional manifolds, almost-calibrated Lagrangians in specific settings) have been studied; finite-time singularities of LMCF are not fully classified (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Neves: finite-time singularities can occur for Lagrangian mean curvature flow in any Hamiltonian isotopy class, motivating Joyce's refinement."
+  ],
+  "known_limitations": [
+    "Singularity formation in LMCF is only partly understood."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "geometric analysis",
+    "mean curvature flow",
+    "Fukaya categories"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-019",
+    "OU-GEO-033",
+    "OU-GEO-039"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Mathematics of BPS D-branes in string compactifications; indirect.",
+  "points": {
+    "value": 650,
+    "rationale": "Well-known conjecture bridging geometric analysis and mirror symmetry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

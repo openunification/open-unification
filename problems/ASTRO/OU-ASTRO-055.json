@@ -1,0 +1,86 @@
+{
+  "id": "OU-ASTRO-055",
+  "title": "Formalize the Peters gravitational-wave inspiral time for circular binaries",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally derive, from the quadrupole-formula energy loss $\\frac{dE}{dt} = -\\frac{32G^4}{5c^5}\\frac{m_1^2m_2^2(m_1+m_2)}{a^5}$ and Keplerian energy $E = -Gm_1m_2/(2a)$, the circular-orbit decay $\\frac{da}{dt} = -\\frac{64G^3}{5c^5}\\frac{m_1m_2(m_1+m_2)}{a^3}$ and the coalescence time $t_c = \\frac{5c^5a_0^4}{256G^3m_1m_2(m_1+m_2)}$.",
+    "formal": "Let $\\beta = \\frac{64G^3m_1m_2(m_1+m_2)}{5c^5}$. Prove that the unique solution of $\\dot a = -\\beta/a^3$, $a(0)=a_0>0$ is $a(t) = (a_0^4-4\\beta t)^{1/4}$ on $[0, a_0^4/(4\\beta))$ and that $a(t)\\to0$ as $t\\to t_c=a_0^4/(4\\beta)$."
+  },
+  "definitions": [
+    "Quadrupole formula for gravitational-wave luminosity."
+  ],
+  "assumptions": [
+    "Point masses, circular orbit, adiabatic inspiral, leading post-Newtonian order."
+  ],
+  "physical_interpretation": "Determines whether a binary merges within a Hubble time; central to the final-parsec problem and gravitational-wave source rates.",
+  "references": [
+    {
+      "citation": "P. C. Peters and J. Mathews, Gravitational radiation from point masses in a Keplerian orbit, Phys. Rev. 131 (1963) 435",
+      "doi": "10.1103/PhysRev.131.435",
+      "role": "original"
+    },
+    {
+      "citation": "P. C. Peters, Gravitational radiation and the motion of two point masses, Phys. Rev. 136 (1964) B1224",
+      "doi": "10.1103/PhysRev.136.B1224",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Peters 1964); standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Separable ODE; elementary."
+  ],
+  "known_limitations": [
+    "Eccentric orbits require Peters' coupled equations."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (rpow, derivatives)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-053",
+    "OU-ASTRO-133",
+    "OU-ASTRO-134",
+    "OU-GR-027"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of a leading-order general-relativistic radiation-reaction result.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary formalization; good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

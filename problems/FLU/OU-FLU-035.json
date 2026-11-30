@@ -1,0 +1,98 @@
+{
+  "id": "OU-FLU-035",
+  "title": "Anomalous dissipation of passive scalars advected by Navier–Stokes or Euler velocity fields",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that a passive scalar advected by a velocity field that itself solves Navier–Stokes (with physical forcing) exhibits anomalous dissipation as diffusivity tends to zero, as predicted by Obukhov–Corrsin theory. Existing proofs use carefully constructed velocity fields.",
+    "formal": "For $\\partial_t\\theta+u\\cdot\\nabla\\theta=\\kappa\\Delta\\theta$ with $u$ a (stochastically) forced NS solution at fixed $\\nu$ or in a joint limit, show $\\liminf_{\\kappa\\to0}\\kappa\\int_0^T\\|\\nabla\\theta^\\kappa\\|_2^2dt>0$ for smooth $\\theta_0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Mixing of temperature, salinity or pollutants is controlled by this anomalous dissipation.",
+  "references": [
+    {
+      "citation": "T. D. Drivas, T. M. Elgindi, G. Iyer, I.-J. Jeong, Anomalous dissipation in passive scalar transport, Arch. Ration. Mech. Anal. (2022)",
+      "arxiv": "1911.03271",
+      "role": "partial-result",
+      "arxiv_title": "Anomalous Dissipation in Passive Scalar Transport"
+    },
+    {
+      "citation": "M. Colombo, G. Crippa, M. Sorella, Anomalous dissipation and lack of selection in the Obukhov–Corrsin theory of scalar turbulence, Ann. PDE (2023)",
+      "arxiv": "2207.06833",
+      "role": "partial-result",
+      "arxiv_title": "Anomalous dissipation and lack of selection in the Obukhov-Corrsin theory of scalar turbulence"
+    },
+    {
+      "citation": "S. Armstrong, V. Vicol, Anomalous diffusion by fractal homogenization (2023)",
+      "arxiv": "2305.05048",
+      "role": "partial-result",
+      "arxiv_title": "Anomalous diffusion by fractal homogenization"
+    },
+    {
+      "citation": "G. Falkovich, K. Gawędzki, M. Vergassola, Particles and fields in fluid turbulence, Rev. Mod. Phys. (2001)",
+      "arxiv": "cond-mat/0105199",
+      "role": "review",
+      "arxiv_title": "Particles and fields in fluid turbulence"
+    },
+    {
+      "citation": "J. Bedrossian, A. Blumenthal, S. Punshon-Smith, The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number, Comm. Pure Appl. Math. (2022)",
+      "arxiv": "1911.11014",
+      "role": "partial-result",
+      "arxiv_title": "The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Proved for constructed fields; open for NS-generated fields. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Batchelor spectrum for stochastic NS at fixed Reynolds number (Bedrossian–Blumenthal–Punshon-Smith)."
+  ],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "homogenization",
+    "stochastic dynamics",
+    "Lagrangian chaos"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-031",
+    "OU-FLU-045",
+    "OU-FLU-036"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: transport in classical fluids.",
+  "points": {
+    "value": 600,
+    "rationale": "Tractable analogue of the zeroth law with recent progress."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

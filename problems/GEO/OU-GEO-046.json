@@ -1,0 +1,98 @@
+{
+  "id": "OU-GEO-046",
+  "title": "Topological characterization of compact 7-manifolds admitting holonomy-G2 metrics",
+  "category": "GEO",
+  "classification": "A",
+  "statement": {
+    "informal": "Compact Riemannian 7-manifolds with holonomy exactly G2 are known only through a few constructions: Joyce's resolutions of flat orbifolds T^7/Γ, Kovalev's twisted connected sums and their extensions by Corti–Haskins–Nordström–Pacini, and Joyce–Karigiannis's resolutions of G2 orbifolds with codimension-four singularities. Necessary topological conditions (compact, simply connected after finite cover, spin, p_1 ≠ 0, a G2 structure) are far from sufficient as currently understood. Find necessary and sufficient conditions, or at least decide whether natural candidates (for example highly connected 7-manifolds with suitable invariants) carry torsion-free G2 structures, and determine whether the moduli space of torsion-free G2 structures on a fixed manifold can be disconnected in general.",
+    "formal": "Characterize the closed 7-manifolds $M$ admitting a torsion-free $G_2$-structure $\\varphi$ ($d\\varphi=0$, $d{*_\\varphi}\\varphi=0$) with $\\mathrm{Hol}(g_\\varphi)=G_2$. Known necessary conditions: $\\pi_1(M)$ finite, $M$ spin, $p_1(M)\\ne0$, and $[\\varphi]\\cup[\\varphi]\\cup p_1(M)<0$ (Joyce). Decide sufficiency of explicit topological criteria, and determine $\\pi_0$ of the moduli space $\\mathcal{M}(M)=\\{\\varphi\\}/\\mathrm{Diff}_0(M)$."
+  },
+  "definitions": [
+    "Torsion-free G2 structure: a positive 3-form φ that is closed and coclosed for its induced metric; its metric is Ricci-flat."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Compactification of eleven-dimensional M-theory on a G2-holonomy manifold gives four-dimensional N=1 supersymmetry; which 7-manifolds occur determines the possible such vacua.",
+  "references": [
+    {
+      "citation": "D. D. Joyce, Compact Riemannian 7-manifolds with holonomy G2. I, J. Differential Geom. 43, 291 (1996)",
+      "doi": "10.4310/jdg/1214458109",
+      "role": "original"
+    },
+    {
+      "citation": "A. Kovalev, Twisted connected sums and special Riemannian holonomy, J. Reine Angew. Math. 565, 125 (2003)",
+      "arxiv": "math/0012189",
+      "role": "partial-result",
+      "arxiv_title": "Twisted connected sums and special Riemannian holonomy"
+    },
+    {
+      "citation": "A. Corti, M. Haskins, J. Nordström and T. Pacini, G2-manifolds and associative submanifolds via semi-Fano 3-folds, Duke Math. J. 164, 1971 (2015)",
+      "arxiv": "1207.4470",
+      "role": "partial-result",
+      "arxiv_title": "G_2-manifolds and associative submanifolds via semi-Fano 3-folds"
+    },
+    {
+      "citation": "D. Crowley, S. Goette and J. Nordström, An analytic invariant of G2 manifolds (2015)",
+      "arxiv": "1505.02734",
+      "role": "partial-result",
+      "arxiv_title": "An analytic invariant of G_2 manifolds"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Hundreds of thousands of topological types have been constructed; Crowley–Goette–Nordström showed that the moduli space can be disconnected using an analytic (ν-)invariant. No general existence criterion exists (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Joyce orbifold resolutions; twisted connected sums; extra-twisted connected sums.",
+    "Disconnected moduli spaces exhibited via the ν-invariant."
+  ],
+  "known_limitations": [
+    "Existence relies on perturbative gluing; there is no G2 analogue of Yau's theorem."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "gluing analysis",
+    "Fano and semi-Fano threefolds",
+    "eta invariants"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-047",
+    "OU-GEO-048",
+    "OU-GEO-049",
+    "OU-GEO-050"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Determines the geometric landscape of M-theory compactifications with four-dimensional N=1 supersymmetry; it does not select a vacuum.",
+  "points": {
+    "value": 3000,
+    "rationale": "Central open problem of special-holonomy geometry with direct M-theory relevance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

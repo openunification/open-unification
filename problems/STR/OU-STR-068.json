@@ -1,0 +1,102 @@
+{
+  "id": "OU-STR-068",
+  "title": "Existence of pure three-dimensional quantum gravity with negative cosmological constant",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Does Einstein gravity in three dimensions with $\\Lambda<0$ and no additional fields exist as a consistent quantum theory, i.e. is there a family of 2D CFTs with central charge $c=3\\ell/2G$ whose spectrum consists only of Virasoro descendants of the vacuum and of BTZ black holes, with a modular-invariant partition function and positive density of states? Settle this for at least some values of $c$, including the large-$c$ semiclassical regime.",
+    "formal": "Find, for an infinite sequence $c\\to\\infty$, a unitary modular-invariant 2D CFT whose Virasoro primaries (other than the identity) all have $\\min(h,\\bar h)\\ge\\frac{c-1}{24}$, or show none exists; alternatively give a non-CFT (e.g. ensemble or non-unitary) interpretation of the gravitational path integral, such as a corrected Maloney–Witten sum with a positive spectrum."
+  },
+  "definitions": [
+    "Maloney–Witten–Keller sum: sum over $SL(2,\\mathbb{Z})/\\Gamma_\\infty$ images of the vacuum character.",
+    "Extremal CFT: CFT with no non-trivial primaries below the black-hole threshold."
+  ],
+  "assumptions": [
+    "Unitarity; modular invariance; Virasoro symmetry with $c=3\\ell/2G$ (Brown–Henneaux)."
+  ],
+  "physical_interpretation": "Three-dimensional gravity is the simplest setting where a complete quantum theory of gravity with black holes might be constructed exactly.",
+  "references": [
+    {
+      "citation": "E. Witten, Three-dimensional gravity revisited",
+      "arxiv": "0706.3359",
+      "role": "original",
+      "arxiv_title": "Three-Dimensional Gravity Revisited"
+    },
+    {
+      "citation": "A. Maloney, E. Witten, Quantum gravity partition functions in three dimensions, JHEP 02 (2010) 029",
+      "arxiv": "0712.0155",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Gravity Partition Functions in Three Dimensions"
+    },
+    {
+      "citation": "C. A. Keller, A. Maloney, Poincaré series, 3d gravity and CFT spectroscopy, JHEP 02 (2015) 080",
+      "arxiv": "1407.6008",
+      "role": "partial-result",
+      "arxiv_title": "Poincare Series, 3D Gravity and CFT Spectroscopy"
+    },
+    {
+      "citation": "N. Benjamin, H. Ooguri, S.-H. Shao, Y. Wang, Light-cone modular bootstrap and pure gravity, Phys. Rev. D 100 (2019) 066029",
+      "arxiv": "1906.04184",
+      "role": "partial-result",
+      "arxiv_title": "Lightcone Modular Bootstrap and Pure Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The naive sum over geometries yields a negative density of states, which can be cured by adding further contributions (e.g. conical defects); whether a unitary CFT dual exists at large $c$ is unknown. Ensemble-averaging interpretations are also discussed (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Computation of the sum over classical saddles (Maloney–Witten; Keller–Maloney) and its negativity.",
+    "Modular bootstrap upper bounds on the gap that rule out extremal-like CFTs at large $c$ under some assumptions."
+  ],
+  "known_limitations": [
+    "Spin-dependent gaps and twist accumulation complicate the extremality condition."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Construction or impossibility proof reviewed by experts."
+  },
+  "tools": [
+    "modular bootstrap",
+    "Virasoro representation theory",
+    "Poincaré series"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-069",
+    "OU-STR-070",
+    "OU-BHQI-013",
+    "OU-STR-063"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Progress would clarify the consistency and structure of string theory as a candidate framework for quantum gravity and unification; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 2500,
+    "rationale": "Field-defining question for low-dimensional holography."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

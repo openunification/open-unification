@@ -1,0 +1,99 @@
+{
+  "id": "OU-QF-034",
+  "title": "Principled mass density and short-distance regularization of Diósi–Penrose collapse",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "In the Diósi–Penrose (DP) model, superpositions decay at a rate set by the gravitational self-energy of the difference between the superposed mass distributions. For point-like nuclei this self-energy diverges, so a smearing length $R_0$ is introduced; experimental bounds have pushed $R_0$ far above the nuclear scale Diósi originally suggested. Open: derive the mass-density operator and the regularization from an underlying principle (for example Penrose's argument about ill-defined time translations in superposed geometries, or a consistent gravitational theory) rather than fixing them by hand, and determine whether dissipative or non-Markovian DP variants remain viable.",
+    "formal": "Find a theory yielding the decoherence functional $\\Gamma=\\frac{G}{\\hbar}\\int\\!\\!\\int\\frac{[\\mu_1(x)-\\mu_2(x)][\\mu_1(y)-\\mu_2(y)]}{|x-y|}d^3x\\,d^3y$ with $\\mu_i$ the mass densities of the branches, in which the short-distance structure of $\\mu$ (equivalently $R_0$) is fixed by the theory, and confront the resulting rates with existing bounds."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether gravity-related collapse is a predictive hypothesis or contains a free parameter tuned to evade experiment.",
+  "references": [
+    {
+      "citation": "L. Diósi, Models for universal reduction of macroscopic quantum fluctuations, Phys. Rev. A 40 (1989) 1165",
+      "doi": "10.1103/PhysRevA.40.1165",
+      "role": "original"
+    },
+    {
+      "citation": "R. Penrose, On gravity's role in quantum state reduction, Gen. Rel. Grav. 28 (1996) 581",
+      "doi": "10.1007/BF02105068",
+      "role": "original"
+    },
+    {
+      "citation": "S. Donadi et al., Underground test of gravity-related wave function collapse, Nat. Phys. 17 (2021) 74",
+      "arxiv": "2111.13490",
+      "role": "partial-result",
+      "arxiv_title": "Underground test of gravity-related wave function collapse"
+    },
+    {
+      "citation": "R. Howl, R. Penrose, I. Fuentes, Exploring the unification of quantum theory and general relativity with a Bose–Einstein condensate, New J. Phys. 21 (2019) 043047",
+      "arxiv": "1812.04630",
+      "role": "partial-result",
+      "arxiv_title": "Exploring the unification of quantum theory and general relativity with a Bose-Einstein condensate"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "review",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: the parameter-free DP model is excluded by spontaneous-radiation data for small $R_0$; a principled determination of the regularization is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Experimental lower bounds on $R_0$ from spontaneous X-ray emission."
+  ],
+  "known_limitations": [
+    "Penrose's heuristic fixes the decay rate but not a full stochastic dynamics."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "gravitational self-energy calculations",
+    "open quantum systems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-041",
+    "OU-QG-038",
+    "OU-QF-011",
+    "OU-QF-087"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Concerns a proposed interplay between gravity and quantum state reduction; speculative as a unification route and not claimed as one.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise theoretical subproblem distinct from the experimental bounds record OU-QG-041."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "OU-GR-059",
+  "title": "Nonexistence of stationary vacuum multi-black-hole equilibria without symmetry assumptions",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Show that an asymptotically flat, stationary vacuum spacetime cannot contain two or more black holes in equilibrium: the event horizon of a regular stationary vacuum black-hole spacetime is connected. This is known in the static case and for two aligned rotating black holes (the double-Kerr problem), but open in general.",
+    "formal": "Let $(\\mathcal{M},g)$ be a smooth, asymptotically flat, stationary solution of $R_{\\mu\\nu}=0$ whose domain of outer communication is globally hyperbolic and whose horizon $\\mathcal{H}$ has non-degenerate components. Show that $\\mathcal{H}$ is connected; equivalently, there are no regular multi-black-hole equilibria (e.g. for $N\\ge3$ axisymmetric configurations or non-axisymmetric ones)."
+  },
+  "definitions": [
+    "Double-Kerr solution: the two-soliton stationary axisymmetric family (Kramer–Neugebauer) describing two co-axial Kerr black holes held apart, in general, by a conical singularity (strut)."
+  ],
+  "assumptions": [
+    "Vacuum, Λ = 0, four dimensions."
+  ],
+  "physical_interpretation": "Gravitational attraction should always win over spin–spin repulsion between black holes; this is the classical uniqueness question behind exact two-body equilibrium solutions.",
+  "references": [
+    {
+      "citation": "G. Neugebauer, J. Hennig, Non-existence of stationary two-black-hole configurations, Gen. Rel. Grav. 41 (2009) 2113",
+      "arxiv": "0905.4179",
+      "role": "partial-result",
+      "arxiv_title": "Non-existence of stationary two-black-hole configurations"
+    },
+    {
+      "citation": "P. T. Chruściel, J. Lopes Costa, M. Heusler, Stationary black holes: uniqueness and beyond, Living Rev. Relativ. 15 (2012) 7",
+      "arxiv": "1205.6112",
+      "role": "review",
+      "arxiv_title": "Stationary Black Holes: Uniqueness and Beyond"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Static vacuum: connectedness follows from the Bunting–Masood-ul-Alam uniqueness theorem. Two aligned rotating black holes: excluded (Neugebauer–Hennig, using inverse scattering and a horizon area–angular momentum inequality). Configurations with three or more black holes, or non-axisymmetric ones, are not excluded (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Static case: Bunting–Masood-ul-Alam (1987).",
+    "Two-body stationary axisymmetric case: Neugebauer–Hennig (2009, 2011).",
+    "Beig–Gibbons–Schoen: no static equilibria of two bodies separated by a plane, under energy conditions."
+  ],
+  "known_limitations": [
+    "Inverse-scattering methods require axisymmetry and become intractable for many solitons."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "Ernst equation",
+    "inverse scattering",
+    "geometric inequalities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-006",
+    "OU-GR-055",
+    "OU-GR-060",
+    "OU-GR-061"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Indirect: completes black-hole uniqueness, a classical input to the statement that black holes are characterized by few parameters, which is used throughout black-hole thermodynamics.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise uniqueness subproblem with partial resolution."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

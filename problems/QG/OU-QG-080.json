@@ -1,0 +1,93 @@
+{
+  "id": "OU-QG-080",
+  "title": "Reproducing the emergent de Sitter volume profile in four-dimensional causal dynamical triangulations",
+  "category": "QG",
+  "classification": "D",
+  "statement": {
+    "informal": "Independently reproduce the result that in the de Sitter phase of four-dimensional CDT the averaged spatial volume as a function of proper time follows the Euclidean de Sitter (S^4) profile, and that the fluctuations around it are described by a discretized minisuperspace action; extract the effective coupling and compare with published values.",
+    "formal": "In phase C at stated couplings $(\\kappa_0,\\Delta)$ and total volume $N_4$, measure $\\langle N_3(t)\\rangle$ and verify $\\langle N_3(t)\\rangle\\propto N_4^{3/4}\\cos^3\\!\\big(t/(sN_4^{1/4})\\big)$ within errors; measure the covariance $\\langle\\delta N_3(t)\\delta N_3(t')\\rangle$ and fit the effective action coefficients."
+  },
+  "definitions": [
+    "$N_3(t)$: number of spatial tetrahedra in slice $t$; $N_4$: number of 4-simplices."
+  ],
+  "assumptions": [
+    "Standard CDT action and move set; fixed spatial topology $S^3$."
+  ],
+  "physical_interpretation": "Provides independent evidence that a four-dimensional semiclassical universe emerges in a non-perturbative gravitational path integral.",
+  "references": [
+    {
+      "citation": "J. Ambjørn, A. Görlich, J. Jurkiewicz, R. Loll, Planckian birth of the quantum de Sitter universe, Phys. Rev. Lett. 100 (2008) 091304",
+      "arxiv": "0712.2485",
+      "role": "original",
+      "arxiv_title": "Planckian Birth of the Quantum de Sitter Universe"
+    },
+    {
+      "citation": "J. Ambjørn, A. Görlich, J. Jurkiewicz, R. Loll, The nonperturbative quantum de Sitter universe, Phys. Rev. D 78 (2008) 063544",
+      "arxiv": "0807.4481",
+      "role": "original",
+      "arxiv_title": "The Nonperturbative Quantum de Sitter Universe"
+    },
+    {
+      "citation": "J. Ambjørn, J. Jurkiewicz, R. Loll, Emergence of a 4D world from causal quantum gravity, Phys. Rev. Lett. 93 (2004) 131301",
+      "arxiv": "hep-th/0404156",
+      "role": "background",
+      "arxiv_title": "Emergence of a 4D World from Causal Quantum Gravity"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Established by the original group; independent open-code reproduction is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published profiles fit $\\cos^3$ with high accuracy."
+  ],
+  "known_limitations": [
+    "Requires large-scale simulations."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, autocorrelation and finite-size analysis, independent comparison."
+  },
+  "tools": [
+    "C++",
+    "Monte Carlo",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-014",
+    "OU-QG-016",
+    "OU-QG-078"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Computational reproduction within one approach; indirect bearing on unification.",
+  "points": {
+    "value": 180,
+    "rationale": "Substantial reproducible Monte Carlo project."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

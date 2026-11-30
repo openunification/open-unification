@@ -1,0 +1,85 @@
+{
+  "id": "OU-STR-129",
+  "title": "Speculative direction: the string axiverse as an observational signature of string compactification",
+  "category": "STR",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established conjecture. Arvanitaki et al. argued that generic string compactifications contain many light axions with masses distributed logarithmically over many decades ('string axiverse'), possibly observable through black hole superradiance, CMB polarization or dark-matter searches. Can one establish, within controlled string compactifications, the expected distribution of axion masses and couplings, and identify signatures that would discriminate string theory from generic field theory models?",
+    "formal": null
+  },
+  "definitions": [
+    "Axion; superradiance; axion decay constant."
+  ],
+  "assumptions": [
+    "Compactifications with many cycles supporting $p$-form gauge fields."
+  ],
+  "physical_interpretation": "If robust, would link string compactification statistics to astrophysical and cosmological observations.",
+  "references": [
+    {
+      "citation": "A. Arvanitaki, S. Dimopoulos, S. Dubovsky, N. Kaloper, J. March-Russell, String axiverse, Phys. Rev. D 81 (2010) 123530",
+      "arxiv": "0905.4720",
+      "role": "original",
+      "arxiv_title": "String Axiverse"
+    },
+    {
+      "citation": "M. Demirtas, N. Gendler, C. Long, L. McAllister, J. Moritz, PQ axiverse, JHEP 06 (2023) 092",
+      "arxiv": "2112.04503",
+      "role": "partial-result",
+      "arxiv_title": "PQ Axiverse"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "The genericity of light axions is supported by explicit studies of Kreuzer–Skarke compactifications, but predictions depend on moduli stabilization assumptions; no distinctive signature has been established (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Statistical studies of axion spectra in explicit Calabi–Yau orientifolds."
+  ],
+  "known_limitations": [
+    "Depends on unresolved moduli stabilization; statements are statistical."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured review; any concrete prediction must state assumptions."
+  },
+  "tools": [
+    "string compactification",
+    "astroparticle physics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-049",
+    "OU-GAUGE-007"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Speculative: a possible empirical window onto string compactifications; not a test of unification as such.",
+  "points": {
+    "value": 0,
+    "rationale": "Speculative direction; not an established conjecture."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

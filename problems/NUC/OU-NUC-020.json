@@ -1,0 +1,97 @@
+{
+  "id": "OU-NUC-020",
+  "title": "The origin of the EMC effect: modification of quark distributions in nuclei",
+  "category": "NUC",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain from QCD and nuclear dynamics why the per-nucleon deep-inelastic structure function of nuclei, F₂^A/F₂^D, falls below unity for 0.3 ≲ x ≲ 0.7 (the EMC effect), discovered in 1983, and in particular determine whether the effect arises from mean-field modification of all bound nucleons or predominantly from nucleons in short-range-correlated pairs.",
+    "formal": "Derive from a controlled framework (e.g. nuclear EFT with QCD operator matching) the ratio $R_A(x,Q^2)=F_2^A/(A\\,F_2^N)$ for $0.3<x<0.7$, reproducing its measured $A$ dependence and slope $-dR_A/dx$, and its correlation with the short-range-correlation scale factor $a_2(A)$."
+  },
+  "definitions": [
+    "Short-range correlations (SRC): pairs of nucleons with relative momentum above the Fermi momentum, mostly np pairs from the tensor force."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Asks whether quarks \"know\" they are in a nucleus; bridges nuclear (nucleon) and partonic descriptions of matter.",
+  "references": [
+    {
+      "citation": "J. J. Aubert et al. (European Muon Collaboration), The ratio of the nucleon structure functions F2N for iron and deuterium, Phys. Lett. B 123, 275 (1983)",
+      "doi": "10.1016/0370-2693(83)90437-9",
+      "role": "original"
+    },
+    {
+      "citation": "O. Hen, G. A. Miller, E. Piasetzky and L. B. Weinstein, Nucleon-nucleon correlations, short-lived excitations, and the quarks within, Rev. Mod. Phys. 89, 045002 (2017)",
+      "arxiv": "1611.09748",
+      "role": "review",
+      "arxiv_title": "Nucleon-Nucleon Correlations, Short-lived Excitations, and the Quarks Within"
+    },
+    {
+      "citation": "J. Seely et al., New measurements of the EMC effect in very light nuclei, Phys. Rev. Lett. 103, 202301 (2009)",
+      "arxiv": "0904.4448",
+      "role": "partial-result",
+      "arxiv_title": "New measurements of the EMC effect in very light nuclei"
+    },
+    {
+      "citation": "L. B. Weinstein et al., Short range correlations and the EMC effect, Phys. Rev. Lett. 106, 052301 (2011)",
+      "arxiv": "1009.5666",
+      "role": "partial-result",
+      "arxiv_title": "Short Range Correlations and the EMC Effect"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open after four decades: binding and Fermi motion alone do not reproduce the effect; the linear correlation between EMC slopes and SRC scale factors supports an SRC-driven picture, while mean-field (e.g. quark–meson coupling) models also fit the data. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Light-nuclei data show the effect scales with local density rather than average density.",
+    "CLAS measurements of SRC pairs in a range of nuclei."
+  ],
+  "known_limitations": [
+    "Deuteron structure function (the reference) itself is model dependent.",
+    "No first-principles QCD calculation of nuclear structure functions exists."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proposed resolutions require structured expert review against the existing literature and data; numerical or phenomenological evidence alone is not a proof, and claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "nuclear EFT",
+    "convolution models",
+    "DIS phenomenology",
+    "lattice QCD for light nuclei"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-021"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns how composite QCD bound states are modified in a medium; no direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing, literature-recognized puzzle bridging quark and nuclear degrees of freedom."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

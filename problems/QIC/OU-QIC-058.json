@@ -1,0 +1,89 @@
+{
+  "id": "OU-QIC-058",
+  "title": "Circuit-level performance of bivariate bicycle qLDPC codes with BP+OSD decoding",
+  "category": "QIC",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce and extend the circuit-level simulations of bivariate bicycle codes (e.g. the [[144,12,12]] 'gross' code) under depolarizing circuit noise with BP+OSD decoding, comparing logical error rate per qubit per round to the surface code at equal physical-qubit count, and test sensitivity to decoder settings and syndrome-circuit schedules.",
+    "formal": "For the [[144,12,12]] code with the published depth-8 syndrome cycle, estimate $p_L(p)$ for $p\\in[10^{-4},5\\cdot10^{-3}]$ with confidence intervals, and compare with the surface code encoding 12 logical qubits at the same physical overhead."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether high-rate qLDPC codes deliver lower overhead under realistic noise.",
+  "references": [
+    {
+      "citation": "S. Bravyi, A. W. Cross, J. M. Gambetta, D. Maslov, P. Rall, T. J. Yoder, High-threshold and low-overhead fault-tolerant quantum memory, Nature 627 (2024) 778",
+      "arxiv": "2308.07915",
+      "arxiv_title": "High-threshold and low-overhead fault-tolerant quantum memory",
+      "role": "original"
+    },
+    {
+      "citation": "P. Panteleev, G. Kalachev, Degenerate quantum LDPC codes with good finite length performance, Quantum 5 (2021) 585",
+      "arxiv": "1904.02703",
+      "arxiv_title": "Degenerate Quantum LDPC Codes With Good Finite Length Performance",
+      "role": "background"
+    },
+    {
+      "citation": "J. Roffe, D. R. White, S. Burton, E. Campbell, Decoding across the quantum low-density parity-check code landscape, Phys. Rev. Research 2 (2020) 043423",
+      "arxiv": "2005.07016",
+      "arxiv_title": "Decoding Across the Quantum LDPC Code Landscape",
+      "role": "background"
+    },
+    {
+      "citation": "C. Gidney, Stim: a fast stabilizer circuit simulator, Quantum 5 (2021) 497",
+      "arxiv": "2103.02202",
+      "arxiv_title": "Stim: a fast stabilizer circuit simulator",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective (reproduction and extension of published results). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Stim",
+    "ldpc / BP+OSD",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-051",
+    "OU-QIC-057"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: computational study of quantum memories; no bearing on unification.",
+  "points": {
+    "value": 120,
+    "rationale": "Substantive computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

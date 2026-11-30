@@ -1,0 +1,85 @@
+{
+  "id": "OU-ASTRO-073",
+  "title": "Formalize the compactness argument for relativistic motion in gamma-ray bursts",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally derive the pair-production compactness argument: for a source of isotropic luminosity $L$ varying on timescale $\\delta t$ and hence of size $R\\lesssim c\\,\\delta t$, the optical depth to $\\gamma\\gamma\\to e^+e^-$ is of order the compactness $\\ell = \\sigma_TL/(4\\pi Rm_ec^3)\\gg1$ for typical GRB parameters if the source is at rest, whereas bulk relativistic motion with Lorentz factor $\\Gamma$ reduces it by a large power of $\\Gamma$, giving a lower bound on $\\Gamma$.",
+    "formal": "Prove the threshold condition $E_1E_2(1-\\cos\\theta_{12})\\ge 2(m_ec^2)^2$ for pair production, and, for a power-law photon spectrum $N(E)\\propto E^{-\\beta}$ in a source of radius $R=\\Gamma^2c\\,\\delta t$ moving with Lorentz factor $\\Gamma$, derive $\\tau_{\\gamma\\gamma}(E)\\propto \\Gamma^{-2\\beta-2}$ (up to stated conventions), so that requiring $\\tau_{\\gamma\\gamma}(E_{\\max})<1$ gives $\\Gamma>\\Gamma_{\\min}(L,\\delta t,E_{\\max},\\beta)$."
+  },
+  "definitions": [
+    "Compactness $\\ell = \\sigma_TL/(4\\pi Rm_ec^3)$."
+  ],
+  "assumptions": [
+    "Homogeneous, isotropic emitting region in comoving frame."
+  ],
+  "physical_interpretation": "The argument shows that GRB outflows must be ultra-relativistic.",
+  "references": [
+    {
+      "citation": "Y. Lithwick and R. Sari, Lower limits on Lorentz factors in gamma-ray bursts, Astrophys. J. 555 (2001) 540",
+      "arxiv": "astro-ph/0011508",
+      "role": "original",
+      "arxiv_title": "Lower Limits on Lorentz Factors in Gamma Ray Bursts"
+    },
+    {
+      "citation": "T. Piran, The physics of gamma-ray bursts, Rev. Mod. Phys. 76 (2004) 1143",
+      "arxiv": "astro-ph/0405503",
+      "role": "review",
+      "arxiv_title": "The Physics of Gamma-Ray Bursts"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Threshold kinematics is elementary special relativity."
+  ],
+  "known_limitations": [
+    "Order-unity coefficients depend on geometry; formalize the scaling and the threshold condition."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-067"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of relativistic kinematics in astrophysics.",
+  "points": {
+    "value": 40,
+    "rationale": "Formalization of threshold kinematics plus scaling."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

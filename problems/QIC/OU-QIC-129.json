@@ -1,0 +1,82 @@
+{
+  "id": "OU-QIC-129",
+  "title": "Compute asymptotic metrological bounds under noise via semidefinite programming",
+  "category": "QIC",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the channel-extension and semidefinite-programming methods of Demkowicz-Dobrzański and co-workers to compute asymptotic upper bounds on the quantum Fisher information per probe (or per unit time with adaptive control) for a library of single-qubit noise channels (dephasing, amplitude damping, depolarizing, erasure, and generalized Pauli), and compare with explicit protocols (spin-squeezed states, error-corrected sensing).",
+    "formal": "For each channel $\\mathcal N_\\omega$ with Kraus operators $K_i(\\omega)$, compute $\\min_{h}\\|\\alpha_K\\|$ subject to $\\beta_K=0$ (asymptotic SQL constant) via SDP, report the constant $c$ in $F_Q\\le cN$, and compare with achievable protocols."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quantitative limits of noisy quantum sensors.",
+  "references": [
+    {
+      "citation": "R. Demkowicz-Dobrzański, J. Kołodyński, M. Guţă, The elusive Heisenberg limit in quantum-enhanced metrology, Nat. Commun. 3 (2012) 1063",
+      "arxiv": "1201.3940",
+      "arxiv_title": "The elusive Heisenberg limit in quantum enhanced metrology",
+      "role": "original"
+    },
+    {
+      "citation": "R. Demkowicz-Dobrzański, J. Czajkowski, P. Sekatski, Adaptive quantum metrology under general Markovian noise, Phys. Rev. X 7 (2017) 041009",
+      "arxiv": "1704.06280",
+      "arxiv_title": "Adaptive quantum metrology under general Markovian noise",
+      "role": "original"
+    },
+    {
+      "citation": "S. Zhou, M. Zhang, J. Preskill, L. Jiang, Achieving the Heisenberg limit in quantum metrology using quantum error correction, Nat. Commun. 9 (2018) 78",
+      "arxiv": "1706.02445",
+      "arxiv_title": "Achieving the Heisenberg limit in quantum metrology using quantum error correction",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective (reproduction and library-building). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "CVXPY",
+    "QuTiP"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-124",
+    "OU-QIC-128"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: computational objective; no bearing on unification.",
+  "points": {
+    "value": 90,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

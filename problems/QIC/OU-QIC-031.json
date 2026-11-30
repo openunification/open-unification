@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-031",
+  "title": "Computational power of stoquastic adiabatic quantum computation",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether adiabatic quantum computation restricted to stoquastic (sign-problem-free) Hamiltonians with an inverse-polynomial gap can be efficiently simulated classically, or whether it can provide superpolynomial speedups for natural problems. Gilyén, Hastings and Vazirani showed a subexponential oracle separation; whether exponential speedups are possible, and for which problems, remains unclear.",
+    "formal": "Is every language decidable by a stoquastic adiabatic algorithm with gap $\\ge1/\\mathrm{poly}(n)$ in BPP (or in a classical class with polynomial overhead)?"
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quantum annealers implement stoquastic Hamiltonians; this question controls their potential for computational advantage.",
+  "references": [
+    {
+      "citation": "A. Gilyén, M. B. Hastings, U. Vazirani, (Sub)exponential advantage of adiabatic quantum computation with no sign problem, STOC 2021",
+      "arxiv": "2011.09495",
+      "arxiv_title": "(Sub)Exponential advantage of adiabatic quantum computation with no sign problem",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Bravyi, D. P. DiVincenzo, R. I. Oliveira, B. M. Terhal, The complexity of stoquastic local Hamiltonian problems, Quantum Inf. Comput. 8 (2008) 361",
+      "arxiv": "quant-ph/0606140",
+      "arxiv_title": "The Complexity of Stoquastic Local Hamiltonian Problems",
+      "role": "background"
+    },
+    {
+      "citation": "M. B. Hastings, How quantum are non-negative wavefunctions?, J. Math. Phys. 57 (2016) 015210",
+      "arxiv": "1506.08883",
+      "arxiv_title": "How Quantum Are Non-Negative Wavefunctions?",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Oracle separations with subexponential advantage exist; path-integral Monte Carlo can fail for some gapped stoquastic paths (topological obstructions), but efficient classical simulation in general is neither proved nor ruled out. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-007",
+    "OU-QIC-030"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: computational power of sign-problem-free quantum dynamics; no direct bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-defined subproblem with clear experimental relevance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

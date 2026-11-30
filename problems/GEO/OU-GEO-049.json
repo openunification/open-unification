@@ -1,0 +1,80 @@
+{
+  "id": "OU-GEO-049",
+  "title": "Long-time behaviour of the Laplacian flow of closed G2 structures",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Bryant introduced the Laplacian flow ∂_t φ = Δ_φ φ of closed G2 structures as a route to torsion-free G2 structures, analogous to Ricci flow. Short-time existence and uniqueness (Bryant–Xu), Shi-type estimates and stability near torsion-free structures (Lotay–Wei) are known. Determine conditions for long-time existence and convergence to torsion-free structures on compact manifolds, and classify finite-time singularities.",
+    "formal": "For a closed $G_2$-structure $\\varphi_0$ on a compact 7-manifold $M$, consider $\\partial_t\\varphi=\\Delta_{\\varphi}\\varphi=dd^*_\\varphi\\varphi$. Find conditions (e.g. cohomological or curvature bounds) under which the solution exists for all $t\\ge0$ and converges modulo diffeomorphisms to a torsion-free $\\varphi_\\infty\\in[\\varphi_0]$, and characterize singularity models when it does not."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A flow approach to constructing M-theory compactification manifolds, analogous to the role of Ricci flow in geometrization.",
+  "references": [
+    {
+      "citation": "R. L. Bryant, Some remarks on G2-structures, Proc. Gökova Geometry-Topology Conf. 2005, 75 (2006)",
+      "arxiv": "math/0305124",
+      "role": "original",
+      "arxiv_title": "Some remarks on G_2-structures"
+    },
+    {
+      "citation": "J. D. Lotay and Y. Wei, Laplacian flow for closed G2 structures: Shi-type estimates, uniqueness and compactness, Geom. Funct. Anal. 27, 165 (2017)",
+      "arxiv": "1504.07367",
+      "role": "partial-result",
+      "arxiv_title": "Laplacian flow for closed G_2 structures: Shi-type estimates, uniqueness and compactness"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Stability of torsion-free critical points, compactness theory and various homogeneous/soliton examples are known; no general long-time existence or convergence theorem (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dynamical stability of torsion-free G2 structures under the flow (Lotay–Wei).",
+    "Explicit solitons and homogeneous examples."
+  ],
+  "known_limitations": [
+    "The flow is only weakly parabolic; gauge fixing (DeTurck trick) is needed."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "geometric flows",
+    "parabolic PDE"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-046"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a potential tool for constructing special-holonomy compactification spaces.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise analytic subproblem of G2 existence theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

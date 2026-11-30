@@ -1,0 +1,81 @@
+{
+  "id": "OU-PLAS-036",
+  "title": "Formalize global existence of classical solutions of the 3D Vlasov–Poisson system",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem (Pfaffelmoser 1992; Lions–Perthame 1991; Schaeffer) that the three-dimensional Vlasov–Poisson system with smooth compactly supported initial data has a unique global classical solution.",
+    "formal": "For $f_0\\in C^1_c(\\mathbb R^6)$, $f_0\\ge0$, there is a unique $f\\in C^1([0,\\infty)\\times\\mathbb R^6)$ solving $\\partial_tf+v\\cdot\\nabla_xf\\pm\\nabla_x\\phi\\cdot\\nabla_vf=0$, $-\\Delta\\phi=\\pm\\int f\\,dv$."
+  },
+  "definitions": [
+    "Classical solution: $C^1$ solution with $C^1$ field."
+  ],
+  "assumptions": [
+    "Repulsive (plasma) or attractive (gravitational) sign."
+  ],
+  "physical_interpretation": "Establishes mathematical consistency of the basic electrostatic collisionless plasma model.",
+  "references": [
+    {
+      "citation": "K. Pfaffelmoser, Global classical solutions of the Vlasov-Poisson system in three dimensions for general initial data, J. Differential Equations 95, 281 (1992)",
+      "doi": "10.1016/0022-0396(92)90033-J",
+      "role": "original"
+    },
+    {
+      "citation": "P.-L. Lions, B. Perthame, Propagation of moments and regularity for the 3-dimensional Vlasov-Poisson system, Invent. Math. 105, 415 (1991)",
+      "doi": "10.1007/BF01232273",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Several independent proofs."
+  ],
+  "known_limitations": [
+    "Requires substantial PDE infrastructure in Lean."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-033"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization task; no bearing on unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Formalization of an established theorem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

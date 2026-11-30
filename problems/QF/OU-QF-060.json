@@ -1,0 +1,71 @@
+{
+  "id": "OU-QF-060",
+  "title": "Gisin's theorem: every pure entangled two-qubit state violates CHSH (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Gisin's theorem in the two-qubit case with the explicit Horodecki optimum: the state $\\cos\\theta|00\\rangle+\\sin\\theta|11\\rangle$ attains a maximal CHSH value $2\\sqrt{1+\\sin^22\\theta}$, which exceeds 2 whenever the state is entangled; the general bipartite pure case follows by restricting to two Schmidt components.",
+    "formal": "For $\\psi_\\theta=\\cos\\theta\\,e_0\\otimes e_0+\\sin\\theta\\,e_1\\otimes e_1$ with $0<\\theta<\\pi/2$, there exist $\\pm1$-valued observables $A_0,A_1,B_0,B_1$ on $\\mathbb C^2$ with $\\langle\\psi_\\theta,(A_0\\otimes(B_0+B_1)+A_1\\otimes(B_0-B_1))\\psi_\\theta\\rangle=2\\sqrt{1+\\sin^22\\theta}>2$; and for every bipartite pure state with Schmidt rank $\\ge2$ a CHSH violation exists."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "For pure states, entanglement and Bell nonlocality coincide.",
+  "references": [
+    {
+      "citation": "N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner, Bell nonlocality, Rev. Mod. Phys. 86 (2014) 419",
+      "arxiv": "1303.2849",
+      "role": "review",
+      "arxiv_title": "Bell nonlocality"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Gisin 1991; Popescu–Rohrlich 1992; Horodecki criterion 1995). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "explicit 4×4 matrix computation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-003",
+    "OU-QIC-108",
+    "OU-QIC-050"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 50,
+    "rationale": "Explicit computation; general case by reduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

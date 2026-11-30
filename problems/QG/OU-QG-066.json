@@ -1,0 +1,90 @@
+{
+  "id": "OU-QG-066",
+  "title": "Sorkin–Johnston vacuum of a free scalar field on causal sets",
+  "category": "QG",
+  "classification": "D",
+  "statement": {
+    "informal": "Construct numerically the Sorkin–Johnston (SJ) two-point function of a free scalar field on causal sets obtained by Poisson sprinkling into causal diamonds of 2D and 4D Minkowski space and de Sitter space, from the positive spectral part of the Pauli–Jordan function built from the causal-set retarded propagator, and compare with the continuum Minkowski/SJ results, including the known deviations near diamond boundaries and the treatment of small eigenvalues.",
+    "formal": "Given the causal matrix $C$ and link matrix $L$ of a sprinkling, form the retarded propagator $K_R$ (e.g. $K_R=\\frac12C$ in 2D massless case), the Pauli–Jordan $i\\Delta=i(K_R-K_R^T)$, and the SJ Wightman function $W=\\mathrm{Pos}(i\\Delta)$; compare $W(x,y)$ with continuum expectations as a function of proper separation, with error bars over sprinklings."
+  },
+  "definitions": [
+    "SJ state: positive part of the Pauli–Jordan operator, a distinguished state in a bounded region."
+  ],
+  "assumptions": [
+    "Poisson sprinkling at fixed density; finite causal diamond."
+  ],
+  "physical_interpretation": "Tests how quantum field theory on a discrete causal structure approximates continuum QFT, relevant to causal-set phenomenology and entanglement entropy.",
+  "references": [
+    {
+      "citation": "S. Johnston, Feynman propagator for a free scalar field on a causal set, Phys. Rev. Lett. 103 (2009) 180401",
+      "arxiv": "0909.0944",
+      "role": "original",
+      "arxiv_title": "Feynman Propagator for a Free Scalar Field on a Causal Set"
+    },
+    {
+      "citation": "R. D. Sorkin, Scalar field theory on a causal set in histories form, J. Phys. Conf. Ser. 306 (2011) 012017",
+      "arxiv": "1107.0698",
+      "role": "original",
+      "arxiv_title": "Scalar Field Theory on a Causal Set in Histories Form"
+    },
+    {
+      "citation": "N. Afshordi, S. Aslanbeigi, R. D. Sorkin, A distinguished vacuum state for a quantum field in a curved spacetime: formalism, features, and cosmology, JHEP 08 (2012) 137",
+      "arxiv": "1205.1296",
+      "role": "partial-result",
+      "arxiv_title": "A Distinguished Vacuum State for a Quantum Field in a Curved Spacetime: Formalism, Features, and Cosmology"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Published numerical results exist in 2D and some 4D cases; independent reproduction with error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "2D massless SJ function on sprinkled diamonds agrees with continuum away from boundaries."
+  ],
+  "known_limitations": [
+    "Spectral truncation is needed for entanglement-entropy applications."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, statistical errors over sprinklings, comparison with continuum."
+  },
+  "tools": [
+    "Python/NumPy",
+    "dense linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-021",
+    "OU-QG-018"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Computational test within one approach; indirect bearing on unification.",
+  "points": {
+    "value": 120,
+    "rationale": "Well-defined reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "OU-QG-054",
+  "title": "Numerical verification of the large-spin asymptotics of the Lorentzian EPRL vertex amplitude",
+  "category": "QG",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute numerically the Lorentzian EPRL four-simplex amplitude (with Barbero–Immirzi parameter γ) for boundary data of a geometric 4-simplex at increasing uniform spin scaling λ, and compare with the proven asymptotic formula: a sum of two terms oscillating with the Regge action, with the expected λ^{-12} power-law decay (in the conventions of Barrett et al.), together with the vector-geometry and non-geometric cases.",
+    "formal": "Verify numerically that $A_v(\\lambda j,\\lambda\\xi)\\sim\\lambda^{-12}\\big(N_+e^{i\\lambda S_R}+N_-e^{-i\\lambda S_R}\\big)$ for Regge-like boundary data, where $S_R=\\sum_f\\gamma j_f\\Theta_f$, and that the amplitude is suppressed for non-geometric data, with a quantified error versus $\\lambda$."
+  },
+  "definitions": [
+    "EPRL vertex amplitude; coherent Livine–Speziale intertwiners; Regge action with dihedral angles $\\Theta_f$."
+  ],
+  "assumptions": [
+    "Lorentzian EPRL model with $\\gamma<1$; a stated face and edge amplitude convention."
+  ],
+  "physical_interpretation": "Independent numerical confirmation of the analytic semiclassical behaviour of the basic spin-foam amplitude.",
+  "references": [
+    {
+      "citation": "J. W. Barrett, R. J. Dowdall, W. J. Fairbairn, F. Hellmann, R. Pereira, Lorentzian spin foam amplitudes: graphical calculus and asymptotics, Class. Quant. Grav. 27 (2010) 165009",
+      "arxiv": "0907.2440",
+      "role": "original",
+      "arxiv_title": "Lorentzian spin foam amplitudes: graphical calculus and asymptotics"
+    },
+    {
+      "citation": "P. Donà, M. Fanizza, G. Sarno, S. Speziale, Numerical study of the Lorentzian Engle–Pereira–Rovelli–Livine spin foam amplitude, Phys. Rev. D 100 (2019) 106003",
+      "arxiv": "1903.12624",
+      "role": "partial-result",
+      "arxiv_title": "Numerical study of the Lorentzian Engle-Pereira-Rovelli-Livine spin foam amplitude"
+    },
+    {
+      "citation": "P. Donà and G. Sarno, Numerical methods for EPRL spin foam transition amplitudes and Lorentzian recoupling theory, Gen. Rel. Grav. 50 (2018) 127",
+      "arxiv": "1807.03066",
+      "role": "partial-result",
+      "arxiv_title": "Numerical methods for EPRL spin foam transition amplitudes and Lorentzian recoupling theory"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "The asymptotic formula is proven and has been checked numerically by at least one group; the task is independent reproduction with error control. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published numerical codes (e.g. sl2cfoam) reach moderate spins."
+  ],
+  "known_limitations": [
+    "Lorentzian amplitudes are expensive: each requires high-dimensional integrals or large booster-function sums."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, convergence in the truncation parameters, and a fit to the analytic asymptotics with error bars."
+  },
+  "tools": [
+    "C/Julia",
+    "high-precision arithmetic",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-013",
+    "OU-QG-012",
+    "OU-QG-011"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Computational benchmark within one approach; indirect bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial reproducible numerical project."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

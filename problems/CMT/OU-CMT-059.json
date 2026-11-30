@@ -1,0 +1,82 @@
+{
+  "id": "OU-CMT-059",
+  "title": "Superfluid stiffness and the quantum-geometric bound in flat-band superconductors",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish the conditions under which the superfluid weight of a flat-band superconductor is controlled by the quantum geometry of the band (bounded below by its Chern number or the integrated quantum metric) rather than by the vanishing band dispersion, and determine whether this mechanism sets $T_c$ in real moiré materials.",
+    "formal": "For a flat band with quantum metric $g_{ij}(\\mathbf k)$ and Chern number $C$, with attractive interaction $|U|$ at mean-field level, show $D_s\\propto |U|\\int d^2k\\,\\sqrt{\\det g}\\ \\ge |U||C|/(2\\pi)$ and determine its corrections beyond mean field and with realistic band-mixing."
+  },
+  "definitions": [
+    "Superfluid weight $D_s$: coefficient of the London response, setting the phase stiffness.",
+    "Quantum metric: real part of the quantum geometric tensor of Bloch states."
+  ],
+  "assumptions": [
+    "Isolated flat band; time-reversal-symmetric pairing."
+  ],
+  "physical_interpretation": "Suggests that geometry alone can provide superfluidity when kinetic energy is quenched.",
+  "references": [
+    {
+      "citation": "S. Peotta, P. Törmä, Superfluidity in topologically nontrivial flat bands, Nat. Commun. 6 (2015) 8944",
+      "arxiv": "1506.02815",
+      "role": "original",
+      "arxiv_title": "Superfluidity in topologically nontrivial flat bands"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the mean-field bound is established and supported by QMC in model systems; its quantitative role in moiré superconductors is under experimental test. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mean-field geometric lower bound.",
+    "Sign-free QMC confirmations in flat-band models."
+  ],
+  "known_limitations": [
+    "Mean-field theory may overestimate stiffness."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "BCS mean-field theory",
+    "quantum Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-057",
+    "OU-CMT-056"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

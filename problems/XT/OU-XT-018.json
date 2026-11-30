@@ -1,0 +1,87 @@
+{
+  "id": "OU-XT-018",
+  "title": "Formalize the Bombelli–Henson–Sorkin theorem: Poisson sprinklings define no preferred frame",
+  "category": "XT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify the theorem that there is no measurable, Lorentz-equivariant map assigning a timelike unit direction to the configurations of a Poisson point process in Minkowski space, so that a Lorentz-invariant random discretization of spacetime cannot, even on average, pick out a rest frame. A first target is the 1+1-dimensional case, where boosts act on the hyperbola of unit timelike vectors as translations of the rapidity and the core of the proof is that the real line carries no translation-invariant probability measure.",
+    "formal": "Let $\\mu$ be the Poisson point-process measure of unit intensity on configurations $\\Omega$ of $\\mathbb R^{1,d}$, invariant under the proper orthochronous Lorentz group $L$. Prove there is no measurable $D:\\Omega\\to H^d=\\{u: u\\cdot u=-1,\\ u^0>0\\}$ with $D(\\Lambda\\omega)=\\Lambda D(\\omega)$ for $\\mu$-a.e. $\\omega$ and all $\\Lambda\\in L$. Core lemma ($d=1$): there is no Borel probability measure $\\nu$ on $\\mathbb R$ with $\\nu(A+t)=\\nu(A)$ for all $t\\in\\mathbb R$ and Borel $A$."
+  },
+  "definitions": [
+    "Poisson sprinkling (Poisson point process with intensity equal to spacetime volume).",
+    "Equivariant direction map; pushforward measure."
+  ],
+  "assumptions": [
+    "Flat Minkowski spacetime; the sprinkling measure is Lorentz invariant (a standard fact taken as hypothesis for the formal target)."
+  ],
+  "physical_interpretation": "Shows that discreteness and Lorentz invariance are compatible for random (causal-set-type) discretizations, unlike regular lattices; this underlies the causal-set stance on Lorentz violation.",
+  "references": [
+    {
+      "citation": "L. Bombelli, J. Henson, R. D. Sorkin, Discreteness without symmetry breaking: a theorem, Mod. Phys. Lett. A 24 (2009) 2579",
+      "arxiv": "gr-qc/0605006",
+      "role": "original",
+      "arxiv_title": "Discreteness without symmetry breaking: a theorem"
+    },
+    {
+      "citation": "F. Dowker, J. Henson, R. D. Sorkin, Quantum gravity phenomenology, Lorentz invariance and discreteness, Mod. Phys. Lett. A 19 (2004) 1829",
+      "arxiv": "gr-qc/0311055",
+      "role": "background",
+      "arxiv_title": "Quantum Gravity Phenomenology, Lorentz Invariance and Discreteness"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (Bombelli–Henson–Sorkin). Not formalized (as of the curator's knowledge)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The 1+1 core lemma follows from countable additivity: the unit intervals [n, n+1) would all have equal measure summing to 1."
+  ],
+  "known_limitations": [
+    "Point processes are not yet available in Mathlib in the required generality; the general-d statement needs measures on configuration spaces."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of the core lemma and, ideally, of the equivariance argument under stated measure-theoretic hypotheses."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib measure theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-013",
+    "OU-QG-018",
+    "OU-QG-020"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Clarifies, rigorously, one way a discrete quantum-gravity model can avoid conflict with Lorentz invariance.",
+  "points": {
+    "value": 40,
+    "rationale": "Short measure-theoretic formalization; general-d case harder."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

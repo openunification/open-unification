@@ -1,0 +1,86 @@
+{
+  "id": "OU-XT-037",
+  "title": "Formalize the forward-limit positivity bound on the (∂φ)⁴ coefficient",
+  "category": "XT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify the Adams–Arkani-Hamed–Dubovsky–Nicolis–Rattazzi argument in its analytic core: if the forward elastic amplitude A(s) of a massive (or IR-regulated) scalar is analytic in the complex s-plane away from real cuts, crossing symmetric, polynomially bounded (Froissart-type, |A| < |s|² at large |s|), and has non-negative imaginary part on the cuts (optical theorem), then the coefficient of s² in its low-energy expansion is positive, so the coefficient c of (∂φ)⁴ in the effective Lagrangian must be positive.",
+    "formal": "Let $A$ be holomorphic on $\\mathbb C\\setminus((-\\infty,-s_0]\\cup[s_0,\\infty))$, with $A(s)=A(-s)$, $A(\\bar s)=\\overline{A(s)}$, $|A(s)|=o(|s|^2)$ as $|s|\\to\\infty$ uniformly off the real axis, $\\operatorname{Im}A(s+i0)\\ge0$ for $s\\ge s_0$ and not identically zero. Then $\\frac12A''(0)=\\frac{2}{\\pi}\\int_{s_0}^\\infty\\frac{\\operatorname{Im}A(s+i0)}{s^3}\\,ds>0$."
+  },
+  "definitions": [
+    "Dispersion relation; crossing symmetry; Froissart bound; optical theorem."
+  ],
+  "assumptions": [
+    "Analyticity and boundedness assumptions taken as hypotheses (they are theorems only in limited settings for massive theories)."
+  ],
+  "physical_interpretation": "This is the simplest example of a UV consistency condition constraining low-energy physics; it rules out, for instance, the \"wrong-sign\" Galileon and DGP-like effective theories as low-energy limits of standard UV completions.",
+  "references": [
+    {
+      "citation": "A. Adams, N. Arkani-Hamed, S. Dubovsky, A. Nicolis, R. Rattazzi, Causality, analyticity and an IR obstruction to UV completion, JHEP 10 (2006) 014",
+      "arxiv": "hep-th/0602178",
+      "role": "original",
+      "arxiv_title": "Causality, Analyticity and an IR Obstruction to UV Completion"
+    },
+    {
+      "citation": "C. de Rham, S. Melville, A. J. Tolley, S.-Y. Zhou, Positivity bounds for scalar theories, Phys. Rev. D 96 (2017) 081702",
+      "arxiv": "1702.06134",
+      "role": "background",
+      "arxiv_title": "Positivity Bounds for Scalar Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established under the stated assumptions. Not formalized (as of the curator's knowledge)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Formalizing contour deformation with branch cuts needs complex-analysis infrastructure only partly in Mathlib.",
+    "Massless and gravitational cases (t-channel pole) are outside the statement; see OU-XT-005."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of the stated dispersion inequality from the stated hypotheses."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib complex analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-005",
+    "OU-XT-034",
+    "OU-XT-036",
+    "OU-QG-028"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formalizes the basic tool used to test whether candidate low-energy theories (including gravitational ones) can arise from consistent UV completions.",
+  "points": {
+    "value": 80,
+    "rationale": "Non-trivial complex-analysis formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

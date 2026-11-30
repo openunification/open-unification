@@ -1,0 +1,101 @@
+{
+  "id": "OU-ASTRO-049",
+  "title": "Physical origin of the black-hole–host-galaxy scaling relations",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Explain why supermassive black-hole masses correlate tightly with host bulge velocity dispersion ($M\\propto\\sigma^{4\\text{–}5}$) and bulge mass, determining whether the relations arise from AGN feedback self-regulation, from hierarchical averaging of mergers, or from common fuel supply, and at what redshift they were established.",
+    "formal": "Derive the slope $\\beta$ and intrinsic scatter $\\epsilon_0$ in $\\log M_{\\rm BH} = \\alpha + \\beta\\log(\\sigma/200\\,{\\rm km\\,s^{-1}})$ from a physical model (e.g. momentum-driven feedback giving $M = \\frac{f_g\\kappa}{\\pi G^2}\\sigma^4$), and test its redshift evolution against data."
+  },
+  "definitions": [
+    "$M$–$\\sigma$ relation: correlation of black-hole mass with stellar velocity dispersion."
+  ],
+  "assumptions": [
+    "Local dynamical black-hole mass measurements."
+  ],
+  "physical_interpretation": "The relations indicate that black holes and galaxies influence each other's growth.",
+  "references": [
+    {
+      "citation": "J. Kormendy and L. C. Ho, Coevolution (or not) of supermassive black holes and host galaxies, Ann. Rev. Astron. Astrophys. 51 (2013) 511",
+      "arxiv": "1304.7762",
+      "role": "review",
+      "arxiv_title": "Coevolution (Or Not) of Supermassive Black Holes and Host Galaxies"
+    },
+    {
+      "citation": "L. Ferrarese and D. Merritt, A fundamental relation between supermassive black holes and their host galaxies, Astrophys. J. Lett. 539 (2000) L9",
+      "arxiv": "astro-ph/0006053",
+      "role": "original",
+      "arxiv_title": "A Fundamental Relation Between Supermassive Black Holes and Their Host Galaxies"
+    },
+    {
+      "citation": "K. Gebhardt et al., A relationship between nuclear black hole mass and galaxy velocity dispersion, Astrophys. J. Lett. 539 (2000) L13",
+      "arxiv": "astro-ph/0006289",
+      "role": "original",
+      "arxiv_title": "A Relationship Between Nuclear Black Hole Mass and Galaxy Velocity Dispersion"
+    },
+    {
+      "citation": "A. C. Fabian, Observational evidence of active galactic nuclei feedback, Ann. Rev. Astron. Astrophys. 50 (2012) 455",
+      "arxiv": "1204.4114",
+      "role": "review",
+      "arxiv_title": "Observational Evidence of AGN Feedback"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Feedback-regulated models reproduce slope near 4–5."
+  ],
+  "known_limitations": [
+    "Sample selection biases (resolution of the sphere of influence)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "semi-analytic models",
+    "hydrodynamic simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-046",
+    "OU-ASTRO-048",
+    "OU-ASTRO-053",
+    "OU-ASTRO-124"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: galaxy-evolution question.",
+  "points": {
+    "value": 450,
+    "rationale": "Recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

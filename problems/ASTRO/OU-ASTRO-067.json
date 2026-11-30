@@ -1,0 +1,104 @@
+{
+  "id": "OU-ASTRO-067",
+  "title": "Prompt-emission mechanism and jet composition of gamma-ray bursts",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Identify how gamma-ray-burst jets convert their energy into the observed prompt MeV emission: whether through internal shocks, dissipative photospheres, or magnetic reconnection in Poynting-flux-dominated outflows; determine the jet composition (baryonic versus magnetic), the emission radius, and the origin of the observed spectral shapes (Band function, low-energy slopes harder than the synchrotron line of death) and of the Amati-type correlations.",
+    "formal": "For a relativistic outflow with Lorentz factor $\\Gamma$ and magnetization $\\sigma = B^2/(4\\pi\\Gamma\\rho c^2)$, determine the dissipation radius $R_{\\rm diss}$ and radiative mechanism that reproduce the observed distribution of peak energies $E_{\\rm p}$, low-energy photon indices $\\alpha$ (often $>-2/3$), radiative efficiency $\\eta_\\gamma \\gtrsim 10\\%$ and variability timescales $\\delta t\\sim$ ms, with $R_{\\rm diss}\\approx 2\\Gamma^2c\\,\\delta t$."
+  },
+  "definitions": [
+    "Band function: smoothly broken power-law spectrum.",
+    "Synchrotron line of death: $\\alpha=-2/3$ limit for optically thin synchrotron."
+  ],
+  "assumptions": [
+    "Ultra-relativistic outflow from a compact central engine."
+  ],
+  "physical_interpretation": "Gamma-ray bursts are the most luminous explosions known; their emission physics is required to use them as probes of the early universe and of fundamental physics (e.g. Lorentz-invariance tests).",
+  "references": [
+    {
+      "citation": "T. Piran, The physics of gamma-ray bursts, Rev. Mod. Phys. 76 (2004) 1143",
+      "arxiv": "astro-ph/0405503",
+      "role": "review",
+      "arxiv_title": "The Physics of Gamma-Ray Bursts"
+    },
+    {
+      "citation": "P. Kumar and B. Zhang, The physics of gamma-ray bursts & relativistic jets, Phys. Rep. 561 (2015) 1",
+      "arxiv": "1410.0679",
+      "role": "review",
+      "arxiv_title": "The Physics of Gamma-Ray Bursts and Relativistic Jets"
+    },
+    {
+      "citation": "M. J. Rees and P. Mészáros, Unsteady outflow models for cosmological gamma-ray bursts, Astrophys. J. Lett. 430 (1994) L93",
+      "arxiv": "astro-ph/9404038",
+      "role": "original",
+      "arxiv_title": "Unsteady Outflow Models for Cosmological Gamma-Ray Bursts"
+    },
+    {
+      "citation": "B. Zhang and H. Yan, The internal-collision-induced magnetic reconnection and turbulence (ICMART) model of gamma-ray bursts, Astrophys. J. 726 (2011) 90",
+      "arxiv": "1011.1197",
+      "role": "partial-result",
+      "arxiv_title": "The Internal-Collision-Induced Magnetic Reconnection and Turbulence (ICMART) Model of Gamma-Ray Bursts"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several mechanisms explain subsets of data; none is established across the population. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Afterglow physics well described by external shocks.",
+    "Evidence for both thermal components and synchrotron-like spectra in different bursts."
+  ],
+  "known_limitations": [
+    "Internal shocks have low efficiency; photospheric models struggle with non-thermal tails."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "relativistic MHD",
+    "radiative transfer",
+    "particle-in-cell simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-068",
+    "OU-ASTRO-069",
+    "OU-ASTRO-070",
+    "OU-ASTRO-073",
+    "OU-QG-095"
+  ],
+  "branches": [
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: relativistic plasma astrophysics; GRBs are used for tests of Lorentz invariance, but the emission problem itself is astrophysical.",
+  "points": {
+    "value": 2500,
+    "rationale": "Long-standing major open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

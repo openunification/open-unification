@@ -1,0 +1,116 @@
+{
+  "id": "OU-FLU-067",
+  "title": "Long-time behaviour and singularity formation for the full water-wave problem with large data",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Small, localised irrotational gravity water waves exist globally in 2D and 3D. For general (large) data the long-time behaviour is unknown: determine which singularities (wave breaking with overturning, splash, cusps) can form from smooth data, and describe the generic long-time dynamics, including for periodic waves where global results are much weaker.",
+    "formal": "For the incompressible irrotational Euler equations with free surface $\\{y=\\eta(x,t)\\}$, gravity $g$ and no surface tension, classify the possible finite-time breakdown scenarios for smooth $H^s$ data of arbitrary size, and decide whether small periodic data yield solutions on time scales $\\epsilon^{-N}$ for all $N$."
+  },
+  "definitions": [
+    "Zakharov–Craig–Sulem formulation: Hamiltonian evolution of surface elevation and surface potential via the Dirichlet–Neumann operator."
+  ],
+  "assumptions": [
+    "Infinite depth or flat bottom."
+  ],
+  "physical_interpretation": "Ocean waves break; a theory of breaking onset would underpin wave forecasting and air–sea exchange.",
+  "references": [
+    {
+      "citation": "S. Wu, Well-posedness in Sobolev spaces of the full water wave problem in 2-D, Invent. Math. 130 (1997) 39–72",
+      "doi": "10.1007/s002220050177",
+      "role": "original"
+    },
+    {
+      "citation": "S. Wu, Global wellposedness of the 3-D full water wave problem, Invent. Math. (2011)",
+      "arxiv": "0910.2473",
+      "role": "partial-result",
+      "arxiv_title": "Global well-posedness of the 3-D full water wave problem"
+    },
+    {
+      "citation": "P. Germain, N. Masmoudi, J. Shatah, Global solutions for the gravity water waves equation in dimension 3, Ann. of Math. (2012)",
+      "arxiv": "0906.5343",
+      "role": "partial-result",
+      "arxiv_title": "Global Solutions for the Gravity Water Waves Equation in Dimension 3"
+    },
+    {
+      "citation": "A. D. Ionescu, F. Pusateri, Global solutions for the gravity water waves system in 2d, Invent. Math. (2015)",
+      "arxiv": "1303.5357",
+      "role": "partial-result",
+      "arxiv_title": "Global solutions for the gravity water waves system in 2d"
+    },
+    {
+      "citation": "T. Alazard, J.-M. Delort, Global solutions and asymptotic behavior for two dimensional gravity water waves, Ann. Sci. Éc. Norm. Supér. (2015)",
+      "arxiv": "1305.4090",
+      "role": "partial-result",
+      "arxiv_title": "Global solutions and asymptotic behavior for two dimensional gravity water waves"
+    },
+    {
+      "citation": "Y. Deng, A. D. Ionescu, B. Pausader, F. Pusateri, Global solutions of the gravity-capillary water-wave system in three dimensions, Acta Math. (2017)",
+      "arxiv": "1601.05685",
+      "role": "partial-result",
+      "arxiv_title": "Global solutions of the gravity-capillary water-wave system in three dimensions"
+    },
+    {
+      "citation": "M. Berti, R. Feola, F. Pusateri, Birkhoff normal form and long time existence for periodic gravity water waves, Comm. Pure Appl. Math. (2023)",
+      "arxiv": "1810.11549",
+      "role": "partial-result",
+      "arxiv_title": "Birkhoff normal form and long time existence for periodic gravity water waves"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Global small-data results in 2D and 3D; splash singularities exist; large-data and periodic long-time problems open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Local well-posedness in Sobolev spaces (Wu).",
+    "Global small-data solutions (Wu; Germain–Masmoudi–Shatah; Ionescu–Pusateri; Alazard–Delort; Deng–Ionescu–Pausader–Pusateri with surface tension).",
+    "Periodic data: existence beyond cubic time scale (Berti–Feola–Pusateri)."
+  ],
+  "known_limitations": [],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "normal forms",
+    "space-time resonance",
+    "paradifferential calculus"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-068",
+    "OU-FLU-069",
+    "OU-FLU-070",
+    "OU-FLU-078"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical free-boundary dynamics.",
+  "points": {
+    "value": 2500,
+    "rationale": "Central open problem in free-boundary fluid PDE."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

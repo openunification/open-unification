@@ -1,0 +1,77 @@
+{
+  "id": "OU-MP-007",
+  "title": "Relativistic Dirac–Schwinger correction: the Z^{5/3} term of heavy-atom energies",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "For heavy atoms with relativistic kinetic energy (Chandrasekhar or Brown–Ravenhall-type models) in the limit Z → ∞ with Zα fixed, determine whether the ground state energy has an asymptotic expansion to order Z^{5/3} and identify the coefficient, extending the non-relativistic Dirac–Schwinger term established by Fefferman and Seco.",
+    "formal": "Prove or refute $E^{rel}(Z)=-c_{TF}Z^{7/3}+\\big(\\tfrac{q}{8}-s(\\kappa)\\big)Z^2+c_{DS}(\\kappa)Z^{5/3}+o(Z^{5/3})$ with an explicit $c_{DS}(\\kappa)$, $\\kappa=Z\\alpha$ fixed."
+  },
+  "definitions": [
+    "Dirac–Schwinger term: the Z^{5/3} correction combining exchange (Dirac) and semiclassical (Schwinger) contributions."
+  ],
+  "assumptions": [
+    "Chandrasekhar operator or a projected Dirac operator; static nucleus."
+  ],
+  "physical_interpretation": "Determines how relativity modifies the energy of the bulk of the electrons in heavy atoms, beyond the innermost shells.",
+  "references": [
+    {
+      "citation": "J. P. Solovej, T. Ø. Sørensen, W. L. Spitzer, Relativistic Scott correction for atoms and molecules, Comm. Pure Appl. Math. 63 (2010) 39",
+      "arxiv": "0808.2163",
+      "role": "background",
+      "arxiv_title": "The relativistic Scott correction for atoms and molecules"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in the relativistic setting with Zα fixed; the non-relativistic Z^{5/3} term is established (Fefferman–Seco; Ivrii for molecules). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Non-relativistic Dirac–Schwinger term (Fefferman–Seco, 1990s)."
+  ],
+  "known_limitations": [
+    "Relativistic effects at Zα of order one couple the core region to the semiclassical bulk in a way not handled by existing methods."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "microlocal analysis",
+    "semiclassical analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-006"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: precision asymptotics of relativistic Coulomb systems.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem in heavy-atom asymptotics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

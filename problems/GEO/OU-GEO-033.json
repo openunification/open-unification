@@ -1,0 +1,100 @@
+{
+  "id": "OU-GEO-033",
+  "title": "Existence of Bridgeland stability conditions on compact Calabi–Yau threefolds",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Douglas's Π-stability for D-branes was formalized by Bridgeland as stability conditions on triangulated categories. No stability condition was known on the derived category of any compact Calabi–Yau threefold until recent work (for instance on the quintic, using a Bogomolov–Gieseker-type inequality). Construct stability conditions on the derived category of every compact Calabi–Yau threefold, and describe the component of the stability manifold that contains the geometric (large-volume) stability conditions and its relation to the stringy Kähler moduli space.",
+    "formal": "For a smooth projective Calabi–Yau threefold $X$, show that $\\mathrm{Stab}(D^b(X))\\neq\\emptyset$, in particular that the tilt-stability construction of Bayer–Macrì–Toda yields stability conditions $\\sigma_{\\omega,B}$ for all ample $\\omega$ and $B\\in H^2(X,\\mathbb{R})$, and describe the image of the distinguished component under the central-charge map relative to the mirror complex-structure moduli space."
+  },
+  "definitions": [
+    "Stability condition: a pair $(Z,\\mathcal{P})$ of a central charge $Z:K(X)\\to\\mathbb{C}$ and a slicing satisfying Bridgeland's axioms and the support property.",
+    "BMT inequality: a conjectural Bogomolov–Gieseker-type inequality for tilt-stable objects involving ch_3."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Stability conditions model the space of stringy Kähler moduli in type II compactifications, and stable objects model BPS D-branes; existence underlies a mathematical theory of BPS states on compact Calabi–Yau threefolds.",
+  "references": [
+    {
+      "citation": "M. R. Douglas, D-branes, categories and N=1 supersymmetry, J. Math. Phys. 42, 2818 (2001)",
+      "arxiv": "hep-th/0011017",
+      "role": "original",
+      "arxiv_title": "D-branes, Categories and N=1 Supersymmetry"
+    },
+    {
+      "citation": "T. Bridgeland, Stability conditions on triangulated categories, Ann. of Math. 166, 317 (2007)",
+      "arxiv": "math/0212237",
+      "role": "original",
+      "arxiv_title": "Stability conditions on triangulated categories"
+    },
+    {
+      "citation": "A. Bayer, E. Macrì and Y. Toda, Bridgeland stability conditions on threefolds I: Bogomolov–Gieseker type inequalities, J. Algebraic Geom. 23, 117 (2014)",
+      "arxiv": "1103.5010",
+      "role": "original",
+      "arxiv_title": "Bridgeland Stability conditions on threefolds I: Bogomolov-Gieseker type inequalities"
+    },
+    {
+      "citation": "C. Li, On stability conditions for the quintic threefold, Invent. Math. 218, 301 (2019)",
+      "arxiv": "1810.03434",
+      "role": "partial-result",
+      "arxiv_title": "On stability conditions for the quintic threefold"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: stability conditions exist on abelian threefolds, some Fano threefolds and the quintic (Chunyi Li) and certain other Calabi–Yau threefolds; the original BMT inequality fails in some cases (e.g. blow-ups), and the general Calabi–Yau case is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Constructions on the quintic threefold and on several complete-intersection Calabi–Yau threefolds."
+  ],
+  "known_limitations": [
+    "The BMT conjecture in its original form has counterexamples on non-Calabi–Yau threefolds, so modified inequalities are needed."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "derived categories",
+    "tilting and Bogomolov–Gieseker inequalities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-018",
+    "OU-GEO-037"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Foundational for a mathematical theory of D-brane BPS spectra; indirect.",
+  "points": {
+    "value": 750,
+    "rationale": "Well-known central problem in the mathematics of D-branes with recent partial breakthroughs."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

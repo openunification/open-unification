@@ -1,0 +1,93 @@
+{
+  "id": "OU-GEO-032",
+  "title": "The OSV conjecture relating BPS black-hole degeneracies to the topological string",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Ooguri, Strominger and Vafa proposed that the mixed-ensemble partition function of four-dimensional BPS black holes in type II string theory on a Calabi–Yau threefold equals the absolute square of the topological string partition function, |Z_top|^2, evaluated at attractor values, at least asymptotically for large charges. Give a precise formulation (including the measure factor and the treatment of non-perturbative corrections) and prove or disprove it in a non-trivial compact or local Calabi–Yau setting.",
+    "formal": "Let $\\Omega(p,q)$ denote BPS indices for D4–D2–D0 charges on a Calabi–Yau threefold $X$. The conjecture states $\\sum_q\\Omega(p,q)e^{-\\pi q\\cdot\\phi}\\simeq|Z_{top}(p+i\\phi/\\pi)|^2$ to all orders in $1/p$ in a suitable regime, equivalently $\\Omega(p,q)\\simeq\\int d\\phi\\,|Z_{top}|^2e^{\\pi q\\cdot\\phi}$; make precise the measure and error terms and establish the asymptotic equality."
+  },
+  "definitions": [
+    "Attractor mechanism: vector-multiplet moduli at the horizon are fixed by the charges.",
+    "BPS index: a protected trace over BPS states counting black-hole microstates with signs."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "If true it gives an exact relation between black-hole microstate counting and perturbative topological string amplitudes, an instance of a microscopic derivation of Bekenstein–Hawking entropy including corrections.",
+  "references": [
+    {
+      "citation": "H. Ooguri, A. Strominger and C. Vafa, Black hole attractors and the topological string, Phys. Rev. D 70, 106007 (2004)",
+      "arxiv": "hep-th/0405146",
+      "role": "original",
+      "arxiv_title": "Black Hole Attractors and the Topological String"
+    },
+    {
+      "citation": "F. Denef and G. W. Moore, Split states, entropy enigmas, holes and halos, JHEP 11, 129 (2011)",
+      "arxiv": "hep-th/0702146",
+      "role": "status",
+      "arxiv_title": "Split States, Entropy Enigmas, Holes and Halos"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Verified in several examples to leading orders (e.g. local models, N=4 compactifications with corrections); Denef–Moore identified multi-centred bound states and wall-crossing effects that require refining the original statement (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Agreement at large charge in N=4 and certain local Calabi–Yau examples.",
+    "Denef–Moore: the conjecture can at best hold asymptotically and with careful choice of chamber."
+  ],
+  "known_limitations": [
+    "Z_top is an asymptotic series; non-perturbative completion is required for a sharp statement.",
+    "The statement is chamber dependent because of wall-crossing."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "supergravity attractor equations",
+    "topological string theory",
+    "mock modular forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-028",
+    "OU-GEO-034",
+    "OU-BHQI-005"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Bears on microscopic black-hole entropy in string theory; it tests consistency of one framework, not unification itself.",
+  "points": {
+    "value": 700,
+    "rationale": "Influential, partly precise conjecture whose formulation still needs sharpening."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

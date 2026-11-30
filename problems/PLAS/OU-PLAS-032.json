@@ -1,0 +1,91 @@
+{
+  "id": "OU-PLAS-032",
+  "title": "Long-time fate of large-amplitude Langmuir waves: damping, trapping and BGK states",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the long-time asymptotic behavior of the Vlasov–Poisson system for non-small perturbations of a stable equilibrium: whether solutions converge (weakly) to a spatially homogeneous state, to a BGK traveling wave, or to quasi-periodic superpositions, as suggested by O'Neil's trapping theory and numerical simulations.",
+    "formal": "On $\\mathbb T\\times\\mathbb R$, characterize the $\\omega$-limit set (in the weak topology) of solutions with initial data $f_0=\\mu(v)(1+\\epsilon\\cos kx)$ for $\\epsilon$ not small, and decide whether generic solutions converge to BGK equilibria $f=F(v^2/2-\\phi(x-ct))$."
+  },
+  "definitions": [
+    "BGK wave: exact nonlinear stationary or traveling solution of Vlasov–Poisson.",
+    "Trapping (bounce) frequency $\\omega_b\\sim\\sqrt{ek E/m}$."
+  ],
+  "assumptions": [
+    "One-dimensional periodic electron plasma."
+  ],
+  "physical_interpretation": "Governs nonlinear saturation of plasma waves in laser–plasma and beam–plasma experiments.",
+  "references": [
+    {
+      "citation": "I. B. Bernstein, J. M. Greene, M. D. Kruskal, Exact nonlinear plasma oscillations, Phys. Rev. 108, 546 (1957)",
+      "doi": "10.1103/PhysRev.108.546",
+      "role": "original"
+    },
+    {
+      "citation": "T. O'Neil, Collisionless damping of nonlinear plasma oscillations, Phys. Fluids 8, 2255 (1965)",
+      "doi": "10.1063/1.1761193",
+      "role": "original"
+    },
+    {
+      "citation": "Z. Lin, C. Zeng, Small BGK waves and nonlinear Landau damping, Commun. Math. Phys. 306, 291 (2011)",
+      "arxiv": "1003.3005",
+      "role": "partial-result",
+      "arxiv_title": "Small BGK waves and nonlinear Landau damping"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Lin–Zeng proved that arbitrarily small BGK waves exist near homogeneous equilibria in low Sobolev regularity ($H^s$, $s<3/2$), so damping cannot hold there; large-data asymptotics remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Existence of small BGK waves in low regularity (Lin–Zeng).",
+    "O'Neil's trapping theory (heuristic)."
+  ],
+  "known_limitations": [
+    "Numerical simulations are limited by filamentation and recurrence."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "PDE analysis",
+    "Vlasov simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-030",
+    "OU-PLAS-042"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: nonlinear kinetic theory; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise open subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

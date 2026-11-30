@@ -1,0 +1,98 @@
+{
+  "id": "OU-ASTRO-002",
+  "title": "Relative roles of neutrino-driven convection and the standing accretion shock instability in shock revival",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Quantify, as a function of progenitor structure, how much the standing accretion shock instability (SASI) and neutrino-driven convection each contribute to reviving the stalled supernova shock, and establish which instability dominates in which regime, using controlled three-dimensional simulations and linear-stability theory.",
+    "formal": "In the post-bounce accretion flow, with the advective-acoustic cycle time $\\tau_{\\rm adv}$ and buoyancy growth rate $\\omega_{\\rm BV}$, characterize the dominant mode via the convection parameter $\\chi = \\int_{R_g}^{R_s} \\frac{|\\omega_{\\rm BV}|}{|v_r|}\\,dr$ (convection expected for $\\chi \\gtrsim 3$) and determine the dependence of the critical neutrino luminosity $L_{\\nu,\\rm crit}$ on the relative amplitude of SASI ($\\ell=1,2$) and convective modes."
+  },
+  "definitions": [
+    "SASI: a global, low-order ($\\ell=1,2$) oscillatory instability of the accretion shock driven by an advective–acoustic feedback cycle.",
+    "Neutrino-driven convection: buoyancy-driven overturn in the gain region heated by neutrinos."
+  ],
+  "assumptions": [
+    "Spherical progenitor plus imposed or self-consistent perturbations.",
+    "Approximate or full neutrino transport."
+  ],
+  "physical_interpretation": "Both instabilities make the shock easier to revive, but they leave different signatures in neutrino and gravitational-wave signals; distinguishing them affects predictions for a future Galactic supernova.",
+  "references": [
+    {
+      "citation": "J. M. Blondin, A. Mezzacappa, C. DeMarino, Stability of standing accretion shocks, with an eye toward core-collapse supernovae, Astrophys. J. 584 (2003) 971",
+      "arxiv": "astro-ph/0210634",
+      "role": "original",
+      "arxiv_title": "Stability of Standing Accretion Shocks, With an Eye Toward Core Collapse Supernovae"
+    },
+    {
+      "citation": "H.-T. Janka, Explosion mechanisms of core-collapse supernovae, Ann. Rev. Nucl. Part. Sci. 62 (2012) 407",
+      "arxiv": "1206.2503",
+      "role": "review",
+      "arxiv_title": "Explosion Mechanisms of Core-Collapse Supernovae"
+    },
+    {
+      "citation": "B. Müller, The status of multi-dimensional core-collapse supernova models, Publ. Astron. Soc. Aust. 33 (2016) e048",
+      "arxiv": "1608.03274",
+      "role": "review",
+      "arxiv_title": "The Status of Multi-Dimensional Core-Collapse Supernova Models"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in detail: simulations show either instability can dominate depending on progenitor and stage, with SASI more prominent when the shock recedes; a predictive criterion across progenitors is not settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear analyses identify the advective–acoustic cycle as the SASI driver.",
+    "The parameter $\\chi$ separates convection- and SASI-dominated regimes in many simulations."
+  ],
+  "known_limitations": [
+    "Two-dimensional axisymmetric simulations overestimate sloshing modes relative to 3D.",
+    "Mode dominance changes with time and is sensitive to resolution."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "linear stability analysis",
+    "3D hydrodynamics",
+    "neutrino transport"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-001",
+    "OU-ASTRO-009",
+    "OU-ASTRO-131"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: a question in nonlinear fluid dynamics of stellar collapse; it bears on fundamental physics only through the reliability of supernova neutrino and gravitational-wave predictions.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-defined subproblem of the explosion mechanism with clear diagnostics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

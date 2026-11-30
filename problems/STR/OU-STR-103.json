@@ -1,0 +1,92 @@
+{
+  "id": "OU-STR-103",
+  "title": "Locality and a well-defined action for higher-spin gauge theory in AdS4",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Vasiliev's equations describe interacting higher-spin gauge fields in AdS and are conjectured (Klebanov–Polyakov, Sezgin–Sundell) to be dual to free or critical $O(N)$ vector models in three dimensions. Determine whether higher-spin theory admits a local (or minimally non-local) action and a well-defined perturbative expansion whose quartic and higher vertices reproduce the vector model correlators, and characterize the degree of non-locality.",
+    "formal": "Construct cubic and higher-order vertices $\\mathcal{V}_n$ of higher-spin fields on $AdS_4$ from Vasiliev's equations (or holographic reconstruction) and determine whether $\\mathcal{V}_4$ has a local expansion in derivatives, reproducing the 4-point functions of the free $O(N)$ model."
+  },
+  "definitions": [
+    "Vasiliev's unfolded equations; higher-spin algebra; holographic reconstruction of vertices."
+  ],
+  "assumptions": [
+    "Large-$N$ vector models; AdS4 higher-spin gravity."
+  ],
+  "physical_interpretation": "A test of whether holography can produce consistent interacting gravitational theories beyond strings.",
+  "references": [
+    {
+      "citation": "I. R. Klebanov, A. M. Polyakov, AdS dual of the critical O(N) vector model, Phys. Lett. B 550 (2002) 213",
+      "arxiv": "hep-th/0210114",
+      "role": "original",
+      "arxiv_title": "AdS Dual of the Critical O(N) Vector Model"
+    },
+    {
+      "citation": "S. Giombi, X. Yin, Higher spin gauge theory and holography: the three-point functions, JHEP 09 (2010) 115",
+      "arxiv": "0912.3462",
+      "role": "partial-result",
+      "arxiv_title": "Higher Spin Gauge Theory and Holography: The Three-Point Functions"
+    },
+    {
+      "citation": "C. Sleight, M. Taronna, Higher-spin gauge theories and bulk locality, Phys. Rev. Lett. 121 (2018) 171604",
+      "arxiv": "1704.07859",
+      "role": "partial-result",
+      "arxiv_title": "Higher-Spin Gauge Theories and Bulk Locality"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Three-point functions match; the holographically reconstructed quartic vertex is non-local beyond what field theory allows, raising questions about the bulk interpretation (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Three-point function matching (Giombi–Yin).",
+    "Non-locality of the reconstructed quartic vertex (Sleight–Taronna)."
+  ],
+  "known_limitations": [
+    "Gauge choices in Vasiliev's equations affect apparent locality."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic results reviewed by experts."
+  },
+  "tools": [
+    "higher-spin theory",
+    "holographic reconstruction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-102",
+    "OU-STR-067"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Sharp problem in higher-spin holography."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

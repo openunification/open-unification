@@ -1,0 +1,77 @@
+{
+  "id": "OU-NUC-100",
+  "title": "Hypertriton binding and lifetime, and charge-symmetry breaking in A = 4 hypernuclei",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve (i) the conflicting measurements of the hypertriton (³ΛH) Λ separation energy and lifetime (some heavy-ion results suggested a lifetime well below the free-Λ value despite a very small binding energy), and (ii) the large charge-symmetry breaking in the A = 4 mirror hypernuclei ⁴ΛH/⁴ΛHe, from hyperon–nucleon interactions derived in chiral EFT or lattice QCD.",
+    "formal": "Compute $B_\\Lambda(^3_\\Lambda\\mathrm H)$, $\\tau(^3_\\Lambda\\mathrm H)/\\tau_\\Lambda$ and $\\Delta B_\\Lambda(0^+,1^+)$ for $A=4$ mirror hypernuclei with chiral YN(+YNN) interactions and quantified uncertainties, consistent with the experimental world averages."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Hypernuclei are the main laboratory for hyperon–nucleon forces, which control the hyperon content of dense matter.",
+  "references": [
+    {
+      "citation": "A. Gal, E. V. Hungerford and D. J. Millener, Strangeness in nuclear physics, Rev. Mod. Phys. 88, 035004 (2016)",
+      "arxiv": "1605.00557",
+      "role": "review",
+      "arxiv_title": "Strangeness in nuclear physics"
+    },
+    {
+      "citation": "S. Acharya et al. (ALICE), Measurement of the lifetime and Λ separation energy of 3ΛH, Phys. Rev. Lett. 131, 102302 (2023)",
+      "arxiv": "2209.07360",
+      "role": "status",
+      "arxiv_title": "Measurement of the lifetime and $Λ$ separation energy of $^{3}_Λ\\mathrm H$"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: recent ALICE results give a lifetime close to the free Λ and a small binding energy, easing the puzzle; the A = 4 charge-symmetry breaking remains a theoretical challenge. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "few-body methods",
+    "chiral EFT for hyperons"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-040",
+    "OU-NUC-055"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: hyperon interactions are an input to dense-matter physics.",
+  "points": {
+    "value": 350,
+    "rationale": "Concrete few-body subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

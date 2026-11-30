@@ -1,0 +1,107 @@
+{
+  "id": "OU-GAUGE-059",
+  "title": "First-principles derivation of Seiberg duality",
+  "category": "GAUGE",
+  "classification": "A",
+  "statement": {
+    "informal": "Derive Seiberg duality of four-dimensional N=1 supersymmetric QCD (SU(N_c) with N_f flavours flowing to the same infrared fixed point as SU(N_f − N_c) with dual quarks and mesons) from first principles, e.g. by an explicit change of variables in the path integral or a rigorous field-theoretic argument, rather than through consistency checks (anomaly matching, deformations, superconformal indices) and string-theoretic brane constructions.",
+    "formal": "For $\\tfrac32N_c<N_f<3N_c$, show that the IR fixed points $\\mathcal{T}_{\\rm IR}[SU(N_c),N_f]$ and $\\mathcal{T}_{\\rm IR}[SU(N_f-N_c),N_f;M,W=Mq\\tilde q]$ are isomorphic as $\\mathcal N=1$ superconformal field theories, i.e. have identical local operator spectra (with dimensions) and OPE coefficients, by a constructive argument."
+  },
+  "definitions": [
+    "Superconformal index: a protected partition function counting BPS operators, invariant under RG flow; equality of indices is a check, not a proof, of duality."
+  ],
+  "assumptions": [
+    "Four-dimensional N=1 supersymmetry; N_f in the conformal window."
+  ],
+  "physical_interpretation": "Seiberg duality is the prototype electric–magnetic duality of non-abelian gauge theories with less than maximal supersymmetry; a derivation would clarify the origin of duality and could suggest non-supersymmetric analogues.",
+  "references": [
+    {
+      "citation": "N. Seiberg, Electric-magnetic duality in supersymmetric non-Abelian gauge theories, Nucl. Phys. B 435 (1995) 129",
+      "arxiv": "hep-th/9411149",
+      "role": "original",
+      "arxiv_title": "Electric-Magnetic Duality in Supersymmetric Non-Abelian Gauge Theories"
+    },
+    {
+      "citation": "K. Intriligator, N. Seiberg, Lectures on supersymmetric gauge theories and electric-magnetic duality, Nucl. Phys. Proc. Suppl. 45BC (1996) 1",
+      "arxiv": "hep-th/9509066",
+      "role": "review",
+      "arxiv_title": "Lectures on supersymmetric gauge theories and electric-magnetic duality"
+    },
+    {
+      "citation": "S. Elitzur, A. Giveon, D. Kutasov, Branes and N=1 duality in string theory, Phys. Lett. B 400 (1997) 269",
+      "arxiv": "hep-th/9702014",
+      "role": "partial-result",
+      "arxiv_title": "Branes and N=1 Duality in String Theory"
+    },
+    {
+      "citation": "F. A. Dolan, H. Osborn, Applications of the superconformal index for protected operators and q-hypergeometric identities to N=1 dual theories, Nucl. Phys. B 818 (2009) 137",
+      "arxiv": "0801.4947",
+      "role": "partial-result",
+      "arxiv_title": "Applications of the Superconformal Index for Protected Operators and q-Hypergeometric Identities to N=1 Dual Theories"
+    },
+    {
+      "citation": "V. P. Spiridonov, G. S. Vartanov, Elliptic hypergeometry of supersymmetric dualities, Commun. Math. Phys. 304 (2011) 797",
+      "arxiv": "0910.5944",
+      "role": "partial-result",
+      "arxiv_title": "Elliptic hypergeometry of supersymmetric dualities"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Overwhelming consistency evidence exists: anomaly matching, moduli spaces and deformations, equality of superconformal indices (proved as elliptic hypergeometric integral identities by Rains), and derivations from brane moves in string theory; no direct field-theoretic proof exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Equality of superconformal indices for SU(N) SQCD duals (elliptic hypergeometric identities).",
+    "Brane-construction derivation in type IIA (Elitzur–Giveon–Kutasov)."
+  ],
+  "known_limitations": [
+    "Strongly coupled four-dimensional SCFTs lack a rigorous non-perturbative definition (cf. OU-QFT-002)."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "supersymmetric gauge theory",
+    "superconformal index",
+    "string theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-027",
+    "OU-GAUGE-058",
+    "OU-GAUGE-086",
+    "OU-GAUGE-101"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Dualities of gauge theories are a recurring structural feature of string theory; a derivation would clarify how such dualities arise, without directly addressing unification.",
+  "points": {
+    "value": 3000,
+    "rationale": "Recognized foundational open problem in supersymmetric gauge theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

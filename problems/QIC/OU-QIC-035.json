@@ -1,0 +1,87 @@
+{
+  "id": "OU-QIC-035",
+  "title": "Average-case hardness of random circuit sampling to additive error",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that computing output probabilities of random quantum circuits (of the kind used in random circuit sampling experiments) to within additive error 2^{-n}/poly(n) on most circuit instances is #P-hard, which together with anti-concentration would establish hardness of approximate random circuit sampling under a non-collapse of PH.",
+    "formal": "For Haar-random two-qubit-gate circuits $C$ of depth $d$ on $n$ qubits, show that computing $p_C(0^n)=|\\langle0^n|C|0^n\\rangle|^2$ to additive error $2^{-n}/\\mathrm{poly}(n)$ for a $1-1/\\mathrm{poly}(n)$ fraction of $C$ is #P-hard."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Supplies the missing link between theory and random-circuit-sampling advantage experiments.",
+  "references": [
+    {
+      "citation": "A. Bouland, B. Fefferman, C. Nirkhe, U. Vazirani, On the complexity and verification of quantum random circuit sampling, Nature Phys. 15 (2019) 159",
+      "arxiv": "1803.04402",
+      "arxiv_title": "Quantum Supremacy and the Complexity of Random Circuit Sampling",
+      "role": "original"
+    },
+    {
+      "citation": "R. Movassagh, Quantum supremacy and random circuits",
+      "arxiv": "1909.06210",
+      "arxiv_title": "Quantum supremacy and random circuits",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Aaronson, L. Chen, Complexity-theoretic foundations of quantum supremacy experiments, CCC 2017",
+      "arxiv": "1612.05903",
+      "arxiv_title": "Complexity-Theoretic Foundations of Quantum Supremacy Experiments",
+      "role": "background"
+    },
+    {
+      "citation": "S. Boixo et al., Characterizing quantum supremacy in near-term devices, Nature Phys. 14 (2018) 595",
+      "arxiv": "1608.00263",
+      "arxiv_title": "Characterizing Quantum Supremacy in Near-Term Devices",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Average-case hardness is known for exact computation and for additive errors of order 2^{-O(n log n)} or similar very small errors; the error tolerance needed for experiments is far larger. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Robustness of known worst-to-average-case reductions (polynomial interpolation) degrades rapidly with error; noise barriers suggest new ideas are needed."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-033",
+    "OU-QIC-034"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: complexity theory of quantum advantage; no direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem central to advantage claims."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "OU-GEO-056",
+  "title": "Formalize Rokhlin's theorem: the signature of a closed smooth spin 4-manifold is divisible by 16",
+  "category": "GEO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Rokhlin's theorem, either from the Atiyah–Singer index theorem (Â(X) = −σ(X)/8 is an even integer because the spin Dirac operator in dimension four is quaternionic) or by another route, and deduce that the E8 intersection form is not realized by any closed smooth spin 4-manifold.",
+    "formal": "If $X$ is a closed oriented smooth 4-manifold with $w_2(X)=0$, then $\\sigma(X)\\equiv0\\pmod{16}$. Corollary: no closed smooth 4-manifold has intersection form $E_8$."
+  },
+  "definitions": [
+    "Signature σ(X): signature of the intersection form on H^2(X;R)."
+  ],
+  "assumptions": [
+    "May be formalized conditionally on the index theorem (OU-GEO-005) as an explicit hypothesis, which must be stated."
+  ],
+  "physical_interpretation": "Rokhlin's theorem is the source of the Z/16 and related global anomaly constraints on fermions in four dimensions and of gravitational anomaly constraints in string compactifications.",
+  "references": [
+    {
+      "citation": "M. F. Atiyah and I. M. Singer, The index of elliptic operators on compact manifolds, Bull. Amer. Math. Soc. 69, 422 (1963)",
+      "doi": "10.1090/S0002-9904-1963-10957-X",
+      "role": "background"
+    },
+    {
+      "citation": "E. Witten, Fermion path integrals and topological phases, Rev. Mod. Phys. 88, 035001 (2016)",
+      "arxiv": "1508.04715",
+      "role": "background",
+      "arxiv_title": "Fermion Path Integrals And Topological Phases"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Rokhlin 1952)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "A full formalization needs substantial differential topology; a conditional version (assuming the index theorem and quaternionic structure) is a realistic first goal."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof checked against a trusted statement file, using only permitted axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (bilinear forms, manifolds)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-005",
+    "OU-GEO-010",
+    "OU-GEO-055",
+    "OU-GAUGE-016"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formal verification of a topological input to anomaly cancellation; no discovery credit.",
+  "points": {
+    "value": 90,
+    "rationale": "Substantial formalization requiring new manifold-topology infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

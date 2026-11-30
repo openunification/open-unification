@@ -1,0 +1,87 @@
+{
+  "id": "OU-GAUGE-062",
+  "title": "The thermal free-energy (degrees-of-freedom) inequality for four-dimensional gauge theories",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove or refute the conjecture of Appelquist, Cohen and Schmaltz that for any asymptotically free four-dimensional field theory the infrared count of massless degrees of freedom defined from the thermal free energy, f_IR = lim_{T→0} F/T⁴ (normalized), does not exceed the ultraviolet count f_UV = lim_{T→∞} F/T⁴, and use it to constrain the phases of gauge theories.",
+    "formal": "Define $f(T)=-\\frac{90}{\\pi^2}\\frac{F(T)}{T^4}$ (counting a real scalar as 1, a Weyl fermion as 7/4, a gauge boson as 2). Conjecture: $f_{\\rm IR}=\\lim_{T\\to0}f(T)\\le f_{\\rm UV}=\\lim_{T\\to\\infty}f(T)$ for every asymptotically free 4D QFT. Prove it, or exhibit a counterexample."
+  },
+  "definitions": [
+    "a-theorem: proven monotonicity a_UV > a_IR of the Euler anomaly coefficient in four dimensions (Komargodski–Schwimmer), distinct from the thermal count."
+  ],
+  "assumptions": [
+    "Unitary, Lorentz-invariant 4D QFT, asymptotically free UV, IR either free or conformal."
+  ],
+  "physical_interpretation": "Provides constraints on chiral symmetry breaking patterns and on the conformal window (e.g. an upper bound N_f* ≲ 4N_c(1 − 1/(18N_c²)) on the onset of chiral symmetry breaking in QCD-like theories, if true).",
+  "references": [
+    {
+      "citation": "T. Appelquist, A. G. Cohen, M. Schmaltz, A new constraint on strongly coupled field theories, Phys. Rev. D 60 (1999) 045003",
+      "arxiv": "hep-th/9901109",
+      "role": "original",
+      "arxiv_title": "A New Constraint on Strongly Coupled Field Theories"
+    },
+    {
+      "citation": "T. Appelquist, A. G. Cohen, M. Schmaltz, R. Shrock, New constraints on chiral gauge theories, Phys. Lett. B 459 (1999) 235",
+      "arxiv": "hep-th/9904172",
+      "role": "partial-result",
+      "arxiv_title": "New Constraints on Chiral Gauge Theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Satisfied in all checked supersymmetric and weakly coupled examples; unlike the a-theorem, the thermal free energy is not a conformal anomaly and is known to be non-monotonic in some non-relativistic or lower-dimensional contexts; no proof in four dimensions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Checks in Seiberg-dual SQCD phases and many perturbative examples."
+  ],
+  "known_limitations": [
+    "F/T⁴ at intermediate temperatures is not a monotonic RG quantity in general."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "finite-temperature field theory",
+    "renormalization group",
+    "supersymmetric dualities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-061",
+    "OU-GAUGE-030",
+    "OU-QFT-011"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "A general constraint on gauge-theory dynamics; indirect relevance to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Sharp conjecture with clear proof/refutation criteria."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

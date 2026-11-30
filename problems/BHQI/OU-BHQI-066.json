@@ -1,0 +1,91 @@
+{
+  "id": "OU-BHQI-066",
+  "title": "Numerical semiclassical evaporation of two-dimensional dilaton black holes to the endpoint",
+  "category": "BHQI",
+  "classification": "D",
+  "statement": {
+    "informal": "Solve numerically the semiclassical equations of CGHS dilaton gravity (with the Polyakov effective action for $N$ conformal matter fields) for black holes formed by collapse, following the evolution through evaporation until the dynamical horizon disappears, as in Ashtekar, Pretorius and Ramazanoglu. Reproduce their findings on the Bondi mass at the end of evaporation, on universal behaviour of the endpoint and on deviations from the external-field approximation, and compare with the exactly solvable RST model.",
+    "formal": "Integrate the mean-field CGHS equations $\\partial_+\\partial_-\\Phi=\\ldots$, $\\partial_\\pm^2\\Phi-\\ldots=\\langle T_{\\pm\\pm}\\rangle$ on a double-null grid for an incoming pulse of energy $M$, extract the Bondi mass $M_B(u)$ at $\\mathscr I^+$, the trajectory of the dynamical (marginally trapped) horizon and the endpoint values, and determine the large-$M/N$ scaling of the remnant Bondi mass at the last ray."
+  },
+  "definitions": [
+    "CGHS model; Bondi mass; dynamical horizon."
+  ],
+  "assumptions": [
+    "Mean-field (large-N) semiclassical approximation."
+  ],
+  "physical_interpretation": "Provides concrete data on how the evaporation endpoint behaves when backreaction is included consistently.",
+  "references": [
+    {
+      "citation": "C. G. Callan, S. B. Giddings, J. A. Harvey, A. Strominger, Evanescent black holes, Phys. Rev. D 45 (1992) R1005",
+      "arxiv": "hep-th/9111056",
+      "role": "original",
+      "arxiv_title": "Evanescent Black Holes"
+    },
+    {
+      "citation": "A. Ashtekar, F. Pretorius, F. M. Ramazanoglu, Surprises in the Evaporation of 2-Dimensional Black Holes, Phys. Rev. Lett. 106 (2011) 161303",
+      "arxiv": "1011.6442",
+      "role": "original",
+      "arxiv_title": "Surprises in the Evaporation of 2-Dimensional Black Holes"
+    },
+    {
+      "citation": "J. G. Russo, L. Susskind, L. Thorlacius, The endpoint of Hawking radiation, Phys. Rev. D 46 (1992) 3444",
+      "arxiv": "hep-th/9206070",
+      "role": "partial-result",
+      "arxiv_title": "The Endpoint of Hawking Evaporation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published numerical results exist; independent reproduction with error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Numerical evolutions show universal endpoint behaviour in the CGHS model."
+  ],
+  "known_limitations": [
+    "Mean-field approximation fails near the endpoint; numerical evidence is never a proof."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code, convergence tests and comparison with published results; tier 3."
+  },
+  "tools": [
+    "double-null PDE solvers",
+    "Python/C++"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-064",
+    "OU-BHQI-028"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: semiclassical model of evaporation backreaction.",
+  "points": {
+    "value": 180,
+    "rationale": "Demanding numerical relativity in 2D."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "OU-QFT-051",
+  "title": "Formalize the entropic c-theorem of Casini and Huerta from strong subadditivity",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Casini and Huerta showed that in a two-dimensional relativistic QFT, strong subadditivity of entanglement entropy applied to suitably boosted intervals, together with Lorentz invariance, implies that S(r), the vacuum entanglement entropy of an interval of length r, satisfies 2S(√(rR)) ≥ S(r) + S(R). From this, the function c(r) = r S′(r) is non-increasing, and it equals c/3 at a conformal fixed point. Formally verify the geometric lemma (the boosted intervals whose union and intersection have proper lengths R and r share a causal development with intervals of length √(rR)) and the analytic deduction of monotonicity.",
+    "formal": "Analytic core: let $S:(0,\\infty)\\to\\mathbb{R}$ be $C^1$ with $S(r)+S(R)\\le 2S(\\sqrt{rR})$ for all $r,R>0$. Then $r\\mapsto rS'(r)$ is non-increasing. Geometric core: in $\\mathbb{R}^{1,1}$, for $0<r<R$ there are spacelike intervals $X,Y$ of equal proper length $\\sqrt{rR}$ such that the causal developments of $X\\cup Y$ and $X\\cap Y$ coincide with those of intervals of proper length $R$ and $r$."
+  },
+  "definitions": [
+    "Strong subadditivity: S(X) + S(Y) ≥ S(X∪Y) + S(X∩Y) for von Neumann entropy.",
+    "Causal development D(X): the set of points whose every inextendible causal curve meets X."
+  ],
+  "assumptions": [
+    "Entanglement entropy of an interval depends only on its proper length (Lorentz invariance) and on its causal development.",
+    "UV-divergent constants cancel in the inequality."
+  ],
+  "physical_interpretation": "Gives an information-theoretic proof of the irreversibility of two-dimensional RG flows, the template for the F-theorem in three dimensions.",
+  "references": [
+    {
+      "citation": "H. Casini and M. Huerta, A finite entanglement entropy and the c-theorem, Phys. Lett. B 600 (2004) 142",
+      "arxiv": "hep-th/0405111",
+      "role": "original",
+      "arxiv_title": "A finite entanglement entropy and the c-theorem"
+    },
+    {
+      "citation": "H. Casini and M. Huerta, On the RG running of the entanglement entropy of a circle, Phys. Rev. D 85 (2012) 125016",
+      "arxiv": "1202.5650",
+      "role": "background",
+      "arxiv_title": "On the RG running of the entanglement entropy of a circle"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Casini–Huerta 2004). The analytic core is elementary real analysis (midpoint concavity of S∘exp) and the geometric core is two-dimensional Minkowski geometry; not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Set f(t) = S(e^t); the hypothesis says f is midpoint concave, which with continuity gives concavity, so f′ = r S′(r) is non-increasing."
+  ],
+  "known_limitations": [
+    "Entanglement entropy itself is not a well-defined object in Mathlib; the record formalizes the deduction from stated inequalities, not the existence of entropies in QFT."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (convexity, real analysis)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-052",
+    "OU-QFT-049",
+    "OU-BHQI-010"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: an example of deriving dynamical QFT constraints from quantum-information inequalities, a strategy also used in semiclassical gravity.",
+  "points": {
+    "value": 40,
+    "rationale": "Low-middle C range: short elementary formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

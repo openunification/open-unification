@@ -1,0 +1,94 @@
+{
+  "id": "OU-FLU-052",
+  "title": "Sharpness of rigorous upper bounds on turbulent dissipation and heat transport",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "The background method and its auxiliary-functional generalisation give rigorous upper bounds such as $\\varepsilon\\le C U^3/L$ for shear flows and $Nu\\le C Ra^{1/2}$ for Rayleigh–Bénard convection. Determine whether these bounds are sharp for the Navier–Stokes (Boussinesq) equations—i.e. attained by some solutions—or can be improved, and compute optimal bounds for finite Prandtl number.",
+    "formal": "For Boussinesq convection between no-slip plates, is $\\limsup_{Ra\\to\\infty}\\sup_{\\text{solutions}}\\langle Nu\\rangle Ra^{-1/2}>0$? Find the optimal exponent $\\beta$ with $\\langle Nu\\rangle\\le CRa^\\beta$ uniformly in Prandtl number."
+  },
+  "definitions": [
+    "Nusselt number $Nu$: total heat flux normalised by conductive flux.",
+    "Rayleigh number $Ra$: dimensionless buoyancy forcing."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Bounds bracket the possible turbulent transport; sharpness decides whether the ultimate regime is permitted.",
+  "references": [
+    {
+      "citation": "C. R. Doering, P. Constantin, Energy dissipation in shear driven turbulence, Phys. Rev. Lett. 69 (1992) 1648–1651",
+      "doi": "10.1103/PhysRevLett.69.1648",
+      "role": "original"
+    },
+    {
+      "citation": "C. R. Doering, P. Constantin, Variational bounds on energy dissipation in incompressible flows. III. Convection, Phys. Rev. E 53 (1996) 5957–5981",
+      "doi": "10.1103/PhysRevE.53.5957",
+      "role": "original"
+    },
+    {
+      "citation": "I. Tobasco, D. Goluskin, C. R. Doering, Optimal bounds and extremal trajectories for time averages in nonlinear dynamical systems, Phys. Lett. A (2018)",
+      "arxiv": "1705.07096",
+      "role": "partial-result",
+      "arxiv_title": "Optimal bounds and extremal trajectories for time averages in nonlinear dynamical systems"
+    },
+    {
+      "citation": "G. Fantuzzi, D. Goluskin, D. Huang, S. I. Chernyshenko, Bounds for deterministic and stochastic dynamical systems using sum-of-squares optimization, SIAM J. Appl. Dyn. Syst. (2016)",
+      "arxiv": "1512.05599",
+      "role": "partial-result",
+      "arxiv_title": "Bounds for deterministic and stochastic dynamical systems using sum-of-squares optimization"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; at infinite Prandtl number improved bounds with logarithmic corrections are known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Auxiliary functionals give sharp bounds for ODEs and some PDEs (Tobasco–Goluskin–Doering)."
+  ],
+  "known_limitations": [
+    "Background-method bounds may be attained only by non-turbulent steady states."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "variational methods",
+    "sum-of-squares optimisation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-055",
+    "OU-FLU-031",
+    "OU-FLU-050"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: rigorous analysis of classical transport.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise variational problem connecting rigorous bounds to observed scalings."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

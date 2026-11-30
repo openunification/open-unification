@@ -1,0 +1,76 @@
+{
+  "id": "OU-AMO-024",
+  "title": "Positronium n = 2 fine-structure discrepancy and bound-state QED for purely leptonic atoms",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve the reported disagreement (about 4σ) between measurements of the positronium 2³S₁→2³P₀ interval and the QED prediction at order mα⁶, and complete the mα⁷ theory of positronium energy levels and hyperfine splitting needed to test the recoil-dominated bound-state QED of equal-mass constituents.",
+    "formal": "Compare measured $\\nu_0(2^3S_1\\to2^3P_0) = 18\\,501.02(66)$ MHz with theory $18\\,498.25(8)$ MHz; identify the origin of the $\\sim 2.8$ MHz difference."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Positronium has no nuclear structure, so discrepancies directly test QED or reveal experimental artefacts.",
+  "references": [
+    {
+      "citation": "L. Gurung, T. J. Babij, S. D. Hogan, D. B. Cassidy, Precision microwave spectroscopy of the positronium n = 2 fine structure, Phys. Rev. Lett. 125, 073002 (2020)",
+      "doi": "10.1103/PhysRevLett.125.073002",
+      "role": "original"
+    },
+    {
+      "citation": "A. Ishida et al., New precision measurement of hyperfine splitting of positronium, Phys. Lett. B 734, 338 (2014)",
+      "arxiv": "1310.6923",
+      "role": "partial-result",
+      "arxiv_title": "New Precision Measurement of Hyperfine Splitting of Positronium"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Later work attributed line-shape asymmetries in other intervals to microwave reflections; whether the ν₀ discrepancy is experimental remains to be settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "microwave spectroscopy",
+    "NRQED"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-023"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: clean test of bound-state QED.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise discrepancy subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

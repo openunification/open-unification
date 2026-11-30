@@ -1,0 +1,81 @@
+{
+  "id": "OU-PHEN-080",
+  "title": "Formalize the Tremaine–Gunn phase-space bound on fermionic dark-matter mass",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the core of the Tremaine–Gunn argument: for fermions of g internal states, the coarse-grained phase-space density cannot exceed the maximal fine-grained density g/h³ (Pauli principle and Liouville's theorem), so that a self-gravitating isothermal halo of velocity dispersion σ and core radius r_c requires m⁴ ≥ 18π²ħ³/((2π)^{3/2} g G σ r_c²), i.e. m⁴ ∝ ħ³/(g G σ r_c²) with the numerical factor fixed below.",
+    "formal": "Given a halo with central density $\\rho_0=\\frac{9\\sigma^2}{4\\pi G r_c^2}$ and Maxwellian velocities, so that the maximal coarse-grained phase-space density is $\\frac{\\rho_0}{m^4(2\\pi\\sigma^2)^{3/2}}$, prove that $\\frac{\\rho_0}{m^4(2\\pi\\sigma^2)^{3/2}}\\le\\frac{g}{(2\\pi\\hbar)^3}$ implies $m^4\\ge\\frac{9\\cdot(2\\pi\\hbar)^3}{4\\pi G r_c^2 g(2\\pi)^{3/2}\\sigma}$."
+  },
+  "definitions": [
+    "Coarse-grained phase-space density."
+  ],
+  "assumptions": [
+    "Isothermal-sphere core relation and Maxwellian velocity distribution taken as hypotheses."
+  ],
+  "physical_interpretation": "Gives a lower bound on the mass of fermionic dark matter from dwarf galaxies (roughly hundreds of eV).",
+  "references": [
+    {
+      "citation": "S. Tremaine, J. E. Gunn, Dynamical Role of Light Neutral Leptons in Cosmology, Phys. Rev. Lett. 42 (1979) 407",
+      "doi": "10.1103/PhysRevLett.42.407",
+      "role": "original"
+    },
+    {
+      "citation": "A. Boyarsky, O. Ruchayskiy, D. Iakubovskyi, A lower bound on the mass of dark matter particles, JCAP 03 (2009) 005",
+      "arxiv": "0808.3902",
+      "role": "partial-result",
+      "arxiv_title": "A lower bound on the mass of Dark Matter particles"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; formalization target is the algebraic inequality given the physical hypotheses."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Only the final inequality step is formalized; Liouville's theorem is assumed."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-070",
+    "OU-PHEN-072"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Formalization benchmark.",
+  "points": {
+    "value": 20,
+    "rationale": "Short formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

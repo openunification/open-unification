@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-028",
+  "title": "Boundary of dequantization for quantum linear-algebra algorithms",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Characterize which quantum linear-algebra speedups (HHL-type linear-system solvers, quantum singular value transformation applied to low-rank or sparse matrices, quantum recommendation and regression algorithms) survive classical sampling-based dequantization, and identify end-to-end problems with natural data access for which an exponential quantum advantage is provable or strongly evidenced.",
+    "formal": "For QSVT applied to $A\\in\\mathbb C^{N\\times N}$ with block-encoding normalization $\\|A\\|_F$ or sparsity $s$, determine for which polynomial transformations $p(A)$ and access models a classical algorithm with length-square sampling access achieves $\\mathrm{poly}(\\|A\\|_F/\\sigma,\\log N,1/\\epsilon)$ cost."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines which proposed applications of quantum computers to data analysis rely on genuinely quantum resources.",
+  "references": [
+    {
+      "citation": "E. Tang, A quantum-inspired classical algorithm for recommendation systems, STOC 2019",
+      "arxiv": "1807.04271",
+      "arxiv_title": "A quantum-inspired classical algorithm for recommendation systems",
+      "role": "original"
+    },
+    {
+      "citation": "A. W. Harrow, A. Hassidim, S. Lloyd, Quantum algorithm for linear systems of equations, Phys. Rev. Lett. 103 (2009) 150502",
+      "arxiv": "0811.3171",
+      "arxiv_title": "Quantum algorithm for solving linear systems of equations",
+      "role": "background"
+    },
+    {
+      "citation": "S. Gharibian, F. Le Gall, Dequantizing the quantum singular value transformation: hardness and applications to quantum chemistry and the quantum PCP conjecture, STOC 2022",
+      "arxiv": "2111.09079",
+      "arxiv_title": "Dequantizing the Quantum Singular Value Transformation: Hardness and Applications to Quantum Chemistry and the Quantum PCP Conjecture",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Low-rank problems with sampling access are dequantized (Tang and successors); sparse high-condition-number problems (HHL) remain BQP-complete. The precise boundary for natural problems is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-017",
+    "OU-QIC-021"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: scope of quantum algorithmic advantage; no direct bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Active, precisely posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

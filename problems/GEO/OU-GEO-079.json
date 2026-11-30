@@ -1,0 +1,76 @@
+{
+  "id": "OU-GEO-079",
+  "title": "The stable Gromov–Lawson–Rosenberg conjecture",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "For a closed spin manifold M with fundamental group π, the Rosenberg index α(M) ∈ KO_n(C*_r π) obstructs positive scalar curvature. The (unstable) Gromov–Lawson–Rosenberg conjecture, that vanishing of α(M) implies existence of a PSC metric when n ≥ 5, is false in general (Schick), but true for simply connected manifolds (Stolz) and many finite groups. The stable version asserts that α(M) = 0 iff M × B^k admits PSC for some k (B a Bott manifold). Prove the stable conjecture for all groups satisfying the Baum–Connes assembly conjecture, or in general.",
+    "formal": "Let $M^n$ be closed spin with $\\pi_1(M)=\\pi$ and $B^8$ a Bott manifold ($\\hat A(B)=1$). Show $\\alpha(M)=0\\in KO_n(C^*_r\\pi)$ iff $M\\times B^k$ admits a metric of positive scalar curvature for some $k\\ge0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Index-theoretic obstructions to positive scalar curvature parallel Witten's spinor proof of the positive mass theorem; the conjecture asks whether the Dirac obstruction is the only stable one.",
+  "references": [
+    {
+      "citation": "M. Gromov, Four lectures on scalar curvature (2019)",
+      "arxiv": "1908.10612",
+      "role": "review",
+      "arxiv_title": "Four Lectures on Scalar Curvature"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: Stolz proved the stable conjecture for groups satisfying the Baum–Connes assembly conjecture (real, injectivity/surjectivity conditions); the unstable version fails (Schick 1998). The general stable statement is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Simply connected case (Stolz).",
+    "Counterexample to the unstable conjecture for π = Z^4 × Z/3 (Schick)."
+  ],
+  "known_limitations": [
+    "Depends on deep conjectures in operator K-theory."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "operator K-theory",
+    "surgery theory",
+    "index theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-078",
+    "OU-GEO-005"
+  ],
+  "branches": [
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: geometric positivity questions related to positive energy theorems.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise conjecture with important partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

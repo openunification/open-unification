@@ -1,0 +1,77 @@
+{
+  "id": "OU-CMT-104",
+  "title": "Benchmark: Dirac spectrum and relativistic Landau levels of graphene from the tight-binding model",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce from the nearest-neighbour honeycomb tight-binding model the Dirac cones at $K,K'$ with velocity $v_F=3ta/2\\hbar$, and in a perpendicular field the Landau levels $E_n={\\rm sgn}(n)\\sqrt{2e\\hbar v_F^2|n|B}$ including the zero mode, by diagonalizing the Hofstadter-honeycomb problem at small flux.",
+    "formal": "Compute the honeycomb Hofstadter spectrum at flux $1/q$ with $q\\ge200$ and verify $E_n\\propto\\sqrt{|n|B}$ for low $|n|$, with the $n=0$ level at zero energy, within $1\\%$."
+  },
+  "definitions": [
+    "Dirac cone: linear band touching described by a massless Dirac equation."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "Benchmark of the anomalous integer quantum Hall sequence in graphene.",
+  "references": [
+    {
+      "citation": "A. H. Castro Neto, F. Guinea, N. M. R. Peres, K. S. Novoselov, A. K. Geim, The electronic properties of graphene, Rev. Mod. Phys. 81 (2009) 109",
+      "arxiv": "0709.1163",
+      "role": "review",
+      "arxiv_title": "The electronic properties of graphene"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Lattice corrections grow with $|n|$ and flux."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-091"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

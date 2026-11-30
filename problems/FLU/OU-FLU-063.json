@@ -1,0 +1,86 @@
+{
+  "id": "OU-FLU-063",
+  "title": "Sharp transition threshold exponent for perturbations of Couette and Poiseuille flows",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "For linearly stable shear flows, perturbations of size $Re^{-\\gamma}$ remain stable while larger ones may trigger transition. Determine the sharp exponent $\\gamma$ for 3D Couette flow (and plane/pipe Poiseuille) in Sobolev regularity; known results give $\\gamma\\le3/2$ in Sobolev spaces and $\\gamma\\le1$ in Gevrey spaces for Couette.",
+    "formal": "Find $\\gamma_*=\\inf\\{\\gamma:\\|u_0-U\\|_{H^N}\\le\\epsilon Re^{-\\gamma}\\Rightarrow u(t)\\text{ stays close to a shear flow for all }t\\}$ for 3D Couette flow on $\\mathbb{T}\\times\\mathbb{R}\\times\\mathbb{T}$, and analogues in channels."
+  },
+  "definitions": [
+    "Transition threshold: minimal perturbation amplitude scaling that can cause transition."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Quantifies how sensitive laminar shear flows are, linked to non-normal transient growth.",
+  "references": [
+    {
+      "citation": "J. Bedrossian, P. Germain, N. Masmoudi, On the stability threshold for the 3D Couette flow in Sobolev regularity, Ann. of Math. (2017)",
+      "arxiv": "1511.01373",
+      "role": "partial-result",
+      "arxiv_title": "On the stability threshold for the 3D Couette flow in Sobolev regularity"
+    },
+    {
+      "citation": "J. Bedrossian, P. Germain, N. Masmoudi, Stability of the Couette flow at high Reynolds number in 2D and 3D, Bull. Amer. Math. Soc. (2019)",
+      "arxiv": "1712.02855",
+      "role": "review",
+      "arxiv_title": "Stability of the Couette flow at high Reynolds number in 2D and 3D"
+    },
+    {
+      "citation": "L. N. Trefethen, A. E. Trefethen, S. C. Reddy, T. A. Driscoll, Hydrodynamic stability without eigenvalues, Science 261 (1993) 578–584",
+      "doi": "10.1126/science.261.5121.578",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Upper bounds known; sharp exponent open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "$\\gamma\\le3/2$ in Sobolev (Bedrossian–Germain–Masmoudi)."
+  ],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "energy methods",
+    "Fourier multipliers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-021",
+    "OU-FLU-059",
+    "OU-FLU-062"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise mathematical version of subcritical transition."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

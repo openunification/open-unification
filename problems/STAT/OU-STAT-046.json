@@ -1,0 +1,93 @@
+{
+  "id": "OU-STAT-046",
+  "title": "Exact scaling exponents of polar active flocks (Toner–Tu theory) in two dimensions",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Toner and Tu showed that polar flocks (e.g. the Vicsek model) can have true long-range orientational order in two dimensions, contrary to the equilibrium Mermin–Wagner theorem, and originally conjectured exact exponents. Later analyses showed that additional relevant nonlinearities invalidate the exactness. Determine the true large-scale scaling exponents of the ordered phase of 2D polar flocks.",
+    "formal": "For the Toner–Tu hydrodynamic equations of a polar active fluid with density $\\rho$ and velocity $\\mathbf{v}$ in $d=2$, determine the roughness exponent $\\chi$, dynamic exponent $z$ and anisotropy exponent $\\zeta$ of the ordered phase, defined by $\\langle|\\delta\\mathbf{v}_\\perp(\\mathbf{r},t)|^2\\rangle$ scaling as $r_\\perp^{2\\chi}f(r_\\parallel/r_\\perp^\\zeta,t/r_\\perp^z)$, and test the original predictions $\\chi=-1/5$, $z=6/5$, $\\zeta=3/5$."
+  },
+  "definitions": [
+    "Polar flock: collection of self-propelled particles aligning their velocities.",
+    "Toner–Tu equations: generic hydrodynamic equations for polar active matter without momentum conservation."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Flocking is the paradigm of active matter (bird flocks, bacteria, motile colloids); exact exponents would establish a nonequilibrium universality class.",
+  "references": [
+    {
+      "citation": "J. Toner and Y. Tu, Long-range order in a two-dimensional dynamical XY model: how birds fly together, Phys. Rev. Lett. 75 (1995) 4326",
+      "arxiv": "adap-org/9506001",
+      "arxiv_title": "How birds fly together: Long-range order in a two-dimensional dynamical XY model",
+      "role": "original"
+    },
+    {
+      "citation": "T. Vicsek, A. Czirók, E. Ben-Jacob, I. Cohen and O. Shochet, Novel type of phase transition in a system of self-driven particles, Phys. Rev. Lett. 75 (1995) 1226",
+      "arxiv": "cond-mat/0611743",
+      "arxiv_title": "Novel type of phase transition in a system of self-driven particles",
+      "role": "original"
+    },
+    {
+      "citation": "M. C. Marchetti, J. F. Joanny, S. Ramaswamy, T. B. Liverpool, J. Prost, M. Rao and R. A. Simha, Hydrodynamics of soft active matter, Rev. Mod. Phys. 85 (2013) 1143",
+      "arxiv": "1207.2929",
+      "arxiv_title": "Soft Active Matter",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Long-range order in 2D is established numerically; numerical studies indicate exponents close to but distinct from the 1995 conjecture. As of the curator's knowledge; requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Large-scale simulations of Vicsek-type models measuring the exponents.",
+    "Identification of additional relevant nonlinearities by Toner (2012)."
+  ],
+  "known_limitations": [
+    "No small parameter in d = 2; perturbative RG is uncontrolled."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "dynamic renormalization group",
+    "large-scale agent simulations",
+    "functional RG"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-048",
+    "OU-STAT-047",
+    "OU-STAT-081"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental interactions.",
+  "points": {
+    "value": 2000,
+    "rationale": "Central open problem of active-matter statistical physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

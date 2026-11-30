@@ -1,0 +1,82 @@
+{
+  "id": "OU-STAT-073",
+  "title": "Formalization: Lanford's theorem on the short-time validity of the Boltzmann equation for hard spheres",
+  "category": "STAT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Lanford's theorem (in the form of Gallagher, Saint-Raymond and Texier): in the Boltzmann–Grad limit, the one-particle marginal of a hard-sphere gas starting from a chaotic initial distribution converges, for a short time (a fraction of the mean free time), to the solution of the Boltzmann equation.",
+    "formal": "For $N$ hard spheres of diameter $\\epsilon$ in $\\mathbb{T}^3$ with $N\\epsilon^2=1$ and initial data $f_0^{\\otimes N}$ conditioned on non-overlap, show $f^{(1)}_N(t)\\to f(t)$ as $N\\to\\infty$ for $t\\in[0,T^*]$, where $f$ solves $\\partial_tf+v\\cdot\\nabla_xf=Q(f,f)$ and $T^*$ depends only on $\\|f_0e^{\\beta|v|^2/2}\\|_\\infty$."
+  },
+  "definitions": [
+    "Boltzmann–Grad limit: N → ∞, ε → 0 with Nε^{d−1} fixed.",
+    "BBGKY hierarchy: equations for the marginals of the N-particle distribution."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The first rigorous derivation of an irreversible kinetic equation from reversible mechanics.",
+  "references": [
+    {
+      "citation": "I. Gallagher, L. Saint-Raymond and B. Texier, From Newton to Boltzmann: hard spheres and short-range potentials, Zurich Lectures in Advanced Mathematics (EMS, 2013)",
+      "arxiv": "1208.5753",
+      "arxiv_title": "From Newton to Boltzmann: hard spheres and short-range potentials",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Lanford 1975; complete proof by Gallagher–Saint-Raymond–Texier 2013). Formalization target, very large."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Requires measure-theoretic treatment of hard-sphere flow and series expansions of the BBGKY hierarchy."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; any new definitions must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "BBGKY hierarchy",
+    "Duhamel expansions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-074",
+    "OU-STAT-076",
+    "OU-STAT-077"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of a cornerstone of kinetic theory.",
+  "points": {
+    "value": 100,
+    "rationale": "Very large formalization; maximum C value."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

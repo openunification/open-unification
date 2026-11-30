@@ -1,0 +1,90 @@
+{
+  "id": "OU-PLAS-112",
+  "title": "Burn propagation from the hot spot into dense fuel in ICF implosions",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Characterize the conditions under which thermonuclear burn initiated in a hot spot propagates into the surrounding dense cold fuel, including alpha-particle deposition, electron conduction and mix effects, and derive generalized ignition criteria valid for degraded, asymmetric implosions.",
+    "formal": "Generalize ignition criteria of the form $\\chi(\\rho R_{hs},T_{hs})>1$ (Betti et al.) to 3D-degraded implosions, and predict the burn-up fraction $\\Phi$ as a function of hot-spot $\\rho R_{hs}$, $T_{hs}$ and shell $\\rho R$."
+  },
+  "definitions": [
+    "Lawson parameter for ICF: $\\chi$ combining areal density and temperature."
+  ],
+  "assumptions": [
+    "Central hot-spot ignition."
+  ],
+  "physical_interpretation": "Burn propagation is needed for high gain beyond marginal ignition.",
+  "references": [
+    {
+      "citation": "R. Betti et al., Thermonuclear ignition in inertial confinement fusion and comparison with magnetic confinement, Phys. Plasmas 17, 058102 (2010)",
+      "doi": "10.1063/1.3380857",
+      "role": "original"
+    },
+    {
+      "citation": "A. B. Zylstra et al., Burning plasma achieved in inertial fusion, Nature 601, 542 (2022)",
+      "doi": "10.1038/s41586-021-04281-w",
+      "role": "status"
+    },
+    {
+      "citation": "J. Lindl, Development of the indirect-drive approach to inertial confinement fusion and the target physics basis for ignition and gain, Phys. Plasmas 2, 3933 (1995)",
+      "doi": "10.1063/1.871025",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Burning-plasma and ignition experiments have tested criteria in 1D-like conditions; propagation into dense fuel with 3D degradations is not quantitatively validated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Generalized Lawson criteria for ICF.",
+    "Experiments exceeding the Lawson criterion for ignition (2022)."
+  ],
+  "known_limitations": [
+    "Diagnostics of burn propagation are indirect."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "radiation-hydrodynamics",
+    "analytic models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-110",
+    "OU-PLAS-116",
+    "OU-PLAS-114"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: high-energy-density physics; no bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Major subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

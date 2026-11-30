@@ -1,0 +1,93 @@
+{
+  "id": "OU-QF-022",
+  "title": "Operationally adequate error–disturbance relations for quantum measurements",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Heisenberg's original uncertainty principle concerns the error of a measurement and the disturbance it causes, not preparation spreads. Ozawa proposed state-dependent noise and disturbance measures and an inequality that replaces the naive Heisenberg product bound; Busch, Lahti and Werner proved state-independent error–disturbance relations using Wasserstein-type distances. The definitions disagree about whether the Heisenberg-type bound holds. Open: determine which measures of error and disturbance are operationally meaningful, and derive tight error–disturbance and joint-measurement relations for general pairs of observables (finite spin systems, unbounded and continuous observables), with clear experimental protocols.",
+    "formal": "For observables $A,B$ and a joint (or sequential) measurement $M$ with marginals $M_1,M_2$, find measures $\\varepsilon(M_1,A)$, $\\eta(M_2,B)$ satisfying stated operational axioms (vanishing iff exact, calibration, monotonicity under coarse-graining), and the optimal tradeoff region $\\{(\\varepsilon,\\eta)\\}$ for given $A,B$; decide whether $\\varepsilon\\eta\\ge c(A,B)>0$ holds for all such measures when $[A,B]\\neq0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Makes precise the operational content of the uncertainty principle for measurement and disturbance.",
+  "references": [
+    {
+      "citation": "M. Ozawa, Universally valid reformulation of the Heisenberg uncertainty principle on noise and disturbance in measurement, Phys. Rev. A 67 (2003) 042105",
+      "arxiv": "quant-ph/0207121",
+      "role": "original",
+      "arxiv_title": "Universally valid reformulation of the Heisenberg uncertainty principle on noise and disturbance in measurement"
+    },
+    {
+      "citation": "P. Busch, P. Lahti, R. F. Werner, Proof of Heisenberg's error-disturbance relation, Phys. Rev. Lett. 111 (2013) 160405",
+      "arxiv": "1306.1565",
+      "role": "partial-result",
+      "arxiv_title": "Proof of Heisenberg's error-disturbance relation"
+    },
+    {
+      "citation": "P. Busch, P. Lahti, R. F. Werner, Colloquium: Quantum root-mean-square error and measurement uncertainty relations, Rev. Mod. Phys. 86 (2014) 1261",
+      "arxiv": "1312.4393",
+      "role": "review",
+      "arxiv_title": "Quantum root-mean-square error and measurement uncertainty relations"
+    },
+    {
+      "citation": "C. Branciard, How well can one jointly measure two incompatible observables on a given quantum state? (published as: Error-tradeoff and error-disturbance relations for incompatible quantum measurements, PNAS 110 (2013) 6742)",
+      "arxiv": "1304.2071",
+      "role": "partial-result",
+      "arxiv_title": "How well can one jointly measure two incompatible observables on a given quantum state?"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: tight relations exist for specific definitions and pairs (e.g. position–momentum, qubit observables); the appropriate operational definitions remain debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "State-independent Heisenberg-type relations for position and momentum.",
+    "Tight state-dependent tradeoff relations for qubits."
+  ],
+  "known_limitations": [
+    "Part of the disagreement is definitional rather than mathematical."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "operator theory",
+    "optimal transport",
+    "semidefinite programming"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-021"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Clarifies the operational content of quantum kinematics; indirect relevance to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined subproblem with ongoing debate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

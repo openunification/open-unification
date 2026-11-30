@@ -1,0 +1,96 @@
+{
+  "id": "OU-STR-104",
+  "title": "Proof of Montonen–Olive S-duality of N=4 super-Yang–Mills theory",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "$\\mathcal{N}=4$ super-Yang–Mills with gauge group $G$ and coupling $\\tau=\\frac{\\theta}{2\\pi}+\\frac{4\\pi i}{g^2}$ is conjectured to be equivalent to the theory with Langlands dual group ${}^LG$ at coupling $-1/(n_G\\tau)$ (and invariant under the full duality group), with electric and magnetic charges exchanged. Prove this equivalence for the full theory (not only for protected quantities), given a non-perturbative definition of the theory.",
+    "formal": "For a non-perturbative construction of $\\mathcal{N}=4$ SYM$_{G,\\tau}$, show an isomorphism of theories $\\mathrm{SYM}_{G,\\tau}\\cong\\mathrm{SYM}_{{}^LG,-1/(n_G\\tau)}$ mapping Wilson lines to 't Hooft lines, compatible with all correlation functions on arbitrary four-manifolds (with appropriate global structures)."
+  },
+  "definitions": [
+    "Langlands dual group; 't Hooft lines; S-duality group $SL(2,\\mathbb{Z})$ or its Hecke subgroups."
+  ],
+  "assumptions": [
+    "Existence of $\\mathcal{N}=4$ SYM as a 4D QFT (itself not rigorously established)."
+  ],
+  "physical_interpretation": "Within string theory, S-duality of N=4 SYM follows from type IIB $SL(2,\\mathbb{Z})$ on D3-branes; proving it would confirm a key non-perturbative duality of the string web.",
+  "references": [
+    {
+      "citation": "A. Sen, Dyon-monopole bound states, self-dual harmonic forms on the multi-monopole moduli space, and SL(2,Z) invariance in string theory, Phys. Lett. B 329 (1994) 217",
+      "arxiv": "hep-th/9402032",
+      "role": "partial-result",
+      "arxiv_title": "Dyon - Monopole Bound States, Self-Dual Harmonic Forms on the Multi-Monopole Moduli Space, and SL(2,Z) Invariance in String Theory"
+    },
+    {
+      "citation": "C. Vafa, E. Witten, A strong coupling test of S-duality, Nucl. Phys. B 431 (1994) 3",
+      "arxiv": "hep-th/9408074",
+      "role": "partial-result",
+      "arxiv_title": "A Strong Coupling Test of S-Duality"
+    },
+    {
+      "citation": "A. Kapustin, E. Witten, Electric-magnetic duality and the geometric Langlands program, Commun. Num. Theor. Phys. 1 (2007) 1",
+      "arxiv": "hep-th/0604151",
+      "role": "background",
+      "arxiv_title": "Electric-Magnetic Duality And The Geometric Langlands Program"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Supported by BPS spectra (Sen's dyon bound states), Vafa–Witten partition functions, localization results, and its role in geometric Langlands; no proof for the full theory exists since the theory lacks a rigorous construction (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Existence of dyon bound states required by S-duality (Sen, for charge 2).",
+    "Modularity of Vafa–Witten partition functions in many cases."
+  ],
+  "known_limitations": [
+    "Requires a non-perturbative definition of the theory (cf. OU-QFT-001)."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof reviewed by experts; partial results for protected quantities count as subproblem contributions."
+  },
+  "tools": [
+    "supersymmetric localization",
+    "geometric Langlands",
+    "monopole moduli spaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-008",
+    "OU-GEO-024",
+    "OU-STR-001",
+    "OU-STR-055"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Progress would clarify the consistency and structure of string theory as a candidate framework for quantum gravity and unification; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 4000,
+    "rationale": "Celebrated, unproven non-perturbative duality closely tied to type IIB S-duality."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

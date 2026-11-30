@@ -1,0 +1,86 @@
+{
+  "id": "OU-ASTRO-026",
+  "title": "Thermal evolution of neutron stars and the cooling of Cassiopeia A",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the thermal evolution of isolated neutron stars, and in particular the reported rapid cooling of the neutron star in Cassiopeia A, can be explained by minimal cooling with neutron triplet superfluidity onset, and what this implies for superfluid gaps and enhanced neutrino emission processes.",
+    "formal": "With the thermal balance $C(T)\\frac{dT}{dt} = -L_\\nu(T) - L_\\gamma(T) + H$, where $L_\\nu$ includes Cooper-pair breaking and formation near the critical temperature $T_c(n)$ of neutron $^3P_2$ pairing, determine the parameters $(T_c^{\\max}, n_{\\rm peak})$ consistent with the Cas A surface-temperature history and with the population of isolated cooling neutron stars, including instrumental systematics in the Chandra data."
+  },
+  "definitions": [
+    "Minimal cooling: no direct Urca processes; pair-breaking-formation emission included."
+  ],
+  "assumptions": [
+    "Light-element or carbon envelope models."
+  ],
+  "physical_interpretation": "Neutron-star cooling probes superfluidity and neutrino emissivities of dense matter.",
+  "references": [
+    {
+      "citation": "D. Page, M. Prakash, J. M. Lattimer, A. W. Steiner, Rapid cooling of the neutron star in Cassiopeia A triggered by neutron superfluidity in dense matter, Phys. Rev. Lett. 106 (2011) 081101",
+      "arxiv": "1011.6142",
+      "role": "original",
+      "arxiv_title": "Rapid Cooling of the Neutron Star in Cassiopeia A Triggered by Neutron Superfluidity in Dense Matter"
+    },
+    {
+      "citation": "C. O. Heinke and W. C. G. Ho, Direct observation of the cooling of the Cassiopeia A neutron star, Astrophys. J. Lett. 719 (2010) L167",
+      "arxiv": "1007.4719",
+      "role": "original",
+      "arxiv_title": "Direct Observation of the Cooling of the Cassiopeia A Neutron Star"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The magnitude of the Cas A temperature decline depends on instrument calibration and remains debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Superfluid-onset model reproduces the originally reported decline."
+  ],
+  "known_limitations": [
+    "Detector degradation complicates the measurement."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "cooling codes",
+    "X-ray spectroscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-021"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: constrains the phase diagram of QCD at high baryon density, a regime inaccessible to lattice methods; it does not bear on gravity–quantum unification except through tests of general relativity in strong fields.",
+  "points": {
+    "value": 350,
+    "rationale": "Specific subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

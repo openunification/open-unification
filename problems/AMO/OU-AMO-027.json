@@ -1,0 +1,81 @@
+{
+  "id": "OU-AMO-027",
+  "title": "Compute hydrogen Bethe logarithms to high precision",
+  "category": "AMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the Bethe logarithm ln k₀(n,l) for hydrogen states up to n = 20, reproducing the established value ln k₀(1S) = 2.984 128 556 and the tabulated values for P and D states, with an independent method (Sturmian basis, Schwartz method or direct integration).",
+    "formal": "$\\ln k_0(n,l) = \\frac{\\sum_m |\\langle n l|\\mathbf p|m\\rangle|^2 (E_m-E_n)\\ln\\frac{|E_m-E_n|}{R_\\infty}}{\\sum_m |\\langle nl|\\mathbf p|m\\rangle|^2(E_m-E_n)}$ (for $l=0$, the denominator is $2(Z\\alpha)^4 m^2/n^3$ in natural units); compute to 9 significant digits."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The Bethe logarithm is the leading nonrelativistic contribution to the Lamb shift.",
+  "references": [
+    {
+      "citation": "G. W. F. Drake, R. A. Swainson, Bethe logarithms for hydrogen up to n = 20, and approximations for two-electron atoms, Phys. Rev. A 41, 1243 (1990)",
+      "doi": "10.1103/PhysRevA.41.1243",
+      "role": "original"
+    },
+    {
+      "citation": "H. A. Bethe, The electromagnetic shift of energy levels, Phys. Rev. 72, 339 (1947)",
+      "doi": "10.1103/PhysRev.72.339",
+      "role": "background"
+    },
+    {
+      "citation": "M. I. Eides, H. Grotch, V. A. Shelyuto, Theory of light hydrogenlike atoms, Phys. Rep. 342, 63 (2001)",
+      "arxiv": "hep-ph/0002158",
+      "role": "review",
+      "arxiv_title": "Theory of Light Hydrogenlike Atoms"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Values are established; independent high-precision reproduction is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with a full error budget, comparison with published values, and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Sturmian basis",
+    "arbitrary-precision arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-028",
+    "OU-AMO-029"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: benchmark for bound-state QED codes.",
+  "points": {
+    "value": 80,
+    "rationale": "Well-defined computational benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

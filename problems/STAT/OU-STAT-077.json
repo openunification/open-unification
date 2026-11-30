@@ -1,0 +1,77 @@
+{
+  "id": "OU-STAT-077",
+  "title": "Fluctuations and large deviations of the hard-sphere gas around the Boltzmann equation beyond short times",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Bodineau, Gallagher, Saint-Raymond and Simonella derived the fluctuating Boltzmann equation and large-deviation functional of the hard-sphere gas in the Boltzmann–Grad limit for short times. Extend these results to long times and characterize the large-deviation functional globally, connecting with macroscopic fluctuation theory.",
+    "formal": "For hard spheres in the Boltzmann–Grad limit, show that the rescaled empirical-measure fluctuations $\\zeta_\\epsilon=\\sqrt{\\mu_\\epsilon}(\\pi_\\epsilon-f)$ converge on $[0,T]$ for every $T$ (in equilibrium and out of it) to the solution of the fluctuating linearized Boltzmann equation, and that the large-deviation rate function on $[0,T]$ is given by the corresponding variational formula."
+  },
+  "definitions": [
+    "Fluctuating Boltzmann equation: linearized Boltzmann equation driven by Gaussian noise."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Describes rare events and spontaneous fluctuations in dilute gases.",
+  "references": [
+    {
+      "citation": "T. Bodineau, I. Gallagher, L. Saint-Raymond and S. Simonella, Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations, Ann. Math. 198 (2023) 1047",
+      "arxiv": "2008.10403",
+      "arxiv_title": "Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: short-time results proven, long-time equilibrium fluctuations obtained in some settings; general long-time statement open. As of the curator's knowledge; requires literature verification."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Short-time fluctuating Boltzmann equation and large deviations."
+  ],
+  "known_limitations": [
+    "Same recollision obstacles as long-time Lanford."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "cluster expansions",
+    "large deviations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-073",
+    "OU-STAT-074",
+    "OU-STAT-063"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental interactions.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

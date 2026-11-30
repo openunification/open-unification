@@ -1,0 +1,91 @@
+{
+  "id": "OU-STAT-051",
+  "title": "Completeness of quasi-local conserved charges for the generalized Gibbs ensemble in interacting integrable models",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "After a quench, integrable quantum systems relax locally to a generalized Gibbs ensemble (GGE) built from conserved charges. Establish which charges are needed (local, quasi-local, or more general) and prove that the resulting GGE correctly predicts the stationary local state for general initial states in interacting integrable models such as the XXZ chain.",
+    "formal": "For the XXZ chain and an initial product state $|\\psi_0\\rangle$, show that $\\lim_{t\\to\\infty}\\lim_{L\\to\\infty}\\langle\\psi_0|e^{iHt}Oe^{-iHt}|\\psi_0\\rangle=\\mathrm{Tr}(\\rho_{GGE}O)$ for all local $O$, with $\\rho_{GGE}\\propto\\exp(-\\sum_k\\lambda_kQ_k)$ over a specified complete family of quasi-local charges $Q_k$."
+  },
+  "definitions": [
+    "Quasi-local charge: conserved operator whose density has exponentially decaying support.",
+    "GGE: maximum-entropy state subject to all relevant conserved charges."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explains non-thermal relaxation observed in cold-atom experiments on nearly integrable 1D gases.",
+  "references": [
+    {
+      "citation": "M. Rigol, V. Dunjko, V. Yurovsky and M. Olshanii, Relaxation in a completely integrable many-body quantum system: an ab initio study of the dynamics of the highly excited states of 1D lattice hard-core bosons, Phys. Rev. Lett. 98 (2007) 050405",
+      "arxiv": "cond-mat/0604476",
+      "arxiv_title": "Relaxation in a Completely Integrable Many-Body Quantum System: An Ab Initio Study of the Dynamics of the Highly Excited States of Lattice Hard-Core Bosons",
+      "role": "original"
+    },
+    {
+      "citation": "E. Ilievski, J. De Nardis, B. Wouters, J.-S. Caux, F. H. L. Essler and T. Prosen, Complete generalized Gibbs ensembles in an interacting theory, Phys. Rev. Lett. 115 (2015) 157201",
+      "arxiv": "1507.02993",
+      "arxiv_title": "Complete Generalized Gibbs Ensemble in an interacting Theory",
+      "role": "partial-result"
+    },
+    {
+      "citation": "L. Vidmar and M. Rigol, Generalized Gibbs ensemble in integrable lattice models, J. Stat. Mech. (2016) 064007",
+      "arxiv": "1604.03990",
+      "arxiv_title": "Generalized Gibbs ensemble in integrable lattice models",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: quasi-local charges reproduce quench-action predictions in XXZ; a general proof of relaxation to the GGE in interacting models is lacking."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Quasi-local charges in XXZ and agreement with quench-action results.",
+    "Proofs for free-fermion models."
+  ],
+  "known_limitations": [
+    "Proofs of relaxation in interacting integrable models are not available."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Bethe ansatz",
+    "quench action",
+    "transfer matrices"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-052",
+    "OU-CMT-063"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental interactions.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem with partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

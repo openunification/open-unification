@@ -1,0 +1,76 @@
+{
+  "id": "OU-QF-025",
+  "title": "Born weights for rational squared amplitudes from envariance and fine-graining (benchmark)",
+  "category": "QF",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the combinatorial core of Zurek's envariance argument: assuming equal probabilities for equal Schmidt coefficients and additivity under fine-graining of the environment, show that a state with squared amplitudes $m_k/M$ assigns probability $m_k/M$ to outcome $k$.",
+    "formal": "Given $|\\Psi\\rangle=\\sum_k\\sqrt{m_k/M}\\,|s_k\\rangle|e_k\\rangle$ with $\\sum_km_k=M$, and fine-graining $|e_k\\rangle=m_k^{-1/2}\\sum_{j=1}^{m_k}|\\epsilon_{kj}\\rangle$, show $|\\Psi\\rangle$ is a uniform superposition of $M$ orthonormal product terms and hence, under the equal-amplitude rule and additivity, $p(s_k)=m_k/M$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Benchmark of the elementary step of the envariance program.",
+  "references": [
+    {
+      "citation": "W. H. Zurek, Probabilities from entanglement, Born's rule p_k=|ψ_k|^2 from envariance, Phys. Rev. A 71 (2005) 052105",
+      "arxiv": "quant-ph/0405161",
+      "role": "original",
+      "arxiv_title": "Probabilities from Entanglement, Born's Rule from Envariance"
+    },
+    {
+      "citation": "W. H. Zurek, Environment-assisted invariance, entanglement, and probabilities in quantum physics, Phys. Rev. Lett. 90 (2003) 120404",
+      "arxiv": "quant-ph/0211037",
+      "role": "background",
+      "arxiv_title": "Environment - Assisted Invariance, Causality, and Probabilities in Quantum Physics"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (conditional on the stated premises). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproduce the stated result symbolically or numerically from first principles, stating conventions explicitly."
+  },
+  "tools": [
+    "Lean 4",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-024"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Benchmark only; no unification content.",
+  "points": {
+    "value": 10,
+    "rationale": "Elementary finite combinatorial benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

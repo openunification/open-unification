@@ -1,0 +1,83 @@
+{
+  "id": "OU-COSMO-093",
+  "title": "Benchmark: instability chart of the Mathieu equation for narrow-resonance preheating",
+  "category": "COSMO",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: during preheating with coupling g²φ²χ², the modes χ_k obey a Mathieu equation χ'' + (A_k − 2q cos 2z)χ = 0. For small q the first instability band lies around A ≈ 1 with edges A = 1 ± q + O(q²) and maximal Floquet exponent μ ≈ q/2. Reproduce the instability chart numerically and verify these asymptotics.",
+    "formal": "Compute the Floquet exponent $\\mu_k(A,q)$ of $\\chi''+(A-2q\\cos2z)\\chi=0$ via the monodromy matrix over period $\\pi$, map the unstable regions for $0\\le q\\le20$, $0\\le A\\le40$, and verify $\\mu_{\\max}=q/2+O(q^2)$ in the first band and band edges $A=1\\pm q+O(q^2)$."
+  },
+  "definitions": [
+    "Floquet exponent: growth rate $\\chi\\propto e^{\\mu z}$."
+  ],
+  "assumptions": [
+    "Rigid inflaton oscillations (no backreaction, no expansion)."
+  ],
+  "physical_interpretation": "The basic mechanism of preheating (OU-COSMO-060, OU-COSMO-098).",
+  "references": [
+    {
+      "citation": "L. Kofman, A. Linde, A. A. Starobinsky, Reheating after inflation, Phys. Rev. Lett. 73 (1994) 3195",
+      "arxiv": "hep-th/9405187",
+      "role": "original",
+      "arxiv_title": "Reheating after Inflation"
+    },
+    {
+      "citation": "L. Kofman, A. Linde, A. A. Starobinsky, Towards the theory of reheating after inflation, Phys. Rev. D 56 (1997) 3258",
+      "arxiv": "hep-ph/9704452",
+      "role": "original",
+      "arxiv_title": "Towards the Theory of Reheating After Inflation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Ignores expansion of the universe, which converts narrow resonance into stochastic resonance."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Python/SymPy script with monodromy integration and OU-CHECK PASS lines for asymptotics."
+  },
+  "tools": [
+    "SciPy",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-060",
+    "OU-COSMO-098"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Infrastructure: formalized cosmology results support verification of more advanced claims. It has no direct bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Benchmark of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

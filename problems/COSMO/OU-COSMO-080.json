@@ -1,0 +1,85 @@
+{
+  "id": "OU-COSMO-080",
+  "title": "Formalize the Lyth bound relating the tensor-to-scalar ratio to the inflaton field range",
+  "category": "COSMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Lyth bound: in single-field slow-roll inflation dφ/dN = √(2ε) M_Pl and r = 16ε, so if r(N) ≥ r_* over ΔN e-folds then the field excursion satisfies |Δφ| ≥ ΔN √(r_*/8) M_Pl. In particular r ≳ 10⁻² requires a super-Planckian excursion over ~50 e-folds.",
+    "formal": "Let $\\phi:[0,\\Delta N]\\to\\mathbb R$ be $C^1$ with $|\\phi'(N)|=M\\sqrt{r(N)/8}$ and $r(N)\\ge r_*>0$, $\\phi'$ of constant sign. Prove $|\\phi(\\Delta N)-\\phi(0)|\\ge\\Delta N\\,M\\sqrt{r_*/8}$."
+  },
+  "definitions": [
+    "$\\epsilon=\\frac12(d\\phi/dN)^2/M_{\\rm Pl}^2$; $r=16\\epsilon$."
+  ],
+  "assumptions": [
+    "Single-field slow roll; canonical kinetic term."
+  ],
+  "physical_interpretation": "Connects a CMB observable to whether the effective theory must control super-Planckian field ranges (OU-COSMO-044).",
+  "references": [
+    {
+      "citation": "D. H. Lyth, What would we learn by detecting a gravitational wave signal in the cosmic microwave background anisotropy?, Phys. Rev. Lett. 78 (1997) 1861",
+      "arxiv": "hep-ph/9606387",
+      "role": "original",
+      "arxiv_title": "What would we learn by detecting a gravitational wave signal in the cosmic microwave background anisotropy?"
+    },
+    {
+      "citation": "D. Baumann, TASI lectures on inflation (2009)",
+      "arxiv": "0907.5424",
+      "role": "background",
+      "arxiv_title": "TASI Lectures on Inflation"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Monotonicity of integrals."
+  ],
+  "known_limitations": [
+    "Evaded by non-canonical kinetic terms or multiple fields."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof using interval integrals."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-044",
+    "OU-COSMO-079"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Infrastructure: formalized cosmology results support verification of more advanced claims. It has no direct bearing on unification.",
+  "points": {
+    "value": 25,
+    "rationale": "Formalization of an established textbook result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

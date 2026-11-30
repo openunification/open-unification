@@ -1,0 +1,83 @@
+{
+  "id": "OU-XT-050",
+  "title": "Benchmark: Lorentz-invariant regularization of the zero-point energy and its equation of state",
+  "category": "XT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the result that the zero-point energy density of a free field of mass m computed with a hard momentum cutoff Λ scales as Λ⁴ but has a radiation-like equation of state w = 1/3 at leading order, violating Lorentz invariance of the vacuum, whereas dimensional regularization gives a Lorentz-invariant result ρ = −p ∝ m⁴ ln(m²/μ²) (with w = −1). Evaluate the resulting estimate of the Standard-Model contribution to the vacuum energy and compare with the observed value.",
+    "formal": "Show $\\rho_\\Lambda=\\frac{1}{4\\pi^2}\\int_0^\\Lambda k^2\\sqrt{k^2+m^2}\\,dk=\\frac{\\Lambda^4}{16\\pi^2}(1+\\frac{m^2}{\\Lambda^2}+\\dots)$, $p_\\Lambda=\\frac{1}{12\\pi^2}\\int_0^\\Lambda\\frac{k^4}{\\sqrt{k^2+m^2}}dk=\\frac{\\Lambda^4}{48\\pi^2}(1-\\frac{m^2}{\\Lambda^2}+\\dots)$, while in $d=4-\\epsilon$ with $\\overline{\\rm MS}$ subtraction $\\rho=-p=\\frac{m^4}{64\\pi^2}\\big(\\ln\\frac{m^2}{\\mu^2}-\\frac32\\big)$ per real bosonic degree of freedom (sign reversed for fermions)."
+  },
+  "definitions": [
+    "Zero-point energy; equation-of-state parameter $w=p/\rho$; dimensional regularization."
+  ],
+  "assumptions": [
+    "Free fields in flat spacetime; renormalization constants as stated (the finite constant is scheme dependent)."
+  ],
+  "physical_interpretation": "Shows that the naive Λ⁴ estimate is not Lorentz invariant and sharpens the cosmological-constant problem to a mismatch of order (m_t or m_H)⁴ versus (meV)⁴ that must be cancelled, a genuine conflict between QFT and gravity.",
+  "references": [
+    {
+      "citation": "J. Martin, Everything you always wanted to know about the cosmological constant problem (but were afraid to ask), C. R. Physique 13 (2012) 566",
+      "arxiv": "1205.3365",
+      "role": "review",
+      "arxiv_title": "Everything You Always Wanted To Know About The Cosmological Constant Problem (But Were Afraid To Ask)"
+    },
+    {
+      "citation": "J. F. Koksma, T. Prokopec, The cosmological constant and Lorentz invariance of the vacuum state",
+      "arxiv": "1105.6296",
+      "role": "original",
+      "arxiv_title": "The Cosmological Constant and Lorentz Invariance of the Vacuum State"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established. Benchmark for symbolic verification."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Scheme-dependent finite parts; does not address phase-transition contributions or why the total is small."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy script verifying the asymptotic expansions and the dimensional-regularization result, printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-001",
+    "OU-COSMO-014",
+    "OU-XT-049"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Benchmark making the QFT–gravity mismatch underlying the cosmological-constant problem explicit and scheme-aware; no discovery credit.",
+  "points": {
+    "value": 10,
+    "rationale": "Short symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "OU-ASTRO-037",
+  "title": "Formation channel of GW190521 and other black holes in the pair-instability gap",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine how the black holes in GW190521 (component masses near 85 and 66 solar masses) and similar events formed: hierarchical mergers in dense clusters or AGN disks, stellar mergers, accretion, modified pair-instability physics, or misinterpreted signals (e.g. eccentricity or source-frame mass errors).",
+    "formal": "Compute Bayes factors among channel models $\\mathcal{H}_k$ for the observed posterior $p(m_1,m_2,\\chi_{\\rm eff},\\chi_p,e\\mid d)$ of GW190521-like events, including prior choices, and determine what additional observables (spin magnitudes $\\approx0.7$ for second-generation black holes, eccentricity, host-environment counterparts) would discriminate."
+  },
+  "definitions": [
+    "Hierarchical merger: merger of black holes that are themselves merger remnants; remnant spins cluster near 0.7."
+  ],
+  "assumptions": [
+    "Published posterior samples and astrophysical population models."
+  ],
+  "physical_interpretation": "The answer constrains dense-cluster dynamics and the physics of very massive stars.",
+  "references": [
+    {
+      "citation": "LIGO Scientific and Virgo Collaborations, GW190521: A binary black hole merger with a total mass of 150 solar masses, Phys. Rev. Lett. 125 (2020) 101102",
+      "arxiv": "2009.01075",
+      "role": "partial-result",
+      "arxiv_title": "GW190521: A Binary Black Hole Merger with a Total Mass of $150 ~ M_{\\odot}$"
+    },
+    {
+      "citation": "LIGO Scientific and Virgo Collaborations, Properties and astrophysical implications of the 150 Msun binary black hole merger GW190521, Astrophys. J. Lett. 900 (2020) L13",
+      "arxiv": "2009.01190",
+      "role": "partial-result",
+      "arxiv_title": "Properties and astrophysical implications of the 150 Msun binary black hole merger GW190521"
+    },
+    {
+      "citation": "I. M. Romero-Shaw, P. D. Lasky, E. Thrane, J. Calderón Bustillo, GW190521: orbital eccentricity and signatures of dynamical formation in a binary black hole merger signal, Astrophys. J. Lett. 903 (2020) L5",
+      "arxiv": "2009.04771",
+      "role": "partial-result",
+      "arxiv_title": "GW190521: orbital eccentricity and signatures of dynamical formation in a binary black hole merger signal"
+    },
+    {
+      "citation": "D. Gerosa and M. Fishbach, Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures, Nature Astron. 5 (2021) 749",
+      "arxiv": "2105.03439",
+      "role": "review",
+      "arxiv_title": "Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Posteriors depend strongly on priors; some analyses place one component below or above the gap."
+  ],
+  "known_limitations": [
+    "Short in-band signal makes waveform systematics important."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "Bayesian model selection",
+    "cluster dynamics codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-036",
+    "OU-ASTRO-040",
+    "OU-ASTRO-127",
+    "OU-ASTRO-137"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: the gravitational-wave population is a probe of strong-field general relativity; the astrophysical modelling here is needed to separate astrophysics from tests of gravity, but does not itself bear on unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Specific event-level subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

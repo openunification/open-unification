@@ -1,0 +1,78 @@
+{
+  "id": "OU-QF-036",
+  "title": "Speculative: an underlying dynamics that generates collapse noise",
+  "category": "QF",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: whether the stochastic noise of collapse models can be derived from a deeper dynamics, for example Adler's trace dynamics (in which quantum theory emerges as a statistical mechanics of matrix degrees of freedom and fluctuations around equilibrium produce collapse), or a gravitational or cosmological origin of the noise field, instead of being postulated.",
+    "formal": null
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would turn collapse models from phenomenology into consequences of a more fundamental theory.",
+  "references": [
+    {
+      "citation": "S. L. Adler, A. C. Millard, Generalized quantum dynamics as pre-quantum mechanics, Nucl. Phys. B 473 (1996) 199",
+      "arxiv": "hep-th/9508076",
+      "role": "original",
+      "arxiv_title": "Generalized Quantum Dynamics as Pre-Quantum Mechanics"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "review",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative: proposals exist but no derivation of collapse noise from an accepted underlying theory. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No precise formulation of the target result; included as a direction only."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review; any claim must be stated as speculative."
+  },
+  "tools": [
+    "statistical mechanics",
+    "matrix models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-029",
+    "OU-QF-011"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Speculative; any bearing on unification is hypothetical.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F carries no points."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "OU-PLAS-025",
+  "title": "Formalize that unidirectional Alfvén waves of arbitrary amplitude are exact solutions of incompressible MHD",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "In Elsasser variables $z^\\pm=u\\pm B/\\sqrt{\\mu_0\\rho}$, ideal incompressible MHD with a uniform background field $B_0$ becomes $\\partial_t z^\\pm\\mp v_A\\partial_z z^\\pm+z^\\mp\\cdot\\nabla z^\\pm=-\\nabla P$. Formalize that if $z^-\\equiv 0$ then any divergence-free $z^+(x,y,z+v_At)$ is an exact nonlinear solution.",
+    "formal": "Show that $z^-=0$, $z^+(\\mathbf x,t)=f(x,y,z+v_At)$ with $\\nabla\\cdot f=0$ and $P$ constant satisfies both Elsasser equations identically."
+  },
+  "definitions": [
+    "Elsasser variables; Alfvén speed $v_A=B_0/\\sqrt{\\mu_0\\rho}$."
+  ],
+  "assumptions": [
+    "Incompressible, ideal, uniform density and background field."
+  ],
+  "physical_interpretation": "Explains why only counter-propagating Alfvén waves interact, the basis of Alfvénic turbulence theory.",
+  "references": [
+    {
+      "citation": "W. M. Elsasser, The hydromagnetic equations, Phys. Rev. 79, 183 (1950)",
+      "doi": "10.1103/PhysRev.79.183",
+      "role": "original"
+    },
+    {
+      "citation": "P. Goldreich, S. Sridhar, Toward a theory of interstellar turbulence. 2: Strong Alfvénic turbulence, Astrophys. J. 438, 763 (1995)",
+      "doi": "10.1086/175121",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Direct substitution."
+  ],
+  "known_limitations": [
+    "Requires formal setup of the PDE as a statement about functions $\\mathbb R^3\\times\\mathbb R\\to\\mathbb R^3$."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib (multivariable calculus)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-082",
+    "OU-PLAS-083"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical MHD identity; no bearing on unification.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary formalization; good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

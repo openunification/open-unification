@@ -1,0 +1,95 @@
+{
+  "id": "OU-STR-066",
+  "title": "All-genus proof of the tensionless AdS3×S3×T4 / symmetric orbifold duality",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "String theory on $AdS_3\\times S^3\\times T^4$ with one unit of NS-NS flux ($k=1$) is proposed to be exactly dual to the symmetric orbifold $\\mathrm{Sym}^N(T^4)$. Prove the equivalence of all correlation functions at all genera (including non-BPS states, multi-particle states and non-perturbative effects in $1/N$), and determine whether the equivalence extends to the perturbed theory away from $k=1$ or away from the orbifold point.",
+    "formal": "Show that for all $g$ and all physical vertex operators $\\mathcal{V}_i$ of the $k=1$ hybrid-formalism worldsheet theory, $\\langle\\prod_i\\mathcal{V}_i\\rangle_g$ equals the genus-$g$ (covering-space) contribution to $\\langle\\prod_iO_i\\rangle_{\\mathrm{Sym}^N(T^4)}$, with the full $N$-dependence matched."
+  },
+  "definitions": [
+    "Symmetric orbifold $\\mathrm{Sym}^N(X)=X^N/S_N$; covering maps.",
+    "Hybrid formalism of Berkovits–Vafa–Witten for $AdS_3$ with RR or NS-NS flux."
+  ],
+  "assumptions": [
+    "Pure NS-NS flux at minimal level $k=1$."
+  ],
+  "physical_interpretation": "A complete proof would establish an exact holographic duality between a string theory and a CFT.",
+  "references": [
+    {
+      "citation": "L. Eberhardt, M. R. Gaberdiel, R. Gopakumar, Deriving the AdS3/CFT2 correspondence, JHEP 02 (2020) 136",
+      "arxiv": "1911.00378",
+      "role": "original",
+      "arxiv_title": "Deriving the $\\text{AdS}_{3}/\\text{CFT}_{2}$ Correspondence"
+    },
+    {
+      "citation": "M. R. Gaberdiel, R. Gopakumar, Tensionless string spectra on AdS3, JHEP 05 (2018) 085",
+      "arxiv": "1803.04423",
+      "role": "original",
+      "arxiv_title": "Tensionless String Spectra on ${\\rm AdS}_3$"
+    },
+    {
+      "citation": "A. Dei, M. R. Gaberdiel, R. Gopakumar, B. Knighton, Free field world-sheet correlators for AdS3, JHEP 02 (2021) 081",
+      "arxiv": "2009.11306",
+      "role": "partial-result",
+      "arxiv_title": "Free field world-sheet correlators for ${\\rm AdS}_3$"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Spectrum matching and localization of worldsheet correlators on covering maps are established; genus-zero correlators match, and higher-genus arguments exist. A complete all-genus, non-perturbative proof is not available (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact spectrum match (Gaberdiel–Gopakumar; Eberhardt–Gaberdiel–Gopakumar).",
+    "Localization of correlators to covering maps at genus zero and beyond."
+  ],
+  "known_limitations": [
+    "Hybrid-formalism subtleties at higher genus; $k>1$ is not covered."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof reviewed by experts in worldsheet CFT."
+  },
+  "tools": [
+    "worldsheet CFT",
+    "covering maps",
+    "hybrid formalism"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-001",
+    "OU-STR-065",
+    "OU-STR-078"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 700,
+    "rationale": "Partially proven duality; completing it would give the first fully derived string/CFT duality in a non-topological case."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

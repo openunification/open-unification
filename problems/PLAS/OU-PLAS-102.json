@@ -1,0 +1,97 @@
+{
+  "id": "OU-PLAS-102",
+  "title": "Electron injection and acceleration at nonrelativistic collisionless shocks",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Identify the mechanisms (shock surfing, shock drift acceleration, whistler or Buneman instabilities, reconnection in the shock transition) that pre-accelerate electrons from thermal energies to the gyroradius scale required to participate in DSA, and predict the electron acceleration efficiency versus shock parameters.",
+    "formal": "Determine the fraction of electrons with $p>p_{\\rm inj}\\sim$ few $\\times p_{th,i}$ downstream as a function of $(M_A,M_s,\\theta_{Bn},\\beta,m_i/m_e)$, and the asymptotic electron-to-proton ratio $K_{ep}$, in simulations with realistic mass ratio."
+  },
+  "definitions": [
+    "Electron injection problem: electron gyroradii are far smaller than the shock thickness set by ions."
+  ],
+  "assumptions": [
+    "Nonrelativistic shocks; PIC description."
+  ],
+  "physical_interpretation": "Electron synchrotron emission is the main observational tracer of shock acceleration.",
+  "references": [
+    {
+      "citation": "J. Park, D. Caprioli, A. Spitkovsky, Simultaneous acceleration of protons and electrons at nonrelativistic quasiparallel collisionless shocks, Phys. Rev. Lett. 114, 085003 (2015)",
+      "arxiv": "1412.0672",
+      "role": "partial-result",
+      "arxiv_title": "Simultaneous Acceleration of Protons and Electrons at Nonrelativistic Quasiparallel Collisionless Shocks"
+    },
+    {
+      "citation": "X. Guo, L. Sironi, R. Narayan, Non-thermal electron acceleration in low Mach number collisionless shocks. I. Particle energy spectra and acceleration mechanism, Astrophys. J. 794, 153 (2014)",
+      "arxiv": "1406.5190",
+      "role": "partial-result",
+      "arxiv_title": "Non-Thermal Electron Acceleration in Low Mach Number Collisionless Shocks. I. Particle Energy Spectra and Acceleration Mechanism"
+    },
+    {
+      "citation": "Y. Matsumoto, T. Amano, T. N. Kato, M. Hoshino, Stochastic electron acceleration during spontaneous turbulent reconnection in a strong shock wave, Science 347, 974 (2015)",
+      "doi": "10.1126/science.1260168",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Marcowith et al., The microphysics of collisionless shock waves, Rep. Prog. Phys. 79, 046901 (2016)",
+      "arxiv": "1604.00318",
+      "role": "review",
+      "arxiv_title": "The microphysics of collisionless shock waves"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several mechanisms identified in PIC simulations at reduced mass ratio; efficiency predictions differ and dependence on mass ratio and dimensionality is unclear. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Shock drift acceleration plus self-generated waves at low-Mach shocks.",
+    "Stochastic acceleration via reconnection in strong shocks."
+  ],
+  "known_limitations": [
+    "Reduced mass ratios in most simulations."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "PIC simulation",
+    "spacecraft data"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-101",
+    "OU-PLAS-108"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: plasma astrophysics; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Open subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

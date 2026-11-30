@@ -1,0 +1,94 @@
+{
+  "id": "OU-STR-107",
+  "title": "Resolution of spacelike (cosmological) singularities in string theory",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "String theory resolves many timelike singularities (orbifolds, conifolds), but spacelike and null singularities like those of big bang/crunch geometries are poorly understood: perturbative string amplitudes on time-dependent orbifolds diverge due to large backreaction. Find a non-perturbative description (e.g. via matrix models or holography) of a spacelike singularity in string theory, and determine whether evolution through it is well defined.",
+    "formal": "In a string background with a spacelike singularity (e.g. a null or spacelike orbifold, or a holographic big crunch), construct a non-perturbative quantum description and compute well-defined observables (e.g. transition amplitudes from past to future) or show that evolution terminates."
+  },
+  "definitions": [
+    "Spacelike/null orbifolds; matrix big bang; holographic crunches."
+  ],
+  "assumptions": [
+    "String/M-theory with a non-perturbative definition (matrix models or AdS/CFT)."
+  ],
+  "physical_interpretation": "The initial singularity of cosmology is a central question for any quantum theory of gravity.",
+  "references": [
+    {
+      "citation": "G. T. Horowitz, J. Polchinski, Instability of spacelike and null orbifold singularities, Phys. Rev. D 66 (2002) 103512",
+      "arxiv": "hep-th/0206228",
+      "role": "partial-result",
+      "arxiv_title": "Instability of Spacelike and Null Orbifold Singularities"
+    },
+    {
+      "citation": "B. Craps, S. Sethi, E. Verlinde, A matrix big bang, JHEP 10 (2005) 005",
+      "arxiv": "hep-th/0506180",
+      "role": "partial-result",
+      "arxiv_title": "A Matrix Big Bang"
+    },
+    {
+      "citation": "T. Hertog, G. T. Horowitz, Holographic description of AdS cosmologies, JHEP 04 (2005) 005",
+      "arxiv": "hep-th/0503071",
+      "role": "partial-result",
+      "arxiv_title": "Holographic Description of AdS Cosmologies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Proposals (matrix big bang, holographic crunches) give partial descriptions but no accepted resolution; perturbative string theory fails near the singularity (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Instability analysis of null/spacelike orbifolds.",
+    "Matrix model descriptions near lightlike singularities."
+  ],
+  "known_limitations": [
+    "Lack of a non-perturbative definition in cosmological backgrounds."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Construction with expert review."
+  },
+  "tools": [
+    "matrix models",
+    "holography",
+    "time-dependent backgrounds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-015",
+    "OU-STR-003",
+    "OU-GR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-known open problem; perturbative string theory breaks down near such singularities."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

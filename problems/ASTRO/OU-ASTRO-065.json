@@ -1,0 +1,79 @@
+{
+  "id": "OU-ASTRO-065",
+  "title": "Benchmark: rotation curve of an exponential disk (Freeman)",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the circular velocity of a razor-thin exponential disk $\\Sigma(R) = \\Sigma_0e^{-R/R_d}$: $V_c^2(R) = 4\\pi G\\Sigma_0R_dy^2[I_0(y)K_0(y)-I_1(y)K_1(y)]$ with $y = R/(2R_d)$, and the peak location $R\\approx2.15R_d$ with $V_{\\max}^2\\approx0.774\\,\\pi G\\Sigma_0R_d$, with $R_{\\max}\\approx2.150R_d$.",
+    "formal": "Evaluate $V_c^2(y)=4\\pi G\\Sigma_0R_d\\,y^2[I_0K_0-I_1K_1](y)$ numerically, locate its maximum $y_*$ and report $R_*/R_d = 2y_*$ and $V_{\\max}$ to four significant figures."
+  },
+  "definitions": [
+    "$I_n,K_n$: modified Bessel functions."
+  ],
+  "assumptions": [
+    "Infinitely thin, axisymmetric disk; Newtonian gravity."
+  ],
+  "physical_interpretation": "Baryonic disk contribution to rotation curves, used in every mass decomposition.",
+  "references": [
+    {
+      "citation": "K. C. Freeman, On the disks of spiral and S0 galaxies, Astrophys. J. 160 (1970) 811",
+      "doi": "10.1086/150474",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Closed form via Bessel functions."
+  ],
+  "known_limitations": [
+    "Thick disks reduce the peak velocity."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "SciPy special functions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-058",
+    "OU-ASTRO-064",
+    "OU-ASTRO-066"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: benchmark.",
+  "points": {
+    "value": 8,
+    "rationale": "Simple benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

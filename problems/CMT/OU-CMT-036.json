@@ -1,0 +1,95 @@
+{
+  "id": "OU-CMT-036",
+  "title": "Realization of quantum spin ice and emergent quantum electrodynamics in pyrochlore magnets",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish that a pyrochlore magnet realizes a U(1) quantum spin liquid (quantum spin ice) with an emergent gapless photon, gapped magnetic monopoles and electric charges (spinons), and determine which material Hamiltonians support this phase.",
+    "formal": "For the XXZ pyrochlore model $H=J_{zz}\\sum S^z_iS^z_j-J_\\pm\\sum(S^+_iS^-_j+h.c.)$ and its anisotropic extensions, determine the extent of the U(1) spin-liquid phase, and identify experimental signatures (e.g. $T^3$ photon specific heat, characteristic pinch-point broadening) in candidate materials."
+  },
+  "definitions": [
+    "Spin ice: pyrochlore magnet obeying the two-in-two-out ice rule on each tetrahedron.",
+    "Emergent photon: gapless gauge mode of the emergent U(1) gauge field."
+  ],
+  "assumptions": [
+    "Effective spin-1/2 doublets of rare-earth ions."
+  ],
+  "physical_interpretation": "A lattice realization of compact U(1) gauge theory in its Coulomb phase, an emergent analogue of electromagnetism.",
+  "references": [
+    {
+      "citation": "M. Hermele, M. P. A. Fisher, L. Balents, Pyrochlore photons: the U(1) spin liquid in a S=1/2 three-dimensional frustrated magnet, Phys. Rev. B 69 (2004) 064404",
+      "arxiv": "cond-mat/0305401",
+      "role": "original",
+      "arxiv_title": "Pyrochlore Photons: The U(1) Spin Liquid in a S=1/2 Three-Dimensional Frustrated Magnet"
+    },
+    {
+      "citation": "M. J. P. Gingras, P. A. McClarty, Quantum spin ice: a search for gapless quantum spin liquids in pyrochlore magnets, Rep. Prog. Phys. 77 (2014) 056501",
+      "arxiv": "1311.1817",
+      "role": "review",
+      "arxiv_title": "Quantum Spin Ice: A Search for Gapless Quantum Spin Liquids in Pyrochlore Magnets"
+    },
+    {
+      "citation": "C. Castelnovo, R. Moessner, S. L. Sondhi, Magnetic monopoles in spin ice, Nature 451 (2008) 42",
+      "arxiv": "0710.5515",
+      "role": "background",
+      "arxiv_title": "Magnetic Monopoles in Spin Ice"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; quantum Monte Carlo supports the phase in models, and cerium and praseodymium pyrochlores are leading candidates, but direct detection of the emergent photon is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "QMC confirmation of the U(1) Coulomb phase in the XXZ model.",
+    "Classical spin-ice monopoles established experimentally."
+  ],
+  "known_limitations": [
+    "Photon energy scales are very small; disorder effects."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "quantum Monte Carlo",
+    "neutron scattering",
+    "gauge theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-028",
+    "OU-CMT-119"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: an emergent U(1) gauge theory with photons and monopoles in a solid illustrates how gauge structure can be emergent; it says nothing direct about fundamental gauge fields.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem of the spin-liquid search."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

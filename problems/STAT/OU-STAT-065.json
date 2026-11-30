@@ -1,0 +1,78 @@
+{
+  "id": "OU-STAT-065",
+  "title": "Benchmark: phase diagram of the open TASEP from the matrix product ansatz",
+  "category": "STAT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the exact stationary current and the low-density, high-density and maximal-current phases of the totally asymmetric exclusion process with open boundaries (injection rate α, extraction rate β), using the matrix product ansatz of Derrida, Evans, Hakim and Pasquier, and confirm by simulation.",
+    "formal": "With $DE=D+E$, $\\langle W|E=\\alpha^{-1}\\langle W|$, $D|V\\rangle=\\beta^{-1}|V\\rangle$, the stationary current is $J_N=Z_{N-1}/Z_N$ with $Z_N=\\langle W|(D+E)^N|V\\rangle$; show $\\lim_NJ_N=\\alpha(1-\\alpha)$ for $\\alpha<\\min(\\beta,1/2)$, $\\beta(1-\\beta)$ for $\\beta<\\min(\\alpha,1/2)$, and $1/4$ for $\\alpha,\\beta\\ge1/2$."
+  },
+  "definitions": [
+    "Matrix product ansatz: representation of stationary weights as matrix elements of products of operators satisfying a quadratic algebra."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The canonical solvable model of boundary-driven nonequilibrium phase transitions.",
+  "references": [
+    {
+      "citation": "B. Derrida, M. R. Evans, V. Hakim and V. Pasquier, Exact solution of a 1D asymmetric exclusion model using a matrix formulation, J. Phys. A 26 (1993) 1493",
+      "doi": "10.1088/0305-4470/26/7/011",
+      "role": "original"
+    },
+    {
+      "citation": "R. A. Blythe and M. R. Evans, Nonequilibrium steady states of matrix product form: a solver's guide, J. Phys. A 40 (2007) R333",
+      "arxiv": "0706.1678",
+      "arxiv_title": "Nonequilibrium Steady States of Matrix Product Form: A Solver's Guide",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; benchmark reproduction."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible derivation or computation matching the established value within a stated tolerance."
+  },
+  "tools": [
+    "symbolic computation",
+    "Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-063",
+    "OU-STAT-061"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 15,
+    "rationale": "Short benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

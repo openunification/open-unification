@@ -1,0 +1,86 @@
+{
+  "id": "OU-ASTRO-079",
+  "title": "Saturation of magnetorotational turbulence and angular-momentum transport in accretion disks",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the effective viscosity parameter $\\alpha$ of magnetorotational turbulence in accretion disks from first principles, including its dependence on net magnetic flux, magnetic Prandtl number, stratification and numerical resolution, and reconcile simulated values ($\\alpha\\sim0.01$–$0.03$ without net flux) with the larger values ($\\alpha\\sim0.1$–$0.4$) inferred from dwarf-nova and X-ray-binary outbursts.",
+    "formal": "For shearing-box or global simulations, compute $\\alpha = \\frac{\\langle \\rho v_xv_y' - B_xB_y/4\\pi\\rangle}{\\langle P\\rangle}$ as a function of $\\beta_{\\rm net} = 8\\pi P/B_z^2$, $\\mathrm{Pm} = \\nu/\\eta$ and resolution, and establish convergence; determine whether $\\alpha(\\beta_{\\rm net},\\mathrm{Pm})$ explains outburst light curves."
+  },
+  "definitions": [
+    "Shakura–Sunyaev $\\alpha$: stress normalized by pressure.",
+    "MRI (Balbus–Hawley)."
+  ],
+  "assumptions": [
+    "Local shearing-box or global MHD; isothermal or radiative."
+  ],
+  "physical_interpretation": "Angular-momentum transport controls the luminosity and variability of all accreting systems.",
+  "references": [
+    {
+      "citation": "S. A. Balbus and J. F. Hawley, A powerful local shear instability in weakly magnetized disks. I. Linear analysis, Astrophys. J. 376 (1991) 214",
+      "doi": "10.1086/170270",
+      "role": "original"
+    },
+    {
+      "citation": "S. A. Balbus and J. F. Hawley, Instability, turbulence, and enhanced transport in accretion disks, Rev. Mod. Phys. 70 (1998) 1",
+      "doi": "10.1103/RevModPhys.70.1",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Zero-net-flux shearing boxes show non-convergence at low Pm; net-flux simulations give larger $\\alpha$. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "MRI identified as the main transport mechanism in ionized disks."
+  ],
+  "known_limitations": [
+    "Convergence problems; dependence on Pm in regimes far from astrophysical values."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "MHD shearing-box codes",
+    "global disk simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-074",
+    "OU-ASTRO-077",
+    "OU-ASTRO-084"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: MHD turbulence question shared with plasma physics (PLAS) and fluids (FLU).",
+  "points": {
+    "value": 600,
+    "rationale": "Well-defined subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

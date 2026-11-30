@@ -1,0 +1,117 @@
+{
+  "id": "OU-FLU-001",
+  "title": "Global regularity or finite-time blow-up for the three-dimensional incompressible Navier–Stokes equations",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Decide whether every smooth, divergence-free, sufficiently decaying (or periodic) initial velocity field for the incompressible Navier–Stokes equations in three space dimensions generates a solution that stays smooth for all time with bounded energy, or whether some such data produce a singularity in finite time.",
+    "formal": "For $\\nu>0$ and $u_0\\in C^\\infty(\\mathbb{R}^3)$ with $\\nabla\\cdot u_0=0$ and $|\\partial^\\alpha u_0(x)|\\le C_{\\alpha K}(1+|x|)^{-K}$, show there exist smooth $u,p$ on $\\mathbb{R}^3\\times[0,\\infty)$ solving $\\partial_t u+(u\\cdot\\nabla)u=\\nu\\Delta u-\\nabla p$, $\\nabla\\cdot u=0$, $u(\\cdot,0)=u_0$, with $\\int|u(x,t)|^2dx$ bounded; or exhibit such data (or the periodic analogue on $\\mathbb{T}^3$) for which no smooth global solution exists."
+  },
+  "definitions": [
+    "Leray–Hopf weak solution: a finite-energy distributional solution satisfying the energy inequality.",
+    "Critical spaces: spaces invariant under the scaling $u_lambda(x,t)=lambda u(lambda x,lambda^2 t)$, e.g. $L^3$, $dot H^{1/2}$, $BMO^{-1}$."
+  ],
+  "assumptions": [
+    "Incompressible Newtonian fluid with constant viscosity, no external force (or smooth decaying force)."
+  ],
+  "physical_interpretation": "Asks whether the standard continuum model of viscous incompressible flow can, on its own terms, develop infinite velocity gradients; a negative answer would mean the model must be supplemented at small scales.",
+  "references": [
+    {
+      "citation": "C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation, Clay Mathematics Institute Millennium Problem description (2000)",
+      "url": "https://www.claymath.org/millennium/navier-stokes-equation/",
+      "role": "original"
+    },
+    {
+      "citation": "J. Leray, Sur le mouvement d'un liquide visqueux emplissant l'espace, Acta Math. 63 (1934) 193–248",
+      "doi": "10.1007/BF02547354",
+      "role": "background"
+    },
+    {
+      "citation": "L. Caffarelli, R. Kohn, L. Nirenberg, Partial regularity of suitable weak solutions of the Navier–Stokes equations, Comm. Pure Appl. Math. 35 (1982) 771–831",
+      "doi": "10.1002/cpa.3160350604",
+      "role": "partial-result"
+    },
+    {
+      "citation": "L. Escauriaza, G. Seregin, V. Šverák, L_{3,∞}-solutions of the Navier–Stokes equations and backward uniqueness, Russian Math. Surveys 58 (2003) 211–250",
+      "doi": "10.1070/RM2003v058n02ABEH000609",
+      "role": "partial-result"
+    },
+    {
+      "citation": "T. Tao, Finite time blowup for an averaged three-dimensional Navier–Stokes equation, J. Amer. Math. Soc. (2016)",
+      "arxiv": "1402.0290",
+      "role": "partial-result",
+      "arxiv_title": "Finite time blowup for an averaged three-dimensional Navier-Stokes equation"
+    },
+    {
+      "citation": "C. Bardos, E. S. Titi, Mathematics and turbulence: where do we stand?, J. Turbul. (2013)",
+      "arxiv": "1301.0273",
+      "role": "review",
+      "arxiv_title": "Mathematics and Turbulence: where do we stand?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Global weak solutions exist (Leray); smooth solutions exist globally for small critical-norm data and in 2D; the singular set of suitable weak solutions has zero 1D parabolic Hausdorff measure (CKN). No proof of regularity or blow-up for general data."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Leray (1934): global weak solutions with energy inequality.",
+    "Caffarelli–Kohn–Nirenberg: partial regularity of suitable weak solutions.",
+    "Escauriaza–Seregin–Šverák: solutions bounded in $L^\\infty_t L^3_x$ do not blow up.",
+    "Koch–Tataru: global well-posedness for small data in $BMO^{-1}$.",
+    "Tao: finite-time blow-up for an averaged NS equation with the same energy identity, showing energy methods alone cannot settle the question."
+  ],
+  "known_limitations": [
+    "The energy is supercritical with respect to scaling, so a priori bounds do not control small scales.",
+    "Tao's averaged-equation blow-up rules out proofs that use only the energy identity and harmonic-analysis bounds on the nonlinearity."
+  ],
+  "difficulty": 10,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "harmonic analysis",
+    "parabolic regularity theory",
+    "computer-assisted proof",
+    "numerical simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-012",
+    "OU-FLU-002",
+    "OU-FLU-004",
+    "OU-FLU-003",
+    "OU-FLU-009",
+    "OU-FLU-031"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: concerns the internal consistency of the classical continuum description of fluids, which every fundamental theory must reproduce at macroscopic scales. It does not bear directly on unification of interactions.",
+  "points": {
+    "value": 10000,
+    "rationale": "Clay Millennium Prize Problem; maximum A-class value."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

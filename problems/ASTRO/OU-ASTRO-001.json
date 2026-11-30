@@ -1,0 +1,113 @@
+{
+  "id": "OU-ASTRO-001",
+  "title": "The explosion mechanism of core-collapse supernovae",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine, from first-principles multidimensional radiation-hydrodynamics with realistic microphysics, how the stalled accretion shock that forms after iron-core bounce in massive stars is revived, and show that the mechanism robustly reproduces the observed distribution of explosion energies (about $10^{51}$ erg), nickel masses, neutron-star masses, kicks and the fraction of stars that fail to explode.",
+    "formal": "For progenitor models with zero-age main-sequence mass $M$ in roughly $8$–$100\\,M_\\odot$, solve the coupled equations of general-relativistic (magneto)hydrodynamics and energy- and angle-dependent neutrino transport, $\\partial_t U + \\nabla\\cdot F(U) = S_\\nu(U, f_\\nu)$ with $f_\\nu$ evolving by the Boltzmann equation, and determine for which $M$ (and rotation, metallicity) the shock radius $R_s(t)\\to\\infty$ with a final explosion energy $E_{\\rm exp}(M)$ consistent with observed values within uncertainties."
+  },
+  "definitions": [
+    "Stalled shock: the bounce shock loses energy to iron dissociation and neutrino losses and stalls at 100–200 km within about 100 ms.",
+    "Neutrino-driven mechanism: energy deposition by electron neutrinos and antineutrinos in the gain layer behind the shock revives it (delayed mechanism).",
+    "Explosion energy: asymptotic kinetic plus internal energy of the ejecta, net of the binding energy of the overlying envelope."
+  ],
+  "assumptions": [
+    "Standard Model neutrino physics (possibly with collective flavor evolution).",
+    "A nuclear equation of state consistent with laboratory and neutron-star constraints.",
+    "Progenitor structure from stellar-evolution models."
+  ],
+  "physical_interpretation": "Core-collapse supernovae make most neutron stars and stellar-mass black holes, seed the interstellar medium with heavy elements, and are the strongest neutrino sources in the present universe. Knowing why and how they explode is required to predict compact-remnant populations, nucleosynthesis yields and multimessenger signals.",
+  "references": [
+    {
+      "citation": "H.-T. Janka, Explosion mechanisms of core-collapse supernovae, Ann. Rev. Nucl. Part. Sci. 62 (2012) 407",
+      "arxiv": "1206.2503",
+      "role": "review",
+      "arxiv_title": "Explosion Mechanisms of Core-Collapse Supernovae"
+    },
+    {
+      "citation": "A. Burrows and D. Vartanyan, Core-collapse supernova explosion theory, Nature 589 (2021) 29",
+      "arxiv": "2009.14157",
+      "role": "review",
+      "arxiv_title": "Core-Collapse Supernova Explosion Theory"
+    },
+    {
+      "citation": "B. Müller, The status of multi-dimensional core-collapse supernova models, Publ. Astron. Soc. Aust. 33 (2016) e048",
+      "arxiv": "1608.03274",
+      "role": "review",
+      "arxiv_title": "The Status of Multi-Dimensional Core-Collapse Supernova Models"
+    },
+    {
+      "citation": "H. A. Bethe and J. R. Wilson, Revival of a stalled supernova shock by neutrino heating, Astrophys. J. 295 (1985) 14",
+      "doi": "10.1086/163343",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved in practice: modern three-dimensional simulations by several groups now produce neutrino-driven explosions for many progenitors, but explosion energies often grow slowly and remain at or below typical observed values, outcomes depend on microphysics and resolution, and no code-independent mapping from progenitor to outcome exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Delayed neutrino-heating mechanism identified (Bethe–Wilson).",
+    "Multidimensional effects (neutrino-driven convection, standing accretion shock instability) shown to make explosions easier than in spherical symmetry.",
+    "Successful self-consistent 3D explosions for a range of progenitors reported by several groups in the 2015–2021 period."
+  ],
+  "known_limitations": [
+    "Spherically symmetric models with full Boltzmann transport do not explode except for the lowest-mass progenitors.",
+    "Results are sensitive to approximations in transport, general relativity, the nuclear equation of state and progenitor perturbations.",
+    "Full 3D runs to late times (seconds) are computationally very expensive."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance. Numerical demonstrations must include convergence tests and comparison between independent codes."
+  },
+  "tools": [
+    "radiation hydrodynamics",
+    "neutrino transport",
+    "general relativity",
+    "high-performance computing",
+    "nuclear equation of state"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-002",
+    "OU-ASTRO-003",
+    "OU-ASTRO-004",
+    "OU-ASTRO-007",
+    "OU-ASTRO-010",
+    "OU-ASTRO-016"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: the problem tests Standard Model neutrino physics and dense-matter physics in extreme conditions and calibrates supernova-based constraints on new light particles; it does not bear directly on the unification of interactions.",
+  "points": {
+    "value": 4500,
+    "rationale": "Long-standing central problem of stellar astrophysics with decades of work; field-defining for theoretical astrophysics but not Millennium-level."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

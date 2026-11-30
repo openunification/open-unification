@@ -1,0 +1,84 @@
+{
+  "id": "OU-PHEN-041",
+  "title": "Lepton-universality ratios R(D) and R(D*) in b → cτν decays",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the measured ratios R(D^(*)) = BR(B→D^(*)τν)/BR(B→D^(*)ℓν), ℓ = e, μ, which exceed Standard Model predictions by about 3σ in world averages, indicate lepton-flavour-universality violation from new physics (charged Higgs, leptoquarks, W′) or are due to experimental or form-factor systematics.",
+    "formal": "Test $R(D)$ and $R(D^*)$ against SM predictions $R(D)^{\\rm SM}\\approx0.298$, $R(D^*)^{\\rm SM}\\approx0.254$ (with lattice form factors), and if a deviation persists, determine the Wilson coefficients $C_{V_L},C_{S_L},C_{S_R},C_T$ of the $b\\to c\\tau\\nu$ EFT consistent with $R(D^{(*)})$, polarization observables, $B_c$ lifetime and high-$p_T$ $\\tau\\tau$ data."
+  },
+  "definitions": [
+    "LFU: equality of gauge couplings to the three lepton generations."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "A confirmed violation would imply new interactions coupling preferentially to the third generation.",
+  "references": [
+    {
+      "citation": "Y. Amhis et al. (HFLAV), Averages of b-hadron, c-hadron, and τ-lepton properties as of 2021, Phys. Rev. D 107 (2023) 052008",
+      "arxiv": "2206.07501",
+      "role": "status",
+      "arxiv_title": "Averages of $b$-hadron, $c$-hadron, and $τ$-lepton properties as of 2021"
+    },
+    {
+      "citation": "R. Aaij et al. (LHCb), Measurement of the ratios of branching fractions R(D*) and R(D0), Phys. Rev. Lett. 131 (2023) 111802",
+      "arxiv": "2302.02886",
+      "role": "status",
+      "arxiv_title": "Measurement of the ratios of branching fractions $\\mathcal{R}(D^{*})$ and $\\mathcal{R}(D^{0})$"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Combined deviation of about 3σ from the SM; Belle II and LHCb updates are expected to clarify. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Backgrounds from D** and τ reconstruction dominate systematics."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "global fits",
+    "lattice form factors"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-042",
+    "OU-PHEN-043",
+    "OU-PHEN-034",
+    "OU-PHEN-045"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: possible new flavour-specific interactions, relevant to model building.",
+  "points": {
+    "value": 600,
+    "rationale": "Major current flavour tension."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "OU-FLU-059",
+  "title": "Transition to sustained turbulence in pipe flow: critical Reynolds number and universality class",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Hagen–Poiseuille flow is linearly stable, yet turbulence appears at Reynolds numbers around 2000. Experiments established that sustained turbulence sets in at $Re_c\\approx2040$ where puff splitting balances decay, and suggested a non-equilibrium phase transition in the directed-percolation class. Derive $Re_c$ and the critical behaviour from Navier–Stokes, and establish whether pipe flow is in the directed-percolation universality class.",
+    "formal": "For NS in an infinitely long pipe at bulk Reynolds number $Re$, define the turbulent fraction $F(Re)$ in the long-time limit. Show $F(Re)=0$ for $Re<Re_c$, $F>0$ for $Re>Re_c$, and determine $\\beta$ with $F\\sim(Re-Re_c)^\\beta$, testing $\\beta=\\beta_{DP}^{(1+1)}\\approx0.276$."
+  },
+  "definitions": [
+    "Puff: localised turbulent patch with finite lifetime.",
+    "Directed percolation: universality class of absorbing-state transitions."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Determines when pipe flows become turbulent, controlling friction and mixing.",
+  "references": [
+    {
+      "citation": "K. Avila, D. Moxey, A. de Lozar, M. Avila, D. Barkley, B. Hof, The onset of turbulence in pipe flow, Science 333 (2011) 192–196",
+      "doi": "10.1126/science.1203223",
+      "role": "original"
+    },
+    {
+      "citation": "D. Barkley, Theoretical perspective on the route to turbulence in a pipe, J. Fluid Mech. 803 (2016) P1",
+      "doi": "10.1017/jfm.2016.465",
+      "role": "review"
+    },
+    {
+      "citation": "B. Eckhardt, T. M. Schneider, B. Hof, J. Westerweel, Turbulence transition in pipe flow, Annu. Rev. Fluid Mech. 39 (2007) 447–468",
+      "doi": "10.1146/annurev.fluid.39.050905.110308",
+      "role": "review"
+    },
+    {
+      "citation": "L. Shi, G. Lemoult, K. Avila, S. Jalikop, M. Avila, B. Hof, The universality class of the transition to turbulence (2015)",
+      "arxiv": "1504.03304",
+      "role": "partial-result",
+      "arxiv_title": "The universality class of the transition to turbulence"
+    },
+    {
+      "citation": "D. Barkley, B. Song, V. Mukund, G. Lemoult, M. Avila, B. Hof, The rise of fully turbulent flow, Nature (2015)",
+      "arxiv": "1510.09143",
+      "role": "partial-result",
+      "arxiv_title": "The rise of fully turbulent flow"
+    },
+    {
+      "citation": "D. Barkley, Simplifying the complexity of pipe flow, Phys. Rev. E (2011)",
+      "arxiv": "1101.4125",
+      "role": "partial-result",
+      "arxiv_title": "Simplifying the complexity of pipe flow"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Critical point and DP-type behaviour supported experimentally and numerically (Couette and channel flows); first-principles derivation absent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Puff decay and splitting statistics give $Re_c\\approx2040$ (Avila et al.).",
+    "DP exponents measured in Couette flow (Lemoult et al.) and channel flow (Sano–Tamai).",
+    "Excitable-medium models (Barkley)."
+  ],
+  "known_limitations": [
+    "Critical regime involves very long times and domains."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "experiments",
+    "DNS",
+    "reduced models",
+    "statistical physics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-060",
+    "OU-FLU-062",
+    "OU-FLU-063",
+    "OU-FLU-064",
+    "OU-FLU-061"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a non-equilibrium phase transition in classical fluids, conceptually linked to statistical physics.",
+  "points": {
+    "value": 3000,
+    "rationale": "Reynolds' 1883 problem; major recent progress but no derivation from NS."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

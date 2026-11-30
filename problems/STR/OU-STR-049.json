@@ -1,0 +1,91 @@
+{
+  "id": "OU-STR-049",
+  "title": "Count of topologically distinct Calabi–Yau threefold hypersurfaces in the Kreuzer–Skarke list",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "The 473,800,776 reflexive four-dimensional polytopes of Kreuzer and Skarke give Calabi–Yau threefold hypersurfaces through fine, regular, star triangulations (FRSTs) of their duals. Estimate, with documented methods and uncertainties, the number of distinct FRSTs and of topologically inequivalent Calabi–Yau threefolds (up to diffeomorphism or birational equivalence), and reproduce the Hodge-number statistics of the list.",
+    "formal": "For each reflexive polytope $\\Delta^\\circ$ compute (or estimate by sampling) $N_{\\rm FRST}(\\Delta^\\circ)$ and the number of inequivalent triples (Hodge numbers, intersection form up to $GL(h^{1,1},\\mathbb{Z})$, second Chern class); verify the bound $N_{\\rm CY}\\lesssim10^{428}$ type estimates for the largest polytope."
+  },
+  "definitions": [
+    "Reflexive polytope; FRST: fine, regular, star triangulation.",
+    "Wall's theorem: simply connected CY threefolds with torsion-free cohomology are classified by $(h^{1,1},h^{2,1})$, triple intersection numbers and $c_2$."
+  ],
+  "assumptions": [
+    "Toric hypersurface construction; Wall's classification for diffeomorphism types."
+  ],
+  "physical_interpretation": "The Kreuzer–Skarke list is the largest explicit dataset of compactification geometries; its size bears on landscape statistics.",
+  "references": [
+    {
+      "citation": "M. Kreuzer, H. Skarke, Complete classification of reflexive polyhedra in four dimensions, Adv. Theor. Math. Phys. 4 (2002) 1209",
+      "arxiv": "hep-th/0002240",
+      "role": "original",
+      "arxiv_title": "Complete classification of reflexive polyhedra in four dimensions"
+    },
+    {
+      "citation": "M. Demirtas, L. McAllister, A. Rios-Tascon, Bounding the Kreuzer-Skarke landscape, Fortsch. Phys. 68 (2020) 2000086",
+      "arxiv": "2008.01730",
+      "role": "partial-result",
+      "arxiv_title": "Bounding the Kreuzer-Skarke Landscape"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Upper bound of roughly $10^{428}$ FRSTs and estimates of the number of distinct geometries exist; exact counts are infeasible and estimates rely on sampling (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hodge numbers of all hypersurfaces in the list (Kreuzer–Skarke).",
+    "Bounds on the number of FRSTs and on distinct CY threefolds (Demirtas–McAllister–Rios-Tascon)."
+  ],
+  "known_limitations": [
+    "Distinct triangulations may give diffeomorphic manifolds; equivalence testing is expensive.",
+    "Numerical estimates are not proofs."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code and data with sampling methodology and uncertainty quantification."
+  },
+  "tools": [
+    "CYTools",
+    "PALP",
+    "TOPCOM",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-005",
+    "OU-GEO-041",
+    "OU-STR-050"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: quantifies the geometric landscape of string compactifications.",
+  "points": {
+    "value": 200,
+    "rationale": "Computational objective with partially established bounds."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

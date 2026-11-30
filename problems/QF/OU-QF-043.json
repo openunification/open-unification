@@ -1,0 +1,76 @@
+{
+  "id": "OU-QF-043",
+  "title": "Numerical comparison of arrival-time proposals for the Das–Dürr waveguide setup",
+  "category": "QF",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the Das–Dürr spin-1/2 waveguide setup and compute, on a common grid, the arrival-time distributions predicted by Bohmian first-arrival times, the quantum flux (where positive), Kijowski-type covariant POVMs and absorbing-boundary detector models; quantify differences as functions of the spin orientation and detector distance, with convergence and error analysis.",
+    "formal": "For the initial spinor state and geometry of Das–Dürr, compute $\\Pi_{\\rm Bohm}(t)$, $J(t)$, $\\Pi_{\\rm K}(t)$ and $\\Pi_{\\kappa}(t)$ (absorbing potential of strength $\\kappa$), and report pairwise total-variation distances with numerical error bounds."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quantifies which arrival-time proposals an experiment could distinguish.",
+  "references": [
+    {
+      "citation": "S. Das, D. Dürr, Arrival time distributions of spin-1/2 particles, Sci. Rep. 9 (2019) 2242",
+      "arxiv": "1802.07141",
+      "role": "original",
+      "arxiv_title": "Arrival Time Distributions of Spin-1/2 Particles"
+    },
+    {
+      "citation": "P. Busch, The time-energy uncertainty relation, in Time in Quantum Mechanics (Springer 2002)",
+      "arxiv": "quant-ph/0105049",
+      "role": "review",
+      "arxiv_title": "The Time-Energy Uncertainty Relation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "split-operator methods",
+    "trajectory integration",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-042"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: a structural question in quantum foundations with no direct bearing on unifying the interactions.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate computation with several methods."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-DYN-063",
+  "title": "Rigorous high-precision enclosure of the Feigenbaum constants",
+  "category": "DYN",
+  "classification": "D",
+  "statement": {
+    "informal": "Lanford gave a computer-assisted proof of existence of the period-doubling fixed point and of its single unstable eigenvalue δ ≈ 4.6692016; Lyubich gave a conceptual proof. Produce rigorous interval enclosures of δ and α ≈ −2.5029079 to at least 100 correct digits, with an open, reproducible implementation.",
+    "formal": "Find an analytic even $g$ with $g(x)=\\alpha^{-1}\\,g(g(\\alpha x))$, $g(0)=1$, and certify enclosures of $\\alpha=g(1)^{-1}$ and the unstable eigenvalue $\\delta$ of $D\\mathcal{R}_g$ with error $<10^{-100}$."
+  },
+  "definitions": [
+    "Period-doubling renormalization operator R; Feigenbaum–Cvitanović equation."
+  ],
+  "assumptions": [
+    "Unimodal maps with quadratic critical point."
+  ],
+  "physical_interpretation": "Universality of period doubling is observed in fluids, electronics and lasers; the constants are universal numbers of classical dynamics.",
+  "references": [
+    {
+      "citation": "O. E. Lanford III, A computer-assisted proof of the Feigenbaum conjectures, Bull. Amer. Math. Soc. 6 (1982) 427–434",
+      "doi": "10.1090/S0273-0979-1982-15008-X",
+      "role": "original"
+    },
+    {
+      "citation": "M. Lyubich, Feigenbaum–Coullet–Tresser universality and Milnor's hairiness conjecture, Ann. of Math. 149 (1999) 319–420",
+      "arxiv": "math/9903201",
+      "role": "partial-result",
+      "arxiv_title": "Feigenbaum-Coullet-Tresser universality and Milnor's Hairiness Conjecture"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Existence and hyperbolicity proved; many-digit non-rigorous values are known, and rigorous enclosures with many digits exist in the literature to some extent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Rigour requires bounding the truncation of analytic function spaces."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision and error analysis and independent rerun; numerical evidence is never a proof."
+  },
+  "tools": [
+    "interval arithmetic",
+    "Arb/FLINT",
+    "Newton–Kantorovich"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-062"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: universal constants of classical dynamics; analogy with renormalization-group universality is methodological only.",
+  "points": {
+    "value": 100,
+    "rationale": "Moderate rigorous computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

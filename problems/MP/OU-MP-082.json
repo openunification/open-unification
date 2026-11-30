@@ -1,0 +1,81 @@
+{
+  "id": "OU-MP-082",
+  "title": "Benchmark: quantization of the Hall conductance for interacting lattice fermions",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Hastings–Michalakis theorem that the Hall conductance of an interacting fermion system on a two-dimensional torus with a gapped, unique ground state is an integer multiple of e²/h up to errors vanishing faster than any power of the system size, and the related linear-response justification (Bachmann–De Roeck–Fraas).",
+    "formal": "For gapped lattice fermions on an $L\\times L$ torus with $U(1)$ charge, $\\big|\\sigma_{xy}-\\frac{e^2}{h}n\\big|\\le C_kL^{-k}$ for some $n\\in\\mathbb{Z}$ and all $k$."
+  },
+  "definitions": [
+    "Hall conductance via Kubo formula or adiabatic flux insertion."
+  ],
+  "assumptions": [
+    "Unique gapped ground state; finite-range interactions."
+  ],
+  "physical_interpretation": "Rigorous explanation of the integer quantum Hall effect in the presence of interactions, beyond the non-interacting (Chern number) theory.",
+  "references": [
+    {
+      "citation": "M. B. Hastings, S. Michalakis, Quantization of Hall conductance for interacting electrons on a torus, Commun. Math. Phys. 334 (2015) 433",
+      "arxiv": "0911.4706",
+      "role": "original",
+      "arxiv_title": "Quantization of Hall Conductance For Interacting Electrons Without Averaging Assumptions"
+    },
+    {
+      "citation": "S. Bachmann, W. De Roeck, M. Fraas, The adiabatic theorem and linear response theory for extended quantum systems, Commun. Math. Phys. 361 (2018) 997",
+      "arxiv": "1705.02838",
+      "role": "background",
+      "arxiv_title": "The adiabatic theorem and linear response theory for extended quantum systems"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (Hastings–Michalakis 2015; later simplifications by Bachmann, Bols, De Roeck, Fraas and by Kapustin–Sopenko). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "quasi-adiabatic continuation",
+    "Lieb–Robinson bounds",
+    "adiabatic theorem"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-091",
+    "OU-MP-081"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for topological quantization in interacting systems.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

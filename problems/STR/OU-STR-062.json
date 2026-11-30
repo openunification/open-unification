@@ -1,0 +1,95 @@
+{
+  "id": "OU-STR-062",
+  "title": "Rigorous flat-space limit of holographic CFT correlators to the bulk S-matrix",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Show that the flat-space S-matrix of the bulk theory can be extracted from the large-radius limit of boundary CFT correlators (e.g. via Mellin amplitudes or bulk-point limits), with precise conditions on the CFT data, and prove the resulting amplitudes satisfy unitarity, crossing and analyticity.",
+    "formal": "For a family of holographic CFTs with $L_{\\rm AdS}/\\ell_{\\rm Pl}\\to\\infty$, show that $\\lim_{R\\to\\infty}$ of suitably rescaled Mellin amplitudes $M(\\delta_{ij})$ with $\\delta_{ij}\\sim R^2s_{ij}$ exists and equals the bulk amplitude $\\mathcal{A}(s_{ij})$, including massive and non-perturbative states, with explicit control of the order of limits."
+  },
+  "definitions": [
+    "Mellin amplitude: representation of CFT correlators with poles at twists of exchanged operators.",
+    "Bulk-point limit: Lorentzian kinematics where boundary points are null separated from a common bulk point."
+  ],
+  "assumptions": [
+    "Holographic CFTs with large central charge and a large gap."
+  ],
+  "physical_interpretation": "Would make AdS/CFT a non-perturbative definition of flat-space scattering in the bulk.",
+  "references": [
+    {
+      "citation": "J. Penedones, Writing CFT correlation functions as AdS scattering amplitudes, JHEP 03 (2011) 025",
+      "arxiv": "1011.1485",
+      "role": "original",
+      "arxiv_title": "Writing CFT correlation functions as AdS scattering amplitudes"
+    },
+    {
+      "citation": "S. Komatsu, M. F. Paulos, B. C. van Rees, X. Zhao, Landau diagrams in AdS and S-matrices from conformal correlators, JHEP 11 (2020) 046",
+      "arxiv": "2007.13745",
+      "role": "partial-result",
+      "arxiv_title": "Landau diagrams in AdS and S-matrices from conformal correlators"
+    },
+    {
+      "citation": "J. Polchinski, S-matrices from AdS spacetime",
+      "arxiv": "hep-th/9901076",
+      "role": "original",
+      "arxiv_title": "S-Matrices from AdS Spacetime"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Formulas are established for massless and massive particles in perturbation theory; conditions for the non-perturbative limit and the order of limits remain under investigation (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mellin-amplitude flat-space limit formula (Penedones).",
+    "Phase-shift and massive-particle formulas (Paulos–Penedones–Toledo–van Rees–Vieira; Komatsu et al.)."
+  ],
+  "known_limitations": [
+    "Non-perturbative states (black holes) complicate the limit at high energies."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical derivation with expert review."
+  },
+  "tools": [
+    "Mellin amplitudes",
+    "conformal bootstrap",
+    "S-matrix theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-001",
+    "OU-STR-002",
+    "OU-STR-116"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Concrete well-posed problem connecting AdS/CFT to flat-space scattering."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "OU-FLU-020",
+  "title": "Uniqueness and selection for vortex-sheet initial data in 2D Euler",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Delort proved existence of weak solutions of 2D Euler for vortex-sheet data with a distinguished sign. Decide whether such solutions are unique, and, if not, whether physically meaningful selection criteria (vanishing viscosity, vortex-blob regularisation) pick a unique one.",
+    "formal": "For $\\omega_0\\in H^{-1}_{loc}$ a non-negative Radon measure with compact support, is the Delort weak solution unique? If not, do vanishing-viscosity limits converge to a unique solution?"
+  },
+  "definitions": [
+    "Vortex sheet: vorticity concentrated on a curve, representing a velocity discontinuity."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Vortex sheets idealise shear layers, whose Kelvin–Helmholtz roll-up is a basic route to mixing.",
+  "references": [
+    {
+      "citation": "A. J. Majda, A. L. Bertozzi, Vorticity and Incompressible Flow (Cambridge University Press, 2002)",
+      "doi": "10.1017/CBO9780511613203",
+      "role": "background"
+    },
+    {
+      "citation": "C. De Lellis, L. Székelyhidi Jr., The Euler equations as a differential inclusion, Ann. of Math. (2009)",
+      "arxiv": "math/0702079",
+      "role": "partial-result",
+      "arxiv_title": "The Euler equations as a differential inclusion"
+    },
+    {
+      "citation": "C. Bardos, E. S. Titi, Mathematics and turbulence: where do we stand?, J. Turbul. (2013)",
+      "arxiv": "1301.0273",
+      "role": "review",
+      "arxiv_title": "Mathematics and Turbulence: where do we stand?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Convex integration produces non-unique weak solutions with vortex-sheet data in some settings (Székelyhidi), but uniqueness of Delort-class solutions is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Existence of Delort solutions with distinguished sign.",
+    "Moore's singularity of the Birkhoff–Rott equation."
+  ],
+  "known_limitations": [
+    "Birkhoff–Rott equation is ill-posed; analytic data form a singularity in finite time."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "measure-valued solutions",
+    "convex integration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-019"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical fluid PDE.",
+  "points": {
+    "value": 600,
+    "rationale": "Long-standing problem with direct physical meaning (shear layers)."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

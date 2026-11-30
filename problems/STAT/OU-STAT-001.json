@@ -1,0 +1,103 @@
+{
+  "id": "OU-STAT-001",
+  "title": "Exact solution of the three-dimensional Ising model",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Find a closed-form expression (or an exactly computable characterization) for the free energy per site of the nearest-neighbour Ising model on the simple cubic lattice, or for its critical temperature and critical exponents, analogous to Onsager's solution of the square-lattice model. Alternatively, establish a precise sense in which no such solution exists.",
+    "formal": "For $H(\\sigma)=-J\\sum_{\\langle ij\\rangle\\subset\\mathbb{Z}^3}\\sigma_i\\sigma_j$, $\\sigma_i\\in\\{\\pm1\\}$, determine $f(\\beta)=-\\lim_{L\\to\\infty}\\frac{1}{\\beta L^3}\\log\\sum_{\\sigma}e^{-\\beta H(\\sigma)}$ in closed form, or determine $\\beta_c$ and the exponents $\\nu,\\eta$ exactly (e.g. prove or refute that they are algebraic or rational)."
+  },
+  "definitions": [
+    "Critical exponents: power-law exponents describing the singular behaviour of thermodynamic quantities near the critical temperature, e.g. ξ ~ |T − T_c|^(−ν).",
+    "Onsager solution: exact free energy of the zero-field square-lattice Ising model (1944)."
+  ],
+  "assumptions": [
+    "Zero external field, ferromagnetic nearest-neighbour coupling on Z^3."
+  ],
+  "physical_interpretation": "The 3D Ising universality class describes uniaxial magnets, the liquid–gas critical point and binary mixtures. An exact solution would give the exponents measured in those systems from first principles rather than from numerics or approximate field theory.",
+  "references": [
+    {
+      "citation": "L. Onsager, Crystal statistics. I. A two-dimensional model with an order-disorder transition, Phys. Rev. 65 (1944) 117",
+      "doi": "10.1103/PhysRev.65.117",
+      "role": "background"
+    },
+    {
+      "citation": "A. Pelissetto and E. Vicari, Critical phenomena and renormalization-group theory, Phys. Rept. 368 (2002) 549",
+      "arxiv": "cond-mat/0012164",
+      "arxiv_title": "Critical Phenomena and Renormalization-Group Theory",
+      "role": "review"
+    },
+    {
+      "citation": "D. Poland, S. Rychkov and A. Vichi, The conformal bootstrap: theory, numerical techniques, and applications, Rev. Mod. Phys. 91 (2019) 015002",
+      "arxiv": "1805.04405",
+      "arxiv_title": "The Conformal Bootstrap: Theory, Numerical Techniques, and Applications",
+      "role": "status"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. No exact solution is known; exponents are known to high precision numerically (conformal bootstrap: ν ≈ 0.62999, η ≈ 0.03630) but not in closed form. It is widely suspected that no elementary closed form exists, but this has not been made precise."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact solution in two dimensions (Onsager; Yang for the spontaneous magnetization).",
+    "High-precision bootstrap and Monte Carlo determinations of the 3D exponents.",
+    "Results showing that computing partition functions of general non-planar Ising spin glasses is computationally hard (Istrail 2000), which suggests but does not prove that no planar-style solution exists for the uniform cubic lattice."
+  ],
+  "known_limitations": [
+    "Hardness results apply to general (disordered, non-planar) instances, not to the translation-invariant cubic lattice.",
+    "Transfer-matrix and Pfaffian methods that solve the planar case do not extend to three dimensions."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "transfer matrices",
+    "Yang–Baxter integrability",
+    "conformal bootstrap",
+    "computational complexity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-002",
+    "OU-QFT-004",
+    "OU-QFT-028",
+    "OU-STAT-006"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: the 3D Ising fixed point is the simplest interacting conformal field theory in three dimensions; an exact solution would sharpen understanding of non-perturbative QFT, but has no direct bearing on fundamental interactions.",
+  "points": {
+    "value": 6000,
+    "rationale": "Field-defining classic problem of statistical mechanics, below Millennium level."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "OU-STAT-070",
+  "title": "Derivation of Fourier's law of heat conduction from Hamiltonian microscopic dynamics",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove, for some deterministic Hamiltonian lattice or particle system in three dimensions with realistic (anharmonic, momentum-conserving or pinned) interactions coupled to heat baths at different temperatures, that the stationary heat current is proportional to the temperature gradient with a finite, positive thermal conductivity, i.e. that Fourier's law holds with normal (size-independent) conductivity.",
+    "formal": "For an anharmonic crystal on $\\{1,\\dots,N\\}\\times\\mathbb{T}^{2}_M$ with Hamiltonian $H=\\sum_x\\big(\\frac{p_x^2}{2}+U(q_x)\\big)+\\sum_{x\\sim y}V(q_x-q_y)$ and Langevin baths at temperatures $T_L,T_R$ on the ends, show that the stationary energy current satisfies $\\lim_{N\\to\\infty}N\\,J_N=\\int_{T_R}^{T_L}\\kappa(T)\\,dT$ with $0<\\kappa(T)<\\infty$, and that the local temperature profile solves $\\partial_x(\\kappa(T)\\partial_xT)=0$."
+  },
+  "definitions": [
+    "Thermal conductivity κ: ratio of heat current density to (minus) temperature gradient.",
+    "Pinning potential U: on-site potential breaking momentum conservation."
+  ],
+  "assumptions": [
+    "Classical mechanics, smooth anharmonic potentials, stochastic baths at the boundaries only."
+  ],
+  "physical_interpretation": "Fourier's law is one of the oldest macroscopic transport laws; its derivation from first principles is a central problem of nonequilibrium statistical mechanics.",
+  "references": [
+    {
+      "citation": "F. Bonetto, J. L. Lebowitz and L. Rey-Bellet, Fourier's law: a challenge to theorists, in Mathematical Physics 2000 (Imperial College Press, 2000) 128",
+      "arxiv": "math-ph/0002052",
+      "arxiv_title": "Fourier's Law: a Challenge for Theorists",
+      "role": "problem-list"
+    },
+    {
+      "citation": "S. Lepri, R. Livi and A. Politi, Thermal conduction in classical low-dimensional lattices, Phys. Rept. 377 (2003) 1",
+      "arxiv": "cond-mat/0112193",
+      "arxiv_title": "Thermal conduction in classical low-dimensional lattices",
+      "role": "review"
+    },
+    {
+      "citation": "A. Dhar, Heat transport in low-dimensional systems, Adv. Phys. 57 (2008) 457",
+      "arxiv": "0808.3256",
+      "arxiv_title": "Heat Transport in low-dimensional systems",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Proven for harmonic systems with stochastic perturbations (self-consistent reservoirs, energy- or momentum-conserving noise) and in weak-coupling/kinetic limits; no proof for purely deterministic anharmonic dynamics."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Fourier's law for harmonic crystals with self-consistent reservoirs.",
+    "Kinetic (phonon Boltzmann) limits for weakly anharmonic crystals.",
+    "Existence and uniqueness of NESS for anharmonic chains with baths (Eckmann–Pillet–Rey-Bellet and others)."
+  ],
+  "known_limitations": [
+    "Low-dimensional momentum-conserving systems show anomalous (divergent) conductivity, so dimension and conservation laws matter."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hydrodynamic limits",
+    "kinetic theory",
+    "Green–Kubo formula",
+    "hypocoercivity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-071",
+    "OU-STAT-072",
+    "OU-FLU-102",
+    "OU-STAT-063"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: part of deriving macroscopic irreversible laws from reversible microscopic dynamics; no bearing on fundamental interactions.",
+  "points": {
+    "value": 5000,
+    "rationale": "Classic field-defining open problem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

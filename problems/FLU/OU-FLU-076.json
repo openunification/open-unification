@@ -1,0 +1,72 @@
+{
+  "id": "OU-FLU-076",
+  "title": "Benchmark: derive the Zakharov–Filonenko spectrum for deep-water gravity waves",
+  "category": "FLU",
+  "classification": "E",
+  "statement": {
+    "informal": "Using the homogeneity of the four-wave interaction coefficient and the Zakharov conformal transformation, derive the direct-cascade KZ spectrum $n_k\\propto k^{-4}$ (surface elevation spectrum $E(\\omega)\\propto\\omega^{-4}$) and the inverse-cascade spectrum $n_k\\propto k^{-23/6}$ for deep-water gravity waves.",
+    "formal": "With $\\omega=\\sqrt{gk}$, interaction coefficient homogeneous of degree $\\beta=3$, $d=2$: show the energy-flux solution $n_k\\propto k^{-(2\\beta/3+d)}=k^{-4}$ and the wave-action-flux solution $n_k\\propto k^{-(2\\beta/3+d-\\alpha/3)}=k^{-23/6}$ with $\\alpha=1/2$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The $\\omega^{-4}$ spectrum is observed in ocean wave data at intermediate frequencies.",
+  "references": [
+    {
+      "citation": "S. Nazarenko, Wave Turbulence, Lecture Notes in Physics 825 (Springer, 2011)",
+      "doi": "10.1007/978-3-642-15942-8",
+      "role": "background"
+    },
+    {
+      "citation": "A. C. Newell, B. Rumpf, Wave turbulence, Annu. Rev. Fluid Mech. 43 (2011) 59–78",
+      "doi": "10.1146/annurev-fluid-122109-160807",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Zakharov–Filonenko 1966; Zakharov–Zaslavskii)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy derivation of the exponents from homogeneity degrees, printing OU-CHECK PASS lines."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-075"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 15,
+    "rationale": "Symbolic/dimensional benchmark of a classical result."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

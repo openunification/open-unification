@@ -1,0 +1,106 @@
+{
+  "id": "OU-QG-105",
+  "title": "Origin of the four-loop divergence of N = 4 supergravity and its relation to the U(1) duality anomaly",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Pure N = 4 supergravity in four dimensions is finite at three loops despite an apparently allowed counterterm, but diverges at four loops. The theory also has an anomalous U(1) duality symmetry. Determine whether the four-loop divergence is a consequence of the anomaly (so that an anomaly-cancelling modification would be finite), and more generally what symmetry or structure explains the observed pattern of cancellations.",
+    "formal": "Show (or refute) that the four-loop ultraviolet divergence of four-point amplitudes in pure $\\mathcal N=4$ supergravity is removed when the $U(1)$ duality anomaly is cancelled by a finite local counterterm, and identify the mechanism behind three-loop finiteness in terms of a symmetry or non-renormalization theorem."
+  },
+  "definitions": [
+    "Duality (Cremmer–Julia type) symmetry of extended supergravity; anomaly in its $U(1)$ factor."
+  ],
+  "assumptions": [
+    "Dimensional regularization or another stated scheme."
+  ],
+  "physical_interpretation": "Clarifies whether extended supergravities can be perturbatively finite and what symmetries control gravitational UV behaviour.",
+  "references": [
+    {
+      "citation": "Z. Bern, S. Davies, T. Dennen, A. V. Smirnov, V. A. Smirnov, Ultraviolet properties of N=4 supergravity at four loops, Phys. Rev. Lett. 111 (2013) 231302",
+      "arxiv": "1309.2498",
+      "role": "original",
+      "arxiv_title": "The Ultraviolet Properties of N=4 Supergravity at Four Loops"
+    },
+    {
+      "citation": "J. J. M. Carrasco, R. Kallosh, R. Roiban, A. A. Tseytlin, On the U(1) duality anomaly and the S-matrix of N=4 supergravity, JHEP 07 (2013) 029",
+      "arxiv": "1303.6219",
+      "role": "partial-result",
+      "arxiv_title": "On the U(1) duality anomaly and the S-matrix of N=4 supergravity"
+    },
+    {
+      "citation": "Z. Bern, J. Parra-Martinez, R. Roiban, Cancelling the U(1) anomaly in the S-matrix of N=4 supergravity, Phys. Rev. Lett. 121 (2018) 101604",
+      "arxiv": "1712.03928",
+      "role": "partial-result",
+      "arxiv_title": "Cancelling the U(1) Anomaly in the S-matrix of N=4 Supergravity"
+    },
+    {
+      "citation": "Z. Bern, S. Davies, T. Dennen, Y.-t. Huang, Absence of three-loop four-point divergences in N=4 supergravity, Phys. Rev. Lett. 108 (2012) 201301",
+      "arxiv": "1202.3423",
+      "role": "original",
+      "arxiv_title": "Absence of Three-Loop Four-Point Divergences in N=4 Supergravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Evidence links the divergence to anomalous amplitudes; a complete demonstration at four loops is not known to the curator. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Explicit three-loop finiteness and four-loop divergence.",
+    "Finite counterterm cancelling anomalous one-loop amplitudes."
+  ],
+  "known_limitations": [
+    "Four-loop computations are very demanding."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit loop computations with reproducible code, subject to expert review."
+  },
+  "tools": [
+    "generalized unitarity",
+    "double copy",
+    "integration-by-parts reduction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-003",
+    "OU-QG-106",
+    "OU-QG-030"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Concerns the UV behaviour of extended supergravity, a candidate ingredient of unified theories; finiteness would not by itself yield unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem of perturbative supergravity with explicit results to explain."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

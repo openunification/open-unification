@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-017",
+  "title": "Speculative: are reconnection-driven energy releases a self-organized critical avalanche system?",
+  "category": "PLAS",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative question, not an established conjecture: whether the power-law statistics of flare energies and of reconnection events in driven, braided magnetic fields can be derived from a self-organized-criticality (avalanche) mechanism with universal exponents, rather than from turbulent or plasmoid statistics.",
+    "formal": null
+  },
+  "definitions": [
+    "Self-organized criticality: dynamics that drive a system to a critical state with scale-free avalanches."
+  ],
+  "assumptions": [
+    "Slowly driven magnetic system with threshold-triggered reconnection."
+  ],
+  "physical_interpretation": "Would connect flare statistics to a universality class; currently a modelling hypothesis.",
+  "references": [
+    {
+      "citation": "E. T. Lu, R. J. Hamilton, Avalanches and the distribution of solar flares, Astrophys. J. Lett. 380, L89 (1991)",
+      "doi": "10.1086/186180",
+      "role": "original"
+    },
+    {
+      "citation": "D. I. Pontin, G. Hornig, The Parker problem: existence of smooth force-free fields and coronal heating, Living Rev. Sol. Phys. 17, 5 (2020)",
+      "doi": "10.1007/s41116-020-00026-5",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative. Cellular-automaton models reproduce observed flare distributions, but a derivation from MHD is lacking and alternative explanations exist. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lu–Hamilton cellular-automaton model."
+  ],
+  "known_limitations": [
+    "Not derived from MHD; universality not established.",
+    "No precise formal statement; formal is null because the question is not yet well posed."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written analysis subject to expert review; must clearly separate established results from speculation."
+  },
+  "tools": [
+    "cellular automata",
+    "MHD simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-012",
+    "OU-PLAS-003"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: speculative statistical question in classical plasmas; no bearing on unification.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F: speculative."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

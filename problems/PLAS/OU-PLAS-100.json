@@ -1,0 +1,82 @@
+{
+  "id": "OU-PLAS-100",
+  "title": "Compute kinematic dynamo thresholds for the Roberts and ABC flows",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute, with reproducible spectral eigenvalue codes, the kinematic dynamo growth rates as a function of magnetic Reynolds number for the G. O. Roberts flow and the 1:1:1 ABC flow, reproducing the known dynamo windows and providing evidence on fast-dynamo behaviour at large Rm.",
+    "formal": "Solve the eigenproblem $\\gamma b=\\nabla\\times(u\\times b)+{\\rm Rm}^{-1}\\Delta b$ on $\\mathbb T^3$ for $u_{ABC}=(\\sin z+\\cos y,\\sin x+\\cos z,\\sin y+\\cos x)$ and the Roberts flow; report $\\gamma({\\rm Rm})$ up to ${\\rm Rm}\\sim10^4$ with resolution studies."
+  },
+  "definitions": [
+    "ABC flow: Arnold–Beltrami–Childress flow, Beltrami and Lagrangian-chaotic."
+  ],
+  "assumptions": [
+    "Periodic box; steady flows."
+  ],
+  "physical_interpretation": "Standard testbeds for kinematic and fast dynamo theory.",
+  "references": [
+    {
+      "citation": "G. O. Roberts, Dynamo action of fluid motions with two-dimensional periodicity, Phil. Trans. R. Soc. Lond. A 271, 411 (1972)",
+      "doi": "10.1098/rsta.1972.0015",
+      "role": "original"
+    },
+    {
+      "citation": "S. Childress, A. D. Gilbert, Stretch, Twist, Fold: The Fast Dynamo, Lecture Notes in Physics Monographs 37, Springer (1995)",
+      "doi": "10.1007/978-3-540-44778-8",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Known results from the literature; open reproducible computation with documented convergence is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Published dynamo windows for ABC flow."
+  ],
+  "known_limitations": [
+    "Numerical evidence does not prove fast dynamo action."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "spectral eigenvalue solvers (Arnoldi)",
+    "Python / JAX"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-094",
+    "OU-PLAS-095"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: computational dynamo theory; no bearing on unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

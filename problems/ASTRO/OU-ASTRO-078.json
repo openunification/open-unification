@@ -1,0 +1,86 @@
+{
+  "id": "OU-ASTRO-078",
+  "title": "Formalize apparent superluminal motion and relativistic Doppler boosting",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally derive that a source moving with speed $\\beta c$ at angle $\\theta$ to the line of sight has apparent transverse speed $\\beta_{\\rm app} = \\frac{\\beta\\sin\\theta}{1-\\beta\\cos\\theta}$, that its maximum over $\\theta$ is $\\gamma\\beta$ attained at $\\cos\\theta = \\beta$, and that the Doppler factor is $\\delta = [\\gamma(1-\\beta\\cos\\theta)]^{-1}$.",
+    "formal": "For $0<\\beta<1$, $\\gamma = (1-\\beta^2)^{-1/2}$, define $f(\\theta) = \\frac{\\beta\\sin\\theta}{1-\\beta\\cos\\theta}$ on $[0,\\pi]$; prove $\\max_\\theta f(\\theta) = \\gamma\\beta$, attained uniquely at $\\theta_* = \\arccos\\beta$, and that $f(\\theta)>1$ for some $\\theta$ iff $\\beta>1/\\sqrt2$."
+  },
+  "definitions": [
+    "Apparent speed: projected displacement divided by observed time interval."
+  ],
+  "assumptions": [
+    "Special relativity; straight-line motion; light-travel-time effects."
+  ],
+  "physical_interpretation": "Explains observed superluminal motion in AGN and GRB jets and gives lower limits on Lorentz factors.",
+  "references": [
+    {
+      "citation": "R. Blandford, D. Meier, A. Readhead, Relativistic jets from active galactic nuclei, Ann. Rev. Astron. Astrophys. 57 (2019) 467",
+      "arxiv": "1812.06025",
+      "role": "review",
+      "arxiv_title": "Relativistic Jets in Active Galactic Nuclei"
+    },
+    {
+      "citation": "K. P. Mooley et al., Superluminal motion of a relativistic jet in the neutron-star merger GW170817, Nature 561 (2018) 355",
+      "arxiv": "1806.09693",
+      "role": "background",
+      "arxiv_title": "Superluminal motion of a relativistic jet in the neutron star merger GW170817"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Rees 1966); standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary calculus."
+  ],
+  "known_limitations": [
+    "None significant."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real.sin, Real.cos, Real.arccos)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-070",
+    "OU-ASTRO-075"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: special-relativistic kinematics in astrophysics.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary formalization; good Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "OU-QG-084",
+  "title": "Strong coupling of the extra scalar graviton mode in Hořava–Lifshitz gravity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Hořava–Lifshitz gravity breaks four-dimensional diffeomorphism invariance to foliation-preserving diffeomorphisms, introducing an additional scalar graviton mode. In several versions this mode becomes strongly coupled at a low scale or as the parameter λ approaches its general-relativity value 1. Determine whether the healthy (non-projectable) extension avoids strong coupling below the scale where anisotropic scaling sets in, for parameter values consistent with observations, and whether the projectable version has a consistent IR limit.",
+    "formal": "For the extended action $S=\\frac{M_P^2}{2}\\int dt\\,d^3x\\,N\\sqrt\\gamma\\,(K_{ij}K^{ij}-\\lambda K^2+\\xi R+\\alpha\\,a_ia^i+\\dots)$ with $a_i=\\partial_i\\ln N$ and higher-derivative terms suppressed by $M_*$, compute the strong-coupling scale $\\Lambda_{\\rm sc}(\\lambda,\\alpha,\\xi)$ of the scalar mode and determine whether $M_*<\\Lambda_{\\rm sc}$ is compatible with current bounds on $\\lambda-1$, $\\alpha$, and Lorentz violation."
+  },
+  "definitions": [
+    "Projectable: lapse depends on time only; non-projectable (healthy) extension: includes $a_i$ terms."
+  ],
+  "assumptions": [
+    "Perturbation theory around flat space."
+  ],
+  "physical_interpretation": "Strong coupling would undermine the claimed power-counting renormalizability at the scales where it is needed.",
+  "references": [
+    {
+      "citation": "P. Hořava, Quantum gravity at a Lifshitz point, Phys. Rev. D 79 (2009) 084008",
+      "arxiv": "0901.3775",
+      "role": "original",
+      "arxiv_title": "Quantum Gravity at a Lifshitz Point"
+    },
+    {
+      "citation": "C. Charmousis, G. Niz, A. Padilla, P. M. Saffin, Strong coupling in Horava gravity, JHEP 08 (2009) 070",
+      "arxiv": "0905.2579",
+      "role": "original",
+      "arxiv_title": "Strong coupling in Horava gravity"
+    },
+    {
+      "citation": "D. Blas, O. Pujolàs, S. Sibiryakov, Models of non-relativistic quantum gravity: the good, the bad and the healthy, JHEP 04 (2011) 018",
+      "arxiv": "1007.3503",
+      "role": "partial-result",
+      "arxiv_title": "Models of non-relativistic quantum gravity: the good, the bad and the healthy"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the healthy extension avoids strong coupling for suitable parameters, but phenomenological bounds then require a low $M_*$ with tension against other constraints. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Identification of strong coupling in the original theory.",
+    "Healthy extension with modified scalar sector."
+  ],
+  "known_limitations": [
+    "Constraints from GW170817 restrict parameter space."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit perturbative computation with symbolic checks, and review."
+  },
+  "tools": [
+    "perturbation theory",
+    "xAct"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-022",
+    "OU-QG-085",
+    "OU-XT-014"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Viability of a Lorentz-violating UV completion of gravity; indirect bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise, well-known subproblem of Hořava–Lifshitz gravity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

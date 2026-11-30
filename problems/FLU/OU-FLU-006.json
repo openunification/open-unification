@@ -1,0 +1,91 @@
+{
+  "id": "OU-FLU-006",
+  "title": "Reproduce and stress-test Hou's numerical evidence for potential singularity of 3D Navier–Stokes",
+  "category": "FLU",
+  "classification": "D",
+  "statement": {
+    "informal": "Independently reproduce, with a different discretisation and adaptive mesh, the axisymmetric Navier–Stokes computations in which Hou reported nearly self-similar growth of vorticity, and quantify whether the growth persists or saturates under refinement.",
+    "formal": "For the axisymmetric NS data of Hou (2021), compute $\\|\\omega(t)\\|_{L^\\infty}$ and the scaling exponents of the core size and amplitude as functions of $t$ and resolution, with convergence tests, and test consistency with $\\|\\omega\\|_{L^\\infty}\\sim(T-t)^{-1}$."
+  },
+  "definitions": [
+    "Nearly self-similar growth: amplitude and length scale following power laws in $T-t$."
+  ],
+  "assumptions": [
+    "Axisymmetric geometry with the viscosity choices used in the original study."
+  ],
+  "physical_interpretation": "A credible numerical candidate for NS blow-up would focus rigorous efforts; a refuted one is equally informative.",
+  "references": [
+    {
+      "citation": "T. Y. Hou, The potentially singular behavior of the 3D Navier–Stokes equations, Found. Comput. Math. (2022)",
+      "arxiv": "2107.06509",
+      "role": "original",
+      "arxiv_title": "The potentially singular behavior of the 3D Navier-Stokes equations"
+    },
+    {
+      "citation": "T. Y. Hou, Potential singularity of the 3D Euler equations in the interior domain, Found. Comput. Math. (2022)",
+      "arxiv": "2107.05870",
+      "role": "background",
+      "arxiv_title": "Potential singularity of the 3D Euler equations in the interior domain"
+    },
+    {
+      "citation": "C. Bardos, E. S. Titi, Mathematics and turbulence: where do we stand?, J. Turbul. (2013)",
+      "arxiv": "1301.0273",
+      "role": "review",
+      "arxiv_title": "Mathematics and Turbulence: where do we stand?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Reported in the literature; independent reproduction with error analysis is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Original adaptive-mesh computations by Hou."
+  ],
+  "known_limitations": [
+    "Finite resolution; numerical evidence is never a proof."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "adaptive mesh refinement",
+    "spectral methods",
+    "high-performance computing"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-003",
+    "OU-FLU-001"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: numerical study of a classical PDE.",
+  "points": {
+    "value": 200,
+    "rationale": "High-value reproducibility target for a claimed candidate blow-up scenario."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "OU-ASTRO-058",
+  "title": "The cusp–core problem and the diversity of dwarf-galaxy rotation curves",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain why many dwarf and low-surface-brightness galaxies have inner rotation curves that rise more slowly than predicted for the cuspy ($\\rho\\propto r^{-1}$) dark-matter halos of collisionless cold-dark-matter simulations, and why galaxies of similar maximum circular velocity show a wide diversity of inner rotation-curve shapes; determine whether baryonic feedback, observational systematics, or a change in dark-matter physics is responsible.",
+    "formal": "For galaxies with $V_{\\max}\\in[50,250]$ km/s, reproduce the observed distribution of $V_{\\rm c}(2\\,{\\rm kpc})/V_{\\max}$ and inner logarithmic slopes $\\gamma = d\\ln\\rho/d\\ln r$ at $r\\lesssim 1$ kpc, given that dark-matter-only $\\Lambda$CDM predicts NFW-like profiles $\\rho = \\frac{\\rho_s}{(r/r_s)(1+r/r_s)^2}$ with a tight concentration–mass relation, within a model of baryonic processes that is also consistent with other galaxy properties."
+  },
+  "definitions": [
+    "Cusp: inner density slope $\\gamma\\approx-1$; core: $\\gamma\\approx0$.",
+    "Diversity problem: the large scatter in inner circular velocity at fixed $V_{\\max}$."
+  ],
+  "assumptions": [
+    "Cold, collisionless dark matter in $\\Lambda$CDM as the reference model."
+  ],
+  "physical_interpretation": "Rotation curves of dwarf galaxies are among the most direct probes of dark matter on small scales; resolving the tension tests either feedback physics or dark-matter properties.",
+  "references": [
+    {
+      "citation": "J. S. Bullock and M. Boylan-Kolchin, Small-scale challenges to the ΛCDM paradigm, Ann. Rev. Astron. Astrophys. 55 (2017) 343",
+      "arxiv": "1707.04256",
+      "role": "review",
+      "arxiv_title": "Small-Scale Challenges to the $Λ$CDM Paradigm"
+    },
+    {
+      "citation": "J. F. Navarro, C. S. Frenk, S. D. M. White, A universal density profile from hierarchical clustering, Astrophys. J. 490 (1997) 493",
+      "arxiv": "astro-ph/9611107",
+      "role": "original",
+      "arxiv_title": "A Universal Density Profile from Hierarchical Clustering"
+    },
+    {
+      "citation": "A. Pontzen and F. Governato, How supernova feedback turns dark matter cusps into cores, Mon. Not. R. Astron. Soc. 421 (2012) 3464",
+      "arxiv": "1106.0499",
+      "role": "partial-result",
+      "arxiv_title": "How supernova feedback turns dark matter cusps into cores"
+    },
+    {
+      "citation": "K. A. Oman et al., The unexpected diversity of dwarf galaxy rotation curves, Mon. Not. R. Astron. Soc. 452 (2015) 3650",
+      "arxiv": "1504.01437",
+      "role": "original",
+      "arxiv_title": "The unexpected diversity of dwarf galaxy rotation curves"
+    },
+    {
+      "citation": "L. V. Sales, A. Wetzel, A. Fattahi, Baryonic solutions and challenges for cosmological models of dwarf galaxies, Nature Astron. 6 (2022) 897",
+      "arxiv": "2206.05295",
+      "role": "review",
+      "arxiv_title": "Baryonic solutions and challenges for cosmological models of dwarf galaxies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Feedback-driven core formation works in some simulations and not others; non-circular motions and pressure support complicate observations; the diversity problem is not fully reproduced. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Repeated supernova-driven outflows can flatten cusps in simulations.",
+    "Self-interacting dark matter can produce diverse cores."
+  ],
+  "known_limitations": [
+    "Inferred profiles depend on modelling of non-circular motions and inclinations.",
+    "Simulation outcomes depend on subgrid feedback choices."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hydrodynamic cosmological simulations",
+    "rotation-curve modelling",
+    "dynamical modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-059",
+    "OU-ASTRO-060",
+    "OU-ASTRO-061",
+    "OU-ASTRO-064",
+    "OU-ASTRO-066"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: small-scale structure tests the collisionless cold dark matter hypothesis and, with less consensus, modified-gravity alternatives; the particle identity of dark matter belongs to PHEN. Most proposed resolutions involve baryonic astrophysics rather than new fundamental physics.",
+  "points": {
+    "value": 3000,
+    "rationale": "Long-standing major open problem of galaxy-scale astrophysics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "OU-GR-105",
+  "title": "Renormalized stress tensor of quantum fields near the chronology horizon of Misner space",
+  "category": "GR",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute, using the method of images, the renormalized expectation value of the stress-energy tensor of a conformally coupled massless scalar field in Misner space (Minkowski space identified under a boost), for the state induced from the Minkowski vacuum and for alternative states (e.g. with automorphic boundary conditions), and characterize its divergence at the chronology horizon, reproducing known results and the existence of states with vanishing stress tensor.",
+    "formal": "With Misner identification $(t,x)\\sim(t\\cosh nb+x\\sinh nb,\\ t\\sinh nb+x\\cosh nb)$, compute $\\langle T_{ab}\\rangle=\\sum_{n\\ne0}\\lim_{x'\\to x}\\mathcal{D}_{ab}G_0(x,\\Lambda^nx')$ for the Minkowski Wightman function $G_0$; show $\\langle T_{ab}\\rangle\\sim F(b)\\,\\tau^{-4}\\times$(fixed tensor) as the Misner time $\\tau\\to0$, compute $F(b)$ explicitly, and identify values of $b$ or boundary conditions for which $F$ vanishes."
+  },
+  "definitions": [
+    "Misner space: the quotient of a region of Minkowski space by a discrete boost group, which develops closed timelike curves beyond a chronology horizon."
+  ],
+  "assumptions": [
+    "Free conformally coupled massless scalar field; image-sum states."
+  ],
+  "physical_interpretation": "Misner space is the simplest model in which chronology protection by quantum back-reaction can be tested explicitly.",
+  "references": [
+    {
+      "citation": "M. Visser, The quantum physics of chronology protection (2002)",
+      "arxiv": "gr-qc/0204022",
+      "role": "review",
+      "arxiv_title": "The quantum physics of chronology protection"
+    },
+    {
+      "citation": "B. S. Kay, M. J. Radzikowski, R. M. Wald, Quantum field theory on spacetimes with a compactly generated Cauchy horizon, Commun. Math. Phys. 183 (1997) 533",
+      "arxiv": "gr-qc/9603012",
+      "role": "background",
+      "arxiv_title": "Quantum Field Theory on Spacetimes with a Compactly Generated Cauchy Horizon"
+    },
+    {
+      "citation": "S. W. Hawking, Chronology protection conjecture, Phys. Rev. D 46 (1992) 603",
+      "doi": "10.1103/PhysRevD.46.603",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Known results (Hiscock–Konkowski, Kim–Thorne, Li–Gott and others) exist; the objective is a reproducible symbolic/numerical derivation with explicit conventions."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Divergence of the image-sum stress tensor at the chronology horizon for the Minkowski-induced state, and special states with vanishing stress tensor (Li–Gott)."
+  ],
+  "known_limitations": [
+    "Kay–Radzikowski–Wald implies the two-point function cannot be Hadamard on the horizon generators, so finite results at special parameters do not contradict the general theorem."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open code and data, convergence or error analysis, comparison with published values, and independent reproducibility; numerical evidence is never a proof."
+  },
+  "tools": [
+    "SymPy",
+    "method of images",
+    "point-splitting renormalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-102",
+    "OU-QFT-027"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Provides concrete semiclassical data on chronology protection; indirect relevance to the causal consistency of quantum gravity.",
+  "points": {
+    "value": 90,
+    "rationale": "Moderate symbolic-numerical reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

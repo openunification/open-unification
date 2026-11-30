@@ -1,0 +1,100 @@
+{
+  "id": "OU-COSMO-057",
+  "title": "Distinguishing vacuum from sourced primordial gravitational waves: tensor consistency relation and chirality",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Single-field slow-roll inflation predicts the tensor consistency relation $n_t=-r/8$, a nearly scale-invariant, unpolarized and nearly Gaussian tensor background. Gauge fields or axions during inflation can source additional, possibly chiral, blue-tilted and non-Gaussian tensors that may dominate the vacuum contribution. Determine the observable criteria and their achievable precision for deciding whether a detected B-mode or interferometer signal is vacuum or sourced, and develop consistent models in which sourced tensors dominate without overproducing scalar perturbations.",
+    "formal": "Within models with $\\frac{\\phi}{4f}F\\tilde F$ or SU(2) gauge fields, compute $\\mathcal P_T^{L,R}(k)$, $n_t$, and tensor bispectrum, subject to backreaction and perturbativity constraints. Determine whether $|n_t+r/8|$, the chirality $\\Delta\\chi=(\\mathcal P^R-\\mathcal P^L)/\\mathcal P$ and $f_{\\rm NL}^{hhh}$ can be measured with significance above cosmic variance and foregrounds by CMB-S4/LiteBIRD-class experiments combined with interferometers."
+  },
+  "definitions": [
+    "Chirality: imbalance between left- and right-handed tensor modes; produces TB and EB CMB correlations."
+  ],
+  "assumptions": [
+    "Inflationary origin of tensors."
+  ],
+  "physical_interpretation": "Tells us whether a tensor detection measures the inflationary energy scale directly.",
+  "references": [
+    {
+      "citation": "L. Sorbo, Parity violation in the cosmic microwave background from a pseudoscalar inflaton, JCAP 06 (2011) 003",
+      "arxiv": "1101.1525",
+      "role": "original",
+      "arxiv_title": "Parity violation in the Cosmic Microwave Background from a pseudoscalar inflaton"
+    },
+    {
+      "citation": "R. Namba, M. Peloso, M. Shiraishi, L. Sorbo, C. Unal, Scale-dependent gravitational waves from a rolling axion, JCAP 01 (2016) 041",
+      "arxiv": "1509.07521",
+      "role": "partial-result",
+      "arxiv_title": "Scale-dependent gravitational waves from a rolling axion"
+    },
+    {
+      "citation": "CMB-S4 Collaboration, CMB-S4 science book, first edition (2016)",
+      "arxiv": "1610.02743",
+      "role": "background",
+      "arxiv_title": "CMB-S4 Science Book, First Edition"
+    },
+    {
+      "citation": "LiteBIRD Collaboration, Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey, PTEP 2023 (2023) 042F01",
+      "arxiv": "2202.02773",
+      "role": "background",
+      "arxiv_title": "Probing Cosmic Inflation with the LiteBIRD Cosmic Microwave Background Polarization Survey"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Models of sourced tensors exist, but they are constrained by backreaction and scalar non-Gaussianity. Testing the consistency relation requires $r\\gtrsim10^{-2}$ and a long lever arm in scale. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Sourced chiral GWs in axion–gauge field models."
+  ],
+  "known_limitations": [
+    "Measuring $n_t$ precisely is very hard for small $r$."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Model computations with numerical evolution and forecast analysis."
+  },
+  "tools": [
+    "in-in formalism",
+    "Fisher forecasts",
+    "lattice simulations of axion–gauge dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-056",
+    "OU-COSMO-081",
+    "OU-COSMO-065"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: clarifies what tensor observations reveal about physics near the inflationary scale.",
+  "points": {
+    "value": 400,
+    "rationale": "Defined subproblem with observational target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

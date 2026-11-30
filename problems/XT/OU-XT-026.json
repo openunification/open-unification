@@ -1,0 +1,90 @@
+{
+  "id": "OU-XT-026",
+  "title": "Numerical Hawking spectrum with quartic dispersion: reproduce Corley–Jacobson",
+  "category": "XT",
+  "classification": "D",
+  "statement": {
+    "informal": "Numerically compute the late-time emission spectrum of a 1+1-dimensional scalar field with quartic (superluminal and subluminal) dispersion on a stationary black-hole or acoustic background, by solving the mode equation in the preferred frame and extracting Bogoliubov coefficients, and quantify the deviation from the thermal spectrum as a function of κ/Λ and the steepness of the velocity profile.",
+    "formal": "Solve $(\\partial_t+\\partial_x v(x))(\\partial_t+v(x)\\partial_x)\\phi=\\partial_x^2\\phi\\mp\\Lambda^{-2}\\partial_x^4\\phi$ for stationary modes $e^{-i\\omega t}$ with $v(x)=-1+\\ldots$ crossing $|v|=1$ with slope $\\kappa$, extract $|\\beta_\\omega|^2$ and report $T_{\\rm eff}(\\omega)/T_H$ with $T_H=\\kappa/2\\pi$ for a grid of $\\kappa/\\Lambda$."
+  },
+  "definitions": [
+    "Acoustic metric; fourth-order mode equation; mode matching across the turning point."
+  ],
+  "assumptions": [
+    "1+1 dimensions; linear field; stationary background."
+  ],
+  "physical_interpretation": "A reproducible check of the robustness of Hawking radiation underlying OU-XT-025.",
+  "references": [
+    {
+      "citation": "S. Corley, T. Jacobson, Hawking spectrum and high frequency dispersion, Phys. Rev. D 54 (1996) 1568",
+      "arxiv": "hep-th/9601073",
+      "role": "original",
+      "arxiv_title": "Hawking Spectrum and High Frequency Dispersion"
+    },
+    {
+      "citation": "S. Corley, Computing the spectrum of black hole radiation in the presence of high frequency dispersion: an analytical approach, Phys. Rev. D 57 (1998) 6280",
+      "arxiv": "hep-th/9710075",
+      "role": "partial-result",
+      "arxiv_title": "Computing the spectrum of black hole radiation in the presence of high frequency dispersion: an analytical approach"
+    },
+    {
+      "citation": "A. Coutant, R. Parentani, S. Finazzi, Black hole radiation with short distance dispersion, an analytical S-matrix approach, Phys. Rev. D 85 (2012) 024021",
+      "arxiv": "1108.1821",
+      "role": "partial-result",
+      "arxiv_title": "Black hole radiation with short distance dispersion, an analytical S-matrix approach"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published computations exist; the objective is an independent reproduction with documented error control. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Numerical evidence is not a proof; 1+1-dimensional models omit greybody factors."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code with convergence tests and stated tolerances."
+  },
+  "tools": [
+    "Python/SciPy",
+    "ODE solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-073",
+    "OU-BHQI-007",
+    "OU-QFT-027"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Computational check of a cross-theory robustness claim.",
+  "points": {
+    "value": 100,
+    "rationale": "Moderate numerical reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

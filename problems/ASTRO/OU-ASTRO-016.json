@@ -1,0 +1,105 @@
+{
+  "id": "OU-ASTRO-016",
+  "title": "Astrophysical sites of the rapid neutron-capture (r-process) nucleosynthesis",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine which astrophysical environments produce the Solar System and Galactic inventory of r-process nuclei (from the second peak through the actinides), and in what proportions: neutron-star mergers, collapsars and magnetorotational supernovae, neutrino-driven winds, or other sites; and reconcile the answer with the chemical evolution of europium and other r-process elements in old stars and dwarf galaxies.",
+    "formal": "Find site yields $Y_k(A)$ and rates $\\mathcal{R}_k(t,Z)$ such that the Galactic chemical-evolution integral $\\frac{d M_{r}(A)}{dt} = \\sum_k \\int \\mathcal{R}_k(t-\\tau)\\,\\Psi_k(\\tau)\\,Y_k(A)\\,d\\tau - (\\text{astration}, \\text{outflow})$ reproduces the solar r-process pattern, the $[\\mathrm{Eu}/\\mathrm{Fe}]$ versus $[\\mathrm{Fe}/\\mathrm{H}]$ trend and its scatter, and the frequency of r-process-enhanced ultra-faint dwarfs."
+  },
+  "definitions": [
+    "r-process: neutron captures faster than beta decays, requiring neutron-to-seed ratios $\\gtrsim 100$ for the third peak.",
+    "Kilonova: radioactively powered transient from r-process ejecta."
+  ],
+  "assumptions": [
+    "Solar r-process residuals obtained by subtracting s-process contributions."
+  ],
+  "physical_interpretation": "About half of the nuclei heavier than iron, including gold, platinum and uranium, come from the r-process; identifying its sites connects nuclear physics far from stability with compact-object astrophysics and galaxy evolution.",
+  "references": [
+    {
+      "citation": "E. M. Burbidge, G. R. Burbidge, W. A. Fowler, F. Hoyle, Synthesis of the elements in stars, Rev. Mod. Phys. 29 (1957) 547",
+      "doi": "10.1103/RevModPhys.29.547",
+      "role": "original"
+    },
+    {
+      "citation": "J. J. Cowan, C. Sneden, J. E. Lawler, A. Aprahamian, M. Wiescher, K. Langanke, G. Martínez-Pinedo, F.-K. Thielemann, Origin of the heaviest elements: the rapid neutron-capture process, Rev. Mod. Phys. 93 (2021) 015002",
+      "arxiv": "1901.01410",
+      "role": "review",
+      "arxiv_title": "Origin of the Heaviest Elements: the Rapid Neutron-Capture Process"
+    },
+    {
+      "citation": "D. Kasen, B. Metzger, J. Barnes, E. Quataert, E. Ramirez-Ruiz, Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event, Nature 551 (2017) 80",
+      "arxiv": "1710.05463",
+      "role": "partial-result",
+      "arxiv_title": "Origin of the heavy elements in binary neutron-star mergers from a gravitational wave event"
+    },
+    {
+      "citation": "B. Côté et al., The origin of r-process elements in the Milky Way, Astrophys. J. 855 (2018) 99",
+      "arxiv": "1710.05875",
+      "role": "partial-result",
+      "arxiv_title": "The Origin of r-Process Elements in the Milky Way"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the kilonova of GW170817 showed that neutron-star mergers produce r-process material, but whether mergers alone explain the abundance evolution (especially at low metallicity) is debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Kilonova AT2017gfo provides direct evidence of lanthanide-bearing ejecta from a merger.",
+    "r-process enhancement of the ultra-faint dwarf Reticulum II suggests rare, prolific events."
+  ],
+  "known_limitations": [
+    "Merger delay times may be too long to explain early enrichment.",
+    "Nuclear inputs for very neutron-rich nuclei are mostly unmeasured."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "galactic chemical evolution",
+    "nuclear reaction networks",
+    "radiative transfer"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-017",
+    "OU-ASTRO-018",
+    "OU-ASTRO-019",
+    "OU-ASTRO-020",
+    "OU-ASTRO-025",
+    "OU-NUC-099"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: links nuclear structure far from stability to observations; not directly relevant to unification.",
+  "points": {
+    "value": 3500,
+    "rationale": "Long-standing major problem (since 1957), partly addressed by multimessenger observations."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

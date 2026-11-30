@@ -1,0 +1,85 @@
+{
+  "id": "OU-ASTRO-030",
+  "title": "Formalize the uniqueness of the equation of state given the full neutron-star mass–radius curve",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify Lindblom's result: if the mass–radius relation $M(R)$ of a one-parameter family of non-rotating stars is known along the whole sequence up to the maximum mass, then the barotropic equation of state $P(\\varepsilon)$ is uniquely determined on the corresponding density range, by integrating the TOV equations inward.",
+    "formal": "Let $\\mathcal{S}:P(\\cdot)\\mapsto\\{(M(\\varepsilon_c),R(\\varepsilon_c))\\}$ be the map from monotone equations of state to mass–radius curves given by the TOV equations. Prove that $\\mathcal{S}$ is injective on the class of $C^1$ monotone $P(\\varepsilon)$ for which $M(R)$ is a $C^1$ curve with $dM/d\\varepsilon_c>0$, i.e. the curve determines $P$ on $[\\varepsilon_{\\rm surf},\\varepsilon_{c,\\max}]$."
+  },
+  "definitions": [
+    "Barotropic equation of state $P=P(\\varepsilon)$, monotone increasing."
+  ],
+  "assumptions": [
+    "General relativity, static spherical stars, stable branch only."
+  ],
+  "physical_interpretation": "Justifies inverting observations to obtain the equation of state; in practice data are finite and noisy.",
+  "references": [
+    {
+      "citation": "L. Lindblom, Determining the nuclear equation of state from neutron-star masses and radii, Astrophys. J. 398 (1992) 569",
+      "doi": "10.1086/171882",
+      "role": "original"
+    },
+    {
+      "citation": "F. Özel and P. Freire, Masses, radii, and the equation of state of neutron stars, Ann. Rev. Astron. Astrophys. 54 (2016) 401",
+      "arxiv": "1603.02698",
+      "role": "review",
+      "arxiv_title": "Masses, Radii, and Equation of State of Neutron Stars"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (constructive inversion argument)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Constructive inversion by successive integration from low to high central density."
+  ],
+  "known_limitations": [
+    "Mathlib lacks ODE existence/uniqueness in the form needed for the TOV system; definitions needed."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (ODE theory)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-021",
+    "OU-ASTRO-029"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: rigorous inverse-problem statement for astrophysical inference.",
+  "points": {
+    "value": 90,
+    "rationale": "Harder formalization requiring ODE uniqueness machinery."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

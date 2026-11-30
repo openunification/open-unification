@@ -1,0 +1,84 @@
+{
+  "id": "OU-CMT-090",
+  "title": "Benchmark: staggered magnetization of the square-lattice Heisenberg antiferromagnet",
+  "category": "CMT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce by quantum Monte Carlo with finite-size scaling the ground-state staggered magnetization $m_s\\approx 0.3074$ and energy per site $e_0\\approx-0.66944J$ of the spin-1/2 square-lattice Heisenberg antiferromagnet.",
+    "formal": "For $H=J\\sum_{\\langle ij\\rangle}\\mathbf S_i\\cdot\\mathbf S_j$ on $L\\times L$ periodic lattices, compute $\\langle m_s^2\\rangle(L)$ and $E_0(L)$ by stochastic series expansion QMC at $T\\ll$ finite-size gap, and extrapolate using spin-wave finite-size forms to $m_s=0.3074(4)$, $e_0=-0.66944(1)J$."
+  },
+  "definitions": [
+    "Staggered magnetization: Néel order parameter."
+  ],
+  "assumptions": [
+    "Model and parameters exactly as stated."
+  ],
+  "physical_interpretation": "Benchmarks sign-free QMC and the reduction of the Néel moment by quantum fluctuations.",
+  "references": [
+    {
+      "citation": "A. W. Sandvik, Finite-size scaling of the ground-state parameters of the two-dimensional Heisenberg model, Phys. Rev. B 56 (1997) 11678",
+      "arxiv": "cond-mat/9707123",
+      "role": "original",
+      "arxiv_title": "Finite-Size Scaling of the Ground State Parameters of the Two-Dimensional Heisenberg Model"
+    },
+    {
+      "citation": "A. W. Sandvik, Computational studies of quantum spin systems, AIP Conf. Proc. 1297 (2010) 135",
+      "arxiv": "1101.3281",
+      "role": "review",
+      "arxiv_title": "Computational Studies of Quantum Spin Systems"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established numerically. Reproduction is a benchmark of an established result, not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Value known to high precision in the cited literature."
+  ],
+  "known_limitations": [
+    "Requires correct finite-size extrapolation forms."
+  ],
+  "difficulty": 2,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproduce the stated established values with a documented, runnable script and error estimates; agreement with the literature value is the acceptance criterion. No discovery credit."
+  },
+  "tools": [
+    "quantum Monte Carlo"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-030",
+    "OU-CMT-108",
+    "OU-MP-089"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark reproduction of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 2; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

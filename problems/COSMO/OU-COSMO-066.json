@@ -1,0 +1,108 @@
+{
+  "id": "OU-COSMO-066",
+  "title": "Infrared dynamics of light interacting scalars in de Sitter space: equivalence of stochastic and quantum field theory",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "For a light scalar in de Sitter space, perturbation theory breaks down at long times and distances because of large infrared logarithms. Starobinsky's stochastic approach resums these effects with a Fokker–Planck equation. Prove that the stochastic description reproduces the leading infrared behaviour of the full quantum field theory to all orders (and computes systematic corrections), and establish that interacting massless fields in de Sitter reach a de Sitter-invariant equilibrium state.",
+    "formal": "For $V(\\phi)=\\frac{\\lambda}{4}\\phi^4$ in fixed dS$_4$, show that equal-time correlators satisfy $\\langle\\phi^{2n}\\rangle=\\int d\\phi\\,\\phi^{2n}\\rho_{\\rm eq}(\\phi)\\,[1+O(\\sqrt\\lambda)]$ with $\\rho_{\\rm eq}\\propto\\exp(-8\\pi^2V/(3H^4))$, and give a systematic expansion (e.g. soft de Sitter effective theory) for corrections and for unequal-time correlators, with proof of convergence or asymptoticity."
+  },
+  "definitions": [
+    "Stochastic inflation: coarse-grained super-horizon field obeying a Langevin equation with noise amplitude $H^{3/2}/2\\pi$."
+  ],
+  "assumptions": [
+    "Fixed de Sitter background (no gravitational backreaction)."
+  ],
+  "physical_interpretation": "Underpins the treatment of spectator fields, eternal inflation and IR effects in inflation.",
+  "references": [
+    {
+      "citation": "A. A. Starobinsky, J. Yokoyama, Equilibrium state of a self-interacting scalar field in the de Sitter background, Phys. Rev. D 50 (1994) 6357",
+      "arxiv": "astro-ph/9407016",
+      "role": "original",
+      "arxiv_title": "Equilibrium State of a Massless Self-Interacting Scalar Field in the De Sitter Background"
+    },
+    {
+      "citation": "V. Gorbenko, L. Senatore, λφ⁴ in dS (2019)",
+      "arxiv": "1911.00022",
+      "role": "partial-result",
+      "arxiv_title": "$λφ^4$ in dS"
+    },
+    {
+      "citation": "M. Baumgart, R. Sundrum, De Sitter diagrammar and the resummation of time, JHEP 07 (2020) 119",
+      "arxiv": "1912.09502",
+      "role": "partial-result",
+      "arxiv_title": "De Sitter Diagrammar and the Resummation of Time"
+    },
+    {
+      "citation": "T. Cohen, D. Green, Soft de Sitter effective theory, JHEP 12 (2020) 041",
+      "arxiv": "2007.03693",
+      "role": "partial-result",
+      "arxiv_title": "Soft de Sitter Effective Theory"
+    },
+    {
+      "citation": "D. Marolf, I. A. Morrison, The IR stability of de Sitter QFT: results at all orders, Phys. Rev. D 84 (2011) 044040",
+      "arxiv": "1010.5327",
+      "role": "partial-result",
+      "arxiv_title": "The IR stability of de Sitter QFT: results at all orders"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Leading-order equivalence is established through several effective-theory arguments, and corrections have been computed to the next orders. Full rigorous proofs and the extension to gauge fields and gravitons are lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Soft de Sitter effective theory derivation of the stochastic equations.",
+    "All-orders IR stability for massive fields in Euclidean de Sitter."
+  ],
+  "known_limitations": [
+    "Gravitons and gauge fields involve additional gauge subtleties."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Rigorous proof or controlled effective-theory derivation with checks against explicit computations."
+  },
+  "tools": [
+    "in-in formalism",
+    "effective field theory",
+    "Euclidean de Sitter methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-004",
+    "OU-COSMO-046",
+    "OU-COSMO-091",
+    "OU-COSMO-045"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Concerns the consistency of quantum field theory on curved spacetime in the infrared, which bears on de Sitter quantum gravity.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem with significant partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

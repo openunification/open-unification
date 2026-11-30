@@ -1,0 +1,87 @@
+{
+  "id": "OU-STR-029",
+  "title": "Resurgent structure and Borel summability of the string genus expansion",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "String perturbation theory has coefficients growing like $(2g)!$, signalling non-perturbative effects of order $e^{-1/g_s}$ (D-branes) rather than $e^{-1/g_s^2}$. Determine, in models where both sides are computable (minimal strings, topological strings, JT gravity, and ideally critical strings), the complete resurgent trans-series of the genus expansion, identify each non-perturbative sector with a D-brane or other object, and decide whether the genus expansion is Borel summable or requires a non-perturbative completion.",
+    "formal": "For $F(g_s)=\\sum_{g\\ge0}F_g g_s^{2g-2}$ with $F_g\\sim (2g)!\\,A^{-2g}$, determine the Borel singularities $\\{A_i\\}$, the Stokes data, and a trans-series $F=\\sum_{n}\\sigma^n e^{-nA/g_s}F^{(n)}(g_s)$ whose median resummation equals a non-perturbatively defined free energy."
+  },
+  "definitions": [
+    "Resurgence: framework relating perturbative series to exponentially small corrections through Borel singularities and Stokes phenomena."
+  ],
+  "assumptions": [
+    "String theories with a computable genus expansion (matrix models, topological strings)."
+  ],
+  "physical_interpretation": "Clarifies what 'string theory' is beyond its asymptotic series and how D-branes are encoded in perturbation theory.",
+  "references": [
+    {
+      "citation": "M. Mariño, Lectures on non-perturbative effects in large N gauge theories, matrix models and strings, Fortsch. Phys. 62 (2014) 455",
+      "arxiv": "1206.6272",
+      "role": "review",
+      "arxiv_title": "Lectures on non-perturbative effects in large N gauge theories, matrix models and strings"
+    },
+    {
+      "citation": "S. Garoufalidis, A. Its, A. Kapaev, M. Mariño, Asymptotics of the instantons of Painlevé I, Int. Math. Res. Not. (2012)",
+      "arxiv": "1002.3634",
+      "role": "partial-result",
+      "arxiv_title": "Asymptotics of the instantons of Painleve I"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Detailed trans-series are known for 2D gravity (Painlevé I) and some topological string models; for critical superstrings in ten dimensions only the qualitative $(2g)!$ growth and the identification with D-instantons are understood (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Resurgent analysis of Painlevé I (pure 2D gravity).",
+    "Matching of instanton actions with D-brane (ZZ brane, eigenvalue tunnelling) actions in matrix models."
+  ],
+  "known_limitations": [
+    "High-genus amplitudes for critical strings are not computable at present."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic results with numerical large-order checks; expert review."
+  },
+  "tools": [
+    "resurgence",
+    "Painlevé equations",
+    "matrix models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-028",
+    "OU-QFT-015"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: shows how much of a non-perturbative theory perturbative string theory determines.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise question about the analytic structure of string perturbation theory, solved only in simple models."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

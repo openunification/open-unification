@@ -1,0 +1,84 @@
+{
+  "id": "OU-PHEN-052",
+  "title": "Effective Majorana mass m_ββ as a function of the lightest neutrino mass, including cancellations",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute and publish, with full propagation of current oscillation uncertainties and free Majorana phases, the allowed bands of |m_ββ| = |Σ U_ei² m_i| versus m_lightest and versus Σm_ν for both orderings, including the region of normal ordering where |m_ββ| can vanish (m_lightest ≈ 2–7 meV), and the probability distributions under stated priors.",
+    "formal": "Compute $\\{|m_{\\beta\\beta}|: m_{\\beta\\beta}=c_{12}^2c_{13}^2m_1+s_{12}^2c_{13}^2m_2e^{i\\alpha}+s_{13}^2m_3e^{i\\beta},\\ \\alpha,\\beta\\in[0,2\\pi)\\}$ as a function of $m_{\\rm lightest}$ and determine the interval of $m_{\\rm lightest}$ for which $0$ is attainable in NO."
+  },
+  "definitions": [
+    "Majorana phases α, β."
+  ],
+  "assumptions": [
+    "Light Majorana neutrino exchange only."
+  ],
+  "physical_interpretation": "Sets the target sensitivity for neutrinoless double-beta decay experiments.",
+  "references": [
+    {
+      "citation": "M. J. Dolinski, A. W. P. Poon, W. Rodejohann, Neutrinoless Double-Beta Decay: Status and Prospects, Ann. Rev. Nucl. Part. Sci. 69 (2019) 219",
+      "arxiv": "1902.04097",
+      "role": "review",
+      "arxiv_title": "Neutrinoless Double-Beta Decay: Status and Prospects"
+    },
+    {
+      "citation": "M. Agostini, G. Benato, J. A. Detwiler, J. Menéndez, F. Vissani, Toward the discovery of matter creation with neutrinoless ββ decay, Rev. Mod. Phys. 95 (2023) 025002",
+      "arxiv": "2202.01787",
+      "role": "review",
+      "arxiv_title": "Toward the discovery of matter creation with neutrinoless double-beta decay"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Standard computation; the objective is a documented reproducible implementation with current data."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Does not address nuclear matrix elements."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python/NumPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-023",
+    "OU-PHEN-053",
+    "OU-PHEN-050",
+    "OU-PHEN-033"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: phenomenological input to lepton-number-violation searches.",
+  "points": {
+    "value": 60,
+    "rationale": "Small reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

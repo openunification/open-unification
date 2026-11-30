@@ -1,0 +1,99 @@
+{
+  "id": "OU-MP-083",
+  "title": "Stability of the spectral gap under local perturbations without frustration-freeness or local topological order assumptions",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Bravyi, Hastings and Michalakis proved that the spectral gap of a frustration-free Hamiltonian with local topological quantum order is stable under small local perturbations. Determine general conditions (beyond frustration-freeness, and including interacting fermions and gapped Hamiltonians with symmetry-protected order) under which a uniform spectral gap of a quantum lattice Hamiltonian persists under all sufficiently small local perturbations.",
+    "formal": "Find conditions on $H_0$ (uniformly gapped, locally indistinguishable ground states) such that there is $\\epsilon_0>0$ with $\\operatorname{gap}(H_0+\\epsilon V)\\ge\\gamma/2$ uniformly in volume for all $|\\epsilon|<\\epsilon_0$ and all finite-range $V$ with $\\|V_x\\|\\le1$."
+  },
+  "definitions": [
+    "Local topological quantum order (LTQO); local gap condition."
+  ],
+  "assumptions": [
+    "Finite-range interactions."
+  ],
+  "physical_interpretation": "Stability of gaps is what makes a gapped phase a phase; it underlies robustness of topological quantum memories.",
+  "references": [
+    {
+      "citation": "S. Bravyi, M. B. Hastings, S. Michalakis, Topological quantum order: stability under local perturbations, J. Math. Phys. 51 (2010) 093512",
+      "arxiv": "1001.0344",
+      "role": "partial-result",
+      "arxiv_title": "Topological quantum order: stability under local perturbations"
+    },
+    {
+      "citation": "S. Michalakis, J. P. Zwolak, Stability of frustration-free Hamiltonians, Commun. Math. Phys. 322 (2013) 277",
+      "arxiv": "1109.1588",
+      "role": "partial-result",
+      "arxiv_title": "Stability of Frustration-Free Hamiltonians"
+    },
+    {
+      "citation": "S. Bachmann, S. Michalakis, B. Nachtergaele, R. Sims, Automorphic equivalence within gapped phases of quantum lattice systems, Commun. Math. Phys. 309 (2012) 835",
+      "arxiv": "1102.0842",
+      "role": "background",
+      "arxiv_title": "Automorphic Equivalence within Gapped Phases of Quantum Lattice Systems"
+    },
+    {
+      "citation": "W. De Roeck, M. Salmhofer, Persistence of exponential decay and spectral gaps for interacting fermions, Commun. Math. Phys. 365 (2019) 773",
+      "arxiv": "1712.00977",
+      "role": "partial-result",
+      "arxiv_title": "Persistence of exponential decay and spectral gaps for interacting fermions"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: frustration-free with LTQO (Bravyi–Hastings–Michalakis; Michalakis–Zwolak), weakly interacting fermions (De Roeck–Salmhofer; Hastings), and certain symmetry-protected cases; general gapped Hamiltonians remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Frustration-free + LTQO stability.",
+    "Fermionic perturbations of free gapped Hamiltonians."
+  ],
+  "known_limitations": [
+    "Without LTQO, perturbations can split degenerate ground states, so degeneracy assumptions matter."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "quasi-adiabatic continuation",
+    "Lieb–Robinson bounds",
+    "cluster expansions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-078",
+    "OU-QIC-011"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: structural theory of quantum phases.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise open subproblem in the theory of gapped phases."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

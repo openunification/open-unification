@@ -1,0 +1,104 @@
+{
+  "id": "OU-NUC-002",
+  "title": "Gluon helicity contribution ΔG to the proton spin, including the small-x region",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the first moment ΔG of the gluon helicity distribution Δg(x, Q²) with controlled uncertainty, including the unmeasured region x < 0.01, and determine whether the small-x behaviour predicted by small-x helicity evolution is realized.",
+    "formal": "Determine $\\Delta G(Q^2)=\\int_0^1 dx\\,\\Delta g(x,Q^2)$ at $Q^2=10\\,\\mathrm{GeV}^2$ with total uncertainty below $0.05$, where $\\Delta g$ is the MS-bar gluon helicity PDF, and constrain $\\int_{10^{-5}}^{10^{-2}}\\Delta g\\,dx$."
+  },
+  "definitions": [
+    "Δg(x): difference of densities of gluons with helicity parallel and antiparallel to the proton helicity."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether gluon spin closes a sizeable part of the proton spin budget.",
+  "references": [
+    {
+      "citation": "D. de Florian, R. Sassot, M. Stratmann and W. Vogelsang, Evidence for polarization of gluons in the proton, Phys. Rev. Lett. 113, 012001 (2014)",
+      "arxiv": "1404.4293",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for polarization of gluons in the proton"
+    },
+    {
+      "citation": "L. Adamczyk et al. (STAR), Precision measurement of the longitudinal double-spin asymmetry for inclusive jet production in polarized proton collisions at √s = 200 GeV, Phys. Rev. Lett. 115, 092002 (2015)",
+      "arxiv": "1405.5134",
+      "role": "partial-result",
+      "arxiv_title": "Precision Measurement of the Longitudinal Double-spin Asymmetry for Inclusive Jet Production in Polarized Proton Collisions at $\\sqrt{s}=200$ GeV"
+    },
+    {
+      "citation": "Y. V. Kovchegov, D. Pitonyak and M. D. Sievert, Helicity evolution at small x, JHEP 01, 072 (2016)",
+      "arxiv": "1511.06737",
+      "role": "background",
+      "arxiv_title": "Helicity Evolution at Small-x"
+    },
+    {
+      "citation": "C. A. Aidala, S. D. Bass, D. Hasch and G. K. Mallot, The spin structure of the nucleon, Rev. Mod. Phys. 85, 655 (2013)",
+      "arxiv": "1209.2803",
+      "role": "review",
+      "arxiv_title": "The Spin Structure of the Nucleon"
+    },
+    {
+      "citation": "R. Abdul Khalek et al., Science Requirements and Detector Concepts for the Electron-Ion Collider: EIC Yellow Report, Nucl. Phys. A 1026, 122447 (2022)",
+      "arxiv": "2103.05419",
+      "role": "background",
+      "arxiv_title": "Science Requirements and Detector Concepts for the Electron-Ion Collider: EIC Yellow Report"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: ∫Δg over 0.05 < x < 0.2 is positive and comparable to a fifth of the proton spin at Q² = 10 GeV²; the small-x part is essentially unconstrained pending EIC data. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "RHIC inclusive jet and π⁰ double-spin asymmetries.",
+    "Small-x helicity evolution equations (KPS) predicting the asymptotic small-x behaviour."
+  ],
+  "known_limitations": [
+    "Extrapolation to x → 0 is model dependent.",
+    "Lattice QCD access to ΔG requires matching from Euclidean operators (e.g. LaMET) with sizeable systematics."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "global QCD analysis",
+    "polarized pp and DIS data",
+    "small-x evolution"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-001"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: tests how a confining, strongly coupled non-abelian gauge theory (QCD) generates the properties of its bound states; it constrains no unified framework directly beyond requiring that QCD emerge at low energies.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, measurable subproblem of the spin decomposition."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "OU-DYN-005",
+  "title": "Saari's conjecture: constant moment of inertia implies relative equilibrium",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Saari conjectured (1970) that a solution of the Newtonian n-body problem whose moment of inertia about the centre of mass is constant must be a relative equilibrium (rigid uniform rotation of a central configuration). Prove it for all n and all positive masses.",
+    "formal": "If $q(t)$ solves $m_i\\ddot q_i=\\partial_{q_i}U$ on $\\mathbb{R}$ with $I(t)=\\sum_i m_i|q_i(t)-c|^2$ constant, show that $q(t)=R(\\omega t)q(0)$ with $R$ a uniform rotation and $q(0)$ a central configuration."
+  },
+  "definitions": [
+    "Relative equilibrium: a solution that is a rigid uniform rotation of a fixed configuration.",
+    "Moment of inertia I(t) as above."
+  ],
+  "assumptions": [
+    "Newtonian potential; planar or spatial motion; positive masses."
+  ],
+  "physical_interpretation": "A characterization of the simplest non-trivial motions of the gravitational n-body problem by a single scalar invariant.",
+  "references": [
+    {
+      "citation": "R. Moeckel, A computer-assisted proof of Saari's conjecture for the planar three-body problem, Trans. Amer. Math. Soc. 357 (2005) 3105–3117",
+      "doi": "10.1090/S0002-9947-04-03527-5",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
+      "arxiv": "1305.3191",
+      "role": "problem-list",
+      "arxiv_title": "Some Problems on the Classical N-Body Problem"
+    },
+    {
+      "citation": "A. Chenciner, Three body problem, Scholarpedia 2(10) (2007) 2111",
+      "doi": "10.4249/scholarpedia.2111",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Proved for n = 3 in the plane (Moeckel 2005, computer-assisted) and in various special settings (e.g. collinear motions, equal masses in some cases); open in general. Claimed general proofs posted as preprints have not, to the curator's knowledge, been accepted by the community. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Planar three-body case for all masses (Moeckel 2005).",
+    "Collinear case and several symmetric cases.",
+    "Generalizations (homographic Saari conjecture) studied by Fujiwara, Fukuda, Ozaki and others."
+  ],
+  "known_limitations": [
+    "Known counterexamples for some non-Newtonian potentials show that the Newtonian structure must be used."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "computer algebra",
+    "algebraic geometry",
+    "celestial mechanics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-001"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical gravitational dynamics only.",
+  "points": {
+    "value": 800,
+    "rationale": "Long-standing well-known conjecture of moderate scope."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

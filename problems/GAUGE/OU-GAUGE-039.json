@@ -1,0 +1,89 @@
+{
+  "id": "OU-GAUGE-039",
+  "title": "Lattice regularization of four-dimensional supersymmetric gauge theories with controlled supersymmetry restoration",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Construct lattice regularizations of four-dimensional supersymmetric gauge theories (N=1 super-Yang–Mills, N=1 SQCD, N=4 super-Yang–Mills) for which it can be shown that the continuum limit recovers full supersymmetry with at most a finite number of fine-tuned parameters, and determine the number of such tunings; for N=1 SQCD in particular, find a formulation in which the many supersymmetry-violating scalar operators need not all be tuned.",
+    "formal": "For a lattice action $S_a$ with exact symmetry group $H$ (gauge, chiral or a nilpotent subalgebra of the supercharges), classify the relevant and marginal operators allowed by $H$ but forbidden by continuum supersymmetry, and show that $\\lim_{a\\to0}$ of correlation functions satisfies the supersymmetric Ward identities after tuning a set of $k$ couplings; determine $k$ (e.g. $k=1$, the gluino mass, for $\\mathcal N=1$ SYM with Wilson fermions; $k=0$ with exact chiral symmetry)."
+  },
+  "definitions": [
+    "Supersymmetry restoration: recovery of the continuum supersymmetry algebra in the continuum limit despite its explicit breaking by the lattice."
+  ],
+  "assumptions": [
+    "Four spacetime dimensions; gauge group SU(N)."
+  ],
+  "physical_interpretation": "A nonperturbative lattice definition is needed to test predictions of supersymmetric gauge dynamics (confinement, gaugino condensation, dualities) and to probe holography with N=4 SYM.",
+  "references": [
+    {
+      "citation": "S. Catterall, D. B. Kaplan, M. Ünsal, Exact lattice supersymmetry, Phys. Rept. 484 (2009) 71",
+      "arxiv": "0903.4881",
+      "role": "review",
+      "arxiv_title": "Exact lattice supersymmetry"
+    },
+    {
+      "citation": "N. Seiberg, Electric-magnetic duality in supersymmetric non-Abelian gauge theories, Nucl. Phys. B 435 (1995) 129",
+      "arxiv": "hep-th/9411149",
+      "role": "background",
+      "arxiv_title": "Electric-Magnetic Duality in Supersymmetric Non-Abelian Gauge Theories"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. N=1 SYM requires a single fine-tuning (the gluino mass) with Wilson fermions and none with domain-wall or overlap fermions, and simulations have studied its bound-state spectrum; N=4 SYM admits twisted lattice formulations preserving one supercharge with few remaining tunings; N=1 SQCD requires many tunings and remains essentially open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Twisted/orbifold lattice formulations preserving a subset of supersymmetry (Catterall, Kaplan, Ünsal and others).",
+    "Lattice studies of the SU(2) and SU(3) N=1 SYM spectrum."
+  ],
+  "known_limitations": [
+    "Leibniz rule fails on the lattice, preventing exact realization of the full supersymmetry algebra.",
+    "Scalar fields with Yukawa couplings generate many relevant supersymmetry-breaking operators."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "lattice field theory",
+    "twisted supersymmetry",
+    "renormalization theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-059",
+    "OU-GAUGE-090",
+    "OU-STR-122"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Nonperturbative definitions of supersymmetric gauge theories bear on testing gauge/gravity duality; indirect relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise regularization subproblem with partial solutions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

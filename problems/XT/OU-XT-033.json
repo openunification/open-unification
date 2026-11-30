@@ -1,0 +1,95 @@
+{
+  "id": "OU-XT-033",
+  "title": "The species bound on the gravitational cutoff",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Black-hole arguments (Dvali) suggest that a theory with N light particle species coupled to gravity breaks down as a local field theory at the species scale Λ_sp ≈ M_P/√N rather than at M_P, independently of the UV completion. Establish the species bound rigorously — define the scale operationally (e.g. via graviton scattering amplitudes, black-hole entropy or the one-loop graviton propagator), prove it in controlled settings, and determine its relation to the moduli-dependent species scale extracted from higher-curvature couplings in string compactifications.",
+    "formal": "For Einstein gravity coupled to $N$ weakly coupled species of mass $\\ll\\Lambda$, show that the smallest scale $\\Lambda_{\\rm sp}$ at which (i) the one-loop graviton self-energy competes with the tree-level term, (ii) the smallest semiclassical black hole has entropy $O(N)$, and (iii) perturbative unitarity of $2\\to2$ graviton scattering fails, all satisfy $\\Lambda_{\\rm sp}=M_{\\rm P}/\\sqrt N$ up to $O(1)$ and logarithmic factors; and characterize the corrections when species have spins and interactions."
+  },
+  "definitions": [
+    "Species scale; species-weighted one-loop graviton propagator."
+  ],
+  "assumptions": [
+    "Weakly coupled species; semiclassical black-hole thermodynamics valid above the species scale."
+  ],
+  "physical_interpretation": "A large number of hidden species — common in string compactifications and in some solutions to the hierarchy problem — would lower the scale of quantum gravity, linking particle-physics model building to gravitational consistency.",
+  "references": [
+    {
+      "citation": "G. Dvali, Black holes and large N species solution to the hierarchy problem, Fortsch. Phys. 58 (2010) 528",
+      "arxiv": "0706.2050",
+      "role": "original",
+      "arxiv_title": "Black Holes and Large N Species Solution to the Hierarchy Problem"
+    },
+    {
+      "citation": "G. Dvali, M. Redi, Black hole bound on the number of species and quantum gravity at LHC, Phys. Rev. D 77 (2008) 045027",
+      "arxiv": "0710.4344",
+      "role": "partial-result",
+      "arxiv_title": "Black Hole Bound on the Number of Species and Quantum Gravity at LHC"
+    },
+    {
+      "citation": "D. van de Heisteeg, C. Vafa, M. Wiesner, D. H. Wu, Moduli-dependent species scale",
+      "arxiv": "2212.06841",
+      "role": "partial-result",
+      "arxiv_title": "Moduli-dependent Species Scale"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Widely accepted heuristically and supported by perturbative and string-theoretic computations; a rigorous, operational definition and proof are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Consistent estimates from black-hole evaporation, graviton propagator and higher-curvature coefficients in string compactifications."
+  ],
+  "known_limitations": [
+    "Different operational definitions agree only up to O(1) and logarithmic factors; strongly interacting species are not covered."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Analytic derivations with stated definitions; expert review."
+  },
+  "tools": [
+    "perturbative QFT",
+    "black-hole thermodynamics",
+    "string compactification data"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-025",
+    "OU-QG-026",
+    "OU-XT-032",
+    "OU-GAUGE-008"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "A framework-independent constraint relating matter content to the scale of quantum gravity; it constrains unified models rather than producing them.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise subproblem with broad heuristic support."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

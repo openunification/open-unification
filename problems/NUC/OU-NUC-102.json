@@ -1,0 +1,71 @@
+{
+  "id": "OU-NUC-102",
+  "title": "Benchmark: deuteron properties from a high-precision NN potential",
+  "category": "NUC",
+  "classification": "E",
+  "statement": {
+    "informal": "Solve the coupled ³S₁–³D₁ radial Schrödinger equation with the Argonne v18 potential and reproduce the deuteron binding energy (2.2246 MeV, fitted), D-state probability (≈5.76%), quadrupole moment (≈0.270 fm²), asymptotic D/S ratio (≈0.025) and matter radius, documenting numerical convergence.",
+    "formal": "Solve $\\big[-\\frac{\\hbar^2}{2\\mu}\\big(\\frac{d^2}{dr^2}-\\frac{L(L+1)}{r^2}\\big)+V_{LL'}(r)\\big]u_{L'}=-B\\,u_L$ for $L,L'\\in\\{0,2\\}$ with AV18 and verify $B=2.2246$ MeV, $P_D=5.76\\%$, $Q_d=0.270\\,\\mathrm{fm}^2$ to stated tolerances."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The deuteron is the simplest nucleus and the canonical test of the tensor force.",
+  "references": [
+    {
+      "citation": "R. B. Wiringa, V. G. J. Stoks and R. Schiavilla, An accurate nucleon-nucleon potential with charge-independence breaking, Phys. Rev. C 51, 38 (1995)",
+      "arxiv": "nucl-th/9408016",
+      "role": "original",
+      "arxiv_title": "An accurate nucleon-nucleon potential with charge-independence breaking"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1995) (established; see references)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated result with a self-contained symbolic or numerical script that prints OU-CHECK PASS lines; tolerances and inputs must be explicit."
+  },
+  "tools": [
+    "Python/SciPy",
+    "Numerov or matrix methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-022",
+    "OU-NUC-032"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Benchmark only; it has no direct bearing on unification.",
+  "points": {
+    "value": 12,
+    "rationale": "Straightforward numerical reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

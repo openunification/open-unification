@@ -1,0 +1,97 @@
+{
+  "id": "OU-QIC-004",
+  "title": "Complexity of commuting local Hamiltonians: is the commuting k-local Hamiltonian problem in NP?",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether deciding the ground energy of a k-local Hamiltonian whose terms pairwise commute (to inverse-polynomial precision) is in NP for all constant k and local dimension, or whether it can be QMA-complete. Equivalently, decide whether commuting Hamiltonians always admit efficiently verifiable classical witnesses for their ground spaces.",
+    "formal": "Let $H=\\sum_i H_i$ with $[H_i,H_j]=0$, each $H_i$ $k$-local on qudits of dimension $d$. Decide whether the problem $\\lambda_{\\min}(H)\\le a$ vs. $\\ge a+1/\\mathrm{poly}(n)$ lies in NP for every constant $k,d$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Commuting Hamiltonians include all stabilizer codes and many topologically ordered models (toric code, Levin–Wen models); the question asks whether their ground states are ever computationally more complex than classical certificates.",
+  "references": [
+    {
+      "citation": "S. Bravyi, M. Vyalyi, Commutative version of the k-local Hamiltonian problem and common eigenspace problem, Quantum Inf. Comput. 5 (2005) 187",
+      "arxiv": "quant-ph/0308021",
+      "arxiv_title": "Commutative version of the k-local Hamiltonian problem and common eigenspace problem",
+      "role": "original"
+    },
+    {
+      "citation": "D. Aharonov, L. Eldar, On the complexity of commuting local Hamiltonians, and tight conditions for topological order in such systems, FOCS 2011",
+      "arxiv": "1102.0770",
+      "arxiv_title": "On the complexity of Commuting Local Hamiltonians, and tight conditions for Topological Order in such systems",
+      "role": "partial-result"
+    },
+    {
+      "citation": "N. Schuch, Complexity of commuting Hamiltonians on a square lattice of qubits, Quantum Inf. Comput. 11 (2011) 901",
+      "arxiv": "1105.2843",
+      "arxiv_title": "Complexity of commuting Hamiltonians on a square lattice of qubits",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. B. Hastings, Trivial low energy states for commuting Hamiltonians, and the quantum PCP conjecture, Quantum Inf. Comput. 13 (2013) 393",
+      "arxiv": "1201.3387",
+      "arxiv_title": "Trivial Low Energy States for Commuting Hamiltonians, and the Quantum PCP Conjecture",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Gharibian, Y. Huang, Z. Landau, S. W. Shin, Quantum Hamiltonian complexity, Found. Trends Theor. Comput. Sci. 10 (2015) 159",
+      "arxiv": "1401.3916",
+      "arxiv_title": "Quantum Hamiltonian Complexity",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Known to be in NP for 2-local qudit Hamiltonians (Bravyi–Vyalyi), for 3-local qubit and qutrit cases (Aharonov–Eldar), and for qubit Hamiltonians on a 2D square lattice (Schuch, with a non-constructive witness). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bravyi–Vyalyi: 2-local commuting Hamiltonians are in NP via structure theory of commuting C*-algebras.",
+    "Aharonov–Eldar: 3-local qubit/qutrit commuting Hamiltonians in NP; connections to topological order."
+  ],
+  "known_limitations": [
+    "The C*-algebra decomposition technique fails beyond small locality because overlapping supports can encode topological order."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-001",
+    "OU-QIC-059"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: clarifies the complexity of topologically ordered quantum phases; no direct bearing on unification.",
+  "points": {
+    "value": 800,
+    "rationale": "Well-posed and long-standing subproblem of Hamiltonian complexity."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

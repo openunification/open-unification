@@ -1,0 +1,84 @@
+{
+  "id": "OU-CMT-106",
+  "title": "Stripe period versus doping in the 2D Hubbard model on wide cylinders",
+  "category": "CMT",
+  "classification": "D",
+  "statement": {
+    "informal": "Determine numerically the dependence of the stripe wavelength and filling (holes per unit length of stripe) on doping and $t'$ in the square-lattice Hubbard model at $U/t=8$, using DMRG on cylinders of width up to 8 or more together with AFQMC, and compare with the period-8 charge order found in cuprates near $p=1/8$.",
+    "formal": "For $p\\in[0.05,0.2]$ and $t'/t\\in\\{0,-0.1,-0.2,-0.3\\}$, compute the charge-density profile and determine the wavelength $\\lambda_c(p,t')$ and linear hole density of stripes, with extrapolation in bond dimension and width."
+  },
+  "definitions": [
+    "Filled versus partially filled stripe: one hole per site along the stripe versus fewer."
+  ],
+  "assumptions": [
+    "Model, parameters and observables exactly as stated; all code and data released."
+  ],
+  "physical_interpretation": "Connects model stripes to experiment and to the competition with superconductivity.",
+  "references": [
+    {
+      "citation": "B.-X. Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358 (2017) 1155",
+      "arxiv": "1701.00054",
+      "role": "original",
+      "arxiv_title": "Stripe order in the underdoped region of the two-dimensional Hubbard model"
+    },
+    {
+      "citation": "H. Xu et al., Coexistence of superconductivity with partially filled stripes in the Hubbard model, Science 384 (2024) eadh7691",
+      "arxiv": "2303.08376",
+      "role": "partial-result",
+      "arxiv_title": "Coexistence of superconductivity with partially filled stripes in the Hubbard model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in detail. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Period-8 stripes at $p=1/8$, $t'=0$, $U=8$ found by several methods."
+  ],
+  "known_limitations": [
+    "Near-degenerate stripe periods; boundary-condition effects."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "DMRG",
+    "AFQMC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-003",
+    "OU-CMT-105"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a reproducible computation on a many-body model that informs an open condensed-matter question; no bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Computational investigation; credit for reproducible, error-controlled results, not for resolving the parent problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

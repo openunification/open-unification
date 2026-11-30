@@ -1,0 +1,89 @@
+{
+  "id": "OU-CMT-080",
+  "title": "Formalize that the Fibonacci F-matrix satisfies the pentagon equation",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the $F$-matrix $F^{\\tau\\tau\\tau}_\\tau=\\begin{pmatrix}\\phi^{-1}&\\phi^{-1/2}\\\\\\phi^{-1/2}&-\\phi^{-1}\\end{pmatrix}$ of the Fibonacci anyon model is unitary and, together with trivial $F$-symbols for vacuum legs, satisfies all pentagon equations, and that the $R$-symbols $R^{\\tau\\tau}_1=e^{-4\\pi i/5}$, $R^{\\tau\\tau}_\\tau=e^{3\\pi i/5}$ satisfy the hexagon equations.",
+    "formal": "For fusion rules $\\tau\\times\\tau=1+\\tau$ and the stated $F$ and $R$ data with $\\phi=(1+\\sqrt5)/2$, prove each pentagon and hexagon equation as an identity in $\\mathbb{C}$."
+  },
+  "definitions": [
+    "Pentagon equation: consistency of $F$-moves for four anyons.",
+    "Hexagon equation: compatibility of braiding with $F$-moves."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The Fibonacci model is the simplest universal anyon model for topological quantum computation, proposed for the $\\nu=12/5$ state.",
+  "references": [
+    {
+      "citation": "C. Nayak, S. H. Simon, A. Stern, M. Freedman, S. Das Sarma, Non-Abelian anyons and topological quantum computation, Rev. Mod. Phys. 80 (2008) 1083",
+      "arxiv": "0707.1889",
+      "role": "review",
+      "arxiv_title": "Non-Abelian Anyons and Topological Quantum Computation"
+    },
+    {
+      "citation": "A. Kitaev, Anyons in an exactly solved model and beyond, Ann. Phys. 321 (2006) 2",
+      "arxiv": "cond-mat/0506438",
+      "role": "original",
+      "arxiv_title": "Anyons in an exactly solved model and beyond"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established algebraic fact. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Enumerating all pentagon instances requires careful bookkeeping of admissible labels."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "algebra over number fields",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-079",
+    "OU-CMT-043",
+    "OU-CMT-049",
+    "OU-QIC-073",
+    "OU-QIC-072"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 60,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

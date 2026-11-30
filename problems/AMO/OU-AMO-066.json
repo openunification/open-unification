@@ -1,0 +1,84 @@
+{
+  "id": "OU-AMO-066",
+  "title": "Scalable preparation of bosonic fractional quantum Hall states with ultracold atoms",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Prepare and characterize bosonic Laughlin and other fractional quantum Hall states of more than a few particles in rotating gases or optical lattices with synthetic gauge fields, overcoming the vanishing gaps and heating in Floquet schemes, and measure anyonic braiding or fractional charge directly.",
+    "formal": "Prepare the $\\nu=1/2$ bosonic Laughlin state $\\Psi = \\prod_{i<j}(z_i-z_j)^2e^{-\\sum|z_i|^2/4\\ell^2}$ with $N\\ge 10$ particles and fidelity sufficient to measure the edge or braiding phase $e^{i\\pi/2}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Topological order and anyons in a highly controllable neutral-atom setting.",
+  "references": [
+    {
+      "citation": "N. R. Cooper, Rapidly rotating atomic gases, Adv. Phys. 57, 539 (2008)",
+      "arxiv": "0810.4398",
+      "role": "review",
+      "arxiv_title": "Rapidly Rotating Atomic Gases"
+    },
+    {
+      "citation": "J. Dalibard, F. Gerbier, G. Juzeliūnas, P. Öhberg, Colloquium: Artificial gauge potentials for neutral atoms, Rev. Mod. Phys. 83, 1523 (2011)",
+      "arxiv": "1008.5378",
+      "role": "review",
+      "arxiv_title": "Artificial gauge potentials for neutral atoms"
+    },
+    {
+      "citation": "J. Léonard, S. Kim, J. Kwan, P. Segura, F. Grusdt, C. Repellin, N. Goldman, M. Greiner, Realization of a fractional quantum Hall state with ultracold atoms, Nature 619, 495 (2023)",
+      "arxiv": "2210.10919",
+      "role": "partial-result",
+      "arxiv_title": "Realization of a fractional quantum Hall state with ultracold atoms"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. A two-particle Laughlin state has been realized in a lattice; scalable preparation remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "Floquet engineering",
+    "adiabatic state preparation",
+    "quantum gas microscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-067"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Major quantum-simulation target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "OU-NUC-092",
+  "title": "Benchmark: least-squares fit of the semi-empirical mass formula to AME2020",
+  "category": "NUC",
+  "classification": "E",
+  "statement": {
+    "informal": "Fit the five-parameter Bethe–Weizsäcker formula (volume, surface, Coulomb, asymmetry, pairing) to AME2020 binding energies of nuclei with A ≥ 16 and reproduce typical coefficients (a_V ≈ 15.7, a_S ≈ 17–18, a_C ≈ 0.71, a_A ≈ 23 MeV) and an rms deviation of roughly 2.5–3.5 MeV, with residuals exhibiting shell structure at the magic numbers.",
+    "formal": "Minimize $\\sum_i\\big(B_i^{\\rm exp}-[a_VA-a_SA^{2/3}-a_C\\frac{Z(Z-1)}{A^{1/3}}-a_A\\frac{(A-2Z)^2}{A}+\\delta(A,Z)]\\big)^2$ and report coefficients and rms residual within the stated ranges."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Baseline liquid-drop description against which shell effects and mass models are measured.",
+  "references": [
+    {
+      "citation": "M. Wang, W. J. Huang, F. G. Kondev, G. Audi and S. Naimi, The AME 2020 atomic mass evaluation (II). Tables, graphs and references, Chin. Phys. C 45, 030003 (2021)",
+      "doi": "10.1088/1674-1137/abddaf",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Standard result (established; see references)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated result with a self-contained symbolic or numerical script that prints OU-CHECK PASS lines; tolerances and inputs must be explicit."
+  },
+  "tools": [
+    "Python/NumPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-085",
+    "OU-NUC-091"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Benchmark only; it has no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Simple reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

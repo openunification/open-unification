@@ -1,0 +1,100 @@
+{
+  "id": "OU-PHEN-111",
+  "title": "Origin of the Galactic Centre GeV gamma-ray excess",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Fermi-LAT data show an excess of gamma rays peaking at a few GeV, extended around the Galactic Centre over and above standard diffuse-emission models. Decide whether this excess is produced by annihilating dark matter, by an unresolved population of millisecond pulsars or other point sources, or by mismodelled diffuse emission, and establish the conclusion with an analysis that is robust to the choice of Galactic foreground model.",
+    "formal": "Given the Fermi-LAT photon data for the inner Galaxy, determine with a quantified false-positive rate whether the excess morphology and photon statistics prefer (i) a smooth component tracing $\\rho_{\\rm DM}^2$ of a generalized NFW profile, (ii) a population of sub-threshold point sources tracing the stellar bulge, or (iii) neither, once the uncertainty of the diffuse foreground model is propagated."
+  },
+  "definitions": [
+    "Non-Poissonian template fitting: a photon-count analysis that separates smooth emission from a population of unresolved point sources by their count statistics.",
+    "Galactic bulge (boxy/peanut) template: a spatial model of the old stellar population in the inner Galaxy."
+  ],
+  "assumptions": [
+    "The excess is a real feature of the data and not an instrumental artefact; its spectrum and morphology are as reported by several independent analyses."
+  ],
+  "physical_interpretation": "The excess has a spectrum and normalization roughly consistent with thermal-relic dark matter of tens of GeV, which made it a leading candidate signal; an astrophysical explanation would instead indicate a large population of millisecond pulsars in the bulge.",
+  "references": [
+    {
+      "citation": "L. Goodenough, D. Hooper, Possible evidence for dark matter annihilation in the inner Milky Way from the Fermi Gamma Ray Space Telescope (2009)",
+      "arxiv": "0910.2998",
+      "role": "original",
+      "arxiv_title": "Possible Evidence For Dark Matter Annihilation In The Inner Milky Way From The Fermi Gamma Ray Space Telescope"
+    },
+    {
+      "citation": "T. Daylan et al., The characterization of the gamma-ray signal from the central Milky Way: a case for annihilating dark matter, Phys. Dark Univ. 12 (2016) 1",
+      "arxiv": "1402.6703",
+      "role": "partial-result",
+      "arxiv_title": "The Characterization of the Gamma-Ray Signal from the Central Milky Way: A Compelling Case for Annihilating Dark Matter"
+    },
+    {
+      "citation": "R. Bartels, S. Krishnamurthy, C. Weniger, Strong support for the millisecond pulsar origin of the Galactic center GeV excess, Phys. Rev. Lett. 116 (2016) 051102",
+      "arxiv": "1506.05104",
+      "role": "partial-result",
+      "arxiv_title": "Strong support for the millisecond pulsar origin of the Galactic center GeV excess"
+    },
+    {
+      "citation": "S. K. Lee, M. Lisanti, B. R. Safdi, T. R. Slatyer, W. Xue, Evidence for unresolved gamma-ray point sources in the inner Galaxy, Phys. Rev. Lett. 116 (2016) 051103",
+      "arxiv": "1506.05124",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for Unresolved Gamma-Ray Point Sources in the Inner Galaxy"
+    },
+    {
+      "citation": "R. K. Leane, T. R. Slatyer, Revival of the dark matter hypothesis for the Galactic Center gamma-ray excess (arXiv title: Dark Matter Strikes Back at the Galactic Center), Phys. Rev. Lett. 123 (2019) 241101",
+      "arxiv": "1904.08430",
+      "role": "partial-result",
+      "arxiv_title": "Dark Matter Strikes Back at the Galactic Center"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Unresolved. Photon-statistics analyses initially favoured unresolved point sources, but later work showed such methods can be biased by foreground mismodelling; bulge-shaped morphology fits favour pulsars in some analyses and are contested in others. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Conclusions depend strongly on the Galactic diffuse-emission model, which is not known from first principles.",
+    "Dark-matter interpretations must also be consistent with dwarf-galaxy and antiproton constraints, which are analysed separately."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; any data analysis must be reproducible from public Fermi-LAT data with stated templates and released code."
+  },
+  "tools": [
+    "Fermi-LAT public data",
+    "template and non-Poissonian fitting codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-072",
+    "OU-ASTRO-095",
+    "OU-PHEN-074"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a dark-matter origin would identify a particle beyond the Standard Model; an astrophysical origin removes a leading candidate signal.",
+  "points": {
+    "value": 600,
+    "rationale": "Long-standing, well-posed data-analysis question with a decisive physical consequence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created during cross-category integration, to cover a problem that duplicate removal had left without a record (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

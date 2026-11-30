@@ -1,0 +1,87 @@
+{
+  "id": "OU-PHEN-010",
+  "title": "Dimensionally reduced computation of phase-transition parameters in the real-singlet extension",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Construct the high-temperature dimensionally reduced effective theory for the Standard Model plus a real singlet at a stated order, compute the critical temperature, latent heat, nucleation temperature and the gravitational-wave parameters (α, β/H) for benchmark points, and compare with four-dimensional perturbative results and available lattice data to quantify theoretical uncertainty.",
+    "formal": "Match the 4D theory onto a 3D theory $\\mathcal{L}_3(\\mu_3,\\lambda_3,g_3,\\dots)$ at $O(g^4)$, compute $T_c$, $L/T_c^4$, $T_n$, $\\alpha$ and $\\beta/H$, and report their renormalization-scale dependence $\\partial X/\\partial\\ln\\mu$ alongside 4D one-loop daisy-resummed results."
+  },
+  "definitions": [
+    "Nucleation temperature: where the bounce action satisfies S_3/T ≈ 140 (or the stated criterion)."
+  ],
+  "assumptions": [
+    "Benchmarks with tree-level barriers where perturbation theory is under better control."
+  ],
+  "physical_interpretation": "Reduces the dominant theoretical uncertainty in predictions for gravitational waves from the electroweak epoch.",
+  "references": [
+    {
+      "citation": "D. Croon, O. Gould, P. Schicho, T. V. I. Tenkanen, G. White, Theoretical uncertainties for cosmological first-order phase transitions, JHEP 04 (2021) 055",
+      "arxiv": "2009.10080",
+      "role": "original",
+      "arxiv_title": "Theoretical uncertainties for cosmological first-order phase transitions"
+    },
+    {
+      "citation": "K. Kajantie, M. Laine, K. Rummukainen, M. Shaposhnikov, Generic rules for high temperature dimensional reduction and their application to the Standard Model, Nucl. Phys. B 458 (1996) 90",
+      "arxiv": "hep-ph/9508379",
+      "role": "background",
+      "arxiv_title": "Generic Rules for High Temperature Dimensional Reduction and Their Application to the Standard Model"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Methodology exists (e.g. automated matching tools); systematic reproduction across benchmarks remains a computational objective."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Two-loop dimensionally reduced results reduce the scale dependence substantially."
+  ],
+  "known_limitations": [
+    "Perturbative nucleation rates near the critical point are unreliable."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python/SymPy",
+    "dimensional reduction",
+    "bounce solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-008",
+    "OU-PHEN-009"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: improves predictions for a possible cosmological signature of new Higgs-sector physics.",
+  "points": {
+    "value": 150,
+    "rationale": "Substantial reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

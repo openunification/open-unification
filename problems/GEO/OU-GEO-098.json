@@ -1,0 +1,78 @@
+{
+  "id": "OU-GEO-098",
+  "title": "Benchmark: the Yau–Zaslow formula for rational curves on K3 surfaces",
+  "category": "GEO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Yau–Zaslow counts of rational curves in the primitive class β_h (β_h^2 = 2h−2) of a K3 surface as coefficients of q/Δ(q) = 1/η(q)^24: 1, 24, 324, 3200, 25650, 176256 for h = 0,…,5. Yau and Zaslow derived the formula from BPS states of D-branes; Beauville and Bryan–Leung proved it (with Göttsche's formula for Euler characteristics of compactified Jacobians/Hilbert schemes).",
+    "formal": "Verify $\\sum_{h\\ge0}n_hq^{h-1}=\\frac1{q\\prod_{n\\ge1}(1-q^n)^{24}}$ yields $n_0,\\dots,n_5=1,24,324,3200,25650,176256$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "These numbers count BPS states of D2-branes wrapping curves in K3 (and the 1/η^24 is the partition function of the 24 transverse oscillators of the heterotic string), an early quantitative success of string duality.",
+  "references": [
+    {
+      "citation": "S.-T. Yau and E. Zaslow, BPS states, string duality, and nodal curves on K3, Nucl. Phys. B 471, 503 (1996)",
+      "arxiv": "hep-th/9512121",
+      "role": "original",
+      "arxiv_title": "BPS States, String Duality, and Nodal Curves on K3"
+    },
+    {
+      "citation": "A. Beauville, Counting rational curves on K3 surfaces, Duke Math. J. 97, 99 (1999)",
+      "arxiv": "alg-geom/9701019",
+      "role": "partial-result",
+      "arxiv_title": "Counting rational curves on K3 surfaces"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Beauville; Bryan–Leung for primitive classes; Klemm–Maulik–Pandharipande–Scheidegger and Pandharipande–Thomas for all classes, KKV)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproduction of the stated values by a formal proof or a reproducible symbolic computation."
+  },
+  "tools": [
+    "power series arithmetic",
+    "Lean 4 (decide on truncated series)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-094",
+    "OU-GEO-030"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Benchmark for BPS counting computations; no discovery credit.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

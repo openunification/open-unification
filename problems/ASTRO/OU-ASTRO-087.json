@@ -1,0 +1,100 @@
+{
+  "id": "OU-ASTRO-087",
+  "title": "Mass composition at the highest energies and the nature of the flux suppression",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the suppression of the cosmic-ray flux above about $4\\times10^{19}$ eV is caused by energy losses in propagation (GZK effect for protons, photodisintegration for nuclei) or by the maximum energy of the sources, using the composition trend with energy and the spectral shape, and resolve differences between the Auger and Telescope Array spectra at the highest energies.",
+    "formal": "Fit combined spectrum and $X_{\\max}$ data with a source model (injection index $\\gamma$, rigidity cutoff $R_{\\rm cut}$, elemental fractions $f_Z$) plus propagation, and determine the posterior probability that $E_{\\rm supp}$ is set by $Z e R_{\\rm cut}$ rather than by GZK losses; quantify whether the Auger–TA spectral difference at $E>10^{19.5}$ eV is consistent with a declination dependence after cross-calibration."
+  },
+  "definitions": [
+    "GZK effect: photopion production on CMB photons above $\\sim5\\times10^{19}$ eV."
+  ],
+  "assumptions": [
+    "Hadronic interaction models (EPOS-LHC, QGSJet, Sibyll) for composition."
+  ],
+  "physical_interpretation": "Discriminates between source-limited and propagation-limited scenarios.",
+  "references": [
+    {
+      "citation": "K. Greisen, End to the cosmic-ray spectrum?, Phys. Rev. Lett. 16 (1966) 748",
+      "doi": "10.1103/PhysRevLett.16.748",
+      "role": "original"
+    },
+    {
+      "citation": "Pierre Auger Collaboration, Depth of maximum of air-shower profiles at the Pierre Auger Observatory. II. Composition implications, Phys. Rev. D 90 (2014) 122006",
+      "arxiv": "1409.5083",
+      "role": "partial-result",
+      "arxiv_title": "Depth of Maximum of Air-Shower Profiles at the Pierre Auger Observatory: Composition Implications"
+    },
+    {
+      "citation": "Pierre Auger Collaboration, Measurement of the cosmic-ray energy spectrum above 2.5×10^18 eV using the Pierre Auger Observatory, Phys. Rev. D 102 (2020) 062005",
+      "arxiv": "2008.06486",
+      "role": "partial-result",
+      "arxiv_title": "Measurement of the cosmic-ray energy spectrum above $2.5{\\times} 10^{18}$ eV using the Pierre Auger Observatory"
+    },
+    {
+      "citation": "R. Alves Batista et al., Open questions in cosmic-ray research at ultrahigh energies, Front. Astron. Space Sci. 6 (2019) 23",
+      "arxiv": "1903.06714",
+      "role": "problem-list",
+      "arxiv_title": "Open Questions in Cosmic-Ray Research at Ultrahigh Energies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Combined fits favor a source-limited scenario with hard injection and low rigidity cutoff, conditional on hadronic models. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Composition grows heavier above a few EeV in Auger data."
+  ],
+  "known_limitations": [
+    "Systematics from hadronic models and energy scale."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "combined fit",
+    "propagation codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-086",
+    "OU-ASTRO-088",
+    "OU-ASTRO-093",
+    "OU-ASTRO-094"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: cosmic accelerators reach energies far above terrestrial colliders, so cosmic-ray observations probe hadronic interactions and possible new physics at extreme energies; the source-identification problem itself is astrophysical.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

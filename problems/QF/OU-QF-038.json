@@ -1,0 +1,87 @@
+{
+  "id": "OU-QF-038",
+  "title": "Pilot-wave formulations of quantum field theory with fermions and gauge fields",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Pilot-wave models of quantum field theory use field beables (natural for bosons), particle beables with stochastic creation and annihilation (Bell-type QFT), or a Dirac-sea of particles for fermions. Field beables for fermions are problematic because of Grassmann-valued fields, and gauge invariance and renormalization complicate all approaches. Open: give a pilot-wave model for full quantum electrodynamics (or the Standard Model) that is gauge invariant, has a well-defined dynamics after removal of ultraviolet cutoffs, and reproduces the standard predictions in quantum equilibrium.",
+    "formal": "For QED with UV cutoff $\\Lambda$, define beables and a (possibly stochastic) dynamics equivariant with respect to the $|\\Psi|^2$-type measure, invariant under gauge transformations, and show that empirical predictions converge to those of renormalized QED as $\\Lambda\\to\\infty$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Extends a realist interpretation from nonrelativistic quantum mechanics to the theories that describe actual particles.",
+  "references": [
+    {
+      "citation": "D. Dürr, S. Goldstein, R. Tumulka, N. Zanghì, Bohmian mechanics and quantum field theory, Phys. Rev. Lett. 93 (2004) 090402",
+      "arxiv": "quant-ph/0303156",
+      "role": "original",
+      "arxiv_title": "Bohmian Mechanics and Quantum Field Theory"
+    },
+    {
+      "citation": "S. Colin, W. Struyve, A Dirac sea pilot-wave model for quantum field theory, J. Phys. A 40 (2007) 7309",
+      "arxiv": "quant-ph/0701085",
+      "role": "partial-result",
+      "arxiv_title": "A Dirac sea pilot-wave model for quantum field theory"
+    },
+    {
+      "citation": "W. Struyve, Pilot-wave theory and quantum fields, Rep. Prog. Phys. 73 (2010) 106001",
+      "arxiv": "0707.3685",
+      "role": "review",
+      "arxiv_title": "Pilot-wave theory and quantum fields"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: models exist with cutoffs or for restricted sectors; a complete treatment of QED is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bell-type QFT with stochastic jumps for regularized Hamiltonians.",
+    "Dirac-sea pilot-wave models with lattice regularization."
+  ],
+  "known_limitations": [
+    "Renormalization and the cutoff limit are the main obstacles."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "quantum field theory",
+    "Markov jump processes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-037"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: concerns the ontology of quantum fields; no unification claim.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem of relativistic pilot-wave theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

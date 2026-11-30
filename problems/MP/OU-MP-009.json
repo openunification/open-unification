@@ -1,0 +1,76 @@
+{
+  "id": "OU-MP-009",
+  "title": "Benchmark: stability of relativistic matter and of matter in magnetic fields",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the theorems that Coulomb systems with relativistic kinetic energy |p| are stable provided α and Zα are below explicit critical values (Lieb–Yau), and that non-relativistic Pauli electrons coupled to arbitrary classical magnetic fields, with the field energy included, are stable under analogous smallness conditions (Fefferman; Lieb–Loss–Solovej).",
+    "formal": "For $H=\\sum_i|p_i|+\\alpha V_C$ there are $\\alpha_c,\\kappa_c>0$ with $H\\ge0$ whenever $\\alpha\\le\\alpha_c$ and $Z\\alpha\\le\\kappa_c$; for Pauli electrons, $\\sum_i(\\sigma\\cdot(p_i+A(x_i)))^2+\\alpha V_C+\\frac{1}{8\\pi\\alpha}\\int|\\nabla\\times A|^2\\ge -C(N+K)$ for $\\alpha$ and $Z\\alpha^2$ small enough."
+  },
+  "definitions": [
+    "Relativistic collapse: instability when kinetic energy scales like Coulomb energy."
+  ],
+  "assumptions": [
+    "Static nuclei; magnetic field minimized over."
+  ],
+  "physical_interpretation": "Stability for relativistic matter only holds below a critical coupling; this shows that the relativistic many-body Coulomb model is internally consistent only in a restricted parameter range.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, M. Loss, J. P. Solovej, Stability of matter in magnetic fields, Phys. Rev. Lett. 75 (1995) 985",
+      "arxiv": "cond-mat/9506047",
+      "role": "original",
+      "arxiv_title": "Stability of Matter in Magnetic Fields"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (Lieb–Yau 1988; Fefferman 1995; Lieb–Loss–Solovej 1995). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "Daubechies inequality",
+    "Lieb–Thirring inequalities",
+    "electrostatic inequalities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-008",
+    "OU-MP-010",
+    "OU-MP-011"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for relativistic stability questions that sit below QED.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

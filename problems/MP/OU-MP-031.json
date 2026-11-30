@@ -1,0 +1,79 @@
+{
+  "id": "OU-MP-031",
+  "title": "Absolutely continuous spectrum for multidimensional Schrödinger operators with slowly decaying potentials",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove Simon's conjecture that if V on R^d (d ≥ 2) satisfies ∫ |V(x)|²(1+|x|)^{1−d} dx < ∞ (for example |V(x)| ≤ C(1+|x|)^{−1/2−ε}), then −Δ + V has absolutely continuous spectrum filling [0, ∞). In one dimension this is the Deift–Killip theorem; in higher dimensions only special cases are known.",
+    "formal": "For $d\\ge2$ and $V$ with $\\int_{\\mathbb{R}^d}\\frac{|V(x)|^2}{(1+|x|)^{d-1}}dx<\\infty$, show $\\sigma_{ac}(-\\Delta+V)=[0,\\infty)$ (essential support)."
+  },
+  "definitions": [
+    "Absolutely continuous spectrum: support of the a.c. part of spectral measures."
+  ],
+  "assumptions": [
+    "Real potential; d ≥ 2."
+  ],
+  "physical_interpretation": "Absolutely continuous spectrum means scattering states that propagate to infinity; the conjecture asks for the sharp decay at which a potential can no longer trap all waves.",
+  "references": [
+    {
+      "citation": "W. Kirsch, An invitation to random Schrödinger operators, Panoramas et Synthèses 25 (2008)",
+      "arxiv": "0709.3707",
+      "role": "review",
+      "arxiv_title": "An Invitation to Random Schroedinger operators"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Known in d = 1 (Deift–Killip) and for special classes in higher dimensions (Denisov for some decay conditions; Laptev–Naboko–Safronov; radial or sparse potentials). Random decaying potentials show the threshold is sharp. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Deift–Killip theorem in one dimension.",
+    "Denisov and others: partial multidimensional results."
+  ],
+  "known_limitations": [
+    "One-dimensional methods (Prüfer variables, sum rules) do not extend directly."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "sum rules",
+    "scattering theory",
+    "harmonic analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-032"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: concerns scattering theory of quantum particles; no direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Central open problem from Simon's list."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

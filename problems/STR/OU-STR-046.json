@@ -1,0 +1,93 @@
+{
+  "id": "OU-STR-046",
+  "title": "Complete α′ and string-loop corrections to the Kähler potential of Calabi–Yau orientifolds",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the perturbative corrections in $\\alpha'$ and $g_s$ to the four-dimensional $\\mathcal{N}=1$ Kähler potential of type IIB Calabi–Yau orientifold compactifications with O3/O7-planes and D7-branes — beyond the known $\\alpha'^3\\chi(X)$ term — including their signs and moduli dependence, as needed to assess LVS and KKLT stabilization.",
+    "formal": "Compute $K=-2\\log\\left(\\mathcal{V}+\\frac{\\xi}{2g_s^{3/2}}+\\delta_{\\alpha'}+\\delta_{g_s}\\right)-\\log(\\ldots)$ where $\\delta_{\\alpha'},\\delta_{g_s}$ include $O(\\alpha'^2)$ orientifold/D7 corrections and one-loop Kaluza–Klein/winding contributions, for general Calabi–Yau orientifolds."
+  },
+  "definitions": [
+    "Becker–Becker–Haack–Louis correction: $\\xi=-\\frac{\\zeta(3)\\chi(X)}{2(2\\pi)^3}$ from the $R^4$ term.",
+    "Extended no-scale structure: cancellation of leading loop corrections in the scalar potential."
+  ],
+  "assumptions": [
+    "Type IIB orientifolds at weak coupling and large volume."
+  ],
+  "physical_interpretation": "The size and sign of corrections determine whether proposed vacua exist; LVS in particular hinges on the leading $\\alpha'$ term dominating.",
+  "references": [
+    {
+      "citation": "K. Becker, M. Becker, M. Haack, J. Louis, Supersymmetry breaking and alpha'-corrections to flux induced potentials, JHEP 06 (2002) 060",
+      "arxiv": "hep-th/0204254",
+      "role": "original",
+      "arxiv_title": "Supersymmetry Breaking and alpha'-Corrections to Flux Induced Potentials"
+    },
+    {
+      "citation": "M. Berg, M. Haack, B. Körs, String loop corrections to Kähler potentials in orientifolds, JHEP 11 (2005) 030",
+      "arxiv": "hep-th/0508043",
+      "role": "partial-result",
+      "arxiv_title": "String Loop Corrections to Kahler Potentials in Orientifolds"
+    },
+    {
+      "citation": "M. Cicoli, J. P. Conlon, F. Quevedo, Systematics of string loop corrections in type IIB Calabi-Yau flux compactifications, JHEP 01 (2008) 052",
+      "arxiv": "0708.1873",
+      "role": "partial-result",
+      "arxiv_title": "Systematics of String Loop Corrections in Type IIB Calabi-Yau Flux Compactifications"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "The leading $\\alpha'^3$ term and loop corrections in toroidal orientifolds are known; their general Calabi–Yau form is conjectured from scaling arguments. Further $O(\\alpha'^2)$ effects from O7-planes/D7-branes have been studied in specific settings (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Leading $\\alpha'^3$ correction (BBHL).",
+    "Toroidal one-loop corrections and conjectured CY generalization (Berg–Haack–Körs; Cicoli–Conlon–Quevedo)."
+  ],
+  "known_limitations": [
+    "Genuine CY string-loop computations are out of reach of current worldsheet technology."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation via worldsheet or effective-action methods with expert review."
+  },
+  "tools": [
+    "string amplitudes",
+    "dimensional reduction",
+    "supergravity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-042",
+    "OU-STR-043"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: necessary input for any controlled string vacuum construction.",
+  "points": {
+    "value": 450,
+    "rationale": "Technically sharp prerequisite for controlled moduli stabilization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-STAT-067",
+  "title": "Formalization: Crooks detailed fluctuation theorem for entropy production in Markov chains",
+  "category": "STAT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Crooks fluctuation theorem for discrete-time Markov chains with time-dependent transition matrices satisfying detailed balance: the probability of a trajectory in the forward protocol relative to the time-reversed trajectory in the reversed protocol equals exp(β(W − ΔF)), implying P_F(W)/P_R(−W) = e^{β(W−ΔF)}.",
+    "formal": "For a finite state space, stochastic matrices $P_k$ reversible w.r.t. $\\pi_k\\propto e^{-\\beta E_k}$, forward path $x_0,\\dots,x_n$ with $x_0\\sim\\pi_0$ and reverse protocol, show $\\frac{\\mathbb{P}_F[x_0,\\dots,x_n]}{\\mathbb{P}_R[x_n,\\dots,x_0]}=e^{\\beta(W[x]-\\Delta F)}$, where $W[x]=\\sum_k(E_{k+1}(x_k)-E_k(x_k))$, and deduce $p_F(W)=e^{\\beta(W-\\Delta F)}p_R(-W)$."
+  },
+  "definitions": [
+    "Time-reversed protocol: the sequence of energy functions traversed in reverse order."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The detailed fluctuation theorem underlies the second law at the level of individual trajectories.",
+  "references": [
+    {
+      "citation": "G. E. Crooks, Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences, Phys. Rev. E 60 (1999) 2721",
+      "arxiv": "cond-mat/9901352",
+      "arxiv_title": "The Entropy Production Fluctuation Theorem and the Nonequilibrium Work Relation for Free Energy Differences",
+      "role": "original"
+    },
+    {
+      "citation": "U. Seifert, Stochastic thermodynamics, fluctuation theorems and molecular machines, Rep. Prog. Phys. 75 (2012) 126001",
+      "arxiv": "1205.4176",
+      "arxiv_title": "Stochastic thermodynamics, fluctuation theorems, and molecular machines",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; formalization target."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; any new definitions must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib finite probability"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-066",
+    "OU-STAT-069"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of stochastic thermodynamics.",
+  "points": {
+    "value": 60,
+    "rationale": "Elementary formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

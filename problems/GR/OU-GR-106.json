@@ -1,0 +1,93 @@
+{
+  "id": "OU-GR-106",
+  "title": "Speculative: can traversable wormholes supported by quantum effects be turned into time machines?",
+  "category": "GR",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative research question, not an established conjecture: recent constructions (Gao–Jafferis–Wall; Maldacena–Milekhin–Popov) show that quantum effects can render wormholes traversable without violating the averaged null energy condition along complete achronal geodesics. Classically, a traversable wormhole with relative motion of its mouths would produce closed timelike curves (Morris–Thorne–Yurtsever). Do such quantum-supported wormholes allow chronology violation, or do back-reaction and quantum inequalities always prevent it?",
+    "formal": null
+  },
+  "definitions": [
+    "Traversable wormhole: a wormhole through which causal signals can pass from one asymptotic region to another.",
+    "Achronal ANEC: the averaged null energy condition restricted to achronal null geodesics, believed to hold in consistent QFT."
+  ],
+  "assumptions": [
+    "Semiclassical gravity coupled to quantum fields; specific holographic or four-dimensional constructions."
+  ],
+  "physical_interpretation": "Connects chronology protection with recent quantum-information-motivated wormhole constructions.",
+  "references": [
+    {
+      "citation": "P. Gao, D. L. Jafferis, A. C. Wall, Traversable wormholes via a double trace deformation, JHEP 12 (2017) 151",
+      "arxiv": "1608.05687",
+      "role": "background",
+      "arxiv_title": "Traversable Wormholes via a Double Trace Deformation"
+    },
+    {
+      "citation": "J. Maldacena, A. Milekhin, F. Popov, Traversable wormholes in four dimensions (2018)",
+      "arxiv": "1807.04726",
+      "role": "background",
+      "arxiv_title": "Traversable wormholes in four dimensions"
+    },
+    {
+      "citation": "M. S. Morris, K. S. Thorne, U. Yurtsever, Wormholes, time machines, and the weak energy condition, Phys. Rev. Lett. 61 (1988) 1446",
+      "doi": "10.1103/PhysRevLett.61.1446",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative question; the known quantum-supported traversable wormholes are constructed so that signals through the wormhole are not faster than alternative routes outside it, consistent with achronal ANEC, and no time-machine construction is known."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Achronal ANEC forbids causal shortcuts in asymptotically flat or AdS settings under stated assumptions (Gao–Wald-type arguments)."
+  ],
+  "known_limitations": [
+    "Any answer depends on the validity of semiclassical gravity near chronology horizons."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Speculative; any claim requires structured expert review."
+  },
+  "tools": [
+    "QFT in curved spacetime",
+    "holography",
+    "causal structure analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-102",
+    "OU-GR-080",
+    "OU-STR-016"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Speculative: bears on whether quantum gravity preserves causality, a structural requirement on candidate theories; no claim of unification.",
+  "points": {
+    "value": 0,
+    "rationale": "F class: speculative direction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

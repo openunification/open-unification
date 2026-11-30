@@ -1,0 +1,100 @@
+{
+  "id": "OU-QIC-081",
+  "title": "Computability and single-letter characterization of the quantum capacity",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "The quantum capacity Q(N) equals the regularized coherent information (Lloyd–Shor–Devetak). Coherent information is superadditive, superactivation occurs, and an unbounded number of channel uses may be needed to detect positive capacity. Find a single-letter formula, an algorithm computing Q(N) to arbitrary accuracy, or a proof that Q is uncomputable; at minimum, decide whether 'Q(N) > 0' is decidable.",
+    "formal": "$Q(\\mathcal N)=\\lim_{n\\to\\infty}\\frac1n\\max_{\\rho}I_c(\\rho,\\mathcal N^{\\otimes n})$, $I_c(\\rho,\\mathcal N)=S(\\mathcal N(\\rho))-S(\\mathcal N^c(\\rho))$. Is $Q$ computable? Is $\\{\\mathcal N:Q(\\mathcal N)>0\\}$ decidable?"
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Sets the ultimate rate for transmitting quantum states (and hence entanglement) through noisy physical channels.",
+  "references": [
+    {
+      "citation": "I. Devetak, The private classical capacity and quantum capacity of a quantum channel, IEEE Trans. Inf. Theory 51 (2005) 44",
+      "arxiv": "quant-ph/0304127",
+      "arxiv_title": "The private classical capacity and quantum capacity of a quantum channel",
+      "role": "original"
+    },
+    {
+      "citation": "D. P. DiVincenzo, P. W. Shor, J. A. Smolin, Quantum-channel capacity of very noisy channels, Phys. Rev. A 57 (1998) 830",
+      "arxiv": "quant-ph/9706061",
+      "arxiv_title": "Quantum Channel Capacity of Very Noisy Channels",
+      "role": "partial-result"
+    },
+    {
+      "citation": "G. Smith, J. Yard, Quantum communication with zero-capacity channels, Science 321 (2008) 1812",
+      "arxiv": "0807.4935",
+      "arxiv_title": "Quantum Communication With Zero-Capacity Channels",
+      "role": "partial-result"
+    },
+    {
+      "citation": "T. Cubitt, D. Elkouss, W. Matthews, M. Ozols, D. Pérez-García, S. Strelchuk, Unbounded number of channel uses may be required to detect quantum capacity, Nat. Commun. 6 (2015) 6739",
+      "arxiv": "1408.5115",
+      "arxiv_title": "Unbounded number of channel uses are required to see quantum capacity",
+      "role": "partial-result"
+    },
+    {
+      "citation": "I. Devetak, P. W. Shor, The capacity of a quantum channel for simultaneous transmission of classical and quantum information, Commun. Math. Phys. 256 (2005) 287",
+      "arxiv": "quant-ph/0311131",
+      "arxiv_title": "The capacity of a quantum channel for simultaneous transmission of classical and quantum information",
+      "role": "background"
+    },
+    {
+      "citation": "F. Leditzky, D. Leung, G. Smith, Dephrasure channel and superadditivity of coherent information, Phys. Rev. Lett. 121 (2018) 160501",
+      "arxiv": "1806.08327",
+      "arxiv_title": "Dephrasure channel and superadditivity of coherent information",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Single-letter for degradable and anti-degradable channels; superadditivity of coherent information is known for many channels; whether Q is computable is unknown. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-082",
+    "OU-QIC-083",
+    "OU-QIC-078",
+    "OU-QIC-084",
+    "OU-QIC-087"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum Shannon theory sets operational limits on information in quantum systems; it bears on fundamental physics mainly through entropy inequalities that are also used in black-hole and holographic arguments, not as a route to unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Central open problem of quantum Shannon theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

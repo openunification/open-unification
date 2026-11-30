@@ -1,0 +1,100 @@
+{
+  "id": "OU-COSMO-061",
+  "title": "Constraining the reheating temperature and equation of state from CMB observables",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "The number of e-folds $N_*$ between horizon exit of the CMB pivot scale and the end of inflation depends on the expansion history during reheating (its duration and effective equation of state $\\bar w_{\\rm rh}$). Measurements of $n_s$ and $r$ therefore constrain reheating for a given inflation model. Determine how strongly current and forthcoming CMB data constrain $T_{\\rm rh}$ and $\\bar w_{\\rm rh}$ in leading models, and whether these constraints can be made robust to theoretical uncertainties in the post-inflationary history.",
+    "formal": "Using the matching relation $N_{\\rm rh}=\\frac{4}{1-3\\bar w_{\\rm rh}}\\left[61.6-\\ln\\frac{V_{\\rm end}^{1/4}}{H_*}-N_*\\right]$ for pivot $k_*=0.05$ Mpc$^{-1}$ (Dai–Kamionkowski–Wang), compute the posterior on $(\\bar w_{\\rm rh},\\ln T_{\\rm rh})$ for Starobinsky and $\\alpha$-attractor models from Planck+BK18 and forecast CMB-S4 sensitivity, including uncertainties from the entropy degrees of freedom and from non-standard post-reheating histories."
+  },
+  "definitions": [
+    "$N_*$: e-folds from pivot exit to end of inflation.",
+    "$\\bar w_{\\rm rh}$: averaged equation of state during reheating."
+  ],
+  "assumptions": [
+    "Single-field inflation followed by reheating and standard radiation domination."
+  ],
+  "physical_interpretation": "Reheating is otherwise nearly unobservable. CMB constraints give indirect access to inflaton couplings.",
+  "references": [
+    {
+      "citation": "J. Martin, C. Ringeval, First CMB constraints on the inflationary reheating temperature, Phys. Rev. D 82 (2010) 023511",
+      "arxiv": "1004.5525",
+      "role": "original",
+      "arxiv_title": "First CMB Constraints on the Inflationary Reheating Temperature"
+    },
+    {
+      "citation": "L. Dai, M. Kamionkowski, J. Wang, Reheating constraints to inflationary models, Phys. Rev. Lett. 113 (2014) 041302",
+      "arxiv": "1404.6704",
+      "role": "partial-result",
+      "arxiv_title": "Reheating constraints to inflationary models"
+    },
+    {
+      "citation": "J. B. Muñoz, M. Kamionkowski, Equation-of-state parameter for reheating, Phys. Rev. D 91 (2015) 043521",
+      "arxiv": "1412.0656",
+      "role": "partial-result",
+      "arxiv_title": "Equation-of-State Parameter for Reheating"
+    },
+    {
+      "citation": "A. R. Liddle, S. M. Leach, How long before the end of inflation were observable perturbations produced?, Phys. Rev. D 68 (2003) 103503",
+      "arxiv": "astro-ph/0305263",
+      "role": "background",
+      "arxiv_title": "How long before the end of inflation were observable perturbations produced?"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: weak constraints exist and the method is standard. Constraints are model-dependent and only mildly informative with current data. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bayesian reheating constraints for many models (Encyclopaedia Inflationaris)."
+  ],
+  "known_limitations": [
+    "Degeneracy between $T_{\\rm rh}$ and $\\bar w_{\\rm rh}$."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible Bayesian analysis with public codes."
+  },
+  "tools": [
+    "ASPIC",
+    "CAMB/CLASS",
+    "MCMC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-060",
+    "OU-COSMO-107",
+    "OU-COSMO-018"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: constrains how the inflaton couples to the Standard Model.",
+  "points": {
+    "value": 300,
+    "rationale": "Narrow subproblem with clear methodology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

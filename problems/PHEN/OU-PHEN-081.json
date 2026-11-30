@@ -1,0 +1,80 @@
+{
+  "id": "OU-PHEN-081",
+  "title": "The ATOMKI anomaly in nuclear transitions (X17)",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the origin of the anomalous peaks in the opening-angle distribution of e⁺e⁻ pairs from excited states of ⁸Be, ⁴He and ¹²C reported by the ATOMKI group, interpreted as a new boson of mass ≈ 17 MeV, by independent experimental tests and by nuclear-physics analyses of the expected internal pair-creation spectra.",
+    "formal": "Test the hypothesis of a boson $X$ with $m_X\\approx16.7$–17 MeV and couplings to nucleons and electrons fixed by the reported branching ratios, against independent experiments (e.g. PADME, MEG II, other nuclear-transition measurements) and against improved nuclear-structure predictions of the $e^+e^-$ angular correlation."
+  },
+  "definitions": [
+    "Internal pair creation: e⁺e⁻ emission from an electromagnetic nuclear transition."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "A confirmed new 17 MeV boson would indicate a new force; a nuclear explanation would close the case.",
+  "references": [
+    {
+      "citation": "A. J. Krasznahorkay et al., Observation of Anomalous Internal Pair Creation in 8Be: A Possible Indication of a Light, Neutral Boson, Phys. Rev. Lett. 116 (2016) 042501",
+      "arxiv": "1504.01527",
+      "role": "original",
+      "arxiv_title": "Observation of Anomalous Internal Pair Creation in $^8$Be: A Possible Signature of a Light, Neutral Boson"
+    },
+    {
+      "citation": "J. L. Feng et al., Protophobic Fifth-Force Interpretation of the Observed Anomaly in 8Be Nuclear Transitions, Phys. Rev. Lett. 117 (2016) 071803",
+      "arxiv": "1604.07411",
+      "role": "partial-result",
+      "arxiv_title": "Protophobic Fifth Force Interpretation of the Observed Anomaly in $^8$Be Nuclear Transitions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Not independently confirmed; independent experiments have reported results that do not support a consistent X17 interpretation, but the situation is evolving. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Single-group observations; nuclear backgrounds."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "nuclear structure",
+    "fixed-target experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-072"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a phenomenological test of the Standard Model and its extensions; it constrains model building but does not directly address unification.",
+  "points": {
+    "value": 250,
+    "rationale": "Specific anomaly with a decisive test."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

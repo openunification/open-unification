@@ -1,0 +1,116 @@
+{
+  "id": "OU-QG-043",
+  "title": "Black-hole entropy counting in loop quantum gravity: area law without fixing the Barbero–Immirzi parameter by hand",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "In loop quantum gravity the entropy of an isolated horizon is obtained by counting horizon (Chern–Simons) states compatible with a given macroscopic area. The leading term is proportional to the area, but its coefficient reproduces Bekenstein–Hawking A/4 only if the Barbero–Immirzi parameter is set to a specific value fixed by this very counting. Determine whether there is a derivation, within LQG, in which the Bekenstein–Hawking coefficient emerges for any value of the Barbero–Immirzi parameter (or from an independent principle), and settle the coefficient of the logarithmic correction in a way that is consistent across formulations (U(1) versus SU(2) horizon theory).",
+    "formal": "Let $N(a)$ be the number of horizon states with total area eigenvalue in $[a-\\delta,a]$, where $a=8\\pi\\gamma\\ell_P^2\\sum_i\\sqrt{j_i(j_i+1)}$ subject to the horizon constraints. The standard counting gives $S=\\ln N(a)=\\frac{\\gamma_0}{\\gamma}\\frac{a}{4\\ell_P^2}+c\\ln\\frac{a}{\\ell_P^2}+O(1)$ with a constant $\\gamma_0$ fixed by the counting. Problem: find a physically justified state-counting or thermodynamic framework in LQG in which $S=\\frac{a}{4\\ell_P^2}+c\\ln\\frac{a}{\\ell_P^2}+O(1)$ holds independently of $\\gamma$ (or in which $\\gamma$ is fixed by a principle other than matching $A/4$), and determine $c$ unambiguously."
+  },
+  "definitions": [
+    "Isolated horizon: a quasi-local horizon boundary condition used to define the horizon phase space.",
+    "Barbero–Immirzi parameter $\\gamma$: a free real parameter of the Ashtekar–Barbero connection formulation that appears in the area spectrum."
+  ],
+  "assumptions": [
+    "Kinematical LQG bulk Hilbert space; isolated-horizon boundary conditions; microcanonical ensemble at fixed area."
+  ],
+  "physical_interpretation": "Black-hole entropy is the main quantitative contact point between LQG and semiclassical gravity. The need to tune $\\gamma$ makes the agreement a consistency condition rather than a prediction.",
+  "references": [
+    {
+      "citation": "A. Ashtekar, J. Baez, A. Corichi, K. Krasnov, Quantum geometry and black hole entropy, Phys. Rev. Lett. 80 (1998) 904",
+      "arxiv": "gr-qc/9710007",
+      "role": "original",
+      "arxiv_title": "Quantum Geometry and Black Hole Entropy"
+    },
+    {
+      "citation": "M. Domagała and J. Lewandowski, Black hole entropy from quantum geometry, Class. Quant. Grav. 21 (2004) 5233",
+      "arxiv": "gr-qc/0407051",
+      "role": "partial-result",
+      "arxiv_title": "Black hole entropy from Quantum Geometry"
+    },
+    {
+      "citation": "K. A. Meissner, Black hole entropy in loop quantum gravity, Class. Quant. Grav. 21 (2004) 5245",
+      "arxiv": "gr-qc/0407052",
+      "role": "partial-result",
+      "arxiv_title": "Black hole entropy in Loop Quantum Gravity"
+    },
+    {
+      "citation": "J. Engle, K. Noui, A. Perez, Black hole entropy and SU(2) Chern–Simons theory, Phys. Rev. Lett. 105 (2010) 031302",
+      "arxiv": "0905.3168",
+      "role": "partial-result",
+      "arxiv_title": "Black hole entropy and SU(2) Chern-Simons theory"
+    },
+    {
+      "citation": "A. Ghosh and A. Perez, Black hole entropy and isolated horizons thermodynamics, Phys. Rev. Lett. 107 (2011) 241301",
+      "arxiv": "1107.1320",
+      "role": "partial-result",
+      "arxiv_title": "Black hole entropy and isolated horizons thermodynamics"
+    },
+    {
+      "citation": "R. K. Kaul and P. Majumdar, Logarithmic correction to the Bekenstein–Hawking entropy, Phys. Rev. Lett. 84 (2000) 5255",
+      "arxiv": "gr-qc/0002040",
+      "role": "partial-result",
+      "arxiv_title": "Logarithmic correction to the Bekenstein-Hawking entropy"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The microcanonical counting is well understood and yields the area law with a γ-dependent coefficient; proposals in which A/4 arises for any γ (e.g. via a local horizon temperature or analytic continuation to complex γ) exist but are not universally accepted. Values reported for the logarithmic coefficient differ between U(1) and SU(2) treatments. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact combinatorial counting solved (Domagała–Lewandowski, Meissner), giving the γ value fixed by A/4 matching.",
+    "SU(2) Chern–Simons formulation of the horizon degrees of freedom (Engle–Noui–Perez).",
+    "Thermodynamic arguments in which the entropy at the local Unruh-like temperature yields A/4 for all γ (Ghosh–Perez)."
+  ],
+  "known_limitations": [
+    "The relation between the isolated-horizon quantization and the full quantum dynamics is not derived.",
+    "The counting treats only horizon degrees of freedom and is kinematical."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "A derivation that is internally consistent within a stated LQG framework, with explicit control of the counting and of any additional assumptions, subject to expert review."
+  },
+  "tools": [
+    "combinatorics",
+    "generating functions",
+    "Chern–Simons theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-009",
+    "OU-QG-044",
+    "OU-QG-046",
+    "OU-BHQI-005"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Tests whether a background-independent quantization reproduces the semiclassical entropy of black holes without tuning; does not by itself bear on unification of interactions.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, long-studied subproblem of the LQG programme with several competing resolutions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

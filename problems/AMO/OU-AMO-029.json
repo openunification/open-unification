@@ -1,0 +1,77 @@
+{
+  "id": "OU-AMO-029",
+  "title": "Variational helium ground-state energy to twenty digits",
+  "category": "AMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce the nonrelativistic infinite-nuclear-mass ground-state energy of helium, E = −2.903 724 377 034 119 598 … hartree, with an explicitly correlated (Hylleraas or exponential) basis and demonstrate convergence to at least 20 significant digits.",
+    "formal": "Minimize $\\langle\\Psi|H|\\Psi\\rangle/\\langle\\Psi|\\Psi\\rangle$ for $H = -\\tfrac12\\nabla_1^2-\\tfrac12\\nabla_2^2 - \\tfrac2{r_1}-\\tfrac2{r_2}+\\tfrac1{r_{12}}$ over basis sets of increasing size, extrapolating to $E_0$ with a rigorous or empirical convergence estimate."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The helium ground state is the standard benchmark of correlated atomic structure and the starting point for QED corrections.",
+  "references": [
+    {
+      "citation": "C. Schwartz, Experiment and theory in computations of the He atom ground state, Int. J. Mod. Phys. E 15, 877 (2006)",
+      "arxiv": "physics/0208004",
+      "role": "original",
+      "arxiv_title": "Experiment and Theory in Computations of the He Atom Ground State"
+    },
+    {
+      "citation": "K. Pachucki, V. Patkóš, V. A. Yerokhin, Testing fundamental interactions on the helium atom, Phys. Rev. A 95, 062510 (2017)",
+      "arxiv": "1704.06902",
+      "role": "review",
+      "arxiv_title": "Testing fundamental interactions on the helium atom"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Established to more than 40 digits in the literature; reproduction to 20 digits is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with a full error budget, comparison with published values, and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Hylleraas basis",
+    "arbitrary-precision linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-022",
+    "OU-AMO-027"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: benchmark of few-body quantum mechanics.",
+  "points": {
+    "value": 80,
+    "rationale": "Benchmark-grade computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-063",
+  "title": "Optimal overhead of magic-state distillation and non-Clifford gates",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the minimal overhead, in noisy magic states (or physical qubits and time) per output magic state of error epsilon, for distilling magic states for universal fault-tolerant quantum computation. The overhead scales as O(log^gamma(1/epsilon)); determine whether gamma can be driven to zero with practical constants, and the best tradeoff with qubit count and code locality.",
+    "formal": "Find distillation protocols with input/output ratio $O(\\log^\\gamma(1/\\epsilon))$ for the smallest achievable $\\gamma$, and lower bounds on $\\gamma$ under constraints (qubit-based codes, bounded block length, geometric locality)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Non-Clifford resources are what make fault-tolerant quantum computing universal; their cost often dominates resource estimates.",
+  "references": [
+    {
+      "citation": "S. Bravyi, A. Kitaev, Universal quantum computation with ideal Clifford gates and noisy ancillas, Phys. Rev. A 71 (2005) 022316",
+      "arxiv": "quant-ph/0403025",
+      "arxiv_title": "Universal Quantum Computation with ideal Clifford gates and noisy ancillas",
+      "role": "original"
+    },
+    {
+      "citation": "M. B. Hastings, J. Haah, Distillation with sublogarithmic overhead, Phys. Rev. Lett. 120 (2018) 050504",
+      "arxiv": "1709.03543",
+      "arxiv_title": "Distillation with sublogarithmic overhead",
+      "role": "partial-result"
+    },
+    {
+      "citation": "A. Wills, M.-H. Hsieh, H. Yamasaki, Constant-overhead magic state distillation",
+      "arxiv": "2408.07764",
+      "arxiv_title": "Constant-Overhead Magic State Distillation",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. gamma -> 0 was achieved with large-qudit or growing codes (Hastings–Haah); constant-overhead (gamma = 0) qubit-based distillation has been reported (Wills–Hsieh–Yamasaki 2024). Practical, low-constant protocols and lower bounds remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-053",
+    "OU-QIC-064"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: resource theory of quantum computation; no bearing on unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Concrete subproblem with recent progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

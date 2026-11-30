@@ -1,0 +1,78 @@
+{
+  "id": "OU-PHEN-109",
+  "title": "Lattice QCD computation of proton-decay hadronic matrix elements",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce or extend lattice-QCD computations of the hadronic matrix elements ⟨π, K, η | O_{ΔB=1} | p⟩ of the baryon-number-violating three-quark operators at physical quark masses, with continuum extrapolation and renormalization to the MS-bar scheme, which are needed to translate proton lifetime limits into GUT-scale constraints.",
+    "formal": "Compute $W_0(Q^2=0)$ form factors of $\\langle P|(qq)_\\Gamma q_{\\Gamma'}|p\\rangle$ for $P=\\pi^0,\\pi^+,K^0,K^+,\\eta$ and all chiral structures, at $\\mu=2$ GeV in $\\overline{\\rm MS}$, with total uncertainty below 15%."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Standard Model effective operators of dimension six."
+  ],
+  "physical_interpretation": "Removes a key hadronic uncertainty from proton-decay predictions.",
+  "references": [
+    {
+      "citation": "Y. Aoki, T. Izubuchi, E. Shintani, A. Soni, Improved lattice computation of proton decay matrix elements, Phys. Rev. D 96 (2017) 014506",
+      "arxiv": "1705.01338",
+      "role": "original",
+      "arxiv_title": "Improved lattice computation of proton decay matrix elements"
+    },
+    {
+      "citation": "J.-S. Yoo et al., Proton decay matrix elements on the lattice at physical pion mass, Phys. Rev. D 105 (2022) 074501",
+      "arxiv": "2111.01608",
+      "role": "partial-result",
+      "arxiv_title": "Proton decay matrix elements on the lattice at physical pion mass"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Physical-mass results exist with ~10–20% uncertainties; independent confirmation and improvement are objectives."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "lattice QCD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-106",
+    "OU-PHEN-107"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Hadronic input to tests of grand unification.",
+  "points": {
+    "value": 200,
+    "rationale": "Large-scale lattice computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

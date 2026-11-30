@@ -1,0 +1,73 @@
+{
+  "id": "OU-FLU-080",
+  "title": "Formalize Fjørtoft's argument: energy moves to large scales and enstrophy to small scales in 2D",
+  "category": "FLU",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Fjørtoft-type inequalities: for any redistribution of spectral energy that conserves both energy $\\sum E_k$ and enstrophy $\\sum k^2E_k$, the energy-weighted mean wavenumber cannot increase beyond bounds implied by enstrophy conservation, so most energy must move to smaller $k$ and most enstrophy to larger $k$ (e.g. the three-mode version).",
+    "formal": "For $k_1<k_2<k_3$ and changes $\\delta E_i$ with $\\delta E_2<0$, $\\sum\\delta E_i=0$, $\\sum k_i^2\\delta E_i=0$: $\\delta E_1=\\frac{k_3^2-k_2^2}{k_3^2-k_1^2}(-\\delta E_2)$ and $\\delta E_3=\\frac{k_2^2-k_1^2}{k_3^2-k_1^2}(-\\delta E_2)$, and if $k_2/k_1=k_3/k_2=r>1$ then $\\delta E_1>\\delta E_3$ while $k_3^2\\delta E_3>k_1^2\\delta E_1$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The elementary reason why 2D turbulence builds large vortices.",
+  "references": [
+    {
+      "citation": "G. Boffetta, R. E. Ecke, Two-dimensional turbulence, Annu. Rev. Fluid Mech. 44 (2012) 427–451",
+      "doi": "10.1146/annurev-fluid-120710-101240",
+      "role": "background"
+    },
+    {
+      "citation": "R. H. Kraichnan, Inertial ranges in two-dimensional turbulence, Phys. Fluids 10 (1967) 1417–1423",
+      "doi": "10.1063/1.1762301",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Fjørtoft 1953). Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof against the pinned Mathlib, or, until definitions exist, a structured formal statement with a dependency map reviewed by experts."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-079"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary inequality argument; Lean candidate."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

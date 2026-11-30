@@ -1,0 +1,82 @@
+{
+  "id": "OU-AMO-047",
+  "title": "Compute the quantum-anomaly breathing-mode shift of quasi-two-dimensional Fermi gases",
+  "category": "AMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reconcile measurements of the breathing-mode frequency shift and of the equation of state of two-dimensional Fermi gases near the BEC–BCS crossover with theoretical predictions of the quantum anomaly that breaks the classical SO(2,1) scale symmetry, including effects of finite transverse confinement (quasi-2D corrections).",
+    "formal": "For a 2D gas with $\\mathcal H$ classically scale invariant, the breathing frequency is $\\omega_B = 2\\omega_\\perp$ classically; quantum mechanically $\\omega_B^2/\\omega_\\perp^2 - 4 \\propto \\frac{\\partial(E/N)}{\\partial\\ln a_{2D}}$; predict this shift versus $\\ln(k_Fa_{2D})$ including 3D-crossover corrections and compare with data."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A clean tabletop example of an anomaly: a classical symmetry broken by quantization, as in QCD trace anomaly.",
+  "references": [
+    {
+      "citation": "M. Olshanii, H. Perrin, V. Lorent, Example of a quantum anomaly in the physics of ultracold gases, Phys. Rev. Lett. 105, 095302 (2010)",
+      "arxiv": "1006.1072",
+      "role": "original",
+      "arxiv_title": "An Example of Quantum Anomaly in the Physics of Ultra-Cold Gases"
+    },
+    {
+      "citation": "M. Holten et al., Anomalous breaking of scale invariance in a two-dimensional Fermi gas, Phys. Rev. Lett. 121, 120401 (2018)",
+      "arxiv": "1803.08879",
+      "role": "partial-result",
+      "arxiv_title": "Anomalous breaking of scale invariance in a two-dimensional Fermi gas"
+    },
+    {
+      "citation": "T. Peppler et al., Quantum anomaly and 2D-3D crossover in strongly interacting Fermi gases, Phys. Rev. Lett. 121, 120402 (2018)",
+      "arxiv": "1804.05102",
+      "role": "partial-result",
+      "arxiv_title": "Quantum anomaly and 2D-3D crossover in strongly interacting Fermi gases"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Anomaly-induced shifts are observed but are smaller than strictly 2D predictions; quasi-2D effects are believed to account for much of the difference. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with a full error budget, comparison with published values, and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "QMC",
+    "effective field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-036"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a controllable example of anomalous symmetry breaking of the kind central to QFT, but no direct unification relevance.",
+  "points": {
+    "value": 150,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

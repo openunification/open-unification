@@ -1,0 +1,90 @@
+{
+  "id": "OU-GAUGE-069",
+  "title": "Formalize the Göpfert–Mack proof of confinement in three-dimensional U(1) lattice gauge theory",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem of Göpfert and Mack that three-dimensional compact U(1) lattice gauge theory (in its Villain form) confines static charges for all values of the coupling, with a string tension that is positive at every β and behaves at weak coupling as predicted by Polyakov’s monopole-gas mechanism (exponentially small in β, with a mass gap for the dual photon).",
+    "formal": "For the 3D Villain $U(1)$ lattice gauge theory at inverse coupling $\\beta$, prove $\\sigma(\\beta)=-\\lim_{R,T\\to\\infty}\\frac{1}{RT}\\log\\langle W(R\\times T)\\rangle>0$ for all $\\beta<\\infty$, with $\\sigma(\\beta)\\ge c\\,m(\\beta)/\\beta$ where $m(\\beta)\\ge e^{-C\\beta}$ is the dual-photon mass, following the renormalization-group/cluster analysis of the Coulomb monopole gas."
+  },
+  "definitions": [
+    "Villain action: Gaussian action in the plaquette angle summed over integer shifts, making the duality to a monopole (Coulomb) gas exact."
+  ],
+  "assumptions": [
+    "Three dimensions; Villain action (Wilson action handled analogously in the literature with additional estimates)."
+  ],
+  "physical_interpretation": "The only rigorous proof of confinement at all couplings in a gauge theory with a weak-coupling continuum regime; the prototype of monopole-driven confinement.",
+  "references": [
+    {
+      "citation": "M. Göpfert, G. Mack, Proof of confinement of static quarks in 3-dimensional U(1) lattice gauge theory for all values of the coupling constant, Commun. Math. Phys. 82 (1982) 545",
+      "doi": "10.1007/BF01961240",
+      "role": "original"
+    },
+    {
+      "citation": "A. M. Polyakov, Quark confinement and topology of gauge theories, Nucl. Phys. B 120 (1977) 429",
+      "doi": "10.1016/0550-3213(77)90086-4",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a formalization task, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "The original proof is long (≈60 pages) and relies on multiscale cluster expansions; a staged formalization (duality, Debye screening bounds, Wilson-loop estimate) is advisable."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; definitions introduced must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "cluster expansions",
+    "lattice duality"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-001",
+    "OU-GAUGE-004",
+    "OU-GAUGE-032",
+    "OU-GAUGE-038"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Formal verification of a rigorous confinement mechanism; indirect relevance to unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Very large formalization; maximum C-class value."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

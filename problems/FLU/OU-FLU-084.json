@@ -1,0 +1,82 @@
+{
+  "id": "OU-FLU-084",
+  "title": "Formalize the mean-field limit of Onsager's point-vortex statistics (negative-temperature states)",
+  "category": "FLU",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the result (Caglioti–Lions–Marchioro–Pulvirenti; Kiessling) that the canonical Gibbs measure of $N$ identical point vortices in a bounded domain, at inverse temperature $\\beta>-8\\pi$, converges as $N\\to\\infty$ to a measure concentrated on solutions of the mean-field equation $-\\Delta\\psi=e^{-\\beta\\psi}/\\int e^{-\\beta\\psi}$.",
+    "formal": "For $H_N=-\\frac{1}{N^2}\\sum_{i<j}\\log|x_i-x_j|$-type interactions in a bounded domain and $\\beta>-8\\pi$, the one-particle marginal of $Z^{-1}e^{-\\beta NH_N}$ converges weakly to solutions $\\rho$ of $\\rho=e^{-\\beta\\psi}/\\int e^{-\\beta\\psi}$, $-\\Delta\\psi=\\rho$, $\\psi|_{\\partial\\Omega}=0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Rigorous basis of Onsager's explanation of large vortex formation via negative temperatures.",
+  "references": [
+    {
+      "citation": "L. Onsager, Statistical hydrodynamics, Nuovo Cimento 6 (Suppl. 2) (1949) 279–287",
+      "doi": "10.1007/BF02780991",
+      "role": "original"
+    },
+    {
+      "citation": "F. Bouchet, A. Venaille, Statistical mechanics of two-dimensional and geophysical flows, Phys. Rep. (2012)",
+      "arxiv": "1110.6245",
+      "role": "review",
+      "arxiv_title": "Statistical mechanics of two-dimensional and geophysical flows"
+    },
+    {
+      "citation": "G. Gauthier et al., Giant vortex clusters in a two-dimensional quantum fluid, Science (2019)",
+      "arxiv": "1801.06951",
+      "role": "background",
+      "arxiv_title": "Giant Vortex Clusters in a Two-Dimensional Quantum Fluid"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (early 1990s). Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof against the pinned Mathlib, or, until definitions exist, a structured formal statement with a dependency map reviewed by experts."
+  },
+  "tools": [
+    "Lean 4",
+    "large deviations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-083",
+    "OU-FLU-093"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: statistical mechanics of long-range interacting systems.",
+  "points": {
+    "value": 60,
+    "rationale": "Established mean-field theorem; formalization target."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

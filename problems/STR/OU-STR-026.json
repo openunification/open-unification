@@ -1,0 +1,101 @@
+{
+  "id": "OU-STR-026",
+  "title": "Completeness of open string field theory for the D-brane configurations of a closed string background",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Sen's conjectures assert that open string field theory (OSFT) on a given D-brane system describes, through its classical solutions, all D-brane configurations of the same closed string background. Show that for every boundary CFT consistent with the given bulk CFT there is a classical OSFT solution, with energy equal to the difference of D-brane tensions and with Ellwood invariants reproducing the closed-string couplings, and that gauge-inequivalent solutions correspond to inequivalent boundary states. In particular settle the status of multi-brane solutions with energy above the original brane.",
+    "formal": "In Witten's cubic bosonic OSFT, $S[\\Psi]=-\\frac{1}{g^2}\\left(\\tfrac12\\langle\\Psi,Q\\Psi\\rangle+\\tfrac13\\langle\\Psi,\\Psi*\\Psi\\rangle\\right)$ on BCFT$_0$, show that the map from gauge orbits of solutions $Q\\Psi+\\Psi*\\Psi=0$ to boundary states of the bulk CFT, defined by Ellwood invariants, is surjective onto consistent boundary states and injective."
+  },
+  "definitions": [
+    "Ellwood invariant: gauge-invariant overlap of an OSFT solution with an on-shell closed string state, conjecturally equal to a shift of the boundary state.",
+    "Tachyon vacuum: Schnabl's analytic solution with no open string excitations."
+  ],
+  "assumptions": [
+    "Bosonic or superstring OSFT on a reference D-brane in a fixed closed string background."
+  ],
+  "physical_interpretation": "Tests whether open strings on one D-brane know about all other D-branes, a strong form of open–closed duality and of background independence in the open string sector.",
+  "references": [
+    {
+      "citation": "A. Sen, Universality of the tachyon potential, JHEP 12 (1999) 027",
+      "arxiv": "hep-th/9911116",
+      "role": "original",
+      "arxiv_title": "Universality of the Tachyon Potential"
+    },
+    {
+      "citation": "M. Schnabl, Analytic solution for tachyon condensation in open string field theory, Adv. Theor. Math. Phys. 10 (2006) 433",
+      "arxiv": "hep-th/0511286",
+      "role": "partial-result",
+      "arxiv_title": "Analytic solution for tachyon condensation in open string field theory"
+    },
+    {
+      "citation": "T. Erler, C. Maccaferri, String field theory solution for any open string background, JHEP 10 (2014) 029",
+      "arxiv": "1406.3021",
+      "role": "partial-result",
+      "arxiv_title": "String Field Theory Solution for Any Open String Background"
+    },
+    {
+      "citation": "M. Murata, M. Schnabl, Multibrane solutions in open string field theory, JHEP 07 (2012) 063",
+      "arxiv": "1112.0591",
+      "role": "partial-result",
+      "arxiv_title": "Multibrane Solutions in Open String Field Theory"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Analytic solutions exist for the tachyon vacuum (Schnabl) and, given a boundary CFT, Erler–Maccaferri constructed a solution describing it. Questions of uniqueness, regularity of multi-brane solutions with higher energy, and a classification of all solutions remain (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic tachyon vacuum and proof of Sen's first conjecture in cubic OSFT.",
+    "Erler–Maccaferri construction for any BCFT sharing the bulk CFT.",
+    "Multibrane candidate solutions with singular or subtle regularity properties (Murata–Schnabl)."
+  ],
+  "known_limitations": [
+    "The space of string fields on which solutions are required to be regular is not canonically fixed.",
+    "Superstring versions are less developed."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic proofs or precise counterexamples with expert review."
+  },
+  "tools": [
+    "star algebra / KBc algebra",
+    "boundary CFT",
+    "Ellwood invariants"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-012",
+    "OU-STR-023"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: clarifies whether string field theory encodes all of its nonperturbative objects, a test of its candidacy as a complete theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-posed subproblem of the nonperturbative definition of string theory, partially resolved by analytic solutions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "OU-QFT-100",
+  "title": "Benchmark: trace-anomaly coefficients a and c of free four-dimensional fields and the Hofman–Maldacena bounds",
+  "category": "QFT",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Weyl-anomaly coefficients of free four-dimensional fields — a = (n_s + 11n_f + 62n_v)/360, c = (n_s + 6n_f + 12n_v)/120 for n_s real scalars, n_f Dirac fermions and n_v vectors (in units where the anomaly is ⟨T⟩ = (cW² − aE)/(16π²)) — verify a = c = (N² − 1)/4 for N = 4 SU(N) super-Yang–Mills, and verify that free scalars and free vectors saturate the Hofman–Maldacena bounds 1/3 ≤ a/c ≤ 31/18.",
+    "formal": "Check $a_s=\\frac1{360},c_s=\\frac1{120}$; $a_f=\\frac{11}{360},c_f=\\frac{6}{120}$ (Dirac); $a_v=\\frac{62}{360},c_v=\\frac{12}{120}$; $\\frac{a_s}{c_s}=\\frac13$, $\\frac{a_v}{c_v}=\\frac{31}{18}$; and for N = 4 SYM with $n_s=6,n_f=2,n_v=1$ per generator, $a=c=\\frac14$ per generator. Optionally verify the scalar coefficients from heat-kernel (Seeley–DeWitt $a_2$) coefficients."
+  },
+  "definitions": [
+    "E: Euler density; W²: square of the Weyl tensor."
+  ],
+  "assumptions": [
+    "Normalization conventions as stated."
+  ],
+  "physical_interpretation": "a is the quantity that decreases along RG flows in four dimensions; the Hofman–Maldacena bounds follow from positivity of energy flux.",
+  "references": [
+    {
+      "citation": "M. J. Duff, Twenty years of the Weyl anomaly, Class. Quantum Grav. 11 (1994) 1387",
+      "arxiv": "hep-th/9308075",
+      "role": "review",
+      "arxiv_title": "Twenty Years of the Weyl Anomaly"
+    },
+    {
+      "citation": "D. M. Hofman and J. Maldacena, Conformal collider physics: energy and charge correlations, JHEP 05 (2008) 012",
+      "arxiv": "0803.1467",
+      "role": "original",
+      "arxiv_title": "Conformal collider physics: Energy and charge correlations"
+    },
+    {
+      "citation": "Z. Komargodski and A. Schwimmer, On renormalization group flows in four dimensions, JHEP 12 (2011) 099",
+      "arxiv": "1107.3987",
+      "role": "background",
+      "arxiv_title": "On Renormalization Group Flows in Four Dimensions"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation printing explicit checks against the stated established values."
+  },
+  "tools": [
+    "SymPy",
+    "heat-kernel methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-048",
+    "OU-QFT-011",
+    "OU-QFT-099"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: benchmark for anomaly-based constraints on RG flows.",
+  "points": {
+    "value": 8,
+    "rationale": "Low E range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

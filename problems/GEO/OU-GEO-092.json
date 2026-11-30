@@ -1,0 +1,76 @@
+{
+  "id": "OU-GEO-092",
+  "title": "Benchmark: Witten–Kontsevich intersection numbers from the DVV/Virasoro recursion",
+  "category": "GEO",
+  "classification": "E",
+  "statement": {
+    "informal": "Compute the intersection numbers of ψ-classes on moduli spaces of stable curves, ⟨τ_{d_1}⋯τ_{d_n}⟩_g, using the Virasoro (Dijkgraaf–Verlinde–Verlinde) recursion that is equivalent to Witten's conjecture (Kontsevich's theorem), for g ≤ 5, and check the KdV hierarchy for the generating function, together with the values ⟨τ_0^3⟩_0 = 1, ⟨τ_1⟩_1 = 1/24, ⟨τ_4⟩_2 = 1/1152.",
+    "formal": "With $F=\\sum_g\\sum_n\\frac1{n!}\\sum_{d}\\langle\\tau_{d_1}\\cdots\\tau_{d_n}\\rangle_g t_{d_1}\\cdots t_{d_n}$ and $U=\\partial_0^2F$, verify $U_{t_1}=UU_{t_0}+\\frac1{12}U_{t_0t_0t_0}$ through total genus 5, and reproduce $\\langle\\tau_0^3\\rangle_0=1$, $\\langle\\tau_1\\rangle_1=\\frac1{24}$, $\\langle\\tau_4\\rangle_2=\\frac1{1152}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "These numbers are correlators of two-dimensional topological gravity, equivalently the double-scaled limit of matrix models of 2D quantum gravity.",
+  "references": [
+    {
+      "citation": "M. Kontsevich, Intersection theory on the moduli space of curves and the matrix Airy function, Commun. Math. Phys. 147, 1 (1992)",
+      "doi": "10.1007/BF02099526",
+      "role": "original"
+    },
+    {
+      "citation": "A. Okounkov and R. Pandharipande, Gromov–Witten theory, Hurwitz numbers, and matrix models, Proc. Symp. Pure Math. 80, 325 (2009)",
+      "arxiv": "math/0101147",
+      "role": "partial-result",
+      "arxiv_title": "Gromov-Witten theory, Hurwitz numbers, and Matrix models, I"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Witten 1991 conjecture; Kontsevich 1992; further proofs by Okounkov–Pandharipande, Mirzakhani, Kazarian–Lando)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Reproduction of the stated values by a formal proof or a reproducible symbolic computation."
+  },
+  "tools": [
+    "SymPy",
+    "exact rational arithmetic"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-091",
+    "OU-GEO-093"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Benchmark for computations in two-dimensional quantum gravity; no discovery credit.",
+  "points": {
+    "value": 15,
+    "rationale": "Standard reproducible benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

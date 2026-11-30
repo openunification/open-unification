@@ -1,0 +1,89 @@
+{
+  "id": "OU-GAUGE-099",
+  "title": "θ⁴ coefficient b₂ of the vacuum energy in four-dimensional SU(N) Yang–Mills theory",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly compute the coefficient b₂ = −⟨Q⁴⟩_c/(12⟨Q²⟩) of the θ-expansion of the vacuum energy in four-dimensional SU(N) Yang–Mills theory for N = 3, 4, 5, 6 with continuum extrapolation, using either cumulants of the gradient-flow topological charge or simulations at imaginary θ, and test the large-N scaling b₂ ∝ 1/N².",
+    "formal": "Report $b_2(N)$ in the continuum with full error budget and fit $b_2=\\bar b_2/N^2$ (with possible $1/N^4$ term), comparing with published values (e.g. $b_2\\approx-0.02$ for $N=3$)."
+  },
+  "definitions": [
+    "Imaginary θ: θ = iθ_I makes the action real, allowing simulations whose results are analytically continued."
+  ],
+  "assumptions": [
+    "Pure gauge theory; topological freezing must be controlled."
+  ],
+  "physical_interpretation": "Tests the large-N multi-branch picture of θ-dependence and provides input to axion and η′ physics.",
+  "references": [
+    {
+      "citation": "C. Bonati, M. D'Elia, P. Rossi, E. Vicari, θ dependence of 4D SU(N) gauge theories in the large-N limit, Phys. Rev. D 94 (2016) 085017",
+      "arxiv": "1607.06360",
+      "role": "original",
+      "arxiv_title": "$θ$ dependence of 4D $SU(N)$ gauge theories in the large-$N$ limit"
+    },
+    {
+      "citation": "C. Bonati, M. D'Elia, A. Scapellato, θ dependence in SU(3) Yang-Mills theory from analytic continuation, Phys. Rev. D 93 (2016) 025028",
+      "arxiv": "1512.01544",
+      "role": "original",
+      "arxiv_title": "$θ$ dependence in $SU(3)$ Yang-Mills theory from analytic continuation"
+    },
+    {
+      "citation": "E. Vicari, H. Panagopoulos, Theta dependence of SU(N) gauge theories in the presence of a topological term, Phys. Rept. 470 (2009) 93",
+      "arxiv": "0803.1593",
+      "role": "review",
+      "arxiv_title": "Theta dependence of SU(N) gauge theories in the presence of a topological term"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology and published results exist; this record asks for an independent reproducible computation."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented inputs, systematic error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "lattice Monte Carlo",
+    "gradient flow",
+    "parallel tempering"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-050",
+    "OU-GAUGE-006",
+    "OU-GAUGE-052"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Computational test of θ-vacuum structure; indirect relevance to unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Demanding lattice computation of a higher cumulant."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

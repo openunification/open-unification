@@ -1,0 +1,93 @@
+{
+  "id": "OU-ASTRO-089",
+  "title": "Arrival-direction anisotropies and identification of individual UHECR sources",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether intermediate-scale anisotropies (the Auger excess near Centaurus A, correlation with starburst galaxies, the Telescope Array hotspot) are real and which source populations they indicate, given magnetic deflections and the composition of the highest-energy events, including the origin of exceptionally energetic events such as the Amaterasu particle.",
+    "formal": "Compute the test statistic for source-catalogue likelihood models $\\Phi(\\hat n) = (1-f_{\\rm sig})\\Phi_{\\rm iso} + f_{\\rm sig}\\sum_s w_s\\,\\mathcal{K}_{\\vartheta}(\\hat n,\\hat n_s)$ with smearing angle $\\vartheta$ and signal fraction $f_{\\rm sig}$ as a function of energy threshold, and determine whether $5\\sigma$ post-trial significance is reached; back-track events through Galactic field models with uncertainties."
+  },
+  "definitions": [
+    "Hotspot: localized excess of arrival directions."
+  ],
+  "assumptions": [
+    "Galactic magnetic-field models (e.g. JF12) with uncertainties."
+  ],
+  "physical_interpretation": "Source identification is the decisive step in solving the UHECR origin problem.",
+  "references": [
+    {
+      "citation": "Pierre Auger Collaboration, Observation of a large-scale anisotropy in the arrival directions of cosmic rays above 8×10^18 eV, Science 357 (2017) 1266",
+      "arxiv": "1709.07321",
+      "role": "partial-result",
+      "arxiv_title": "Observation of a Large-scale Anisotropy in the Arrival Directions of Cosmic Rays above $8 \\times 10^{18}$ eV"
+    },
+    {
+      "citation": "Telescope Array Collaboration, An extremely energetic cosmic ray observed by a surface detector array, Science 382 (2023) 903",
+      "arxiv": "2311.14231",
+      "role": "partial-result",
+      "arxiv_title": "An extremely energetic cosmic ray observed by a surface detector array"
+    },
+    {
+      "citation": "R. Alves Batista et al., Open questions in cosmic-ray research at ultrahigh energies, Front. Astron. Space Sci. 6 (2019) 23",
+      "arxiv": "1903.06714",
+      "role": "problem-list",
+      "arxiv_title": "Open Questions in Cosmic-Ray Research at Ultrahigh Energies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; reported intermediate-scale excesses are at the 3–4σ level. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Large-scale dipole established."
+  ],
+  "known_limitations": [
+    "Uncertain Galactic magnetic field and composition."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "anisotropy statistics",
+    "magnetic back-tracking"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-086",
+    "OU-ASTRO-087"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: cosmic accelerators reach energies far above terrestrial colliders, so cosmic-ray observations probe hadronic interactions and possible new physics at extreme energies; the source-identification problem itself is astrophysical.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

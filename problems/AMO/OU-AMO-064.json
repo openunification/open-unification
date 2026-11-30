@@ -1,0 +1,84 @@
+{
+  "id": "OU-AMO-064",
+  "title": "Scalable analog quantum simulation of non-Abelian lattice gauge theories with controlled gauge invariance",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Realize with cold atoms, ions or Rydberg arrays an analog quantum simulator of a non-Abelian (e.g. SU(2)) lattice gauge theory in more than one spatial dimension, with gauge invariance either exactly encoded or protected well enough that gauge-violating errors are bounded over the simulation time, and use it to study real-time dynamics such as string breaking inaccessible to Euclidean Monte Carlo.",
+    "formal": "Engineer $H = H_{\\rm KS} + V\\sum_x G_x^2$ (Kogut–Susskind plus energy penalty) or an exactly gauge-invariant encoding, such that $\\sum_x\\langle G_x^2\\rangle(t) \\le \\epsilon$ for $t\\le T$ with $T$ exceeding the string-breaking time, and measure real-time observables."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Real-time dynamics and finite density of gauge theories suffer from sign problems in classical simulation.",
+  "references": [
+    {
+      "citation": "M. C. Bañuls et al., Simulating lattice gauge theories within quantum technologies, Eur. Phys. J. D 74, 165 (2020)",
+      "arxiv": "1911.00003",
+      "role": "review",
+      "arxiv_title": "Simulating Lattice Gauge Theories within Quantum Technologies"
+    },
+    {
+      "citation": "U.-J. Wiese, Ultracold quantum gases and lattice systems: quantum simulation of lattice gauge theories, Ann. Phys. (Berlin) 525, 777 (2013)",
+      "arxiv": "1305.1602",
+      "role": "review",
+      "arxiv_title": "Ultracold Quantum Gases and Lattice Systems: Quantum Simulation of Lattice Gauge Theories"
+    },
+    {
+      "citation": "E. A. Martinez et al., Real-time dynamics of lattice gauge theories with a few-qubit quantum computer, Nature 534, 516 (2016)",
+      "arxiv": "1605.04570",
+      "role": "partial-result",
+      "arxiv_title": "Real-time dynamics of lattice gauge theories with a few-qubit quantum computer"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Abelian 1+1D models (Schwinger model, U(1) quantum link) have been simulated at modest scale; scalable non-Abelian 2+1D analog simulators are not yet realized. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "quantum link models",
+    "Rydberg arrays",
+    "trapped ions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-067"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect but genuine: would give a new tool for real-time and finite-density questions in gauge theories relevant to the Standard Model; it does not address unification itself.",
+  "points": {
+    "value": 600,
+    "rationale": "Major quantum-simulation target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

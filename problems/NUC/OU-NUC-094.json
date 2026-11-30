@@ -1,0 +1,84 @@
+{
+  "id": "OU-NUC-094",
+  "title": "The leading-order short-range contact term in neutrinoless double-beta decay",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the coefficient g_ν^{NN} of the leading-order two-nucleon contact operator that renormalization of the 0νββ transition amplitude in chiral EFT requires for light Majorana exchange (Cirigliano et al. 2018), either from lattice QCD or from a reliable dispersive/Cottingham-type evaluation, and its impact on NMEs.",
+    "formal": "Compute the renormalized amplitude $\\mathcal A(nn\\to pp\\,ee)$ at threshold kinematics to fix $g_\\nu^{NN}(\\mu)$ with $\\le 30\\%$ uncertainty, and evaluate the resulting change $M_{\\rm ct}/M^{0\\nu}$ for $^{48}$Ca, $^{76}$Ge and $^{136}$Xe."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The contact term can shift NMEs by tens of percent; it encodes hard-neutrino exchange physics.",
+  "references": [
+    {
+      "citation": "V. Cirigliano, W. Dekens, J. de Vries, M. L. Graesser, E. Mereghetti, S. Pastore and U. van Kolck, New leading contribution to neutrinoless double-beta decay, Phys. Rev. Lett. 120, 202001 (2018)",
+      "arxiv": "1802.10097",
+      "role": "original",
+      "arxiv_title": "A new leading contribution to neutrinoless double-beta decay"
+    },
+    {
+      "citation": "V. Cirigliano, W. Dekens, J. de Vries, M. Hoferichter and E. Mereghetti, Toward complete leading-order predictions for neutrinoless double β decay, Phys. Rev. Lett. 126, 172002 (2021)",
+      "arxiv": "2012.11602",
+      "role": "partial-result",
+      "arxiv_title": "Towards complete leading-order predictions for neutrinoless double $β$ decay"
+    },
+    {
+      "citation": "R. Wirth, J. M. Yao and H. Hergert, Ab initio calculation of the contact operator contribution in the standard mechanism for neutrinoless double beta decay, Phys. Rev. Lett. 127, 242502 (2021)",
+      "arxiv": "2105.05415",
+      "role": "partial-result",
+      "arxiv_title": "Ab initio calculation of the contact operator contribution in the standard mechanism for neutrinoless double beta decay"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: a dispersive estimate exists and its inclusion increases NMEs by roughly 40% for ⁴⁸Ca in one ab initio study; a lattice QCD determination is pending. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "chiral EFT",
+    "lattice QCD",
+    "dispersion relations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-093"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect but significant: observation of neutrinoless double-beta decay would establish lepton-number violation and the Majorana nature of neutrinos; nuclear matrix elements are needed to translate half-life limits into constraints on the underlying lepton-number-violating physics (whose origin belongs to PHEN/GAUGE).",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

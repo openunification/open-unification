@@ -1,0 +1,79 @@
+{
+  "id": "OU-MP-012",
+  "title": "Benchmark: Dyson's N^{7/5} law for the charged Bose gas",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the theorem that N charged bosons (two-component plasma with both charges mobile) have ground state energy −A N^{7/5}(1+o(1)), with A determined by Foldy's formula for the one-component charged Bose gas; lower bound by Lieb and Solovej, upper bound by Dyson's construction as completed by Solovej.",
+    "formal": "$\\lim_{N\\to\\infty}N^{-7/5}E_N=-A$, with $A$ given by the Bogoliubov (Foldy) energy of the one-component charged Bose gas."
+  },
+  "definitions": [
+    "Two-component charged Bose gas: N/2 positive and N/2 negative bosons with Coulomb interaction."
+  ],
+  "assumptions": [
+    "Bosonic statistics; non-relativistic."
+  ],
+  "physical_interpretation": "Without the Pauli principle matter is unstable: the energy is superextensive, confirming Dyson's 1967 conjecture.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, J. P. Solovej, Ground state energy of the two-component charged Bose gas, Commun. Math. Phys. 252 (2004) 485",
+      "arxiv": "math-ph/0311010",
+      "role": "original",
+      "arxiv_title": "Ground State Energy of the Two-Component Charged Bose Gas"
+    },
+    {
+      "citation": "J. P. Solovej, Upper bounds to the ground state energies of the one- and two-component charged Bose gases, Commun. Math. Phys. 266 (2006) 797",
+      "arxiv": "math-ph/0406014",
+      "role": "original",
+      "arxiv_title": "Upper Bounds to the Ground State Energies of the One- and Two-Component Charged Bose Gases"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Lieb–Solovej 2004; Solovej 2006). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "Bogoliubov theory",
+    "localization methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-008"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark illustrating the role of statistics in stability.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

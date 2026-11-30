@@ -1,0 +1,76 @@
+{
+  "id": "OU-QF-074",
+  "title": "Causal bound of the guess-your-neighbour's-input inequality (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the simplest causal inequality: if two parties receive uniformly random bits $x,y$ and output guesses $a,b$, then in any causally ordered process (a convex mixture of \"A before B\" and \"B before A\") the probability that both guess the other's input correctly, $p(a=y,b=x)$, is at most 1/2.",
+    "formal": "Let $p(a,b|x,y)=q\\,p^{A\\prec B}(a,b|x,y)+(1-q)p^{B\\prec A}(a,b|x,y)$ with $p^{A\\prec B}(a|x,y)$ independent of $y$ and $p^{B\\prec A}(b|x,y)$ independent of $x$. Then $\\frac14\\sum_{x,y\\in\\{0,1\\}}p(a=y,b=x|x,y)\\le\\frac12$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The benchmark inequality for causal order; process matrices can violate it.",
+  "references": [
+    {
+      "citation": "C. Branciard, M. Araújo, A. Feix, F. Costa, Č. Brukner, The simplest causal inequalities and their violation, New J. Phys. 18 (2016) 013008",
+      "arxiv": "1508.01704",
+      "role": "original",
+      "arxiv_title": "The simplest causal inequalities and their violation"
+    },
+    {
+      "citation": "O. Oreshkov, F. Costa, Č. Brukner, Quantum correlations with no causal order, Nat. Commun. 3 (2012) 1092",
+      "arxiv": "1105.4464",
+      "role": "original",
+      "arxiv_title": "Quantum correlations with no causal order"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "finite probability"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-012",
+    "OU-QF-075"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 25,
+    "rationale": "Short finite-probability proof; good Lean target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "OU-STAT-071",
+  "title": "Universal divergence exponent of thermal conductivity in one-dimensional momentum-conserving chains",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "In one-dimensional momentum-conserving anharmonic chains (e.g. FPUT chains) thermal conductivity diverges with system length, κ ~ L^α. Nonlinear fluctuating hydrodynamics predicts α = 1/3 (KPZ-type sound modes, Lévy-5/3 heat mode) for generic chains, while other theories predicted α = 2/5. Establish the universal exponent(s) and the classification of universality classes (including the case of vanishing pressure, where α = 1/2 is predicted).",
+    "formal": "For a generic 1D anharmonic chain $H=\\sum_j\\frac{p_j^2}{2}+V(q_{j+1}-q_j)$ with non-zero pressure, show that the heat-mode correlation scales as $t^{-3/5}f_{\\rm L\\acute evy,5/3}(x/t^{3/5})$ and that the Green–Kubo current autocorrelation decays as $t^{-2/3}$, implying $\\kappa(L)\\sim L^{1/3}$."
+  },
+  "definitions": [
+    "Nonlinear fluctuating hydrodynamics: hydrodynamic equations with noise and quadratic nonlinearities for the conserved fields."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Anomalous conduction has been reported in carbon nanotubes and other quasi-1D materials.",
+  "references": [
+    {
+      "citation": "H. Spohn, Nonlinear fluctuating hydrodynamics for anharmonic chains, J. Stat. Phys. 154 (2014) 1191",
+      "arxiv": "1305.6412",
+      "arxiv_title": "Nonlinear fluctuating hydrodynamics for anharmonic chains",
+      "role": "original"
+    },
+    {
+      "citation": "O. Narayan and S. Ramaswamy, Anomalous heat conduction in one-dimensional momentum-conserving systems, Phys. Rev. Lett. 89 (2002) 200601",
+      "arxiv": "cond-mat/0205295",
+      "arxiv_title": "Anomalous heat conduction in one dimensional momentum-conserving systems",
+      "role": "original"
+    },
+    {
+      "citation": "G. Basile, C. Bernardin and S. Olla, Momentum conserving model with anomalous thermal conductivity in low dimensional systems, Phys. Rev. Lett. 96 (2006) 204303",
+      "arxiv": "cond-mat/0509688",
+      "arxiv_title": "A momentum conserving model with anomalous thermal conductivity in low dimension",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: rigorous anomalous exponents in stochastically perturbed harmonic chains (α = 1/2); NFH predictions widely supported by simulations but not proven for deterministic anharmonic chains; numerics show slow crossovers."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact results for harmonic chains with momentum-conserving noise.",
+    "Mode-coupling and NFH predictions of universality classes."
+  ],
+  "known_limitations": [
+    "Simulations suffer long crossovers; numerical estimates scatter between 0.25 and 0.4."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "nonlinear fluctuating hydrodynamics",
+    "mode coupling",
+    "molecular dynamics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-070",
+    "OU-STAT-052",
+    "OU-STAT-059"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental interactions.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise, widely studied subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

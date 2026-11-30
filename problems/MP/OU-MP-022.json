@@ -1,0 +1,85 @@
+{
+  "id": "OU-MP-022",
+  "title": "Sharp one-dimensional Lieb–Thirring constants for 1/2 < γ < 3/2",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "In one dimension, determine the sharp Lieb–Thirring constant L_{γ,1} for 1/2 < γ < 3/2. Lieb and Thirring conjectured that in this range the constant is attained in the one-bound-state limit, i.e. equals the constant from the optimal single-eigenvalue inequality; the endpoints γ = 1/2 (Hundertmark–Lieb–Thomas) and γ = 3/2 (Lieb–Thirring) are known.",
+    "formal": "Show $L_{\\gamma,1}=L^{(1)}_{\\gamma,1}$ for $1/2<\\gamma<3/2$, where $L^{(1)}_{\\gamma,1}$ is the best constant for the single inequality $|E_1|^\\gamma\\le L\\int V_-^{\\gamma+1/2}$, attained by $V=-c\\,\\mathrm{sech}^2$."
+  },
+  "definitions": [
+    "One-bound-state constant L^{(1)}."
+  ],
+  "assumptions": [
+    "One dimension."
+  ],
+  "physical_interpretation": "One-dimensional Schrödinger operators model waveguides and integrable systems; the γ = 3/2 case is connected to KdV conserved quantities.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, W. Thirring, Bound for the kinetic energy of fermions which proves the stability of matter, Phys. Rev. Lett. 35 (1975) 687",
+      "doi": "10.1103/PhysRevLett.35.687",
+      "role": "original"
+    },
+    {
+      "citation": "R. L. Frank, The Lieb–Thirring inequality: recent results and open problems, in: Nine Mathematical Challenges, Proc. Sympos. Pure Math. 104 (2021)",
+      "arxiv": "2007.09326",
+      "role": "review",
+      "arxiv_title": "The Lieb-Thirring inequalities: Recent results and open problems"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in the interior of the range; endpoints known. Numerical evidence (e.g. Frank–Gontier–Lewin computations) is consistent with the conjecture in parts of the range. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "γ = 1/2: Hundertmark–Lieb–Thomas (1998).",
+    "γ = 3/2: Lieb–Thirring via the KdV trace formula."
+  ],
+  "known_limitations": [
+    "Interpolation between the endpoints loses constants."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "trace formulas",
+    "commutation methods",
+    "numerical optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-021",
+    "OU-MP-025"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: sharp functional inequality of spectral theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem with known endpoints."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

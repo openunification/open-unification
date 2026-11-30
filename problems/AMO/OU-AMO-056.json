@@ -1,0 +1,82 @@
+{
+  "id": "OU-AMO-056",
+  "title": "Universal four-boson tetramers tied to Efimov trimers",
+  "category": "AMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute with controlled accuracy the universal ratios at which the two four-body states associated with each Efimov trimer cross the four-atom threshold (predicted a₄,₁ ≈ 0.43 a₋ and a₄,₂ ≈ 0.90 a₋ in the zero-range limit), including finite-range corrections, and compare with measured four-body loss resonances.",
+    "formal": "Solve the four-boson problem with zero-range interactions and three-body parameter $\\kappa_*$; compute $a_{4,1}/a_-$ and $a_{4,2}/a_-$ to three significant digits and verify that no independent four-body parameter is needed."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether few-body universality extends beyond three bodies without new parameters.",
+  "references": [
+    {
+      "citation": "H.-W. Hammer, L. Platter, Universal properties of the four-body system with large scattering length, Eur. Phys. J. A 32, 113 (2007)",
+      "arxiv": "nucl-th/0610105",
+      "role": "original",
+      "arxiv_title": "Universal Properties of the Four-Body System with Large Scattering Length"
+    },
+    {
+      "citation": "J. von Stecher, J. P. D'Incao, C. H. Greene, Signatures of universal four-body phenomena and their relation to the Efimov effect, Nature Phys. 5, 417 (2009)",
+      "arxiv": "0810.3876",
+      "role": "original",
+      "arxiv_title": "Four-body legacy of the Efimov effect"
+    },
+    {
+      "citation": "F. Ferlaino et al., Evidence for universal four-body states tied to an Efimov trimer, Phys. Rev. Lett. 102, 140401 (2009)",
+      "arxiv": "0903.1276",
+      "role": "partial-result",
+      "arxiv_title": "Evidence for Universal Four-Body States Tied to an Efimov Trimer"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Zero-range ratios are established by several calculations; precise finite-range predictions for experiment are the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with a full error budget, comparison with published values, and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Faddeev–Yakubovsky equations",
+    "hyperspherical methods",
+    "correlated Gaussians"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-054"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Well-defined computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

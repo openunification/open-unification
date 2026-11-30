@@ -1,0 +1,81 @@
+{
+  "id": "OU-ASTRO-113",
+  "title": "Weakened magnetic braking in old Sun-like stars",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether, and why, magnetic braking of Sun-like stars weakens beyond a critical Rossby number around the solar value, as suggested by asteroseismic ages and rotation of old field stars, and whether this reflects a change in dynamo mode or magnetic morphology; establish the consequences for gyrochronology and for the Sun's future.",
+    "formal": "Test the hypothesis that the spin-down torque $\\tau_w$ drops abruptly at $\\mathrm{Ro}\\approx \\mathrm{Ro}_\\odot$ using asteroseismic ages $t$ and periods $P$ of Kepler stars, via model comparison of $P(t,M)$ with and without weakened braking; relate to stellar magnetic-field geometry (spectropolarimetry) and activity cycles."
+  },
+  "definitions": [
+    "Gyrochronology: stellar age from rotation period."
+  ],
+  "assumptions": [
+    "Wind-braking torque models."
+  ],
+  "physical_interpretation": "Relates the solar dynamo to stellar dynamos and tests whether the Sun is in a transitional magnetic state.",
+  "references": [
+    {
+      "citation": "J. L. van Saders et al., Weakened magnetic braking as the origin of anomalously rapid rotation in old field stars, Nature 529 (2016) 181",
+      "arxiv": "1601.02631",
+      "role": "original",
+      "arxiv_title": "Weakened magnetic braking as the origin of anomalously rapid rotation in old field stars"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Old Kepler stars rotate faster than standard spin-down predicts."
+  ],
+  "known_limitations": [
+    "Small samples with precise ages."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "asteroseismology",
+    "rotational evolution models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-110",
+    "OU-ASTRO-121"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: solar physics is plasma astrophysics with no direct bearing on unification; the Sun is, however, a calibrated laboratory for neutrino physics and stellar-structure inputs.",
+  "points": {
+    "value": 350,
+    "rationale": "Subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

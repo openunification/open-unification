@@ -1,0 +1,73 @@
+{
+  "id": "OU-PHEN-096",
+  "title": "Benchmark: Schwinger's one-loop anomalous magnetic moment a = α/2π",
+  "category": "PHEN",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce symbolically the one-loop QED vertex correction giving the lepton anomalous magnetic moment a = α/(2π), via the Feynman-parameter integral for the Pauli form factor F₂(0).",
+    "formal": "Show $F_2(0)=\\frac{\\alpha}{\\pi}\\int_0^1dx\\int_0^{1-x}dy\\,\\frac{z(1-z)}{(1-z)^2}\\Big|_{z=1-x-y}=\\frac{\\alpha}{2\\pi}$ (or an equivalent parametrization) symbolically."
+  },
+  "definitions": [
+    "F₂(q²): Pauli form factor; a = F₂(0)."
+  ],
+  "assumptions": [
+    "Standard QED Feynman rules."
+  ],
+  "physical_interpretation": "The first triumph of renormalized QED and the leading term of a_e and a_μ.",
+  "references": [
+    {
+      "citation": "J. Schwinger, On Quantum-Electrodynamics and the Magnetic Moment of the Electron, Phys. Rev. 73 (1948) 416",
+      "doi": "10.1103/PhysRev.73.416",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; see the cited references."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproduction of the stated established value with documented inputs and code, within the quoted tolerance."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-091",
+    "OU-PHEN-098",
+    "OU-PHEN-097"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Benchmark only: reproduces an established Standard Model result used as a test of the infrastructure; no direct bearing on unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Simple symbolic benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

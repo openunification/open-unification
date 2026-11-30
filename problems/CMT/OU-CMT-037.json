@@ -1,0 +1,102 @@
+{
+  "id": "OU-CMT-037",
+  "title": "Complete characterization of Lieb-Schultz-Mattis-type constraints in lattice systems",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Characterize all constraints of Lieb-Schultz-Mattis (LSM) type, which forbid a unique gapped symmetric ground state for given lattice symmetries and charge or spin per unit cell, by identifying them with 't Hooft anomalies of the lattice symmetry group, including for magnetic space groups and fermionic systems.",
+    "formal": "For a lattice symmetry group $G$ acting on a local Hilbert space with projective representation class $[\\omega]\\in H^2(G_{\\rm int},U(1))$ per site, determine the full set of conditions on $(G,[\\omega])$ under which every symmetric local Hamiltonian is gapless, degenerate, or topologically ordered, and match them to anomaly classes of $G$."
+  },
+  "definitions": [
+    "LSM theorem: half-odd-integer spin per unit cell with translation and SO(3) symmetry forbids a unique gapped symmetric ground state.",
+    "'t Hooft anomaly: obstruction to gauging a symmetry, invariant under renormalization."
+  ],
+  "assumptions": [
+    "Local Hamiltonians; lattice translation plus internal symmetries."
+  ],
+  "physical_interpretation": "LSM constraints organize which lattice magnets can be featureless, guiding spin-liquid searches.",
+  "references": [
+    {
+      "citation": "M. Oshikawa, Commensurability, excitation gap, and topology in quantum many-particle systems on a periodic lattice, Phys. Rev. Lett. 84 (2000) 1535",
+      "arxiv": "cond-mat/9911137",
+      "role": "original",
+      "arxiv_title": "Commensurability, excitation gap and topology in quantum many-particle systems on a periodic lattice"
+    },
+    {
+      "citation": "M. B. Hastings, Lieb-Schultz-Mattis in higher dimensions, Phys. Rev. B 69 (2004) 104431",
+      "arxiv": "cond-mat/0305505",
+      "role": "original",
+      "arxiv_title": "Lieb-Schultz-Mattis in Higher Dimensions"
+    },
+    {
+      "citation": "H. C. Po, H. Watanabe, C.-M. Jian, M. P. Zaletel, Lattice homotopy constraints on phases of quantum magnets, Phys. Rev. Lett. 119 (2017) 127202",
+      "arxiv": "1703.06882",
+      "role": "partial-result",
+      "arxiv_title": "Lattice Homotopy Constraints on Phases of Quantum Magnets"
+    },
+    {
+      "citation": "M. Cheng, M. Zaletel, M. Barkeshli, A. Vishwanath, P. Bonderson, Translational symmetry and microscopic constraints on symmetry-enriched topological phases: a view from the surface, Phys. Rev. X 6 (2016) 041068",
+      "arxiv": "1511.02263",
+      "role": "partial-result",
+      "arxiv_title": "Translational symmetry and microscopic constraints on symmetry-enriched topological phases: a view from the surface"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: higher-dimensional LSM theorems are proven for translations and U(1)/SO(3); general space-group and fermionic versions are mostly argued via anomaly matching rather than proven. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Hastings' rigorous higher-dimensional LSM theorem.",
+    "Lattice-homotopy classification of LSM constraints for space groups."
+  ],
+  "known_limitations": [
+    "Rigorous proofs for non-symmorphic and magnetic groups are incomplete."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Rigorous proofs reviewed by experts; formal verification possible for special cases."
+  },
+  "tools": [
+    "anomaly matching",
+    "group cohomology",
+    "Lieb-Robinson bounds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-039",
+    "OU-CMT-040",
+    "OU-CMT-028"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise structural subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

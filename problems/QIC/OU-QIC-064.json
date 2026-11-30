@@ -1,0 +1,85 @@
+{
+  "id": "OU-QIC-064",
+  "title": "Fault-tolerant non-Clifford gates on high-rate quantum LDPC codes",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Construct families of quantum LDPC codes with constant (or nearly constant) rate and growing distance that support transversal or constant-depth implementations of a non-Clifford logical gate (such as CCZ or T), or prove limitations analogous to the Bravyi–König theorem for geometrically local codes and the Eastin–Knill theorem for transversal gates.",
+    "formal": "Find $[[n,k,d]]$ qLDPC codes with $k=\\Omega(n^{a})$, $d=\\Omega(n^{b})$, $a,b>0$, and a constant-depth circuit $U$ implementing a logical gate outside the Clifford hierarchy level 2 on all (or a constant fraction of) logical qubits."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether universal fault-tolerant computation can avoid costly magic-state distillation.",
+  "references": [
+    {
+      "citation": "S. Bravyi, R. König, Classification of topologically protected gates for local stabilizer codes, Phys. Rev. Lett. 110 (2013) 170503",
+      "arxiv": "1206.1609",
+      "arxiv_title": "Classification of topologically protected gates for local stabilizer codes",
+      "role": "background"
+    },
+    {
+      "citation": "F. Pastawski, B. Yoshida, Fault-tolerant logical gates in quantum error-correcting codes, Phys. Rev. A 91 (2015) 012305",
+      "arxiv": "1408.1720",
+      "arxiv_title": "Fault-tolerant logical gates in quantum error-correcting codes",
+      "role": "background"
+    },
+    {
+      "citation": "B. Eastin, E. Knill, Restrictions on transversal encoded quantum gate sets, Phys. Rev. Lett. 102 (2009) 110502",
+      "arxiv": "0811.4262",
+      "arxiv_title": "Restrictions on Transversal Encoded Quantum Gate Sets",
+      "role": "background"
+    },
+    {
+      "citation": "N. P. Breuckmann, J. N. Eberhardt, Quantum low-density parity-check codes, PRX Quantum 2 (2021) 040101",
+      "arxiv": "2103.06309",
+      "arxiv_title": "Quantum Low-Density Parity-Check Codes",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Constructions with transversal CCZ and polynomial rate and distance have appeared recently (as of the curator's knowledge; requires literature verification); optimal tradeoffs and limitations for non-local codes are open."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-063",
+    "OU-QIC-065"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: architecture of fault tolerance; no bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Active subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

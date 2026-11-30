@@ -1,0 +1,108 @@
+{
+  "id": "OU-XT-045",
+  "title": "Soundness of theoretical no-go arguments for unquantized gravity coupled to quantum matter",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Several arguments claim that consistency alone forces gravity to be quantized: Eppley–Hannah-type gedanken experiments (a classical gravitational wave measuring a quantum particle would violate either momentum conservation, the uncertainty principle or causality), Page–Geilker’s experimental refutation of mean-field semiclassical gravity, and causality–complementarity arguments for superposed masses. Determine precisely which assumptions each argument requires, which classes of hybrid classical–quantum theories (mean-field, collapse-based, stochastic classical–quantum) each excludes, and whether any argument excludes all consistent hybrid theories.",
+    "formal": "Formalize each argument as a theorem of the form \"no theory in class $\\mathcal C$ satisfying properties $P_1,\\dots,P_n$ (e.g. conservation laws, no-signalling, measurement-induced collapse of the classical field, linearity) exists\", identify the minimal set of $P_i$, and determine whether the stochastic classical–quantum class (complete positivity with diffusion–decoherence trade-off) lies outside every $\\mathcal C$."
+  },
+  "definitions": [
+    "Mean-field (semiclassical) gravity; hybrid classical–quantum dynamics; no-signalling."
+  ],
+  "assumptions": [
+    "Non-relativistic or weak-field regime unless otherwise specified."
+  ],
+  "physical_interpretation": "If no-go arguments are sound, the quantization of gravity is a logical necessity; if not, it is an empirical question, which changes the status of all quantum-gravity programmes.",
+  "references": [
+    {
+      "citation": "J. Mattingly, Why Eppley and Hannah’s thought experiment fails, Phys. Rev. D 73 (2006) 064025",
+      "arxiv": "gr-qc/0601127",
+      "role": "partial-result",
+      "arxiv_title": "Why Eppley and Hannah's Experiment Isn't"
+    },
+    {
+      "citation": "D. N. Page, C. D. Geilker, Indirect evidence for quantum gravity, Phys. Rev. Lett. 47 (1981) 979",
+      "doi": "10.1103/PhysRevLett.47.979",
+      "role": "original"
+    },
+    {
+      "citation": "S. Carlip, Is quantum gravity necessary?, Class. Quantum Grav. 25 (2008) 154010",
+      "arxiv": "0803.3456",
+      "role": "review",
+      "arxiv_title": "Is Quantum Gravity Necessary?"
+    },
+    {
+      "citation": "A. Belenchia, R. M. Wald, F. Giacomini, E. Castro-Ruiz, Č. Brukner, M. Aspelmeyer, Quantum superposition of massive objects and the quantization of gravity, Phys. Rev. D 98 (2018) 126009",
+      "arxiv": "1807.07015",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Superposition of Massive Objects and the Quantization of Gravity"
+    },
+    {
+      "citation": "J. Oppenheim, A postquantum theory of classical gravity?, Phys. Rev. X 13 (2023) 041040",
+      "arxiv": "1811.03116",
+      "role": "partial-result",
+      "arxiv_title": "A postquantum theory of classical gravity?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Mean-field semiclassical gravity with no collapse is excluded by Page–Geilker; the Eppley–Hannah argument is widely regarded as inconclusive; stochastic classical–quantum theories appear to evade the known no-go arguments at the price of diffusion, so the question is not settled by consistency alone. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Page–Geilker (1981) excludes mean-field gravity without state collapse.",
+    "Causality–complementarity paradox for superposed masses resolved by graviton emission and vacuum fluctuations (Belenchia et al.)."
+  ],
+  "known_limitations": [
+    "Arguments often rely on idealized measurements whose feasibility is itself constrained by gravity."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written analysis stating each argument as a precise theorem with assumptions; expert review."
+  },
+  "tools": [
+    "quantum measurement theory",
+    "open quantum systems",
+    "conceptual analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-012",
+    "OU-XT-001",
+    "OU-QG-039",
+    "OU-XT-044",
+    "OU-XT-046",
+    "OU-QF-001"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Determines whether quantizing gravity is mandatory, a premise of most unification programmes.",
+  "points": {
+    "value": 450,
+    "rationale": "Recognized conceptual subproblem with precise sub-questions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "OU-STR-097",
+  "title": "Numerical solution of the BES equation and the strong-coupling cusp anomalous dimension",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "Solve the Beisert–Eden–Staudacher integral equation numerically for the planar cusp anomalous dimension $\\Gamma_{\\rm cusp}(g)$ of $\\mathcal{N}=4$ SYM from weak to strong coupling, reproduce the weak-coupling expansion $\\Gamma=8g^2-\\frac{8\\pi^2}{3}g^4+\\ldots$ (in the normalization $g=\\sqrt\\lambda/4\\pi$) and the strong-coupling expansion $\\Gamma=4g-\\frac{3\\log2}{\\pi}-\\frac{K}{4\\pi^2 g}+\\ldots$ (Catalan's constant $K$), and study the non-perturbative mass gap of the $O(6)$ sigma model sector.",
+    "formal": "Discretize the BES equation in a Bessel-function basis, compute $\\Gamma_{\\rm cusp}(g)$ for $g\\in[0,g_{\\max}]$, and fit the strong-coupling coefficients, comparing with Basso–Korchemsky–Kotański."
+  },
+  "definitions": [
+    "Cusp anomalous dimension; BES equation; Catalan's constant."
+  ],
+  "assumptions": [
+    "Planar limit; normalization as in the references."
+  ],
+  "physical_interpretation": "A non-trivial interpolation between gauge-theory perturbation theory and semiclassical string theory.",
+  "references": [
+    {
+      "citation": "N. Beisert, B. Eden, M. Staudacher, Transcendentality and crossing, J. Stat. Mech. (2007) P01021",
+      "arxiv": "hep-th/0610251",
+      "role": "original",
+      "arxiv_title": "Transcendentality and Crossing"
+    },
+    {
+      "citation": "B. Basso, G. P. Korchemsky, J. Kotański, Cusp anomalous dimension in maximally supersymmetric Yang-Mills theory at strong coupling, Phys. Rev. Lett. 100 (2008) 091601",
+      "arxiv": "0708.3933",
+      "role": "original",
+      "arxiv_title": "Cusp anomalous dimension in maximally supersymmetric Yang-Mills theory at strong coupling"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; reproduction task."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic strong-coupling solution (Basso–Korchemsky–Kotański)."
+  ],
+  "known_limitations": [
+    "Normalization conventions differ across papers and must be stated. Numerical evidence is never a proof."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code reproducing coefficients with error estimates."
+  },
+  "tools": [
+    "NumPy/SciPy",
+    "Bessel-function bases"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-090",
+    "OU-STR-092"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: reproducible computational evidence on a string-theoretic question; numerical results are not proofs.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible numerical task with established analytic targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

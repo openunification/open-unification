@@ -1,0 +1,75 @@
+{
+  "id": "OU-QF-090",
+  "title": "Leggett–Garg inequality and the quantum maximum 3/2 for a precessing qubit (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Leggett–Garg inequality and its simplest quantum violation: for three $\\pm1$-valued variables with a joint distribution, $K_3=C_{12}+C_{23}-C_{13}\\le1$; for a spin-1/2 precessing at angular frequency $\\omega$ and measured projectively along a fixed axis at equally spaced times $\\tau$ apart, $K_3=2\\cos\\omega\\tau-\\cos2\\omega\\tau$, which attains its maximum $3/2$ at $\\omega\\tau=\\pi/3$.",
+    "formal": "(i) For random variables $Q_1,Q_2,Q_3\\in\\{\\pm1\\}$ on a common probability space, $E[Q_1Q_2]+E[Q_2Q_3]-E[Q_1Q_3]\\le1$. (ii) $\\max_{\\theta\\in\\mathbb R}(2\\cos\\theta-\\cos2\\theta)=3/2$, attained at $\\theta=\\pi/3$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The temporal analogue of the CHSH bound and its quantum violation.",
+  "references": [
+    {
+      "citation": "A. J. Leggett, A. Garg, Quantum mechanics versus macroscopic realism: is the flux there when nobody looks?, Phys. Rev. Lett. 54 (1985) 857",
+      "doi": "10.1103/PhysRevLett.54.857",
+      "role": "original"
+    },
+    {
+      "citation": "C. Emary, N. Lambert, F. Nori, Leggett–Garg inequalities, Rep. Prog. Phys. 77 (2014) 016001",
+      "arxiv": "1304.5133",
+      "role": "review",
+      "arxiv_title": "Leggett-Garg Inequalities"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib probability and trigonometry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-089",
+    "OU-QF-002"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary; ideal entry-level Lean target."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

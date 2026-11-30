@@ -1,0 +1,74 @@
+{
+  "id": "OU-AMO-087",
+  "title": "Formalize the Jaynes–Cummings spectrum and vacuum Rabi splitting",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Prove that the Jaynes–Cummings Hamiltonian in the rotating-wave approximation decomposes into invariant two-dimensional blocks spanned by |e,n⟩ and |g,n+1⟩, with eigenvalues ħω_c(n+1/2) ± (ħ/2)√(Δ² + 4g²(n+1)), giving the √(n+1) photon-number-dependent splitting and vacuum Rabi splitting 2g at resonance.",
+    "formal": "For $H = \\hbar\\omega_c a^\\dagger a + \\frac{\\hbar\\omega_a}{2}\\sigma_z + \\hbar g(a\\sigma_+ + a^\\dagger\\sigma_-)$, prove $H$ leaves $\\mathrm{span}\\{|e,n\\rangle,|g,n+1\\rangle\\}$ invariant with eigenvalues $E_{n,\\pm} = \\hbar\\omega_c(n+\\tfrac12) \\pm \\frac\\hbar2\\sqrt{\\Delta^2+4g^2(n+1)}$, $\\Delta = \\omega_a-\\omega_c$, and $E_{\\rm ground} = -\\hbar\\omega_a/2$ on $|g,0\\rangle$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The basic model of cavity QED; collapses and revivals of Rabi oscillations demonstrate field quantization.",
+  "references": [
+    {
+      "citation": "E. T. Jaynes, F. W. Cummings, Comparison of quantum and semiclassical radiation theories with application to the beam maser, Proc. IEEE 51, 89 (1963)",
+      "doi": "10.1109/PROC.1963.1664",
+      "role": "original"
+    },
+    {
+      "citation": "J. H. Eberly, N. B. Narozhny, J. J. Sanchez-Mondragon, Periodic spontaneous collapse and revival in a simple quantum model, Phys. Rev. Lett. 44, 1323 (1980)",
+      "doi": "10.1103/PhysRevLett.44.1323",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib matrices"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-079",
+    "OU-AMO-088"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum-optics results underpin the experimental tools (lasers, cavities, detectors) used in precision tests of fundamental physics; no direct unification relevance.",
+  "points": {
+    "value": 30,
+    "rationale": "Elementary Lean candidate (2×2 block eigenvalues)."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

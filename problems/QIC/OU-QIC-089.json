@@ -1,0 +1,76 @@
+{
+  "id": "OU-QIC-089",
+  "title": "Benchmark: additivity of the Holevo capacity for entanglement-breaking channels",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce Shor's theorem that the Holevo quantity is additive when one channel is entanglement-breaking, numerically: for random entanglement-breaking qubit channels N and arbitrary small channels M, compute chi(N tensor M) by optimization and compare with chi(N) + chi(M).",
+    "formal": "Verify $\\chi(\\mathcal N\\otimes\\mathcal M)=\\chi(\\mathcal N)+\\chi(\\mathcal M)$ numerically for sampled entanglement-breaking $\\mathcal N$ and low-dimensional $\\mathcal M$, within optimization tolerance."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Identifies a broad class of channels for which entanglement across uses does not help classical communication.",
+  "references": [
+    {
+      "citation": "P. W. Shor, Additivity of the classical capacity of entanglement-breaking quantum channels, J. Math. Phys. 43 (2002) 4334",
+      "arxiv": "quant-ph/0201149",
+      "arxiv_title": "Additivity of the Classical Capacity of Entanglement-Breaking Quantum Channels",
+      "role": "original"
+    },
+    {
+      "citation": "A. S. Holevo, The capacity of quantum channel with general signal states, IEEE Trans. Inf. Theory 44 (1998) 269",
+      "arxiv": "quant-ph/9611023",
+      "arxiv_title": "The Capacity of Quantum Channel with General Signal States",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2002). Numerical optimization of chi is non-convex; results are evidence only, while the theorem is proven."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "NumPy",
+    "nonconvex optimization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-078"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum Shannon theory sets operational limits on information in quantum systems; it bears on fundamental physics mainly through entropy inequalities that are also used in black-hole and holographic arguments, not as a route to unification.",
+  "points": {
+    "value": 12,
+    "rationale": "Benchmark reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

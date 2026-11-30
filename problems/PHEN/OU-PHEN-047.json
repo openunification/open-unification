@@ -1,0 +1,101 @@
+{
+  "id": "OU-PHEN-047",
+  "title": "The neutrino mass ordering",
+  "category": "PHEN",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether the third neutrino mass eigenstate ν₃ is the heaviest (normal ordering, m₁ < m₂ < m₃) or the lightest (inverted ordering, m₃ < m₁ < m₂), i.e. the sign of Δm²₃₁, through matter effects in long-baseline and atmospheric oscillations or through interference effects in medium-baseline reactor oscillations.",
+    "formal": "Determine ${\\rm sign}(\\Delta m^2_{31})$ with $\\Delta m^2_{31}=m_3^2-m_1^2$, at a significance of at least $5\\sigma$, using observables such as $P(\\nu_\\mu\\to\\nu_e)$ in matter and the fine structure of $P(\\bar\\nu_e\\to\\bar\\nu_e)$ at $L\\approx 50$ km."
+  },
+  "definitions": [
+    "Normal ordering: Δm²₃₁ > 0; inverted ordering: Δm²₃₁ < 0."
+  ],
+  "assumptions": [
+    "Three-flavour oscillation framework."
+  ],
+  "physical_interpretation": "Determines the neutrino spectrum, which affects neutrinoless double-beta decay rates, cosmological mass bounds and flavour model building.",
+  "references": [
+    {
+      "citation": "I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, T. Schwetz, A. Zhou, The fate of hints: updated global analysis of three-flavor neutrino oscillations, JHEP 09 (2020) 178",
+      "arxiv": "2007.14792",
+      "role": "status",
+      "arxiv_title": "The fate of hints: updated global analysis of three-flavor neutrino oscillations"
+    },
+    {
+      "citation": "I. Esteban et al., NuFit-6.0: updated global analysis of three-flavor neutrino oscillations, JHEP 12 (2024) 216",
+      "arxiv": "2410.05380",
+      "role": "status",
+      "arxiv_title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations"
+    },
+    {
+      "citation": "F. An et al. (JUNO), Neutrino Physics with JUNO, J. Phys. G 43 (2016) 030401",
+      "arxiv": "1507.05613",
+      "role": "background",
+      "arxiv_title": "Neutrino Physics with JUNO"
+    },
+    {
+      "citation": "B. Abi et al. (DUNE), Deep Underground Neutrino Experiment (DUNE) Far Detector Technical Design Report, Volume II: DUNE Physics (2020)",
+      "arxiv": "2002.03005",
+      "role": "background",
+      "arxiv_title": "Deep Underground Neutrino Experiment (DUNE), Far Detector Technical Design Report, Volume II: DUNE Physics"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Global fits mildly prefer normal ordering, with significance below 3σ and dependent on the inclusion of atmospheric data. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Cosmological upper bounds on Σm_ν add pressure on inverted ordering."
+  ],
+  "known_limitations": [
+    "Degeneracies with δ_CP and θ23 in long-baseline data."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the literature; empirical claims require independent experimental confirmation. Claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "global fits",
+    "oscillation calculators (GLoBES)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-048",
+    "OU-PHEN-050",
+    "OU-COSMO-041",
+    "OU-PHEN-052",
+    "OU-PHEN-059"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "A basic datum of the lepton flavour sector that any theory of fermion masses must reproduce.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-recognized open problem with dedicated experiments."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

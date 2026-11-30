@@ -1,0 +1,95 @@
+{
+  "id": "OU-QIC-005",
+  "title": "Good quantum locally testable codes",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Construct quantum LDPC stabilizer codes that are simultaneously locally testable with constant soundness, of constant rate, and of linear (or near-linear) distance, or show that such codes cannot exist. Local testability means that the fraction of violated checks grows linearly with the distance of a state from the code space.",
+    "formal": "Find families of $[[n,k,d]]$ stabilizer codes with $O(1)$-weight checks $\\{S_j\\}_{j=1}^m$, $k=\\Theta(n)$, $d=\\Theta(n)$ and soundness $\\rho>0$: for every state $\\psi$, $\\frac1m\\sum_j\\frac{1-\\langle S_j\\rangle_\\psi}{2}\\ge\\rho\\,\\frac{\\mathrm{dist}(\\psi,\\mathcal C)}{n}$."
+  },
+  "definitions": [
+    "Soundness: lower bound on the fraction of violated checks in terms of the (appropriately defined) distance to the code space."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "qLTCs would give Hamiltonians whose low-energy states are all close to highly entangled code states, a strong form of robustness relevant to quantum PCP and to robust quantum memories.",
+  "references": [
+    {
+      "citation": "D. Aharonov, L. Eldar, Quantum locally testable codes, SIAM J. Comput. 44 (2015) 1230",
+      "arxiv": "1310.5664",
+      "arxiv_title": "Quantum Locally Testable Codes",
+      "role": "original"
+    },
+    {
+      "citation": "I. Dinur, S. Evra, R. Livne, A. Lubotzky, S. Mozes, Locally testable codes with constant rate, distance, and locality, STOC 2022",
+      "arxiv": "2111.04808",
+      "arxiv_title": "Locally Testable Codes with constant rate, distance, and locality",
+      "role": "background"
+    },
+    {
+      "citation": "P. Panteleev, G. Kalachev, Asymptotically good quantum and locally testable classical LDPC codes, STOC 2022",
+      "arxiv": "2111.03654",
+      "arxiv_title": "Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "role": "background"
+    },
+    {
+      "citation": "I. Dinur, T.-C. Lin, T. Vidick, Expansion of higher-dimensional cubical complexes with application to quantum locally testable codes, FOCS 2024",
+      "arxiv": "2402.07476",
+      "arxiv_title": "Expansion of higher-dimensional cubical complexes with application to quantum locally testable codes",
+      "role": "partial-result"
+    },
+    {
+      "citation": "L. Eldar, A. W. Harrow, Local Hamiltonians whose ground states are hard to approximate, FOCS 2017",
+      "arxiv": "1510.02082",
+      "arxiv_title": "Local Hamiltonians Whose Ground States are Hard to Approximate",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Classical good LTCs with constant rate, distance and locality now exist. Quantum LTCs with inverse-polylogarithmic soundness and nearly linear distance have been reported (Dinur–Lin–Vidick 2024); good qLTCs with constant rate, linear distance and constant soundness remain open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Hypergraph-product and fiber-bundle constructions have poor soundness; good qLDPC codes are not known to be locally testable."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-001",
+    "OU-QIC-051"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: a coding-theoretic primitive for robust quantum information; no direct bearing on unification.",
+  "points": {
+    "value": 950,
+    "rationale": "Central open subproblem linking codes and quantum PCP."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "OU-GAUGE-047",
+  "title": "Existence of a gauge-invariant fermion measure for non-abelian lattice chiral gauge theories",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Extend Lüscher's abelian construction to non-abelian anomaly-free chiral gauge theories: prove that for Ginsparg–Wilson (overlap) Weyl fermions in an anomaly-free representation of a compact non-abelian group, there exists a smooth, local, gauge-invariant choice of the fermion integration measure on the space of admissible lattice gauge fields at finite lattice spacing.",
+    "formal": "Let $\\mathcal U$ be the space of admissible lattice gauge fields and $\\hat P_-$ the gauge-field-dependent chiral projector built from $\\hat\\gamma_5 = \\gamma_5(1-aD)$. Show that if $R$ is anomaly-free, there exists a measure current $j_\\mu^a(x)$ satisfying Lüscher's integrability condition and locality such that the effective action $\\log\\det(\\hat P_- D \\hat P_-)$ is gauge invariant on every connected component of $\\mathcal{U}$."
+  },
+  "definitions": [
+    "Admissibility: the condition that plaquettes are close to the identity, which guarantees locality of the overlap operator and separates topological sectors."
+  ],
+  "assumptions": [
+    "Overlap Dirac operator; anomaly-free representation; finite lattice spacing and volume."
+  ],
+  "physical_interpretation": "Would provide an exactly gauge-invariant lattice definition of non-abelian chiral gauge theories such as the electroweak theory and grand unified models.",
+  "references": [
+    {
+      "citation": "M. Lüscher, Weyl fermions on the lattice and the non-abelian gauge anomaly, Nucl. Phys. B 568 (2000) 162",
+      "arxiv": "hep-lat/9904009",
+      "role": "original",
+      "arxiv_title": "Weyl fermions on the lattice and the non-abelian gauge anomaly"
+    },
+    {
+      "citation": "M. Lüscher, Abelian chiral gauge theories on the lattice with exact gauge invariance, Nucl. Phys. B 549 (1999) 295",
+      "arxiv": "hep-lat/9811032",
+      "role": "background",
+      "arxiv_title": "Abelian chiral gauge theories on the lattice with exact gauge invariance"
+    },
+    {
+      "citation": "M. Lüscher, Chiral gauge theories revisited, Subnucl. Ser. 38 (2002) 41 (Erice lectures)",
+      "arxiv": "hep-th/0102028",
+      "role": "review",
+      "arxiv_title": "Chiral gauge theories revisited"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The construction reduces to a cohomological problem that has been solved to all orders in perturbation theory for anomaly-free representations (by results of Lüscher, Suzuki and others) but not nonperturbatively for general non-abelian groups. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Reduction to a local cohomology problem on the lattice (Lüscher).",
+    "All-orders perturbative existence for anomaly-free non-abelian theories."
+  ],
+  "known_limitations": [
+    "Global (non-perturbative) obstructions related to the topology of the space of admissible fields are not fully classified."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "lattice cohomology",
+    "overlap fermions",
+    "differential topology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-046",
+    "OU-GAUGE-078"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Part of establishing a nonperturbative definition of the chiral Standard Model; no direct unification claim.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise mathematical subproblem of the chiral lattice gauge theory problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

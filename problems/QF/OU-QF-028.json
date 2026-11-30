@@ -1,0 +1,93 @@
+{
+  "id": "OU-QF-028",
+  "title": "Higher-order (Sorkin) interference: theoretical status and experimental bounds",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "The Born rule implies that interference is purely pairwise: in a multi-slit experiment, the third-order Sorkin term $I_3$ vanishes. Experiments bound the normalized third-order term, but must control systematic effects such as non-classical (looped) paths. Theoretically, generalized probabilistic theories with higher-order interference are constrained by reconstruction-type postulates. Open: (a) determine whether any reasonable generalized probabilistic theory exhibits nonzero higher-order interference, and (b) obtain improved experimental bounds with full control of systematic effects.",
+    "formal": "With $P_S$ the detection probability when slits $S\\subseteq\\{A,B,C\\}$ are open, $I_3=P_{ABC}-P_{AB}-P_{BC}-P_{AC}+P_A+P_B+P_C-P_\\emptyset$. (a) Classify GPTs satisfying stated postulates (e.g. purification, strong symmetry, no simultaneous encoding) that allow $I_3\\neq0$; (b) bound $\\kappa=I_3/\\delta$, $\\delta=|I_{AB}|+|I_{BC}|+|I_{AC}|$, experimentally after subtracting the looped-path contribution."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A nonzero third-order term would signal a deviation from the Born rule and from Hilbert-space quantum theory.",
+  "references": [
+    {
+      "citation": "R. D. Sorkin, Quantum mechanics as quantum measure theory, Mod. Phys. Lett. A 9 (1994) 3119",
+      "arxiv": "gr-qc/9401003",
+      "role": "original",
+      "arxiv_title": "Quantum Mechanics as Quantum Measure Theory"
+    },
+    {
+      "citation": "U. Sinha, C. Couteau, T. Jennewein, R. Laflamme, G. Weihs, Ruling out multi-order interference in quantum mechanics, Science 329 (2010) 418",
+      "arxiv": "1007.4193",
+      "role": "partial-result",
+      "arxiv_title": "Ruling Out Multi-Order Interference in Quantum Mechanics"
+    },
+    {
+      "citation": "H. Barnum, M. P. Müller, C. Ududec, Higher-order interference and single-system postulates characterizing quantum theory, New J. Phys. 16 (2014) 123029",
+      "arxiv": "1403.4147",
+      "role": "partial-result",
+      "arxiv_title": "Higher-order interference and single-system postulates characterizing quantum theory"
+    },
+    {
+      "citation": "R. Sawant, J. Samuel, A. Sinha, S. Sinha, U. Sinha, Nonclassical paths in quantum interference experiments, Phys. Rev. Lett. 113 (2014) 120406",
+      "arxiv": "1308.2022",
+      "role": "partial-result",
+      "arxiv_title": "Non-classical paths in interference experiments"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: experiments are consistent with vanishing $I_3$ to the percent level or better; postulates excluding higher-order interference are known but a full classification is lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Experimental bounds on normalized third-order interference in photonic, NMR and molecular systems.",
+    "Sets of single-system postulates that force $I_3=0$."
+  ],
+  "known_limitations": [
+    "Systematic effects (non-classical paths, detector nonlinearity) mimic nonzero $I_3$."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "generalized probabilistic theories",
+    "interferometry analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-023",
+    "OU-QF-065"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "A detected deviation would point to physics beyond quantum theory, relevant to any unified framework; no deviation is currently indicated.",
+  "points": {
+    "value": 500,
+    "rationale": "Concrete subproblem with both theoretical and experimental components."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

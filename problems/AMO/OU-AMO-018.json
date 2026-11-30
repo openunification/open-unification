@@ -1,0 +1,83 @@
+{
+  "id": "OU-AMO-018",
+  "title": "Residual inconsistencies among hydrogen transition-frequency measurements and the Rydberg constant",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve the remaining few-σ disagreements among precision measurements of hydrogen transitions (1S–3S, 2S–4P, 2S–8D/12D, 1S–2S) when interpreted with bound-state QED to extract R_∞ and r_p, by identifying line-shape systematics (quantum interference, light shifts, second-order Doppler) or missing theory.",
+    "formal": "For measured frequencies $\\nu_k$ and theory $\\nu_k^{\\rm th}(R_\\infty,r_p)$, perform a global least-squares adjustment and achieve $\\chi^2/\\nu \\approx 1$ without expansion factors."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Hydrogen spectroscopy fixes the Rydberg constant, the most precisely known fundamental constant.",
+  "references": [
+    {
+      "citation": "H. Fleurbaey et al., New measurement of the 1S–3S transition frequency of hydrogen: contribution to the proton charge radius puzzle, Phys. Rev. Lett. 120, 183001 (2018)",
+      "arxiv": "1801.08816",
+      "role": "partial-result",
+      "arxiv_title": "New measurement of the $1S-3S$ transition frequency of hydrogen: contribution to the proton charge radius puzzle"
+    },
+    {
+      "citation": "C. G. Parthey et al., Improved measurement of the hydrogen 1S–2S transition frequency, Phys. Rev. Lett. 107, 203001 (2011)",
+      "arxiv": "1107.3101",
+      "role": "background",
+      "arxiv_title": "Improved Measurement of the Hydrogen 1S - 2S Transition Frequency"
+    },
+    {
+      "citation": "P. J. Mohr, D. B. Newell, B. N. Taylor, E. Tiesinga, CODATA recommended values of the fundamental physical constants: 2022 (2024)",
+      "arxiv": "2409.03787",
+      "role": "status",
+      "arxiv_title": "CODATA Recommended Values of the Fundamental Physical Constants: 2022"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Most recent results favour the small proton radius but the data set is not yet fully self-consistent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "two-photon spectroscopy",
+    "frequency combs",
+    "line-shape modelling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-005"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: consistency check of bound-state QED.",
+  "points": {
+    "value": 400,
+    "rationale": "Experimental-consistency subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

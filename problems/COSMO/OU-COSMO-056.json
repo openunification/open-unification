@@ -1,0 +1,95 @@
+{
+  "id": "OU-COSMO-056",
+  "title": "Would detecting primordial tensor modes establish that gravity is quantized?",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "In standard inflation, primordial gravitational waves are amplified vacuum fluctuations of the quantized metric, with amplitude $\\mathcal P_T=2H^2/(\\pi^2M_{\\rm Pl}^2)$ proportional to $\\hbar$. Krauss and Wilczek argued that a detection would therefore show that gravity is quantized. Determine rigorously what a detection would and would not imply, by identifying classical or semiclassical mechanisms (sourced classical tensors, classical gravity with quantum matter) that could mimic the signal, and the observables that discriminate between them.",
+    "formal": "State precise frameworks $\\mathcal F_i$ (quantized linearized gravity; classical gravity sourced by quantum matter stress; stochastic classical-quantum hybrid dynamics) and compute the predicted tensor spectrum, chirality and tensor non-Gaussianity in each; determine which combination of measurements excludes all $\\mathcal F_i$ except quantized gravity at a given confidence."
+  },
+  "definitions": [
+    "Vacuum tensor spectrum $\\mathcal P_T=2H^2/(\\pi^2M_{\\rm Pl}^2)$ with $M_{\\rm Pl}$ the reduced Planck mass."
+  ],
+  "assumptions": [
+    "Inflationary background."
+  ],
+  "physical_interpretation": "Primordial tensor modes could be the first observed effect of quantized gravitational fields.",
+  "references": [
+    {
+      "citation": "L. M. Krauss, F. Wilczek, Using cosmology to establish the quantization of gravity, Phys. Rev. D 89 (2014) 047501",
+      "arxiv": "1309.5343",
+      "role": "original",
+      "arxiv_title": "Using Cosmology to Establish the Quantization of Gravity"
+    },
+    {
+      "citation": "A. Ashoorioon, P. S. Bhupal Dev, A. Mazumdar, Implications of purely classical gravity for inflationary tensor modes, Mod. Phys. Lett. A 29 (2014) 1450163",
+      "arxiv": "1211.4678",
+      "role": "partial-result",
+      "arxiv_title": "Implications of purely classical gravity for inflationary tensor modes"
+    },
+    {
+      "citation": "M. Kamionkowski, E. D. Kovetz, The quest for B modes of inflationary gravitational waves, Ann. Rev. Astron. Astrophys. 54 (2016) 227",
+      "arxiv": "1510.06042",
+      "role": "review",
+      "arxiv_title": "The Quest for B Modes from Inflationary Gravitational Waves"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The dimensional argument is widely cited, but its loopholes (classical sourcing, semiclassical gravity) are not fully settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Classical-gravity alternative predictions for tensor spectra."
+  ],
+  "known_limitations": [
+    "Discrimination may require tensor non-Gaussianity beyond foreseeable sensitivity."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Precise statements within defined frameworks; expert review."
+  },
+  "tools": [
+    "quantum field theory in curved spacetime",
+    "semiclassical gravity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-044",
+    "OU-QG-039",
+    "OU-COSMO-057",
+    "OU-XT-012",
+    "OU-COSMO-032"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Direct: concerns empirical evidence for quantum gravity, though only in the linear regime.",
+  "points": {
+    "value": 600,
+    "rationale": "Conceptually important subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "OU-CMT-024",
+  "title": "Stability and pairing instabilities of a spinon Fermi surface coupled to an emergent U(1) gauge field",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether a Fermi surface of fermionic spinons coupled to a gapless emergent U(1) gauge field in two dimensions is a stable phase of matter, compute its low-energy properties beyond random-phase approximation, and determine whether it is unstable to pairing (e.g. amperean pairing) or other instabilities.",
+    "formal": "For $\\mathcal L=\\psi^\\dagger(\\partial_\\tau-ia_0+\\epsilon(-i\\nabla-\\mathbf a))\\psi+\\frac{1}{2g^2}(\\nabla\\times\\mathbf a)^2$ in $d=2$, determine the infrared fixed point, the specific-heat exponent ($C\\propto T^{2/3}$ at one loop), and whether the BCS coupling flows to a superconducting instability."
+  },
+  "definitions": [
+    "Spinon: neutral spin-1/2 fractionalized excitation of a spin liquid."
+  ],
+  "assumptions": [
+    "Gapless U(1) spin liquid with a single spinon Fermi surface."
+  ],
+  "physical_interpretation": "Proposed description of organic triangular-lattice spin liquids and related to the half-filled Landau level.",
+  "references": [
+    {
+      "citation": "J. Polchinski, Low-energy dynamics of the spinon-gauge system, Nucl. Phys. B 422 (1994) 617",
+      "arxiv": "cond-mat/9303037",
+      "role": "original",
+      "arxiv_title": "Low Energy Dynamics of the Spinon-Gauge System"
+    },
+    {
+      "citation": "S.-S. Lee, P. A. Lee, U(1) gauge theory of the Hubbard model: spin liquid states and possible application to kappa-(BEDT-TTF)2Cu2(CN)3, Phys. Rev. Lett. 95 (2005) 036403",
+      "arxiv": "cond-mat/0502139",
+      "role": "partial-result",
+      "arxiv_title": "U(1) Gauge Theory of the Hubbard Model : Spin Liquid States and Possible Application to k-(BEDT-TTF)_2 Cu_2 (CN)_3"
+    },
+    {
+      "citation": "M. A. Metlitski, D. F. Mross, S. Sachdev, T. Senthil, Cooper pairing in non-Fermi liquids, Phys. Rev. B 91 (2015) 115111",
+      "arxiv": "1403.3694",
+      "role": "partial-result",
+      "arxiv_title": "Are non-Fermi-liquids stable to Cooper pairing?"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; perturbative control is limited for the same reasons as other two-dimensional non-Fermi liquids. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Controlled pairing analysis in a dimensional expansion."
+  ],
+  "known_limitations": [
+    "Material candidates may instead be gapped or ordered at the lowest temperatures."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "gauge theory",
+    "renormalization group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-020",
+    "OU-CMT-032",
+    "OU-CMT-051"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Subproblem of non-Fermi-liquid theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

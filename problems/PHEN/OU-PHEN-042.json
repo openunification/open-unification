@@ -1,0 +1,79 @@
+{
+  "id": "OU-PHEN-042",
+  "title": "Reproducible EFT global fit of b → cτν observables",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Build an open, reproducible global fit of b→cτν data (R(D), R(D*), D* and τ polarizations, q² spectra, R(Λ_c), B_c lifetime constraint) in the low-energy effective theory with lattice-QCD form factors, and report the preferred Wilson coefficients and the significance of the SM hypothesis.",
+    "formal": "Maximize $\\mathcal{L}(C_{V_L},C_{S_L},C_{S_R},C_T)$ over a stated dataset with nuisance parameters for form factors, report profile-likelihood intervals and $\\Delta\\chi^2_{\\rm SM}$."
+  },
+  "definitions": [],
+  "assumptions": [
+    "New physics only in τ couplings."
+  ],
+  "physical_interpretation": "Provides a transparent, reproducible basis for assessing the R(D(*)) anomaly.",
+  "references": [
+    {
+      "citation": "C. Murgui, A. Peñuelas, M. Jung, A. Pich, Global fit to b→cτν transitions, JHEP 09 (2019) 103",
+      "arxiv": "1904.09311",
+      "role": "partial-result",
+      "arxiv_title": "Global fit to $b \\to c τν$ transitions"
+    },
+    {
+      "citation": "Y. Amhis et al. (HFLAV), Averages of b-hadron, c-hadron, and τ-lepton properties as of 2021, Phys. Rev. D 107 (2023) 052008",
+      "arxiv": "2206.07501",
+      "role": "background",
+      "arxiv_title": "Averages of $b$-hadron, $c$-hadron, and $τ$-lepton properties as of 2021"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Several fits exist; an independent, documented reproduction with current data is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Correlations between experimental measurements are not always public."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "flavio/EOS",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-041"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: phenomenological tool.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible data-analysis objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "OU-STR-037",
+  "title": "Completeness of the six-dimensional N=(1,0) supergravity landscape",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Anomaly cancellation strongly constrains six-dimensional $\\mathcal{N}=(1,0)$ supergravity, yet infinite families of anomaly-free models are not known to arise from F-theory or other string constructions. Determine which anomaly-free 6D supergravity theories with $T$ tensor multiplets, gauge group $G$ and hypermultiplets admit a consistent quantum gravity completion, and decide whether all of them are realized in F-theory.",
+    "formal": "Characterize the set of $(T,G,\\text{hypers})$ satisfying $H-V+29T=273$ and the Green–Schwarz–Sagnotti factorization conditions which admit a UV completion, and show it equals the set realized in F-theory on elliptic Calabi–Yau threefolds (possibly with frozen phases)."
+  },
+  "definitions": [
+    "Gravitational anomaly condition $H-V+29T=273$; Green–Schwarz–Sagnotti mechanism.",
+    "F-theory: type IIB with varying axio-dilaton, geometrized by elliptic fibrations."
+  ],
+  "assumptions": [
+    "Minimal supersymmetry in six dimensions with gravity."
+  ],
+  "physical_interpretation": "Six dimensions is the setting with the least supersymmetry where the string universality question is close to sharp.",
+  "references": [
+    {
+      "citation": "V. Kumar, W. Taylor, String universality in six dimensions, Adv. Theor. Math. Phys. 15 (2011) 325",
+      "arxiv": "0906.0987",
+      "role": "original",
+      "arxiv_title": "String Universality in Six Dimensions"
+    },
+    {
+      "citation": "V. Kumar, D. R. Morrison, W. Taylor, Mapping 6D N=1 supergravities to F-theory, JHEP 02 (2010) 099",
+      "arxiv": "0911.3393",
+      "role": "partial-result",
+      "arxiv_title": "Mapping 6D N = 1 supergravities to F-theory"
+    },
+    {
+      "citation": "H.-C. Kim, G. Shiu, C. Vafa, Branes and the swampland, Phys. Rev. D 100 (2019) 066006",
+      "arxiv": "1905.08261",
+      "role": "partial-result",
+      "arxiv_title": "Branes and the Swampland"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Finiteness of anomaly-free models for $T<9$ and a large overlap with F-theory are known; brane-probe consistency excludes some anomaly-free models. A complete match is not established (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Finiteness theorems for gauge groups/matter at fixed small $T$.",
+    "String-probe unitarity constraints (Kim–Shiu–Vafa)."
+  ],
+  "known_limitations": [
+    "Infinite families at $T\\ge9$; discrete gauge factors and global structure of $G$ add subtleties."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Classification results or explicit realizations/exclusions, reviewed by experts."
+  },
+  "tools": [
+    "anomaly polynomials",
+    "elliptic fibrations",
+    "lattice embeddings"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-036",
+    "OU-XT-009",
+    "OU-STR-128"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "A concrete test of whether quantum gravity consistency alone singles out the string landscape.",
+  "points": {
+    "value": 600,
+    "rationale": "Sharp classification problem where anomalies are strong but not yet sufficient."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

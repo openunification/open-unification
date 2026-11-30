@@ -1,0 +1,94 @@
+{
+  "id": "OU-FLU-021",
+  "title": "Sharp regularity threshold for nonlinear inviscid damping near shear flows and vortices",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Nonlinear inviscid damping near Couette flow and monotone shear flows has been proved for perturbations in Gevrey regularity. Determine the optimal regularity class (e.g. Gevrey-2 or Sobolev) for which nonlinear asymptotic stability holds, and extend the theory to non-monotone shear flows and to point vortices.",
+    "formal": "For 2D Euler near $u=(y,0)$ on $\\mathbb{T}\\times\\mathbb{R}$, find the largest class $X$ such that $\\|\\omega_0-\\omega_{\\rm Couette}\\|_X<\\epsilon$ implies $u(t)\\to$ a shear flow as $t\\to\\infty$; it is known that Gevrey-$s$ with $s<2$ suffices and some Sobolev regularity fails (Deng–Masmoudi)."
+  },
+  "definitions": [
+    "Inviscid damping: decay of velocity perturbations by phase mixing, the fluid analogue of Landau damping."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explains relaxation of perturbed shear flows in nearly inviscid fluids without dissipation.",
+  "references": [
+    {
+      "citation": "J. Bedrossian, N. Masmoudi, Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations, Publ. Math. IHÉS (2015)",
+      "arxiv": "1306.5028",
+      "role": "original",
+      "arxiv_title": "Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations"
+    },
+    {
+      "citation": "A. D. Ionescu, H. Jia, Inviscid damping near the Couette flow in a channel, Comm. Math. Phys. (2020)",
+      "arxiv": "1808.04026",
+      "role": "partial-result",
+      "arxiv_title": "Inviscid damping near the Couette flow in a channel"
+    },
+    {
+      "citation": "A. D. Ionescu, H. Jia, Nonlinear inviscid damping near monotonic shear flows, Acta Math. (2023)",
+      "arxiv": "2001.03087",
+      "role": "partial-result",
+      "arxiv_title": "Nonlinear inviscid damping near monotonic shear flows"
+    },
+    {
+      "citation": "N. Masmoudi, W. Zhao, Nonlinear inviscid damping for a class of monotone shear flows in finite channel (2020)",
+      "arxiv": "2001.08564",
+      "role": "partial-result",
+      "arxiv_title": "Nonlinear inviscid damping for a class of monotone shear flows in finite channel"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially resolved: Gevrey-class stability for Couette and monotone shear flows; sharp threshold and non-monotone cases open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Bedrossian–Masmoudi for Couette on $\\mathbb{T}\\times\\mathbb{R}$; Ionescu–Jia and Masmoudi–Zhao in channels and for monotone shear flows."
+  ],
+  "known_limitations": [
+    "Echo instabilities prevent stability in low regularity."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "Fourier analysis",
+    "energy methods with time-dependent weights"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-018",
+    "OU-FLU-063"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: analogy with Landau damping in plasmas; no unification relevance.",
+  "points": {
+    "value": 600,
+    "rationale": "Active, precise problem with known Gevrey-class results."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

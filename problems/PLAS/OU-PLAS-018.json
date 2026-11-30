@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-018",
+  "title": "Global regularity of the three-dimensional incompressible viscous resistive MHD equations",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove or disprove that smooth, finite-energy initial data for the 3D incompressible MHD equations with positive viscosity and resistivity give rise to global smooth solutions.",
+    "formal": "For $u_0,B_0\\in H^s(\\mathbb R^3)$, $s\\ge 3$, divergence free, decide whether the system $\\partial_t u+u\\cdot\\nabla u-B\\cdot\\nabla B+\\nabla p=\\nu\\Delta u$, $\\partial_t B+u\\cdot\\nabla B-B\\cdot\\nabla u=\\eta\\Delta B$, $\\nabla\\cdot u=\\nabla\\cdot B=0$ with $\\nu,\\eta>0$ has a unique smooth solution for all $t>0$."
+  },
+  "definitions": [
+    "Leray–Hopf weak solutions exist globally (Duvaut–Lions; Sermange–Temam)."
+  ],
+  "assumptions": [
+    "Incompressible, constant density, $\\nu,\\eta>0$."
+  ],
+  "physical_interpretation": "MHD is the basic fluid model of plasmas; regularity would underpin the well-posedness of all MHD turbulence and reconnection studies.",
+  "references": [
+    {
+      "citation": "M. Sermange, R. Temam, Some mathematical questions related to the MHD equations, Commun. Pure Appl. Math. 36, 635 (1983)",
+      "doi": "10.1002/cpa.3160360506",
+      "role": "original"
+    },
+    {
+      "citation": "C. Cao, J. Wu, Global regularity for the 2D MHD equations with mixed partial dissipation and magnetic diffusion, Adv. Math. 226, 1803 (2011)",
+      "doi": "10.1016/j.aim.2010.08.017",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Contains the Navier–Stokes regularity problem as the special case $B\\equiv0$, so it is at least as hard; regularity criteria (e.g. conditions on $u$ alone) are known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Global weak solutions and local strong solutions.",
+    "Regularity criteria in terms of velocity only (several authors)."
+  ],
+  "known_limitations": [
+    "Reduces to the Navier–Stokes Millennium problem when $B=0$; progress likely requires progress on that problem."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "PDE analysis",
+    "harmonic analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-019",
+    "OU-PLAS-020"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: mathematical well-posedness of a classical field theory; analogous questions arise for all nonlinear field equations.",
+  "points": {
+    "value": 4000,
+    "rationale": "Hard open PDE problem, strictly harder than (contains) Navier–Stokes; not counted as a separate Millennium problem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

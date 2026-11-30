@@ -1,0 +1,86 @@
+{
+  "id": "OU-GEO-029",
+  "title": "Reproduce higher-genus topological string free energies of the quintic via direct integration",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the direct-integration method for the BCOV holomorphic anomaly equations on the quintic and reproduce the genus g ≤ 10 free energies, the corresponding Gopakumar–Vafa invariants and their integrality, matching the published tables of Huang–Klemm–Quackenbush.",
+    "formal": "Using generators of the differential ring on the one-parameter mirror quintic moduli space, solve the holomorphic anomaly recursion for $F_g$, $2\\le g\\le 10$, fix ambiguities by the conifold gap condition, orbifold regularity and the constant-map contribution, expand at large volume and verify $n^g_d\\in\\mathbb{Z}$ for the Gopakumar–Vafa invariants defined by $\\sum_g\\lambda^{2g-2}F_g=\\sum_{g,d,k}n^g_d\\frac1k\\left(2\\sin\\frac{k\\lambda}{2}\\right)^{2g-2}q^{kd}$."
+  },
+  "definitions": [
+    "Gopakumar–Vafa invariants $n^g_d$: integer BPS indices of M2-branes in M-theory on the Calabi–Yau."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Reproduces protected higher-genus string amplitudes and tests the integrality predicted by the M-theory interpretation of the topological string.",
+  "references": [
+    {
+      "citation": "M. Bershadsky, S. Cecotti, H. Ooguri and C. Vafa, Kodaira–Spencer theory of gravity and exact results for quantum string amplitudes, Commun. Math. Phys. 165, 311 (1994)",
+      "arxiv": "hep-th/9309140",
+      "role": "original",
+      "arxiv_title": "Kodaira-Spencer Theory of Gravity and Exact Results for Quantum String Amplitudes"
+    },
+    {
+      "citation": "M.-x. Huang, A. Klemm and S. Quackenbush, Topological string theory on compact Calabi–Yau: modularity and boundary conditions, Lect. Notes Phys. 757, 45 (2009)",
+      "arxiv": "hep-th/0612125",
+      "role": "partial-result",
+      "arxiv_title": "Topological String Theory on Compact Calabi-Yau: Modularity and Boundary Conditions"
+    },
+    {
+      "citation": "R. Gopakumar and C. Vafa, M-theory and topological strings II (1998)",
+      "arxiv": "hep-th/9812127",
+      "role": "original",
+      "arxiv_title": "M-Theory and Topological Strings--II"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a reproducibility objective; the physics results are published."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Agreement with published tables is a consistency check, not a proof of the underlying conjectural boundary conditions."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision, error analysis and independent reproduction; numerical evidence is not a proof."
+  },
+  "tools": [
+    "computer algebra (Mathematica, SageMath, SymPy)",
+    "Picard–Fuchs systems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-028"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Computational infrastructure for string compactification amplitudes; indirect.",
+  "points": {
+    "value": 150,
+    "rationale": "Technically demanding symbolic computation with published targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "OU-STR-125",
+  "title": "Benchmark: Chern–Simons on S³ versus the topological string on the resolved conifold",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Gopakumar and Vafa proposed that $U(N)$ Chern–Simons theory on $S^3$ at level $k$ is dual at large $N$ to the topological A-model on the resolved conifold with $t=\\frac{2\\pi iN}{k+N}$ and $g_s=\\frac{2\\pi}{k+N}$. Verify the duality for the free energy at genus zero and one (and higher genus to a stated order) by expanding the exact Chern–Simons partition function on $S^3$ and comparing with $F_g(t)$ of the resolved conifold, including the constant-map contributions.",
+    "formal": "From $Z_{CS}(S^3)=(k+N)^{-N/2}\\prod_{j=1}^{N-1}\\left(2\\sin\\frac{\\pi j}{k+N}\\right)^{N-j}$, expand $\\log Z=\\sum_gg_s^{2g-2}F_g(t)$ and verify $F_0(t)=\\sum_{d\\ge1}\\frac{e^{-dt}}{d^3}+$ polynomial terms, and $F_1$, to stated order."
+  },
+  "definitions": [
+    "Large-$N$ duality; geometric transition; resolved conifold."
+  ],
+  "assumptions": [
+    "Conventions as in Gopakumar–Vafa / Mariño."
+  ],
+  "physical_interpretation": "A prototype of gauge/string duality proven in detail, illustrating open/closed string duality.",
+  "references": [
+    {
+      "citation": "R. Gopakumar, C. Vafa, On the gauge theory/geometry correspondence, Adv. Theor. Math. Phys. 3 (1999) 1415",
+      "arxiv": "hep-th/9811131",
+      "role": "original",
+      "arxiv_title": "On the Gauge Theory/Geometry Correspondence"
+    },
+    {
+      "citation": "M. Mariño, Chern-Simons theory and topological strings, Rev. Mod. Phys. 77 (2005) 675",
+      "arxiv": "hep-th/0406005",
+      "role": "review",
+      "arxiv_title": "Chern-Simons Theory and Topological Strings"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established at all genera for the free energy."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "All-genus agreement."
+  ],
+  "known_limitations": [
+    "Benchmark only."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic script printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy",
+    "asymptotic expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-028",
+    "OU-GEO-101"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 12,
+    "rationale": "Established large-N duality; good benchmark of genus expansions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

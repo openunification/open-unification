@@ -1,0 +1,87 @@
+{
+  "id": "OU-AMO-062",
+  "title": "Cooling optical-lattice fermions to the entropies needed for the Hubbard model's low-temperature phases",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Develop and demonstrate cooling and entropy-redistribution methods that bring the two-component Fermi–Hubbard model in an optical lattice to entropies per particle well below 0.5 k_B (temperatures T ≲ 0.05t) over large homogeneous regions, the regime needed to test predictions of stripe order and possible d-wave superconductivity.",
+    "formal": "Achieve entropy per particle $s \\lesssim 0.3\\,k_B$ at $U/t\\approx8$ and hole doping $\\delta\\approx0.1$–$0.2$ in a region of $\\gtrsim 100$ sites, measured by thermometry against numerical linked-cluster or QMC results."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Cold atoms are an analog quantum simulator of the Hubbard model; the main limitation is temperature, not modelling.",
+  "references": [
+    {
+      "citation": "D. C. McKay, B. DeMarco, Cooling in strongly correlated optical lattices: prospects and challenges, Rep. Prog. Phys. 74, 054401 (2011)",
+      "arxiv": "1010.0198",
+      "role": "review",
+      "arxiv_title": "Cooling in strongly correlated optical lattices: prospects and challenges"
+    },
+    {
+      "citation": "A. Mazurenko et al., A cold-atom Fermi-Hubbard antiferromagnet, Nature 545, 462 (2017)",
+      "arxiv": "1612.08436",
+      "role": "partial-result",
+      "arxiv_title": "Experimental realization of a long-range antiferromagnet in the Hubbard model with ultracold atoms"
+    },
+    {
+      "citation": "T. Esslinger, Fermi-Hubbard physics with atoms in an optical lattice, Annu. Rev. Condens. Matter Phys. 1, 129 (2010)",
+      "arxiv": "1007.0012",
+      "role": "review",
+      "arxiv_title": "Fermi-Hubbard physics with atoms in an optical lattice"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Long-range antiferromagnetic correlations at T ≈ 0.25t have been achieved, with recent reports of lower temperatures; d-wave pairing regimes remain out of reach (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "entropy redistribution",
+    "quantum gas microscopy",
+    "numerical linked-cluster expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-063",
+    "OU-AMO-052",
+    "OU-CMT-003",
+    "OU-CMT-105"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Key enabling subproblem for analog quantum simulation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "OU-QF-046",
+  "title": "A faithful, operationally meaningful measure of contextuality",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "Many quantifiers of Kochen–Specker contextuality have been proposed: the contextual fraction, noise robustness, relative-entropy distance to noncontextual models, the memory needed for classical simulation, and violations of specific noncontextuality inequalities. Open: identify a natural class of free operations (a resource theory of contextuality) under which a measure is monotone, faithful and efficiently computable; establish the relations between existing measures; relate them to operational advantages; and extend the theory to generalized (Spekkens) contextuality.",
+    "formal": "Fix a class $\\mathcal F$ of free operations on empirical models (e.g. classical pre- and post-processing, noncontextual wirings). Find $\\mu$ with $\\mu(e)=0$ iff $e$ is noncontextual, $\\mu(\\Phi(e))\\le\\mu(e)$ for $\\Phi\\in\\mathcal F$, computable by convex optimization, and prove inequalities between $\\mu$ and the contextual fraction, robustness and simulation memory cost."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quantifying contextuality is needed to treat it as a resource and to compare experiments.",
+  "references": [
+    {
+      "citation": "S. Abramsky, R. S. Barbosa, S. Mansfield, Contextual fraction as a measure of contextuality, Phys. Rev. Lett. 119 (2017) 050504",
+      "arxiv": "1705.07918",
+      "role": "partial-result",
+      "arxiv_title": "The contextual fraction as a measure of contextuality"
+    },
+    {
+      "citation": "A. Grudka, K. Horodecki, M. Horodecki, P. Horodecki, R. Horodecki, P. Joshi, W. Kłobus, A. Wójcik, Quantifying contextuality, Phys. Rev. Lett. 112 (2014) 120401",
+      "arxiv": "1209.3745",
+      "role": "partial-result",
+      "arxiv_title": "Quantifying Contextuality"
+    },
+    {
+      "citation": "C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, J.-Å. Larsson, Kochen–Specker contextuality, Rev. Mod. Phys. 94 (2022) 045007",
+      "arxiv": "2102.13036",
+      "role": "review",
+      "arxiv_title": "Kochen-Specker Contextuality"
+    },
+    {
+      "citation": "R. W. Spekkens, Contextuality for preparations, transformations, and unsharp measurements, Phys. Rev. A 71 (2005) 052108",
+      "arxiv": "quant-ph/0406166",
+      "role": "original",
+      "arxiv_title": "Contextuality for preparations, transformations, and unsharp measurements"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: several monotones exist for particular free-operation classes; no consensus framework. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Contextual fraction is computable by linear programming and monotone under a class of free operations."
+  ],
+  "known_limitations": [
+    "The choice of free operations is not uniquely motivated."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "linear programming",
+    "sheaf-theoretic and graph-theoretic frameworks"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-005",
+    "OU-QF-049",
+    "OU-QF-050"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: structural nonclassicality of quantum theory; no unification claim.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise framework-building subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

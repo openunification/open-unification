@@ -1,0 +1,88 @@
+{
+  "id": "OU-GAUGE-051",
+  "title": "String breaking in the static potential of lattice QCD with dynamical quarks",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly compute, in lattice QCD with two or more dynamical light flavours, the mixing between a static quark–antiquark string state and a pair of static–light mesons using a matrix of Wilson-loop, mixed and two-meson correlators, determine the string-breaking distance r_b and the minimal energy gap at the avoided level crossing, and extrapolate towards the continuum.",
+    "formal": "Report the two lowest energy levels $E_{0,1}(r)$ from a $2\\times2$ (or larger) generalized eigenvalue problem, define $r_b$ by $E_0(r_b)$ crossing $2m_{Q\\bar q}$ in the absence of mixing, and quote $r_b/r_0$ and $\\min_r(E_1-E_0)$ with uncertainties."
+  },
+  "definitions": [
+    "String breaking: screening of the confining flux by creation of a light quark–antiquark pair."
+  ],
+  "assumptions": [
+    "Static (infinitely heavy) sources; dynamical light quarks at stated masses."
+  ],
+  "physical_interpretation": "Demonstrates how confinement manifests with dynamical matter, where Wilson loops lose their area law; a key observable for confinement criteria with fundamental matter.",
+  "references": [
+    {
+      "citation": "G. S. Bali, H. Neff, T. Düssel, T. Lippert, K. Schilling (SESAM Collaboration), Observation of string breaking in QCD, Phys. Rev. D 71 (2005) 114513",
+      "arxiv": "hep-lat/0505012",
+      "role": "original",
+      "arxiv_title": "Observation of String Breaking in QCD"
+    },
+    {
+      "citation": "J. Greensite, The confinement problem in lattice gauge theory, Prog. Part. Nucl. Phys. 51 (2003) 1",
+      "arxiv": "hep-lat/0301023",
+      "role": "review",
+      "arxiv_title": "The Confinement Problem in Lattice Gauge Theory"
+    },
+    {
+      "citation": "R. Sommer, A new way to set the energy scale in lattice gauge theories and its applications to the static force and α_s in SU(2) Yang-Mills theory, Nucl. Phys. B 411 (1994) 839",
+      "arxiv": "hep-lat/9310022",
+      "role": "background",
+      "arxiv_title": "A New Way to Set the Energy Scale in Lattice Gauge Theories and its Application to the Static Force and $α_s$ in SU(2) Yang--Mills Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology and published results exist; this record asks for an independent reproducible computation."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented inputs, systematic error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "lattice QCD",
+    "all-to-all propagators",
+    "variational analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-003",
+    "OU-GAUGE-020"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Computational study of confinement with matter; indirect relevance to unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Demanding lattice computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

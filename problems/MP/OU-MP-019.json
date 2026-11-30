@@ -1,0 +1,78 @@
+{
+  "id": "OU-MP-019",
+  "title": "Stability of N+1 fermion systems with zero-range interactions: sharp mass-ratio thresholds",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "For N identical fermions interacting through zero-range (contact) interactions with one additional particle of different mass, determine the exact mass-ratio thresholds below which the Hamiltonian, defined through quadratic forms of Ter-Martirosyan–Skornyakov type, is bounded below, and their dependence on N.",
+    "formal": "For the TMS-type quadratic form $\\mathcal{F}_{N,m}$ of $N$ fermions of mass 1 and one particle of mass $m$, find $m_c(N)$ such that $\\mathcal{F}_{N,m}$ is bounded below iff $m>m_c(N)$ (or $\\ge$), and determine $\\lim_N m_c(N)$."
+  },
+  "definitions": [
+    "Zero-range interaction: Bethe–Peierls boundary condition at coincident points."
+  ],
+  "assumptions": [
+    "Three dimensions; finite or infinite scattering length."
+  ],
+  "physical_interpretation": "Ultracold Fermi mixtures realize such systems; instability corresponds to a Thomas/Efimov-type collapse.",
+  "references": [
+    {
+      "citation": "M. Correggi, G. Dell'Antonio, D. Finco, A. Michelangeli, A. Teta, Stability for a system of N fermions plus a different particle with zero-range interactions, Rev. Math. Phys. 24 (2012) 1250017",
+      "arxiv": "1201.5740",
+      "role": "partial-result",
+      "arxiv_title": "Stability for a System of N Fermions Plus a Different Particle with Zero-Range Interactions"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: stability is proved above explicit mass ratios for 2+1 and N+1 systems; sharp thresholds and their N-dependence are not settled in general. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Stability results for N+1 systems (Correggi et al.) and refinements for 2+1 systems by several groups."
+  ],
+  "known_limitations": [
+    "Quadratic-form methods give sufficient, not necessary, conditions."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "quadratic forms",
+    "Fourier analysis",
+    "self-adjoint extensions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-020"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: consistency of effective contact models for cold atoms.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-defined subproblem with experimental motivation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

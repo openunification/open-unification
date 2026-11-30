@@ -1,0 +1,85 @@
+{
+  "id": "OU-CMT-076",
+  "title": "Formalize the winding number of the Su-Schrieffer-Heeger chain",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the Bloch Hamiltonian of the Su-Schrieffer-Heeger (SSH) chain, $h(k)=(v+w\\cos k)\\sigma_x+(w\\sin k)\\sigma_y$, is gapped for $|v|\\ne|w|$ and that its winding number is $1$ for $|w|>|v|$ and $0$ for $|w|<|v|$.",
+    "formal": "Let $d(k)=v+we^{ik}\\in\\mathbb{C}$ for $k\\in[0,2\\pi]$. Prove $d(k)\\ne 0$ for all $k$ iff $|v|\\neq|w|$, and that the winding number of $d$ around $0$ equals $1$ if $|w|>|v|$ and $0$ if $|w|<|v|$."
+  },
+  "definitions": [
+    "Winding number: degree of the map $k\\mapsto d(k)/|d(k)|\\in S^1$.",
+    "SSH chain: dimerized hopping chain with intracell hopping $v$ and intercell hopping $w$."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The simplest example of a one-dimensional topological insulator with protected end states.",
+  "references": [
+    {
+      "citation": "W. P. Su, J. R. Schrieffer, A. J. Heeger, Solitons in polyacetylene, Phys. Rev. Lett. 42 (1979) 1698",
+      "doi": "10.1103/PhysRevLett.42.1698",
+      "role": "original"
+    },
+    {
+      "citation": "J. K. Asbóth, L. Oroszlány, A. Pályi, A short course on topological insulators, Lecture Notes in Physics 919 (Springer, 2016)",
+      "arxiv": "1509.02295",
+      "role": "review",
+      "arxiv_title": "A Short Course on Topological Insulators: Band-structure topology and edge states in one and two dimensions"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Winding numbers of loops in $\\mathbb{C}^\\times$ are partially available in Mathlib via complex analysis."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "complex analysis",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-041",
+    "OU-CMT-077"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 50,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-030",
+  "title": "Laboratory observation of vacuum magnetic birefringence predicted by the Euler–Heisenberg Lagrangian",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Detect in the laboratory the birefringence of the vacuum in a strong magnetic field predicted by the Euler–Heisenberg effective action, Δn = 3A_e B² with A_e = 2α²ħ³/(45 m_e⁴c⁵μ₀), using optical cavities (PVLAS-type), X-ray free-electron lasers combined with high-intensity lasers, or other methods.",
+    "formal": "Measure $\\Delta n = n_\\parallel - n_\\perp = 3A_eB^2 \\approx 4.0\\times10^{-24}\\,(B/1\\,\\mathrm{T})^2$ with significance $>5\\sigma$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Vacuum birefringence is a direct manifestation of the nonlinearity of quantum electrodynamics (light-by-light scattering in a background field).",
+  "references": [
+    {
+      "citation": "A. Ejlli, F. Della Valle, U. Gastaldi, G. Messineo, R. Pengo, G. Ruoso, G. Zavattini, The PVLAS experiment: a 25 year effort to measure vacuum magnetic birefringence, Phys. Rep. 871, 1 (2020)",
+      "arxiv": "2005.12913",
+      "role": "review",
+      "arxiv_title": "The PVLAS experiment: a 25 year effort to measure vacuum magnetic birefringence"
+    },
+    {
+      "citation": "A. Di Piazza, C. Müller, K. Z. Hatsagortsyan, C. H. Keitel, Extremely high-intensity laser interactions with fundamental quantum systems, Rev. Mod. Phys. 84, 1177 (2012)",
+      "arxiv": "1111.3886",
+      "role": "review",
+      "arxiv_title": "Extremely high-intensity laser interactions with fundamental quantum systems"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. PVLAS reached a sensitivity within about a factor of 7–10 of the QED value without detection; indirect evidence comes from heavy-ion light-by-light scattering. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Cavity birefringence noise of unknown origin limits sensitivity."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "high-finesse cavities",
+    "ellipsometry",
+    "XFEL polarimetry"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-031"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: tests the nonlinear structure of QED; also bounds axion-like particles.",
+  "points": {
+    "value": 450,
+    "rationale": "Long-standing experimental subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

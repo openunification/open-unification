@@ -1,0 +1,99 @@
+{
+  "id": "OU-DYN-027",
+  "title": "Analytical theory of the 5 Myr Lyapunov time of the inner Solar System",
+  "category": "DYN",
+  "classification": "B",
+  "statement": {
+    "informal": "Numerical integrations give a Lyapunov time of about 5 Myr for the inner planets, yet the long-term instability probability is only ~1% over 5 Gyr. Derive the Lyapunov time and the slow statistical diffusion from an explicit resonance-overlap theory of secular resonances, and explain the separation of time scales.",
+    "formal": "From the secular Hamiltonian of the inner planets forced by the outer planets, identify the overlapping secular resonances (e.g. combinations of $g_i$, $s_i$ frequencies) and derive $\\lambda_{\\max}^{-1}\\approx5$ Myr and the diffusion rate of quasi-integrals within controlled approximations."
+  },
+  "definitions": [
+    "Secular frequencies g_i (perihelia) and s_i (nodes); quasi-integrals of motion."
+  ],
+  "assumptions": [
+    "Averaged (secular) dynamics; Newtonian plus 1PN."
+  ],
+  "physical_interpretation": "Would provide a physical understanding, not only numerical evidence, of chaos in our planetary system.",
+  "references": [
+    {
+      "citation": "F. Mogavero, J. Laskar, The origin of chaos in the Solar System through computer algebra, Astron. Astrophys. 662 (2022) L3",
+      "arxiv": "2205.03298",
+      "role": "partial-result",
+      "arxiv_title": "The origin of chaos in the Solar System through computer algebra"
+    },
+    {
+      "citation": "F. Mogavero, N. H. Hoang, J. Laskar, Timescales of chaos in the inner Solar System: Lyapunov spectrum and quasi-integrals of motion, Phys. Rev. X 13 (2023) 021018",
+      "arxiv": "2305.01683",
+      "role": "partial-result",
+      "arxiv_title": "Timescales of Chaos in the Inner Solar System: Lyapunov Spectrum and Quasi-integrals of Motion"
+    },
+    {
+      "citation": "J. Laskar, Is the Solar System stable?, Progress in Mathematical Physics 66 (2013) 239–270 (Séminaire Poincaré)",
+      "arxiv": "1209.5996",
+      "role": "review",
+      "arxiv_title": "Is the Solar System Stable ?"
+    },
+    {
+      "citation": "K. Batygin, G. Laughlin, On the dynamical stability of the solar system, Astrophys. J. 683 (2008) 1207–1216",
+      "arxiv": "0804.1946",
+      "role": "partial-result",
+      "arxiv_title": "On the Dynamical Stability of the Solar System"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Mogavero–Laskar identified the relevant secular resonances via computer algebra (2022) and related the Lyapunov spectrum to quasi-integrals (2023); a complete analytical derivation is not available. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Systematic resonance identification via computer algebra (TRIP).",
+    "Lyapunov spectrum and quasi-integrals explaining slow diffusion."
+  ],
+  "known_limitations": [
+    "Resonance-overlap estimates are heuristic and rarely give quantitative Lyapunov times."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or counterexample subject to structured expert review; computer-assisted parts must be reproducible with rigorous (interval) arithmetic."
+  },
+  "tools": [
+    "secular perturbation theory",
+    "computer algebra",
+    "Chirikov criterion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-023",
+    "OU-DYN-026"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical planetary dynamics.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined theoretical objective with partial progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

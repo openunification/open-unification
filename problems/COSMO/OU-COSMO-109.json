@@ -1,0 +1,86 @@
+{
+  "id": "OU-COSMO-109",
+  "title": "Numerical evolution of cosmological perturbations through a non-singular bounce",
+  "category": "COSMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Using a stable non-singular bounce model (e.g. cubic Galileon or beyond-Horndeski), evolve linear scalar and tensor perturbations numerically from the contracting phase through the bounce to expansion. Check the matching conditions assumed in analytic treatments, the conservation or non-conservation of ζ across the bounce, and the absence of instabilities. Where possible extend to fully nonlinear numerical-relativity evolution with inhomogeneous initial data.",
+    "formal": "For a specified background $a(t)$ with $H(t_b)=0$, integrate the quadratic-action mode equations for $k$ spanning 4 decades, and report the transfer function $\\zeta_k^{\\rm out}/\\zeta_k^{\\rm in}$, its $k$-dependence, and the sign of $\\mathcal G_S,\\mathcal F_S$ throughout."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Model from OU-COSMO-049-type constructions."
+  ],
+  "physical_interpretation": "Tests whether bouncing cosmologies transmit the primordial spectrum as claimed (OU-COSMO-025).",
+  "references": [
+    {
+      "citation": "Z.-G. Xue, D. Garfinkle, F. Pretorius, P. J. Steinhardt, Nonperturbative analysis of the evolution of cosmological perturbations through a nonsingular bounce, Phys. Rev. D 88 (2013) 083509",
+      "arxiv": "1308.3044",
+      "role": "partial-result",
+      "arxiv_title": "Nonperturbative analysis of the evolution of cosmological perturbations through a nonsingular bounce"
+    },
+    {
+      "citation": "A. Ijjas, P. J. Steinhardt, Fully stable cosmological solutions with a non-singular classical bounce, Phys. Lett. B 764 (2017) 289",
+      "arxiv": "1609.01253",
+      "role": "background",
+      "arxiv_title": "Fully stable cosmological solutions with a non-singular classical bounce"
+    },
+    {
+      "citation": "D. Garfinkle, W. C. Lim, F. Pretorius, P. J. Steinhardt, Evolution to a smooth universe in an ekpyrotic contracting phase with w > 1, Phys. Rev. D 78 (2008) 083537",
+      "arxiv": "0808.0542",
+      "role": "partial-result",
+      "arxiv_title": "Evolution to a smooth universe in an ekpyrotic contracting phase with w &gt; 1"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Computational objective. Methods and published results exist; the goal is independent, documented reproduction or extension."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Public code and data, documented settings, independent reproduction, and quantitative comparison with published results. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "ODE solvers",
+    "numerical relativity codes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-025",
+    "OU-COSMO-049",
+    "OU-COSMO-050"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: reproducible computations underpin the empirical constraints that any fundamental theory must satisfy.",
+  "points": {
+    "value": 120,
+    "rationale": "Reproducible computational objective; numerical evidence is never a proof."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

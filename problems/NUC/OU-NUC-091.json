@@ -1,0 +1,73 @@
+{
+  "id": "OU-NUC-091",
+  "title": "Formalize the valley of β stability from the semi-empirical mass formula",
+  "category": "NUC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that minimizing the Bethe–Weizsäcker mass of an isobar of mass number A (Coulomb term a_C Z²/A^{1/3} and asymmetry term a_A (A − 2Z)²/A, plus the neutron–proton mass difference neglected) over real Z gives Z₀(A) = A / (2 + (a_C/(2a_A)) A^{2/3}), and that the mass is a convex parabola in Z for fixed A.",
+    "formal": "For $a_C,a_A>0$, $A>0$, let $f(Z)=a_C\\frac{Z^2}{A^{1/3}}+a_A\\frac{(A-2Z)^2}{A}$. Prove $f$ is strictly convex with unique minimizer $Z_0=\\frac{A}{2+\\frac{a_C}{2a_A}A^{2/3}}$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Explains why stable heavy nuclei are neutron-rich.",
+  "references": [
+    {
+      "citation": "M. Wang, W. J. Huang, F. G. Kondev, G. Audi and S. Naimi, The AME 2020 atomic mass evaluation (II). Tables, graphs and references, Chin. Phys. C 45, 030003 (2021)",
+      "doi": "10.1088/1674-1137/abddaf",
+      "role": "background"
+    },
+    {
+      "citation": "M. Bender, P.-H. Heenen and P.-G. Reinhard, Self-consistent mean-field models for nuclear structure, Rev. Mod. Phys. 75, 121 (2003)",
+      "doi": "10.1103/RevModPhys.75.121",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result (established; see references)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, with any physics definitions stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib calculus / convexity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-092"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Formalization only; it has no direct bearing on unification.",
+  "points": {
+    "value": 20,
+    "rationale": "Elementary calculus formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

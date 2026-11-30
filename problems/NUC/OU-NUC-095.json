@@ -1,0 +1,77 @@
+{
+  "id": "OU-NUC-095",
+  "title": "Origin of the apparent quenching of g_A in nuclear Gamow–Teller transitions",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Explain from first principles the long-standing observation that shell-model and other calculations overpredict Gamow–Teller β-decay rates unless the axial coupling is reduced (\"quenched\") by about 20–30%, and determine whether the same mechanism applies to 0νββ (with its much higher momentum transfer).",
+    "formal": "Show that ab initio calculations with consistent two-body axial currents and many-body correlations reproduce measured $\\log ft$ values for a broad set of GT transitions without phenomenological quenching ($q=1$ within uncertainties), and quantify the corresponding effect at $q\\sim100$ MeV relevant for $0\\nu\\beta\\beta$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quenching uncertainty directly affects β-decay rates for r-process nuclei and 0νββ half-lives (which scale as g_A⁴).",
+  "references": [
+    {
+      "citation": "P. Gysbers et al., Discrepancy between experimental and theoretical β-decay rates resolved from first principles, Nature Phys. 15, 428 (2019)",
+      "arxiv": "1903.00047",
+      "role": "partial-result",
+      "arxiv_title": "Discrepancy between experimental and theoretical $β$-decay rates resolved from first principles"
+    },
+    {
+      "citation": "J. Engel and J. Menéndez, Status and future of nuclear matrix elements for neutrinoless double-beta decay: a review, Rep. Prog. Phys. 80, 046301 (2017)",
+      "arxiv": "1610.06548",
+      "role": "review",
+      "arxiv_title": "Status and Future of Nuclear Matrix Elements for Neutrinoless Double-Beta Decay: A Review"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: ab initio calculations with two-body currents and correlations explain the quenching for many light and medium-mass transitions; the implications at 0νββ momentum transfers remain uncertain. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "ab initio many-body methods",
+    "chiral EFT currents"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-093",
+    "OU-NUC-099"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect but significant: observation of neutrinoless double-beta decay would establish lepton-number violation and the Majorana nature of neutrinos; nuclear matrix elements are needed to translate half-life limits into constraints on the underlying lepton-number-violating physics (whose origin belongs to PHEN/GAUGE).",
+  "points": {
+    "value": 450,
+    "rationale": "Recognized subproblem, partly resolved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

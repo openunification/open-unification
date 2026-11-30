@@ -1,0 +1,97 @@
+{
+  "id": "OU-STR-055",
+  "title": "Intrinsic definition of the six-dimensional N=(2,0) superconformal field theories",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Six-dimensional $\\mathcal{N}=(2,0)$ superconformal theories, labelled by ADE Lie algebras, arise on coincident M5-branes and in type IIB on ADE singularities. Give an intrinsic definition of these theories — as quantum field theories satisfying a precise set of axioms, or as a mathematically well-defined object (e.g. a fully extended or relative field theory) — from which their known properties (compactifications to class $\\mathcal{S}$ theories, anomaly coefficients, W-algebra chiral algebras) can be derived.",
+    "formal": "Construct, for each simply-laced $\\mathfrak{g}$, a 6D (relative) quantum field theory $\\mathcal{T}[\\mathfrak{g}]$ with $\\mathfrak{osp}(8^*|4)$ superconformal symmetry such that $\\mathcal{T}[\\mathfrak{g}]$ on $T^2$ flows to 4D $\\mathcal{N}=4$ SYM with gauge algebra $\\mathfrak{g}$ and coupling $\\tau$ given by the complex structure, and with anomaly polynomial coefficient $c(\\mathfrak{g})=h^\\vee_{\\mathfrak{g}}\\dim\\mathfrak{g}+r_{\\mathfrak{g}}$ for the leading term."
+  },
+  "definitions": [
+    "Relative QFT: a theory valued in a higher-dimensional topological theory, lacking a canonical partition function.",
+    "Class $\\mathcal{S}$: 4D $\\mathcal{N}=2$ theories from the (2,0) theory on a punctured Riemann surface."
+  ],
+  "assumptions": [
+    "Superconformal symmetry in six dimensions; existence is inferred from string/M-theory constructions."
+  ],
+  "physical_interpretation": "The (2,0) theories are the worldvolume theories of M5-branes and organize a vast web of lower-dimensional dualities (S-duality of N=4 SYM, AGT, class S).",
+  "references": [
+    {
+      "citation": "E. Witten, Some comments on string dynamics, in Strings '95",
+      "arxiv": "hep-th/9507121",
+      "role": "original",
+      "arxiv_title": "Some Comments On String Dynamics"
+    },
+    {
+      "citation": "E. Witten, Geometric Langlands from six dimensions",
+      "arxiv": "0905.2720",
+      "role": "background",
+      "arxiv_title": "Geometric Langlands From Six Dimensions"
+    },
+    {
+      "citation": "D. Gaiotto, N=2 dualities, JHEP 08 (2012) 034",
+      "arxiv": "0904.2715",
+      "role": "background",
+      "arxiv_title": "N=2 dualities"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "No Lagrangian or axiomatic construction exists; the theories are defined indirectly via string/M-theory, DLCQ matrix models or deconstruction. Many protected quantities (anomalies, chiral algebras, superconformal indices) are known (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Anomaly polynomial and $N^3$ scaling of central charges (Harvey–Minasian–Moore; Intriligator).",
+    "Chiral algebra (W-algebra) sector (Beem–Rastelli–van Rees).",
+    "Proposed DLCQ and deconstruction definitions."
+  ],
+  "known_limitations": [
+    "No free-field or weakly coupled limit for the interacting theories.",
+    "Self-dual tensor fields complicate any Lagrangian description."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Construction meeting stated axioms with derivation of known properties; expert review."
+  },
+  "tools": [
+    "higher category theory",
+    "superconformal representation theory",
+    "bootstrap"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-013",
+    "OU-STR-056",
+    "OU-STR-128"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "The (2,0) theory is a key node in the web of dualities underlying M-theory; its definition is part of defining M-theory itself.",
+  "points": {
+    "value": 3000,
+    "rationale": "Field-defining open problem: interacting QFTs with no known Lagrangian, central to M-theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

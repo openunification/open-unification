@@ -1,0 +1,101 @@
+{
+  "id": "OU-FLU-053",
+  "title": "Asymptotic structure of wall-bounded turbulence: log law, universality of the von Kármán constant and attached eddies",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether the mean velocity in high-Reynolds-number wall-bounded turbulence follows a logarithmic law with a universal von Kármán constant $\\kappa$ in the limit $Re_\\tau\\to\\infty$, or a Reynolds-number-dependent power law, and whether near-wall statistics (e.g. the peak of streamwise variance) keep growing logarithmically with $Re_\\tau$ as the attached-eddy hypothesis predicts.",
+    "formal": "In channel, pipe and boundary-layer flows, decide whether $U^+(y^+)=\\kappa^{-1}\\log y^++B+o(1)$ holds in an overlap region as $Re_\\tau\\to\\infty$ with flow-independent $\\kappa$, and whether $\\overline{u'^2}^+_{\\max}\\sim A\\log Re_\\tau$."
+  },
+  "definitions": [
+    "Wall units: $y^+=yu_\\tau/\\nu$, $U^+=U/u_\\tau$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Skin-friction prediction for pipelines, ships and aircraft relies on extrapolating the log law to very high Reynolds numbers.",
+  "references": [
+    {
+      "citation": "I. Marusic, B. J. McKeon, P. A. Monkewitz, H. M. Nagib, A. J. Smits, K. R. Sreenivasan, Wall-bounded turbulent flows at high Reynolds numbers: recent advances and key issues, Phys. Fluids 22 (2010) 065103",
+      "doi": "10.1063/1.3453711",
+      "role": "review"
+    },
+    {
+      "citation": "A. J. Smits, B. J. McKeon, I. Marusic, High-Reynolds number wall turbulence, Annu. Rev. Fluid Mech. 43 (2011) 353–375",
+      "doi": "10.1146/annurev-fluid-122109-160753",
+      "role": "review"
+    },
+    {
+      "citation": "I. Marusic, J. P. Monty, Attached eddy model of wall turbulence, Annu. Rev. Fluid Mech. 51 (2019) 49–74",
+      "doi": "10.1146/annurev-fluid-010518-040427",
+      "role": "review"
+    },
+    {
+      "citation": "M. Hultmark, M. Vallikivi, S. C. C. Bailey, A. J. Smits, Turbulent pipe flow at extreme Reynolds numbers, Phys. Rev. Lett. 108 (2012) 094501",
+      "doi": "10.1103/PhysRevLett.108.094501",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Lee, R. D. Moser, Direct numerical simulation of turbulent channel flow up to Re_τ ≈ 5200, J. Fluid Mech. (2015)",
+      "arxiv": "1410.7809",
+      "role": "partial-result",
+      "arxiv_title": "Direct numerical simulation of turbulent channel flow up to $Re_τ\\approx 5200$"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Superpipe and DNS data support a log region with $\\kappa\\approx0.39$–0.42, but universality across geometries and the growth of the inner peak are debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "DNS of channel flow at $Re_\\tau\\approx5200$ (Lee–Moser).",
+    "Attached eddy model predictions confirmed in several statistics."
+  ],
+  "known_limitations": [
+    "Formal statement is phenomenological; no derivation from NS."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "experiments",
+    "DNS",
+    "asymptotic matching"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-026",
+    "OU-FLU-050",
+    "OU-FLU-054",
+    "OU-FLU-057"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: applied turbulence physics.",
+  "points": {
+    "value": 2000,
+    "rationale": "Long-standing central question in wall turbulence with engineering consequences."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

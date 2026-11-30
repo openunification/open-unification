@@ -1,0 +1,116 @@
+{
+  "id": "OU-ASTRO-098",
+  "title": "Progenitors of fast radio bursts",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine which astrophysical objects produce fast radio bursts (millisecond, extremely bright, coherent radio flashes at cosmological distances): whether all come from magnetars, as suggested by the Galactic magnetar SGR 1935+2154, or whether several progenitor classes (including older populations, given a repeating FRB in a globular cluster) contribute, and how repeating and apparently non-repeating sources are related.",
+    "formal": "Find progenitor classes $k$ with volumetric rates $\\mathcal{R}_k(z)$, energy functions $\\phi_k(E)$, repetition statistics and host-environment distributions such that the observed FRB population (all-sky rate $\\sim10^3$ sky$^{-1}$ day$^{-1}$ above $\\sim$1 Jy ms, fluence distribution, DM–host offsets, host stellar populations including old globular clusters) is reproduced."
+  },
+  "definitions": [
+    "FRB: radio transient of duration $\\sim$ms with dispersion measure exceeding the Galactic contribution."
+  ],
+  "assumptions": [
+    "Dispersion measure as a distance proxy."
+  ],
+  "physical_interpretation": "FRBs are a new probe of the ionized intergalactic medium and of extreme neutron-star physics.",
+  "references": [
+    {
+      "citation": "D. R. Lorimer, M. Bailes, M. A. McLaughlin, D. J. Narkevic, F. Crawford, A bright millisecond radio burst of extragalactic origin, Science 318 (2007) 777",
+      "arxiv": "0709.4301",
+      "role": "original",
+      "arxiv_title": "A bright millisecond radio burst of extragalactic origin"
+    },
+    {
+      "citation": "E. Petroff, J. W. T. Hessels, D. R. Lorimer, Fast radio bursts at the dawn of the 2020s, Astron. Astrophys. Rev. 30 (2022) 2",
+      "arxiv": "2107.10113",
+      "role": "review",
+      "arxiv_title": "Fast radio bursts at the dawn of the 2020s"
+    },
+    {
+      "citation": "B. Zhang, The physical mechanisms of fast radio bursts, Nature 587 (2020) 45",
+      "arxiv": "2011.03500",
+      "role": "review",
+      "arxiv_title": "The Physical Mechanisms of Fast Radio Bursts"
+    },
+    {
+      "citation": "CHIME/FRB Collaboration, A bright millisecond-duration radio burst from a Galactic magnetar, Nature 587 (2020) 54",
+      "arxiv": "2005.10324",
+      "role": "partial-result",
+      "arxiv_title": "A bright millisecond-duration radio burst from a Galactic magnetar"
+    },
+    {
+      "citation": "C. D. Bochenek et al., A fast radio burst associated with a Galactic magnetar, Nature 587 (2020) 59",
+      "arxiv": "2005.10828",
+      "role": "partial-result",
+      "arxiv_title": "A fast radio burst associated with a Galactic magnetar"
+    },
+    {
+      "citation": "F. Kirsten et al., A repeating fast radio burst source in a globular cluster, Nature 602 (2022) 585",
+      "arxiv": "2105.11445",
+      "role": "partial-result",
+      "arxiv_title": "A repeating fast radio burst source in a globular cluster"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Magnetars are established as at least one source; the globular-cluster source and population statistics suggest more than one channel. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "FRB-like burst from Galactic magnetar SGR 1935+2154.",
+    "Dozens of host galaxies identified."
+  ],
+  "known_limitations": [
+    "The Galactic event was orders of magnitude less energetic than typical extragalactic FRBs."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "radio interferometry",
+    "population synthesis",
+    "host-galaxy studies"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-099",
+    "OU-ASTRO-100",
+    "OU-ASTRO-102",
+    "OU-ASTRO-103",
+    "OU-ASTRO-139"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: astrophysical; FRBs also constrain the photon mass and Lorentz invariance through dispersion, a minor link to fundamental physics.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major new open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

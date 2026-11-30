@@ -1,0 +1,90 @@
+{
+  "id": "OU-MP-099",
+  "title": "The Grabowski–Mathieu conjecture: does one local conserved charge imply integrability for spin chains?",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "For translation-invariant quantum spin chains with nearest-neighbour interactions, decide whether the existence of a single non-trivial local conserved quantity (beyond the Hamiltonian, of support size 3) implies the existence of an infinite tower of local conserved charges, i.e. integrability, as conjectured by Grabowski and Mathieu; and more generally prove absence of local conserved quantities for generic non-integrable chains.",
+    "formal": "Let $H=\\sum_ih_{i,i+1}$ on $(\\mathbb{C}^d)^{\\otimes L}$ be translation invariant. If there is $Q_3=\\sum_iq_{i,i+1,i+2}$, not a function of $H$ and local identities, with $[H,Q_3]=0$ for all $L$, show there exist $Q_k$ of support $k$ for all $k\\ge3$ commuting with $H$."
+  },
+  "definitions": [
+    "k-local conserved charge: a sum of translates of a density supported on k consecutive sites."
+  ],
+  "assumptions": [
+    "Nearest-neighbour, translation invariant."
+  ],
+  "physical_interpretation": "Clarifies the dichotomy between integrable and chaotic quantum many-body systems, relevant to thermalization.",
+  "references": [
+    {
+      "citation": "M. P. Grabowski, P. Mathieu, Structure of the conservation laws in quantum integrable spin chains with short range interactions, Ann. Phys. 243 (1995) 299",
+      "arxiv": "hep-th/9411045",
+      "role": "original",
+      "arxiv_title": "Structure of the conservation laws in integrable spin chains with short range interactions"
+    },
+    {
+      "citation": "N. Shiraishi, Proof of the absence of local conserved quantities in the XYZ chain with a magnetic field, EPL 128 (2019) 17002",
+      "arxiv": "1803.02637",
+      "role": "partial-result",
+      "arxiv_title": "Proof of the absence of local conserved quantities in the XYZ chain with a magnetic field"
+    },
+    {
+      "citation": "J.-S. Caux, J. Mossel, Remarks on the notion of quantum integrability, J. Stat. Mech. (2011) P02023",
+      "arxiv": "1012.3587",
+      "role": "background",
+      "arxiv_title": "Remarks on the notion of quantum integrability"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: absence of local conserved quantities proved for specific non-integrable chains (XYZ in a field, Shiraishi; mixed-field Ising and others in later work); classification results for spin-1/2 nearest-neighbour chains have been reported recently (as of the curator's knowledge; requires verification). The general conjecture for d > 2 is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Non-integrability proofs for specific models (Shiraishi and successors)."
+  ],
+  "known_limitations": [
+    "Case-by-case combinatorial arguments do not obviously generalize."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "commutator combinatorics",
+    "Reshetikhin condition",
+    "computer algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-105"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: structure of quantum integrability.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, partially resolved conjecture."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

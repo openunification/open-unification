@@ -1,0 +1,74 @@
+{
+  "id": "OU-PHEN-013",
+  "title": "Formalize the tree-level MSSM bound m_h ≤ m_Z |cos 2β| on the lightest CP-even Higgs mass",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that in the minimal supersymmetric Standard Model at tree level the lighter eigenvalue of the CP-even neutral Higgs mass-squared matrix is bounded by m_Z² cos²2β, with equality only in the decoupling limit m_A → ∞.",
+    "formal": "For $\\mathcal{M}^2=\\begin{pmatrix} m_A^2 s_\\beta^2+m_Z^2c_\\beta^2 & -(m_A^2+m_Z^2)s_\\beta c_\\beta\\\\ -(m_A^2+m_Z^2)s_\\beta c_\\beta & m_A^2c_\\beta^2+m_Z^2s_\\beta^2\\end{pmatrix}$ with $m_A,m_Z>0$, prove $\\lambda_{\\min}(\\mathcal{M}^2)\\le m_Z^2\\cos^2 2\\beta$ and $\\lambda_{\\min}\\to m_Z^2\\cos^22\\beta$ as $m_A\\to\\infty$."
+  },
+  "definitions": [
+    "tan β: ratio of the two Higgs doublet vacuum expectation values."
+  ],
+  "assumptions": [
+    "Tree-level potential with D-term quartics only."
+  ],
+  "physical_interpretation": "Shows why the 125 GeV Higgs requires large radiative corrections (heavy or mixed stops) in the MSSM.",
+  "references": [
+    {
+      "citation": "S. P. Martin, A Supersymmetry Primer (1997, updated)",
+      "arxiv": "hep-ph/9709356",
+      "role": "background",
+      "arxiv_title": "A Supersymmetry Primer"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result; a short Lean proof via the characteristic polynomial is a good target."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-014",
+    "OU-PHEN-001"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Elementary structural fact used in assessing weak-scale supersymmetry.",
+  "points": {
+    "value": 30,
+    "rationale": "Short formalization with real-analysis and 2×2 linear algebra."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

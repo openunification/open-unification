@@ -1,0 +1,84 @@
+{
+  "id": "OU-GEO-060",
+  "title": "Quantum modularity of the Kashaev invariant and the Garoufalidis–Zagier refined conjectures",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Zagier conjectured that the Kashaev invariant of a hyperbolic knot, viewed as a function on roots of unity, is a quantum modular form: its failure to be modular under x ↦ (ax+b)/(cx+d) is given by an asymptotic power series times an exponential involving the complex volume. Garoufalidis and Zagier refined this into a matrix-valued statement involving a family of perturbative series attached to the flat connections and their Stokes constants. Prove the quantum modularity conjecture for hyperbolic knots.",
+    "formal": "Let $J_K:\\mathbb{Q}/\\mathbb{Z}\\to\\overline{\\mathbb{Q}}$, $J_K(x)=\\langle K\\rangle_N$ at $q=e^{2\\pi ix}$. Show that for $\\gamma=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\in SL(2,\\mathbb{Z})$, $J_K(\\gamma x)\\sim J_K(x)\\,(cx+d)^{3/2}e^{V(K)/(2\\pi i\\hbar_\\gamma)}\\Phi_K(2\\pi i/(c(cx+d)))$ as $x\\to\\infty$ through rationals with bounded denominator, where $\\Phi_K$ is the formal power series of the perturbative Chern–Simons expansion around the geometric flat connection and $V(K)$ the complex volume; together with the Garoufalidis–Zagier matrix refinement."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Quantum modularity reflects the resurgent structure of the Chern–Simons path integral, with different saddle points (flat connections) related by Stokes phenomena.",
+  "references": [
+    {
+      "citation": "S. Garoufalidis and D. Zagier, Knots, perturbative series and quantum modularity (2021)",
+      "arxiv": "2111.06645",
+      "role": "original",
+      "arxiv_title": "Knots, Perturbative Series and Quantum Modularity"
+    },
+    {
+      "citation": "R. M. Kashaev, The hyperbolic volume of knots from the quantum dilogarithm, Lett. Math. Phys. 39, 269 (1997)",
+      "arxiv": "q-alg/9601025",
+      "role": "background",
+      "arxiv_title": "The hyperbolic volume of knots from quantum dilogarithm"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Numerically verified to high precision for 4_1, 5_2 and other knots; proved in a few cases or partial forms (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Extensive high-precision numerical evidence (Garoufalidis–Zagier)."
+  ],
+  "known_limitations": [
+    "Requires control of asymptotics at all roots of unity simultaneously."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "state integrals",
+    "resurgence",
+    "quantum modular forms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-016",
+    "OU-GEO-017",
+    "OU-GEO-058",
+    "OU-GEO-059"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Structure of the Chern–Simons path integral beyond perturbation theory; indirect.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise, well-supported conjecture in quantum topology."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

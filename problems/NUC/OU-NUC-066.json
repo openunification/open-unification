@@ -1,0 +1,77 @@
+{
+  "id": "OU-NUC-066",
+  "title": "Hadron resonance gas versus lattice QCD thermodynamics below the crossover",
+  "category": "NUC",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the pressure, trace anomaly and second-order baryon/strangeness susceptibilities of an ideal hadron resonance gas using PDG states (with and without excluded-volume or S-matrix corrections and unconfirmed states) and compare quantitatively with continuum lattice QCD results for 130 ≤ T ≤ 160 MeV, quantifying the evidence for \"missing\" strange states.",
+    "formal": "Evaluate $P/T^4=\\sum_i\\frac{g_i}{2\\pi^2}\\big(\\frac{m_i}{T}\\big)^2\\sum_{k\\ge1}\\frac{(\\mp1)^{k+1}}{k^2}K_2(km_i/T)$ and $\\chi_2^{B},\\chi_2^{S},\\chi_{11}^{BS}$ for several state lists, and compare with lattice results with $\\chi^2$ per point."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Tests whether the hadronic phase of QCD is well described by a gas of free resonances and probes the completeness of the hadron spectrum.",
+  "references": [
+    {
+      "citation": "A. Bazavov et al. (HotQCD), Equation of state in (2+1)-flavor QCD, Phys. Rev. D 90, 094503 (2014)",
+      "arxiv": "1407.6387",
+      "role": "partial-result",
+      "arxiv_title": "The equation of state in (2+1)-flavor QCD"
+    },
+    {
+      "citation": "S. Borsanyi et al., Full result for the QCD equation of state with 2+1 flavors, Phys. Lett. B 730, 99 (2014)",
+      "arxiv": "1309.5258",
+      "role": "partial-result",
+      "arxiv_title": "Full result for the QCD equation of state with 2+1 flavors"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Known qualitatively; a public, reproducible comparison is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with precision and error analysis and stated limitations; results must be independently reproducible. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python/SciPy",
+    "PDG listings"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-056",
+    "OU-NUC-061"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns the thermodynamics of QCD, which governed the early universe a few microseconds after the Big Bang; it tests non-perturbative gauge dynamics but has no direct bearing on unification.",
+  "points": {
+    "value": 70,
+    "rationale": "Modest reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

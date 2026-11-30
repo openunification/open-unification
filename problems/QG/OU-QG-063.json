@@ -1,0 +1,91 @@
+{
+  "id": "OU-QG-063",
+  "title": "Non-Gaussian fixed point of the Einstein–Hilbert truncation with the optimized regulator (benchmark)",
+  "category": "QG",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the beta functions of the dimensionless Newton coupling g and cosmological constant λ in the Einstein–Hilbert truncation of the functional renormalization group for four-dimensional gravity with the optimized (Litim) regulator, locate the non-Gaussian fixed point, and compute its critical exponents.",
+    "formal": "Derive $\\beta_g,\\beta_\\lambda$ in the Einstein–Hilbert truncation with the optimized cutoff $R_k(p^2)=(k^2-p^2)\\theta(k^2-p^2)$ in a stated gauge, and verify the fixed point and complex-conjugate critical exponents reported by Litim (about $\\lambda^*\\approx0.193$, $g^*\\approx0.707$, $\\theta\\approx1.475\\pm3.043i$ in that scheme)."
+  },
+  "definitions": [
+    "Dimensionless couplings $g=Gk^2$, $\\lambda=\\Lambda/k^2$."
+  ],
+  "assumptions": [
+    "Euclidean signature; Feynman–de Donder gauge as in the reference; Einstein–Hilbert truncation."
+  ],
+  "physical_interpretation": "The basic evidence for asymptotic safety; useful as an infrastructure test for FRG codes.",
+  "references": [
+    {
+      "citation": "M. Reuter, Nonperturbative evolution equation for quantum gravity, Phys. Rev. D 57 (1998) 971",
+      "arxiv": "hep-th/9605030",
+      "role": "original",
+      "arxiv_title": "Nonperturbative Evolution Equation for Quantum Gravity"
+    },
+    {
+      "citation": "D. F. Litim, Fixed points of quantum gravity, Phys. Rev. Lett. 92 (2004) 201301",
+      "arxiv": "hep-th/0312114",
+      "role": "original",
+      "arxiv_title": "Fixed points of quantum gravity"
+    },
+    {
+      "citation": "M. Reuter and F. Saueressig, Quantum Einstein gravity, New J. Phys. 14 (2012) 055022",
+      "arxiv": "1202.2274",
+      "role": "review",
+      "arxiv_title": "Quantum Einstein Gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established within the truncation; numerical values are scheme dependent and those quoted should be checked against the reference. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic beta functions available for the optimized regulator."
+  ],
+  "known_limitations": [
+    "Truncation result only; universal content is limited to the existence of a fixed point and the sign of the real part of the exponents."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "SymPy derivation of the beta functions and numerical fixed-point solution matching the reference values."
+  },
+  "tools": [
+    "SymPy",
+    "heat-kernel expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-005",
+    "OU-QG-006"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Benchmark only; no bearing on unification.",
+  "points": {
+    "value": 12,
+    "rationale": "Graduate-level symbolic-numerical benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

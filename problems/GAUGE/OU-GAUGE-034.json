@@ -1,0 +1,112 @@
+{
+  "id": "OU-GAUGE-034",
+  "title": "Deep-infrared behaviour of Landau-gauge gluon and ghost propagators",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine from first principles the deep-infrared behaviour of the gluon and ghost propagators of four-dimensional SU(N) Yang–Mills theory in Landau gauge, and in particular decide between the scaling solution (infrared-vanishing gluon propagator, enhanced ghost, Kugo–Ojima criterion satisfied) and the decoupling solution (finite non-zero gluon propagator at zero momentum, free-like ghost), including the dependence on how Gribov copies are treated.",
+    "formal": "With $D(p^2)$ the transverse gluon propagator and $G(p^2)=F(p^2)/p^2$ the ghost propagator in Landau gauge, determine $\\lim_{p\\to0}D(p^2)$ and the exponent $\\kappa$ in $F(p^2)\\sim (p^2)^{-\\kappa}$, and decide whether a nonperturbative completion of Landau gauge exists in which $D(0)=0$, $\\kappa>0$ (scaling) as opposed to $D(0)>0$, $\\kappa=0$ (decoupling)."
+  },
+  "definitions": [
+    "Kugo–Ojima criterion: a condition on the ghost–gluon correlator, u(0) = −1, sufficient in their framework for colour confinement in the BRST-quantized theory.",
+    "Scaling vs decoupling: the two families of infrared solutions of Dyson–Schwinger and functional-RG equations."
+  ],
+  "assumptions": [
+    "Landau gauge with a specified treatment of Gribov copies (minimal Landau gauge on the lattice, or a continuum boundary condition for functional equations)."
+  ],
+  "physical_interpretation": "The infrared propagators encode the spectral (positivity-violating) properties of gluons and enter functional approaches to hadron physics; the question is closely tied to the meaning of covariant-gauge confinement criteria.",
+  "references": [
+    {
+      "citation": "R. Alkofer, L. von Smekal, The infrared behavior of QCD Green's functions: confinement, dynamical symmetry breaking, and hadrons as relativistic bound states, Phys. Rept. 353 (2001) 281",
+      "arxiv": "hep-ph/0007355",
+      "role": "review",
+      "arxiv_title": "The Infrared Behavior of QCD Green's Functions - Confinement, Dynamical Symmetry Breaking, and Hadrons as Relativistic Bound States"
+    },
+    {
+      "citation": "C. S. Fischer, Infrared properties of QCD from Dyson-Schwinger equations, J. Phys. G 32 (2006) R253",
+      "arxiv": "hep-ph/0605173",
+      "role": "review",
+      "arxiv_title": "Infrared Properties of QCD from Dyson-Schwinger equations"
+    },
+    {
+      "citation": "A. Cucchieri, T. Mendes, What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices, PoS LAT2007 (2007) 297",
+      "arxiv": "0710.0412",
+      "role": "partial-result",
+      "arxiv_title": "What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices"
+    },
+    {
+      "citation": "I. L. Bogolubsky, E.-M. Ilgenfritz, M. Müller-Preussker, A. Sternbeck, Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared, Phys. Lett. B 676 (2009) 69",
+      "arxiv": "0901.0736",
+      "role": "partial-result",
+      "arxiv_title": "Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared"
+    },
+    {
+      "citation": "T. Kugo, I. Ojima, Local covariant operator formalism of non-Abelian gauge theories and quark confinement problem, Prog. Theor. Phys. Suppl. 66 (1979) 1",
+      "doi": "10.1143/PTPS.66.1",
+      "role": "original"
+    },
+    {
+      "citation": "D. Dudal, J. A. Gracey, S. P. Sorella, N. Vandersickel, H. Verschelde, A refinement of the Gribov-Zwanziger approach in the Landau gauge: infrared propagators in harmony with the lattice results, Phys. Rev. D 78 (2008) 065047",
+      "arxiv": "0806.4348",
+      "role": "partial-result",
+      "arxiv_title": "A refinement of the Gribov-Zwanziger approach in the Landau gauge: infrared propagators in harmony with the lattice results"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved in practice: large-volume lattice simulations in minimal Landau gauge in d=3,4 favour decoupling, while functional methods admit both solutions depending on a boundary condition interpreted as part of the gauge fixing; whether scaling corresponds to a well-defined nonperturbative gauge remains unsettled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lattice volumes up to (27 fm)^4 in SU(2) showing a finite gluon propagator at zero momentum.",
+    "Refined Gribov–Zwanziger action reproducing decoupling."
+  ],
+  "known_limitations": [
+    "Propagators are gauge-dependent; the physical content of the dichotomy depends on Gribov-copy treatment.",
+    "Lattice data cannot directly reach p = 0; extrapolations are required."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "Dyson–Schwinger equations",
+    "functional renormalization group",
+    "lattice gauge theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-033",
+    "OU-GAUGE-094"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Bears on the nonperturbative structure of the QCD sector; indirect relevance to unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined subproblem with substantial numerical evidence; residual conceptual issue about gauge definitions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

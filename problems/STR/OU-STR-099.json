@@ -1,0 +1,87 @@
+{
+  "id": "OU-STR-099",
+  "title": "Complex Langevin study of SO(10) breaking in the Euclidean IKKT model",
+  "category": "STR",
+  "classification": "D",
+  "statement": {
+    "informal": "Gaussian expansion methods predict that the $SO(10)$ symmetry of the Euclidean IKKT model breaks spontaneously to $SO(3)$ at large $N$, driven by the phase of the Pfaffian. Reproduce complex Langevin simulations of the model (with deformations to avoid singular-drift problems, extrapolated to zero deformation), and determine the extents of the ten eigenvalue directions at large $N$ with controlled systematics.",
+    "formal": "Compute $\\lambda_\\mu=\\langle\\frac1N\\mathrm{Tr}A_\\mu^2\\rangle$ (ordered) for $N$ up to as large as feasible, with deformation parameter $\\varepsilon\\to0$ and $N\\to\\infty$ extrapolations, and test the predicted ratio pattern of $SO(3)$ symmetric vacua."
+  },
+  "definitions": [
+    "Complex Langevin method; singular-drift criterion; Gaussian expansion method."
+  ],
+  "assumptions": [
+    "Euclidean IKKT with complex Pfaffian."
+  ],
+  "physical_interpretation": "Tests whether the dynamics of the matrix model can select a low number of large dimensions.",
+  "references": [
+    {
+      "citation": "J. Nishimura, F. Sugino, Dynamical generation of four-dimensional space-time in the IIB matrix model, JHEP 05 (2002) 001",
+      "arxiv": "hep-th/0111102",
+      "role": "original",
+      "arxiv_title": "Dynamical Generation of Four-Dimensional Space-Time in the IIB Matrix Model"
+    },
+    {
+      "citation": "K. N. Anagnostopoulos, T. Azuma, Y. Ito, J. Nishimura, T. Okubo, S. Kovalkov Papadoudis, Complex Langevin analysis of the spontaneous breaking of 10D rotational symmetry in the Euclidean IKKT matrix model, JHEP 06 (2020) 069",
+      "arxiv": "2002.07410",
+      "role": "partial-result",
+      "arxiv_title": "Complex Langevin analysis of the spontaneous breaking of 10D rotational symmetry in the Euclidean IKKT matrix model"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Complex Langevin results are consistent with $SO(3)$ breaking predicted by the Gaussian expansion method, subject to systematic uncertainties of the deformation extrapolation (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "GEM predictions of $SO(3)$ vacua.",
+    "Complex Langevin evidence."
+  ],
+  "known_limitations": [
+    "Correctness of complex Langevin must be verified by drift-histogram criteria. Numerical evidence is never a proof."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Open code, data and systematic error analysis."
+  },
+  "tools": [
+    "complex Langevin",
+    "rational hybrid algorithms",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-098",
+    "OU-STR-015"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: reproducible computational evidence on a string-theoretic question; numerical results are not proofs.",
+  "points": {
+    "value": 200,
+    "rationale": "Reproducible numerical objective with competing analytic predictions."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

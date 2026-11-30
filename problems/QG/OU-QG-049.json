@@ -1,0 +1,102 @@
+{
+  "id": "OU-QG-049",
+  "title": "Derivation of loop quantum cosmology from full loop quantum gravity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Loop quantum cosmology quantizes homogeneous cosmologies with techniques inspired by loop quantum gravity and predicts a bounce replacing the big bang. Show that the effective dynamics of LQC (or a definite modification of it) follows from the full theory, e.g. as the expectation-value dynamics of suitable coherent or condensate states of full LQG under a specified Hamiltonian constraint, with controlled errors.",
+    "formal": "Find a family of states $\\Psi_{a,c}$ in (a completion of) the LQG Hilbert space, peaked on homogeneous isotropic data $(a,c)$, and a quantization $\\hat H$ of the Hamiltonian constraint, such that $\\langle\\Psi|\\hat H|\\Psi\\rangle$ reproduces an effective Friedmann equation $H^2=\\frac{8\\pi G}{3}\\rho\\,F(\\rho/\\rho_c)$ with explicit $F$ and error bounds, and compare $F$ with the LQC result $F(x)=1-x$."
+  },
+  "definitions": [
+    "Effective LQC Friedmann equation $H^2=\\frac{8\\pi G}{3}\\rho(1-\\rho/\\rho_c)$."
+  ],
+  "assumptions": [
+    "A choice of full-theory Hamiltonian constraint (e.g. Thiemann's)."
+  ],
+  "physical_interpretation": "Determines whether cosmological predictions attributed to LQG actually follow from the full theory.",
+  "references": [
+    {
+      "citation": "A. Ashtekar and P. Singh, Loop quantum cosmology: a status report, Class. Quant. Grav. 28 (2011) 213001",
+      "arxiv": "1108.0893",
+      "role": "review",
+      "arxiv_title": "Loop Quantum Cosmology: A Status Report"
+    },
+    {
+      "citation": "M. Bojowald, Loop quantum cosmology, Living Rev. Rel. 8 (2005) 11",
+      "arxiv": "gr-qc/0601085",
+      "role": "review",
+      "arxiv_title": "Loop Quantum Cosmology"
+    },
+    {
+      "citation": "A. Dapor and K. Liegener, Cosmological effective Hamiltonian from full loop quantum gravity dynamics, Phys. Lett. B 785 (2018) 506",
+      "arxiv": "1706.09833",
+      "role": "partial-result",
+      "arxiv_title": "Cosmological Effective Hamiltonian from full Loop Quantum Gravity Dynamics"
+    },
+    {
+      "citation": "E. Alesci and F. Cianfrani, A new perspective on cosmology in loop quantum gravity, Europhys. Lett. 104 (2013) 10001",
+      "arxiv": "1210.4504",
+      "role": "partial-result",
+      "arxiv_title": "A new perspective on cosmology in Loop Quantum Gravity"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: computations with full-theory Hamiltonians on coherent states yield modified effective Friedmann equations that differ from standard LQC (e.g. asymmetric bounces), so the connection depends on the regularization; no derivation with controlled errors is established. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Effective Hamiltonians from Thiemann-type regularization on cubic-lattice coherent states.",
+    "Quantum-reduced loop gravity as an intermediate framework."
+  ],
+  "known_limitations": [
+    "The full-theory dynamics is itself ambiguous (OU-QG-007).",
+    "Lattice graphs break diffeomorphism invariance."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Explicit derivation with error estimates, symbolic checks of the effective Hamiltonian, and review."
+  },
+  "tools": [
+    "coherent-state techniques",
+    "symbolic algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-007",
+    "OU-QG-008",
+    "OU-QG-010",
+    "OU-QG-051"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Links one quantum gravity approach to cosmological observation; no direct bearing on unification of interactions.",
+  "points": {
+    "value": 700,
+    "rationale": "Recognized open subproblem of the LQG programme."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

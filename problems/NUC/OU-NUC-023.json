@@ -1,0 +1,86 @@
+{
+  "id": "OU-NUC-023",
+  "title": "Renormalization of singular attractive tensor channels in one-pion exchange",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the correct treatment of attractive singular (1/r³) tensor one-pion exchange in spin-triplet partial waves (e.g. ³P₀, ³P₂–³F₂, ³D₂) at leading order: which partial waves require leading-order counterterms, up to which orbital angular momentum one-pion exchange must be iterated, and how subleading orders should be included while preserving cutoff independence.",
+    "formal": "For $V_{1\\pi}$ with $\\Lambda\\to\\infty$, classify the partial waves $^{2S+1}L_J$ for which a contact counterterm is needed at LO to obtain a cutoff-independent phase shift $\\delta(p;\\Lambda)\\to\\delta(p)$, and determine the critical $L_{\\max}$ beyond which $V_{1\\pi}$ is perturbative for $p\\lesssim 300$ MeV."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines how many free parameters a renormalizable nuclear EFT needs at each order.",
+  "references": [
+    {
+      "citation": "A. Nogga, R. G. E. Timmermans and U. van Kolck, Renormalization of one-pion exchange and power counting, Phys. Rev. C 72, 054006 (2005)",
+      "arxiv": "nucl-th/0506005",
+      "role": "original",
+      "arxiv_title": "Renormalization of One-Pion Exchange and Power Counting"
+    },
+    {
+      "citation": "M. C. Birse, Power counting with one-pion exchange, Phys. Rev. C 74, 014003 (2006)",
+      "arxiv": "nucl-th/0507077",
+      "role": "partial-result",
+      "arxiv_title": "Power counting with one-pion exchange"
+    },
+    {
+      "citation": "H.-W. Hammer, S. König and U. van Kolck, Nuclear effective field theory: status and perspectives, Rev. Mod. Phys. 92, 025004 (2020)",
+      "arxiv": "1906.12122",
+      "role": "review",
+      "arxiv_title": "Nuclear effective field theory: status and perspectives"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: there is broad agreement that ³P₀ and other low triplet waves need promoted counterterms when OPE is iterated; the extension to subleading orders and to many-body systems is unsettled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Limit-cycle-like cutoff behaviour can arise for attractive singular potentials."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Calculations must state all inputs, truncations and uncertainty estimates and be independently reproducible; interpretive claims undergo structured expert review."
+  },
+  "tools": [
+    "partial-wave analysis",
+    "renormalization of singular potentials"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-022",
+    "OU-NUC-024"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: concerns how the low-energy consequences of QCD (nuclear forces and nuclei) are derived systematically from the underlying gauge theory; it bears on unification only through the requirement that QCD reproduce nuclear physics.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined subproblem of the power-counting question."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

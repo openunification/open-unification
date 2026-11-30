@@ -1,0 +1,90 @@
+{
+  "id": "OU-FLU-032",
+  "title": "Are dissipative Onsager-critical Euler solutions obtainable as vanishing-viscosity limits?",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Convex integration produces wild weak solutions of Euler with Hölder regularity below 1/3, many of which are not physically meaningful. Determine whether some dissipative Hölder-$(1/3)^-$ solutions arise as strong limits of Navier–Stokes solutions with vanishing viscosity, or identify selection principles that exclude them.",
+    "formal": "Find smooth data $u_0$ and (possibly) forces $f$ such that $u^\\nu\\to u$ in $L^3_{t,x}$ along $\\nu\\to0$, where $u$ is a weak Euler solution with $\\|u(t)\\|_2$ strictly decreasing; or prove that convex-integration solutions are never such limits."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Decides whether the mathematical non-uniqueness of weak Euler solutions has physical content for turbulence.",
+  "references": [
+    {
+      "citation": "T. Buckmaster, V. Vicol, Convex integration and phenomenologies in turbulence, EMS Surv. Math. Sci. (2019)",
+      "arxiv": "1901.09023",
+      "role": "review",
+      "arxiv_title": "Convex integration and phenomenologies in turbulence"
+    },
+    {
+      "citation": "T. Buckmaster, C. De Lellis, L. Székelyhidi Jr., V. Vicol, Onsager's conjecture for admissible weak solutions, Comm. Pure Appl. Math. (2019)",
+      "arxiv": "1701.08678",
+      "role": "background",
+      "arxiv_title": "Onsager's conjecture for admissible weak solutions"
+    },
+    {
+      "citation": "E. Bruè, C. De Lellis, Anomalous dissipation for the forced 3D Navier–Stokes equations, Comm. Math. Phys. (2023)",
+      "arxiv": "2207.06301",
+      "role": "partial-result",
+      "arxiv_title": "Anomalous dissipation for the forced 3D Navier-Stokes equations"
+    },
+    {
+      "citation": "T. D. Drivas, G. L. Eyink, An Onsager singularity theorem for turbulent solutions of compressible Euler equations, Comm. Math. Phys. (2018)",
+      "arxiv": "1704.03409",
+      "role": "background",
+      "arxiv_title": "An Onsager Singularity Theorem for Turbulent Solutions of Compressible Euler Equations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Anomalous dissipation constructions for forced NS (Bruè–De Lellis)."
+  ],
+  "known_limitations": [],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "convex integration",
+    "vanishing viscosity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-031",
+    "OU-FLU-030"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: mathematics of turbulence.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise link between convex integration and physical turbulence."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

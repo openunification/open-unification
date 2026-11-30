@@ -1,0 +1,78 @@
+{
+  "id": "OU-PLAS-056",
+  "title": "Reproduce the Cyclone base case ITG benchmark with open-source gyrokinetic codes",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce the Cyclone base case (DIII-D-like circular geometry, adiabatic electrons) linear ITG growth rates and the nonlinear ion heat diffusivity versus $R/L_{T_i}$ curve, including the Dimits shift, using open-source gyrokinetic codes, with documented convergence.",
+    "formal": "Parameters $R/L_{T_i}=6.9$, $R/L_n=2.2$, $q=1.4$, $\\hat s=0.78$, $\\epsilon=0.18$, $T_i=T_e$: compute $\\gamma(k_y\\rho_i)$, $\\omega(k_y\\rho_i)$, and $\\chi_i(R/L_{T_i})$ in gyro-Bohm units, and identify $R/L_{T,\\rm lin}$ and $R/L_{T,\\rm nl}$."
+  },
+  "definitions": [
+    "Cyclone base case parameters as in Dimits et al. (2000)."
+  ],
+  "assumptions": [
+    "Adiabatic electrons; flux-tube geometry."
+  ],
+  "physical_interpretation": "Standard verification problem for turbulent-transport codes.",
+  "references": [
+    {
+      "citation": "A. M. Dimits et al., Comparisons and physics basis of tokamak transport models and turbulence simulations, Phys. Plasmas 7, 969 (2000)",
+      "doi": "10.1063/1.873896",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published benchmark with multiple codes; independent open reproduction with uncertainty quantification is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Original multi-code comparison."
+  ],
+  "known_limitations": [
+    "Nonlinear heat flux has significant statistical uncertainty; results depend on collisions and box size."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "GENE / GS2 / GX / other gyrokinetic codes",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-047",
+    "OU-PLAS-046",
+    "OU-PLAS-057"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: computational fusion physics; no bearing on unification.",
+  "points": {
+    "value": 150,
+    "rationale": "Reproducible computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

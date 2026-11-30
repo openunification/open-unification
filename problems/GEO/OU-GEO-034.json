@@ -1,0 +1,95 @@
+{
+  "id": "OU-GEO-034",
+  "title": "Modularity of D4–D2–D0 BPS indices on compact Calabi–Yau threefolds",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Generating functions of BPS indices of D4–D2–D0 bound states (rank-zero Donaldson–Thomas invariants supported on a divisor) on a compact Calabi–Yau threefold are predicted by the M5-brane elliptic genus to be (mock) modular forms of a specified weight and multiplier system, of higher depth when the divisor is reducible. Prove the predicted modularity for irreducible divisors on compact Calabi–Yau threefolds and determine the modular completion in the reducible case.",
+    "formal": "For an ample divisor class $p$ on $X$, let $h_{p,\\mu}(\\tau)=\\sum_{n}\\bar\\Omega_{p,\\mu}(n)q^{n-\\Delta_\\mu}$ be the generating functions of rational DT invariants. Show that $(h_{p,\\mu})_\\mu$ transforms as a vector-valued modular form of weight $-\\frac{b_2(X)}2-1$ under $SL(2,\\mathbb{Z})$ with the multiplier system of the lattice $H^2(X,\\mathbb{Z})$ with quadratic form $p\\cdot\\cdot\\cdot$ (for irreducible $p$), and that for reducible $p$ it admits a non-holomorphic completion of higher depth."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The M5-brane wrapped on a divisor gives a (0,4) two-dimensional CFT whose elliptic genus counts black-hole microstates; modularity is an exact constraint that, with a few polar terms, determines all degeneracies.",
+  "references": [
+    {
+      "citation": "D. Gaiotto, A. Strominger and X. Yin, The M5-brane elliptic genus: modularity and BPS states, JHEP 08, 070 (2007)",
+      "arxiv": "hep-th/0607010",
+      "role": "original",
+      "arxiv_title": "The M5-Brane Elliptic Genus: Modularity and BPS States"
+    },
+    {
+      "citation": "F. Denef and G. W. Moore, Split states, entropy enigmas, holes and halos, JHEP 11, 129 (2011)",
+      "arxiv": "hep-th/0702146",
+      "role": "background",
+      "arxiv_title": "Split States, Entropy Enigmas, Holes and Halos"
+    },
+    {
+      "citation": "S. Alexandrov and B. Pioline, Black holes and higher depth mock modular forms, Commun. Math. Phys. 374, 549 (2020)",
+      "arxiv": "1808.08479",
+      "role": "partial-result",
+      "arxiv_title": "Black holes and higher depth mock modular forms"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Modularity is established for some local and non-compact cases and is consistent with explicit computations of polar terms on hypersurfaces (e.g. one-parameter models), but no proof exists for compact Calabi–Yau threefolds (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Physical derivations via S-duality of type IIB and the M5-brane CFT.",
+    "Explicit modular predictions tested in one-parameter hypergeometric models."
+  ],
+  "known_limitations": [
+    "Mathematical definitions of the relevant DT invariants are available, but the modular properties are not accessible by current wall-crossing methods alone."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "generalized Donaldson–Thomas theory",
+    "mock modular forms",
+    "wall-crossing formulas"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-032",
+    "OU-GEO-024",
+    "OU-GEO-033"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Exact black-hole microstate counting in string theory; indirect.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise conjecture with strong physical motivation and partial evidence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "OU-CMT-084",
+  "title": "Formalize integrality of the Chern number of a gapped two-band Bloch Hamiltonian",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that for a smooth family of $2\\times2$ Hermitian Bloch Hamiltonians $h(\\mathbf k)=\\mathbf d(\\mathbf k)\\cdot\\boldsymbol\\sigma$ on the Brillouin torus with $\\mathbf d\\neq 0$ everywhere, the first Chern number of the lower band, $C=\\frac{1}{4\\pi}\\int_{T^2}\\hat{\\mathbf d}\\cdot(\\partial_{k_x}\\hat{\\mathbf d}\\times\\partial_{k_y}\\hat{\\mathbf d})\\,d^2k$, is an integer (the degree of $\\hat{\\mathbf d}:T^2\\to S^2$); this is the TKNN quantization of the Hall conductance $\\sigma_{xy}=Ce^2/h$.",
+    "formal": "For smooth $\\mathbf d:T^2\\to\\mathbb{R}^3\\setminus\\{0\\}$, prove $\\frac{1}{4\\pi}\\int_{T^2}\\hat{\\mathbf d}\\cdot(\\partial_1\\hat{\\mathbf d}\\times\\partial_2\\hat{\\mathbf d})\\in\\mathbb{Z}$ and equals $\\deg(\\hat{\\mathbf d})$."
+  },
+  "definitions": [
+    "Chern number: integral of Berry curvature over the Brillouin zone.",
+    "TKNN invariant: Chern number giving quantized Hall conductance."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The mathematical core of the integer quantum Hall effect and Chern insulators.",
+  "references": [
+    {
+      "citation": "D. J. Thouless, M. Kohmoto, M. P. Nightingale, M. den Nijs, Quantized Hall conductance in a two-dimensional periodic potential, Phys. Rev. Lett. 49 (1982) 405",
+      "doi": "10.1103/PhysRevLett.49.405",
+      "role": "original"
+    },
+    {
+      "citation": "M. Z. Hasan, C. L. Kane, Colloquium: Topological insulators, Rev. Mod. Phys. 82 (2010) 3045",
+      "arxiv": "1002.3895",
+      "role": "review",
+      "arxiv_title": "Topological Insulators"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Degree theory for smooth maps between surfaces is not fully available in Mathlib."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "differential topology",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-091",
+    "OU-CMT-092",
+    "OU-MP-082"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

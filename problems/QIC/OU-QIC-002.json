@@ -1,0 +1,98 @@
+{
+  "id": "OU-QIC-002",
+  "title": "The NLTS theorem: Hamiltonians with no low-energy trivial states (formalization)",
+  "category": "QIC",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem of Anshu, Breuckmann and Nirkhe that there exists a family of O(1)-local commuting Hamiltonians on n qubits and a constant epsilon > 0 such that every state of energy below epsilon n (relative to the ground energy) cannot be prepared by a constant-depth quantum circuit from a product state. The construction uses the Hamiltonians of good quantum LDPC codes with an additional clustering property.",
+    "formal": "There exist $\\epsilon>0$ and a family $H^{(n)}=\\sum_i \\Pi_i$ of commuting $O(1)$-local projectors such that for every circuit $U$ of depth $d$ with two-qubit gates, $\\mathrm{tr}(H^{(n)}U|0^n\\rangle\\langle 0^n|U^\\dagger)\\le\\epsilon n$ implies $d=\\Omega(\\log n)$."
+  },
+  "definitions": [
+    "Trivial state: output of a constant-depth circuit applied to a product state.",
+    "Good quantum LDPC code: stabilizer code with constant rate, linear distance and O(1)-weight checks."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Shows that some quantum systems have robust, long-range entanglement even at small but extensive energy density, a property believed necessary for quantum PCP.",
+  "references": [
+    {
+      "citation": "A. Anshu, N. P. Breuckmann, C. Nirkhe, NLTS Hamiltonians from good quantum codes, STOC 2023",
+      "arxiv": "2206.13228",
+      "arxiv_title": "NLTS Hamiltonians from good quantum codes",
+      "role": "original"
+    },
+    {
+      "citation": "M. H. Freedman, M. B. Hastings, Quantum systems on non-k-hyperfinite complexes: a generalization of classical statistical mechanics on expander graphs, Quantum Inf. Comput. 14 (2014) 144",
+      "arxiv": "1301.1363",
+      "arxiv_title": "Quantum Systems on Non-$k$-Hyperfinite Complexes: A Generalization of Classical Statistical Mechanics on Expander Graphs",
+      "role": "original"
+    },
+    {
+      "citation": "D. Aharonov, I. Arad, T. Vidick, The quantum PCP conjecture, ACM SIGACT News 44 (2013) 47",
+      "arxiv": "1309.7495",
+      "arxiv_title": "The Quantum PCP Conjecture",
+      "role": "background"
+    },
+    {
+      "citation": "P. Panteleev, G. Kalachev, Asymptotically good quantum and locally testable classical LDPC codes, STOC 2022",
+      "arxiv": "2111.03654",
+      "arxiv_title": "Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Anshu, Breuckmann, Nirkhe 2022, building on good qLDPC codes of Panteleev–Kalachev and Leverrier–Zémor). Resolves the NLTS conjecture of Freedman and Hastings."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Earlier NLETS results (no low-error trivial states) by Eldar–Harrow.",
+    "Combinatorial NLTS results preceded the full theorem."
+  ],
+  "known_limitations": [
+    "Formalization needs Mathlib definitions of qubit Hilbert spaces, local projectors, circuits and the quantum Tanner code construction; a substantial project."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib, with the definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "coding theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-001",
+    "OU-QIC-003",
+    "OU-QIC-052"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: a structural result on robust entanglement in many-body Hamiltonians; no direct bearing on unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Upper end of C range: deep recent theorem requiring substantial new definitions."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

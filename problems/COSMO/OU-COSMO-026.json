@@ -1,0 +1,106 @@
+{
+  "id": "OU-COSMO-026",
+  "title": "Large-angle anomalies in the cosmic microwave background: statistical flukes or new physics?",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "The CMB temperature maps from WMAP and Planck show several large-angle features that are individually unlikely at the 0.1–1% level in isotropic Gaussian ΛCDM: a lack of angular correlation above about 60°, a low quadrupole, quadrupole–octopole alignment, hemispherical power asymmetry, a parity asymmetry and the Cold Spot. Decide whether these are a posteriori statistical flukes, residual systematics or foreground effects, or signatures of physics beyond the standard model of the early universe. Do this with a statistically principled treatment of the look-elsewhere effect and with tests in independent data (polarization, lensing, large-scale structure).",
+    "formal": "Given the measured $a_{\\ell m}$ for $\\ell\\lesssim 64$, and a set of anomaly statistics $\\{S_i\\}$ (e.g. $S_{1/2}=\\int_{-1}^{1/2}C(\\theta)^2\\,d\\cos\\theta$, dipolar modulation amplitude $A$), compute the joint probability under isotropic Gaussian ΛCDM, accounting for a posteriori selection. Identify a physical model $\\mathcal M$ that predicts these statistics together with new, independent observables (e.g. in $E$-mode polarization) that can falsify it."
+  },
+  "definitions": [
+    "Two-point correlation $C(\\theta)=\\sum_\\ell\\frac{2\\ell+1}{4\\pi}C_\\ell P_\\ell(\\cos\\theta)$.",
+    "Look-elsewhere effect: inflated significance when the statistic is chosen after seeing the data."
+  ],
+  "assumptions": [
+    "Foreground-cleaned full-sky or masked Planck maps; ΛCDM as the null hypothesis."
+  ],
+  "physical_interpretation": "The largest angular scales probe the largest scales ever observed, possibly the onset of inflation or the topology of space. They are also dominated by cosmic variance, so it is hard to tell what is significant.",
+  "references": [
+    {
+      "citation": "D. J. Schwarz, C. J. Copi, D. Huterer, G. D. Starkman, CMB anomalies after Planck, Class. Quant. Grav. 33 (2016) 184001",
+      "arxiv": "1510.07929",
+      "role": "review",
+      "arxiv_title": "CMB Anomalies after Planck"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. VII. Isotropy and statistics of the CMB, Astron. Astrophys. 641 (2020) A7",
+      "arxiv": "1906.02552",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. VII. Isotropy and Statistics of the CMB"
+    },
+    {
+      "citation": "C. L. Bennett et al., Seven-year WMAP observations: are there cosmic microwave background anomalies?, Astrophys. J. Suppl. 192 (2011) 17",
+      "arxiv": "1001.4758",
+      "role": "partial-result",
+      "arxiv_title": "Seven-Year Wilkinson Microwave Anisotropy Probe (WMAP) Observations: Are There Cosmic Microwave Background Anomalies?"
+    },
+    {
+      "citation": "J. Muir, S. Adhikari, D. Huterer, Covariance of CMB anomalies, Phys. Rev. D 98 (2018) 023521",
+      "arxiv": "1806.02354",
+      "role": "partial-result",
+      "arxiv_title": "Covariance of CMB anomalies"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The anomalies persist across WMAP and Planck with consistent amplitudes, so instrumental systematics are disfavoured, but their significance depends strongly on a posteriori choices. No physical model is accepted, and polarization tests are limited by noise and foregrounds at the largest scales. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Consistency between WMAP and Planck temperature anomalies.",
+    "Analyses of correlations between different anomaly statistics.",
+    "Candidate models: superhorizon modulations, cut-offs in primordial power, non-trivial spatial topology."
+  ],
+  "known_limitations": [
+    "Cosmic variance limits the information available on the largest scales.",
+    "The statistics were chosen a posteriori, so quoted p-values are hard to calibrate.",
+    "Large-scale polarization data are limited by reionization optical depth and foregrounds."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis on public maps with pre-registered statistics, simulations for calibration, and predictions for independent data."
+  },
+  "tools": [
+    "HEALPix/healpy",
+    "Planck Legacy Archive",
+    "Gaussian simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-062",
+    "OU-COSMO-063",
+    "OU-COSMO-100",
+    "OU-COSMO-064"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect. A genuine anomaly could reveal pre-inflationary physics or topology relevant to quantum gravity, but most likely the result will be a statistical statement about ΛCDM.",
+  "points": {
+    "value": 1500,
+    "rationale": "A recognized observational puzzle. It is unclear whether new physics is involved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

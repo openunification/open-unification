@@ -1,0 +1,93 @@
+{
+  "id": "OU-GR-050",
+  "title": "Strong cosmic censorship for vacuum cosmologies with T²- or U(1)-symmetry",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Ringström proved strong cosmic censorship within the class of T³-Gowdy vacuum spacetimes. Prove the analogous statement for the larger classes of T²-symmetric (non-Gowdy) and U(1)-symmetric vacuum cosmologies on T³: for generic data in the class, the maximal globally hyperbolic development is inextendible.",
+    "formal": "Let $\\mathcal{D}$ be the set of smooth $T^2$-symmetric (respectively $U(1)$-symmetric) vacuum initial data on $T^3$. Show there is a subset $\\mathcal{G}\\subset\\mathcal{D}$, open and dense in the $C^\\infty$ topology, such that for data in $\\mathcal{G}$ the MGHD is $C^2$-inextendible (curvature invariants blow up in the contracting direction and the expanding direction is complete)."
+  },
+  "definitions": [
+    "Gowdy symmetry: T² symmetry with vanishing twist constants; T²-symmetric spacetimes with non-zero twist are more general."
+  ],
+  "assumptions": [
+    "Closed spatial topology $T^3$; vacuum."
+  ],
+  "physical_interpretation": "Symmetric cosmologies are the main testing ground for strong cosmic censorship and BKL-type behaviour near singularities.",
+  "references": [
+    {
+      "citation": "J. Isenberg, On strong cosmic censorship, in Surveys in Differential Geometry 20 (2015)",
+      "arxiv": "1505.06390",
+      "role": "review",
+      "arxiv_title": "On Strong Cosmic Censorship"
+    },
+    {
+      "citation": "H. Ringström, Cosmic censorship for Gowdy spacetimes, Living Rev. Relativ. 13 (2010) 2",
+      "doi": "10.12942/lrr-2010-2",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for both classes. In the T² case with non-zero twist, numerical work indicates oscillatory (Mixmaster-like) behaviour near the singularity, making the problem closely tied to BKL (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "T³-Gowdy: strong cosmic censorship (Ringström).",
+    "Polarized subclasses: asymptotically velocity-term-dominated behaviour for families of data (Isenberg–Moncrief and others)."
+  ],
+  "known_limitations": [
+    "Oscillatory singularities in the twisted case are not controlled by current techniques."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "Fuchsian methods",
+    "energy estimates",
+    "symmetry reduction"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-002",
+    "OU-GR-009",
+    "OU-GR-051",
+    "OU-GR-033"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: concerns determinism of classical cosmological evolution up to the big bang, the regime in which quantum cosmology is supposed to take over.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise and recognized subproblem; next step after Gowdy."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

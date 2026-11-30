@@ -1,0 +1,118 @@
+{
+  "id": "OU-QIC-112",
+  "title": "Zauner's conjecture: existence of SIC-POVMs in every dimension",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that in every finite dimension d there exist d^2 unit vectors in C^d whose pairwise squared overlaps are all equal to 1/(d+1) (a symmetric informationally complete POVM, SIC-POVM), and, in Zauner's strong form, that such a set can be chosen as an orbit of the Weyl–Heisenberg group with a fiducial vector fixed by an order-3 Clifford unitary.",
+    "formal": "For every $d\\ge2$ there exist $\\{\\psi_j\\}_{j=1}^{d^2}\\subset\\mathbb C^d$, $\\|\\psi_j\\|=1$, with $|\\langle\\psi_j,\\psi_k\\rangle|^2=\\frac{1}{d+1}$ for $j\\ne k$; equivalently $d^2$ equiangular lines in $\\mathbb C^d$ (the Gerzon bound)."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "SIC-POVMs are optimal minimal measurements for quantum state tomography and appear in quantum foundations (QBism), signal processing and quantum key distribution.",
+  "references": [
+    {
+      "citation": "J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, Symmetric informationally complete quantum measurements, J. Math. Phys. 45 (2004) 2171",
+      "arxiv": "quant-ph/0310075",
+      "arxiv_title": "Symmetric Informationally Complete Quantum Measurements",
+      "role": "original"
+    },
+    {
+      "citation": "A. J. Scott, M. Grassl, SIC-POVMs: a new computer study, J. Math. Phys. 51 (2010) 042203",
+      "arxiv": "0910.5784",
+      "arxiv_title": "SIC-POVMs: A new computer study",
+      "role": "partial-result"
+    },
+    {
+      "citation": "C. A. Fuchs, M. C. Hoang, B. C. Stacey, The SIC question: history and state of play, Axioms 6 (2017) 21",
+      "arxiv": "1703.07901",
+      "arxiv_title": "The SIC Question: History and State of Play",
+      "role": "review"
+    },
+    {
+      "citation": "M. Appleby, S. Flammia, G. McConnell, J. Yard, Generating ray class fields of real quadratic fields via complex equiangular lines, Acta Arith. 192 (2020) 211",
+      "arxiv": "1604.06098",
+      "arxiv_title": "Generating Ray Class Fields of Real Quadratic Fields via Complex Equiangular Lines",
+      "role": "partial-result"
+    },
+    {
+      "citation": "G. S. Kopp, SIC-POVMs and the Stark conjectures, Int. Math. Res. Not. 2021 (2021) 13812",
+      "arxiv": "1807.05877",
+      "arxiv_title": "SIC-POVMs and the Stark conjectures",
+      "role": "partial-result"
+    },
+    {
+      "citation": "M. Appleby, I. Bengtsson, M. Grassl, M. Harrison, G. McConnell, SIC-POVMs from Stark units: prime dimensions n^2+3, J. Math. Phys. 63 (2022) 112205",
+      "arxiv": "2112.05552",
+      "arxiv_title": "SIC-POVMs from Stark units: Prime dimensions n^2+3",
+      "role": "partial-result"
+    },
+    {
+      "citation": "P. Horodecki, Ł. Rudnicki, K. Życzkowski, Five open problems in quantum information theory, PRX Quantum 3 (2022) 010101",
+      "arxiv": "2002.03233",
+      "arxiv_title": "Five open problems in quantum information",
+      "role": "problem-list"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Exact solutions are known in all dimensions up to at least 53 and in many larger ones (several hundred to over a thousand in some cases), numerical solutions up to a few hundred; a conjectural number-theoretic construction via Stark units explains known solutions, but no general existence proof exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Numerical searches become expensive as $d$ grows; algebraic solutions involve ray class fields of real quadratic fields, connecting the problem to Hilbert's twelfth problem."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "algebraic number theory",
+    "numerical optimization",
+    "computer algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-113",
+    "OU-QIC-114",
+    "OU-QIC-115",
+    "OU-QIC-116",
+    "OU-QIC-117",
+    "OU-QIC-118"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: a structural question about Hilbert-space geometry with links to number theory; no bearing on unification.",
+  "points": {
+    "value": 6000,
+    "rationale": "Famous, field-defining open problem of finite-dimensional quantum geometry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

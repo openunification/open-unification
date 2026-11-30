@@ -1,0 +1,84 @@
+{
+  "id": "OU-PHEN-028",
+  "title": "Stellar and supernova bounds on axion couplings and the status of stellar cooling hints",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine robust astrophysical bounds on axion couplings to photons, electrons and nucleons from red giants, horizontal-branch stars, white dwarfs, neutron stars and SN 1987A, including systematic uncertainties of stellar and supernova modelling, and decide whether the reported excess cooling in several stellar systems indicates new light particles.",
+    "formal": "Derive confidence intervals for $(g_{a\\gamma},g_{ae},g_{aN})$ from stellar observables (e.g. R-parameter, tip of the red-giant branch, white-dwarf luminosity function, SN 1987A neutrino burst duration) with propagated modelling systematics, and test the global significance of $g_{ae}\\neq0$."
+  },
+  "definitions": [
+    "Energy-loss argument: new light particles shorten or alter stellar evolutionary phases."
+  ],
+  "assumptions": [
+    "Standard stellar evolution models with quantified uncertainties."
+  ],
+  "physical_interpretation": "Supplies the main constraints on axion models outside laboratory reach.",
+  "references": [
+    {
+      "citation": "G. G. Raffelt, Astrophysical axion bounds, Lect. Notes Phys. 741 (2008) 51",
+      "arxiv": "hep-ph/0611350",
+      "role": "review",
+      "arxiv_title": "Astrophysical Axion Bounds"
+    },
+    {
+      "citation": "M. Giannotti, I. G. Irastorza, J. Redondo, A. Ringwald, K. Saikawa, Stellar Recipes for Axion Hunters, JCAP 10 (2017) 010",
+      "arxiv": "1708.02111",
+      "role": "partial-result",
+      "arxiv_title": "Stellar Recipes for Axion Hunters"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Bounds are well established in order of magnitude; mild cooling hints have been discussed at the 2–3σ level and remain inconclusive. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "SN 1987A bounds depend on the poorly known proto-neutron-star conditions."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "stellar evolution codes",
+    "supernova simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-029",
+    "OU-PHEN-020"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: astrophysical constraints on a strong-CP-motivated particle.",
+  "points": {
+    "value": 350,
+    "rationale": "Well-posed subproblem combining astrophysics and particle theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

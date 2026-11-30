@@ -1,0 +1,81 @@
+{
+  "id": "OU-STAT-035",
+  "title": "Lower critical dimension of the Ising spin glass",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the lower critical dimension d_l of the short-range Ising spin glass, believed to lie between 2 and 3 (estimates near d_l ≈ 2.5), and give a controlled theoretical derivation, for example from domain-wall stiffness exponents θ(d) with θ(d_l) = 0.",
+    "formal": "Let $\\theta(d)$ be the stiffness exponent defined by the scaling $\\Delta E_{DW}\\sim L^{\\theta(d)}$ of the domain-wall energy at $T=0$ in the EA model; determine $d_l$ with $\\theta(d_l)=0$, assuming analytic continuation in $d$."
+  },
+  "definitions": [
+    "Stiffness exponent: scaling exponent of the ground-state energy difference between periodic and antiperiodic boundary conditions."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Determines whether spin-glass order is possible in thin films and in 2D systems.",
+  "references": [
+    {
+      "citation": "S. Boettcher, Stiffness of the Edwards–Anderson model in all dimensions, Phys. Rev. Lett. 95 (2005) 197205",
+      "arxiv": "cond-mat/0508061",
+      "arxiv_title": "Stiffness of the Edwards-Anderson Model in all Dimensions",
+      "role": "partial-result"
+    },
+    {
+      "citation": "C. M. Newman and D. L. Stein, Ordering and broken symmetry in short-ranged spin glasses, J. Phys.: Condens. Matter 15 (2003) R1319",
+      "arxiv": "cond-mat/0301403",
+      "arxiv_title": "Ordering and Broken Symmetry in Short-Ranged Spin Glasses",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Numerics give θ(2) ≈ −0.28, θ(3) ≈ 0.24, suggesting d_l ≈ 2.5; no derivation exists."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Zero-temperature domain-wall computations in d = 2–7."
+  ],
+  "known_limitations": [
+    "Analytic continuation in d is heuristic."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "ground-state optimization",
+    "renormalization group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-033"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "OU-MP-055",
+  "title": "Quantum unique ergodicity for negatively curved manifolds (Rudnick–Sarnak conjecture)",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that on a compact Riemannian manifold of negative sectional curvature, the probability measures |φ_j|² dvol of all Laplace eigenfunctions converge weakly (indeed as microlocal lifts) to the Liouville measure as the eigenvalue tends to infinity, with no exceptional subsequences (\"scars\").",
+    "formal": "For compact $(M,g)$ with $K<0$ and $-\\Delta\\varphi_j=\\lambda_j\\varphi_j$, $\\|\\varphi_j\\|_2=1$: show $\\langle\\operatorname{Op}(a)\\varphi_j,\\varphi_j\\rangle\\to\\int_{S^*M}a\\,d\\mu_L$ for every $a\\in C^\\infty(S^*M)$ along the full sequence $j\\to\\infty$."
+  },
+  "definitions": [
+    "Semiclassical (microlocal) defect measure; Liouville measure on the unit cosphere bundle."
+  ],
+  "assumptions": [
+    "Negative curvature (Anosov geodesic flow)."
+  ],
+  "physical_interpretation": "Quantum ergodicity says almost all high-energy states of a chaotic system are equidistributed; QUE asks that every state is, excluding scarring as an asymptotic phenomenon.",
+  "references": [
+    {
+      "citation": "S. Dyatlov, L. Jin, Semiclassical measures on hyperbolic surfaces have full support, Acta Math. 220 (2018) 297",
+      "arxiv": "1705.05019",
+      "role": "partial-result",
+      "arxiv_title": "Semiclassical measures on hyperbolic surfaces have full support"
+    },
+    {
+      "citation": "A. Hassell, Ergodic billiards that are not quantum unique ergodic, Ann. of Math. 171 (2010) 605",
+      "arxiv": "0807.0666",
+      "role": "partial-result",
+      "arxiv_title": "Ergodic billiards that are not quantum unique ergodic"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Proved for Hecke eigenfunctions on arithmetic surfaces (Lindenstrauss; Soundararajan). Semiclassical measures have positive entropy (Anantharaman) and full support on hyperbolic surfaces (Dyatlov–Jin; Dyatlov–Jin–Nonnenmacher). QUE fails for some ergodic billiards (Hassell). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Arithmetic QUE (Lindenstrauss 2006).",
+    "Entropy bounds (Anantharaman; Anantharaman–Nonnenmacher).",
+    "Full support (Dyatlov–Jin 2018)."
+  ],
+  "known_limitations": [
+    "Counterexamples for some ergodic but non-uniformly hyperbolic billiards show that hyperbolicity is essential."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "microlocal analysis",
+    "entropy methods",
+    "fractal uncertainty principle"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-053",
+    "OU-MP-056"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: quantum–classical correspondence for chaotic systems; no direct bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Major open conjecture of quantum chaos."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

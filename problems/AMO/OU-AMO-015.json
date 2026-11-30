@@ -1,0 +1,76 @@
+{
+  "id": "OU-AMO-015",
+  "title": "CPT tests by antihydrogen spectroscopy at hydrogen-level precision",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Measure the 1S–2S, 1S–2P and ground-state hyperfine frequencies of antihydrogen with fractional precision approaching that of hydrogen (10⁻¹⁵ for 1S–2S), to test CPT invariance in a purely leptonic–baryonic bound system.",
+    "formal": "Bound $|\\nu_{1S2S}(\\bar H) - \\nu_{1S2S}(H)|/\\nu_{1S2S}(H)$ at the $10^{-15}$ level or detect a difference; relate the result to SME coefficients for positrons and antiprotons."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "CPT invariance follows from Lorentz invariance and locality in QFT; a violation would require abandoning one of these.",
+  "references": [
+    {
+      "citation": "ALPHA Collaboration (M. Ahmadi et al.), Characterization of the 1S–2S transition in antihydrogen, Nature 557, 71 (2018)",
+      "doi": "10.1038/s41586-018-0017-2",
+      "role": "status"
+    },
+    {
+      "citation": "V. A. Kostelecký, N. Russell, Data tables for Lorentz and CPT violation, Rev. Mod. Phys. 83, 11 (2011)",
+      "arxiv": "0801.0287",
+      "role": "background",
+      "arxiv_title": "Data Tables for Lorentz and CPT Violation"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Antihydrogen 1S–2S agrees with hydrogen at about 2×10⁻¹²; laser cooling of antihydrogen has been demonstrated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "antihydrogen trapping",
+    "laser spectroscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-016",
+    "OU-NUC-005"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Directly tests CPT symmetry, a structural property of local Lorentz-invariant QFT that any unified theory must either preserve or explain violating.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-defined experimental subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

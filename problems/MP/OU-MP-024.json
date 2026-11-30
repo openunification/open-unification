@@ -1,0 +1,77 @@
+{
+  "id": "OU-MP-024",
+  "title": "Benchmark: sharp Lieb–Thirring inequalities for γ ≥ 3/2 (Laptev–Weidl)",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the theorem that L_{γ,d} equals the semiclassical constant for all γ ≥ 3/2 and all dimensions d, proved by Laptev and Weidl using sharp Lieb–Thirring inequalities for operator-valued potentials in one dimension and induction on dimension.",
+    "formal": "$L_{\\gamma,d}=L^{cl}_{\\gamma,d}$ for $\\gamma\\ge 3/2$, $d\\ge1$."
+  },
+  "definitions": [
+    "Operator-valued Lieb–Thirring inequality."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The only regime where the semiclassical bound on eigenvalue moments is known to be exact.",
+  "references": [
+    {
+      "citation": "A. Laptev, T. Weidl, Sharp Lieb–Thirring inequalities in high dimensions, Acta Math. 184 (2000) 87",
+      "arxiv": "math-ph/9903007",
+      "role": "partial-result",
+      "arxiv_title": "Sharp Lieb-Thirring Inequalities in High Dimensions"
+    },
+    {
+      "citation": "R. L. Frank, The Lieb–Thirring inequality: recent results and open problems, in: Nine Mathematical Challenges, Proc. Sympos. Pure Math. 104 (2021)",
+      "arxiv": "2007.09326",
+      "role": "review",
+      "arxiv_title": "The Lieb-Thirring inequalities: Recent results and open problems"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Laptev–Weidl 2000). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "operator-valued potentials",
+    "trace formulas"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-021"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for sharp spectral inequalities.",
+  "points": {
+    "value": 12,
+    "rationale": "Benchmark of established theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

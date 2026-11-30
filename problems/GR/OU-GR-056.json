@@ -1,0 +1,104 @@
+{
+  "id": "OU-GR-056",
+  "title": "Classification of stationary asymptotically flat vacuum black holes in five dimensions",
+  "category": "GR",
+  "classification": "A",
+  "statement": {
+    "informal": "In five dimensions black-hole uniqueness fails: Myers–Perry black holes, black rings and multi-black-hole configurations (black Saturns, di-rings) can share the same conserved charges. Classify all stationary, asymptotically flat vacuum black holes in five dimensions, determining which horizon topologies and rod structures are realized by regular solutions.",
+    "formal": "Let $(\\mathcal{M}^5,g)$ be stationary, asymptotically flat, vacuum, with regular non-degenerate horizon. Known results show that, if the isometry group contains $\\mathbb{R}\\times U(1)^2$, the solution is determined by its mass, angular momenta and rod structure. Problem: (i) remove the assumption of $U(1)^2$ symmetry (a higher-dimensional rigidity theorem guarantees only one extra $U(1)$); (ii) determine which rod structures are realized by regular solutions (no conical singularities, no closed timelike curves)."
+  },
+  "definitions": [
+    "Rod structure: the data specifying, along the axis of the orbit space, which Killing vector degenerates on each interval, together with interval lengths.",
+    "Black ring: a black hole with horizon topology $S^1\\times S^2$."
+  ],
+  "assumptions": [
+    "Five-dimensional vacuum, Λ = 0, non-degenerate horizons."
+  ],
+  "physical_interpretation": "Determines the space of possible equilibrium end states of five-dimensional gravity, which is needed for any five-dimensional analogue of the final state conjecture and for microstate counting of higher-dimensional black holes.",
+  "references": [
+    {
+      "citation": "R. Emparan, H. S. Reall, A rotating black ring in five dimensions, Phys. Rev. Lett. 88 (2002) 101101",
+      "arxiv": "hep-th/0110260",
+      "role": "original",
+      "arxiv_title": "A rotating black ring in five dimensions"
+    },
+    {
+      "citation": "S. Hollands, S. Yazadjiev, Uniqueness theorem for 5-dimensional black holes with two axial Killing fields, Commun. Math. Phys. 283 (2008) 749",
+      "arxiv": "0707.2775",
+      "role": "partial-result",
+      "arxiv_title": "Uniqueness theorem for 5-dimensional black holes with two axial Killing fields"
+    },
+    {
+      "citation": "S. Hollands, A. Ishibashi, Black hole uniqueness theorems in higher dimensional spacetimes, Class. Quant. Grav. 29 (2012) 163001",
+      "arxiv": "1206.1164",
+      "role": "review",
+      "arxiv_title": "Black hole uniqueness theorems in higher dimensional spacetimes"
+    },
+    {
+      "citation": "R. Emparan, H. S. Reall, Black holes in higher dimensions, Living Rev. Relativ. 11 (2008) 6",
+      "arxiv": "0801.3471",
+      "role": "review",
+      "arxiv_title": "Black Holes in Higher Dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Uniqueness given mass, angular momenta and rod structure is proved under $\\mathbb{R}\\times U(1)^2$ symmetry (Hollands–Yazadjiev); horizon topology is restricted to positive Yamabe type (Galloway–Schoen); which rod structures are realized regularly is not known in general (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Horizon cross-sections must be of positive Yamabe type: $S^3$, $S^1\\times S^2$ or lens spaces (Galloway–Schoen; Hollands–Yazadjiev).",
+    "Uniqueness theorem with two commuting axial Killing fields (Hollands–Yazadjiev 2008).",
+    "Explicit regular families: Myers–Perry, Emparan–Reall black ring, Pomeransky–Sen'kov doubly spinning ring, black Saturn."
+  ],
+  "known_limitations": [
+    "Without the $U(1)^2$ assumption the field equations do not reduce to an integrable harmonic map problem."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof (or disproof) subject to structured expert review in mathematical general relativity; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "harmonic maps",
+    "inverse scattering (Belinski–Zakharov)",
+    "rigidity theorems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-006",
+    "OU-GR-057",
+    "OU-GR-058",
+    "OU-GR-081",
+    "OU-GR-040"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Higher-dimensional black holes are central to string-theoretic microstate counting; knowing the full classical moduli space of stationary solutions constrains which microscopic descriptions are needed, without itself bearing on the validity of those descriptions.",
+  "points": {
+    "value": 2500,
+    "rationale": "Recognized open classification problem; below field-defining level."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

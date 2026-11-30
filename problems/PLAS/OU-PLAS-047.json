@@ -1,0 +1,92 @@
+{
+  "id": "OU-PLAS-047",
+  "title": "Theory of the Dimits shift: zonal-flow upshift of the turbulence threshold",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Derive a predictive theory of the Dimits shift, the range of ion temperature gradients above the linear ITG threshold where turbulence is suppressed by self-generated zonal flows and transport is nearly zero, including the gradient at which zonal flows lose control.",
+    "formal": "For collisionless ITG turbulence (e.g. Cyclone parameters), predict the nonlinear critical gradient $R/L_{T,\\rm nl}$ with $R/L_{T,\\rm lin}<R/L_{T,\\rm nl}$, such that $\\langle Q_i\\rangle\\approx0$ in the shifted range, from a reduced model whose validity can be checked against gyrokinetic simulations."
+  },
+  "definitions": [
+    "Dimits shift: $R/L_{T,\\rm nl}-R/L_{T,\\rm lin}$.",
+    "Zonal flow: axisymmetric, radially sheared $E\\times B$ flow."
+  ],
+  "assumptions": [
+    "Collisionless or weakly collisional ions; adiabatic or kinetic electrons."
+  ],
+  "physical_interpretation": "Determines effective thresholds of core ion transport in tokamaks.",
+  "references": [
+    {
+      "citation": "A. M. Dimits et al., Comparisons and physics basis of tokamak transport models and turbulence simulations, Phys. Plasmas 7, 969 (2000)",
+      "doi": "10.1063/1.873896",
+      "role": "original"
+    },
+    {
+      "citation": "P. H. Diamond, S.-I. Itoh, K. Itoh, T. S. Hahm, Zonal flows in plasma—a review, Plasma Phys. Control. Fusion 47, R35 (2005)",
+      "doi": "10.1088/0741-3335/47/5/R01",
+      "role": "review"
+    },
+    {
+      "citation": "M. N. Rosenbluth, F. L. Hinton, Poloidal flow driven by ion-temperature-gradient turbulence in tokamaks, Phys. Rev. Lett. 80, 724 (1998)",
+      "doi": "10.1103/PhysRevLett.80.724",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Several reduced models (tertiary instability, ferdinons/zonal-flow staircases, modulational analyses) reproduce aspects; no consensus predictive theory. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Numerical characterization in the Cyclone base case.",
+    "Reduced fluid models exhibiting a Dimits regime."
+  ],
+  "known_limitations": [
+    "Collisional damping of zonal flows shrinks the shift; sensitive to model details."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "gyrokinetics",
+    "reduced fluid models",
+    "bifurcation analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-046",
+    "OU-PLAS-057",
+    "OU-PLAS-058",
+    "OU-PLAS-056"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: nonlinear plasma dynamics; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-posed subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

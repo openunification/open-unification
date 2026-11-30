@@ -1,0 +1,85 @@
+{
+  "id": "OU-GEO-094",
+  "title": "Igusa cusp form conjecture for Gromov–Witten theory of K3 × E",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "The Dijkgraaf–Verlinde–Verlinde formula expresses degeneracies of quarter-BPS dyons in N=4 string theory (type II on K3 × T^2) through 1/χ_10, the inverse of the Igusa cusp form. Oberdieck and Pandharipande conjectured that the reduced Gromov–Witten (equivalently, appropriately defined DT/PT) invariants of K3 × E in primitive classes are given by the Fourier coefficients of −1/χ_10, and made refined conjectures for imprimitive classes. Prove these conjectures.",
+    "formal": "For $X=S\\times E$ with $S$ a K3 surface, primitive $\\beta_h\\in H_2(S)$ with $\\beta_h^2=2h-2$, and $d\\ge0$, show $\\sum_{h,d,k}\\mathsf{N}_{X,(\\beta_h,d)}u^{2k-2}q^{d-1}\\tilde q^{h-1}=-\\frac{1}{\\chi_{10}(\\Omega)}$ under $p=e^{iu}$, $\\Omega=\\begin{pmatrix}\\tau&z\\\\z&\\tilde\\tau\\end{pmatrix}$, where $\\mathsf{N}$ are reduced Gromov–Witten invariants."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Counts BPS black-hole microstates in N=4 string compactifications; the Siegel modularity of 1/χ_10 encodes S-duality and wall-crossing of dyons.",
+  "references": [
+    {
+      "citation": "R. Dijkgraaf, E. Verlinde and H. Verlinde, Counting dyons in N=4 string theory, Nucl. Phys. B 484, 543 (1997)",
+      "arxiv": "hep-th/9607026",
+      "role": "original",
+      "arxiv_title": "Counting Dyons in N=4 String Theory"
+    },
+    {
+      "citation": "G. Oberdieck and R. Pandharipande, Curve counting on K3 × E, the Igusa cusp form χ10, and descendent integration, in K3 Surfaces and Their Moduli, Prog. Math. 315, 245 (2016)",
+      "arxiv": "1411.1514",
+      "role": "original",
+      "arxiv_title": "Curve counting on K3 x E, the Igusa cusp form chi_{10}, and descendent integration"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: proved in primitive classes after work of Oberdieck–Pixton and others (as the curator understands it); imprimitive and refined (descendent) versions remain open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Katz–Klemm–Vafa formula for K3 surfaces (Pandharipande–Thomas) as an input.",
+    "Holomorphic anomaly and quasi-Jacobi form properties for elliptic fibrations (Oberdieck–Pixton)."
+  ],
+  "known_limitations": [
+    "Imprimitive classes involve multiple-cover structures not yet controlled."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "Gromov–Witten theory of K3",
+    "Siegel modular forms",
+    "degeneration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-098",
+    "OU-GEO-032",
+    "OU-BHQI-005",
+    "OU-BHQI-057"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Exact microstate counting in string theory; indirect.",
+  "points": {
+    "value": 550,
+    "rationale": "Precise enumerative conjecture motivated by dyon counting, partly proved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

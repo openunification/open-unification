@@ -1,0 +1,90 @@
+{
+  "id": "OU-GEO-039",
+  "title": "Existence of deformed Hermitian–Yang–Mills connections and algebraic stability",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "The deformed Hermitian–Yang–Mills (dHYM) equation describes BPS B-branes in the large-volume limit and is mirror (via SYZ/Fourier–Mukai) to the special Lagrangian condition. Collins, Jacob and Yau found subsolution and algebraic (Chern-number) obstructions to existence on line bundles. Prove that existence of a dHYM metric on a holomorphic line bundle over a compact Kähler manifold is equivalent to a stability condition of Nakai–Moishezon type in all dimensions, including the subcritical phase range, and extend the theory to higher-rank bundles.",
+    "formal": "For a compact Kähler manifold $(X,\\omega)$ of dimension $n$ and a class $[\\alpha]\\in H^{1,1}(X,\\mathbb{R})$, find $\\alpha\\in[\\alpha]$ with $\\operatorname{Im}(e^{-i\\hat\\theta}(\\omega+i\\alpha)^n)=0$, and show solvability is equivalent to $\\operatorname{Im}\\big(e^{-i\\hat\\theta}\\int_V(\\omega+i\\alpha)^{\\dim V}\\big)>0$ for all proper irreducible analytic subvarieties $V\\subset X$ (with appropriate phase conventions), without the supercritical phase assumption."
+  },
+  "definitions": [
+    "Supercritical phase: $\\hat\\theta>(n-2)\\pi/2$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "dHYM is the BPS condition for a D-brane carrying a line bundle with a B-field in the large-volume limit, derived from the Dirac–Born–Infeld action.",
+  "references": [
+    {
+      "citation": "N. C. Leung, S.-T. Yau and E. Zaslow, From special Lagrangian to Hermitian–Yang–Mills via Fourier–Mukai transform, Adv. Theor. Math. Phys. 4, 1319 (2000)",
+      "arxiv": "math/0005118",
+      "role": "original",
+      "arxiv_title": "From Special Lagrangian to Hermitian-Yang-Mills via Fourier-Mukai Transform"
+    },
+    {
+      "citation": "M. Mariño, R. Minasian, G. W. Moore and A. Strominger, Nonlinear instantons from supersymmetric p-branes, JHEP 01, 005 (2000)",
+      "arxiv": "hep-th/9911206",
+      "role": "original",
+      "arxiv_title": "Nonlinear Instantons from Supersymmetric p-Branes"
+    },
+    {
+      "citation": "T. C. Collins, A. Jacob and S.-T. Yau, (1,1) forms with specified Lagrangian phase: a priori estimates and algebraic obstructions, Camb. J. Math. 8, 407 (2020)",
+      "arxiv": "1508.01934",
+      "role": "partial-result",
+      "arxiv_title": "(1,1) forms with specified Lagrangian phase: A priori estimates and algebraic obstructions"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: in the supercritical phase range, existence is equivalent to a Nakai–Moishezon-type criterion (Chen; Chu–Lee–Takahashi and others); outside it and for higher rank the problem is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Surfaces and supercritical-phase results in all dimensions."
+  ],
+  "known_limitations": [
+    "Without supercriticality the equation is not concave and standard PDE methods fail."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "fully nonlinear elliptic PDE",
+    "Kähler geometry",
+    "stability conditions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-038",
+    "OU-GEO-033",
+    "OU-GEO-019"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "BPS conditions for D-branes in string theory; indirect.",
+  "points": {
+    "value": 550,
+    "rationale": "Active, precise PDE/stability problem with strong partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

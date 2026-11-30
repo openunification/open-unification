@@ -1,0 +1,87 @@
+{
+  "id": "OU-PHEN-098",
+  "title": "Electron g−2 and the inconsistency of atom-interferometry determinations of the fine-structure constant",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Resolve the ~5σ disagreement between the fine-structure constant determined by atom recoil in caesium (Berkeley, 2018) and in rubidium (LKB, 2020), which currently limits the test of QED provided by the electron anomalous magnetic moment (measured to 0.13 ppt), and determine whether a_e agrees with the Standard Model.",
+    "formal": "Determine $\\alpha^{-1}$ from $h/m_{\\rm Cs}$ and $h/m_{\\rm Rb}$ with consistent results at $\\lesssim0.1$ ppb, and test $a_e^{\\rm exp}-a_e^{\\rm SM}(\\alpha)=0$ at the $10^{-13}$ level."
+  },
+  "definitions": [
+    "h/m measurement: photon-recoil measurement of an atom's mass in units of h."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The most precise test of QED; sensitive to light new particles coupling to electrons.",
+  "references": [
+    {
+      "citation": "R. H. Parker, C. Yu, W. Zhong, B. Estey, H. Müller, Measurement of the fine-structure constant as a test of the Standard Model, Science 360 (2018) 191",
+      "arxiv": "1812.04130",
+      "role": "status",
+      "arxiv_title": "Measurement of the fine-structure constant as a test of the Standard Model"
+    },
+    {
+      "citation": "X. Fan, T. G. Myers, B. A. D. Sukra, G. Gabrielse, Measurement of the Electron Magnetic Moment, Phys. Rev. Lett. 130 (2023) 071801",
+      "arxiv": "2209.13084",
+      "role": "status",
+      "arxiv_title": "Measurement of the Electron Magnetic Moment"
+    },
+    {
+      "citation": "T. Aoyama, T. Kinoshita, M. Nio, Revised and Improved Value of the QED Tenth-Order Electron Anomalous Magnetic Moment, Phys. Rev. D 97 (2018) 036001",
+      "arxiv": "1712.06060",
+      "role": "partial-result",
+      "arxiv_title": "Revised and Improved Value of the QED Tenth-Order Electron Anomalous Magnetic Moment"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The Cs–Rb tension persists; the tenth-order QED coefficient has also had a discrepancy between independent calculations. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      5
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "atom interferometry",
+    "multi-loop QED"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-091",
+    "OU-PHEN-096",
+    "OU-PHEN-097"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: precision test of QED.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

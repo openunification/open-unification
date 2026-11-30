@@ -1,0 +1,82 @@
+{
+  "id": "OU-QFT-094",
+  "title": "Formalize the Goldstone theorem in the Wightman framework",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify the Goldstone theorem: in a relativistic QFT with a local conserved current j^μ whose charge is spontaneously broken (⟨0|[Q, A]|0⟩ ≠ 0 for some local field A), the spectral measure of the mixed two-point function ⟨0|j^μ(x)A(0)|0⟩ contains a δ(p²) contribution, i.e. there is a massless particle (the Goldstone boson) coupling to both j^μ and A.",
+    "formal": "If $\\partial_\\mu j^\\mu=0$, $j^\\mu$ and $A$ are local Wightman fields, and $\\lim_{R\\to\\infty}\\langle0|[\\int_{|\\vec x|<R}j^0(0,\\vec x)d^{3}x,A(0)]|0\\rangle\\ne0$, then $\\langle0|j^\\mu(x)A(0)|0\\rangle=\\int d\\rho(m^2)\\,\\partial^\\mu\\Delta_+(x;m^2)$ with $\\rho(\\{0\\})\\ne0$."
+  },
+  "definitions": [
+    "Δ₊(x; m²): the positive-frequency two-point function of a free field of mass m."
+  ],
+  "assumptions": [
+    "Wightman axioms in d ≥ 3 spacetime dimensions; locality of the current."
+  ],
+  "physical_interpretation": "Underlies pions as pseudo-Goldstone bosons, spin waves, and (via the Higgs mechanism loophole for gauge symmetries) the electroweak sector.",
+  "references": [
+    {
+      "citation": "J. Goldstone, A. Salam and S. Weinberg, Broken symmetries, Phys. Rev. 127 (1962) 965",
+      "doi": "10.1103/PhysRev.127.965",
+      "role": "original"
+    },
+    {
+      "citation": "A. S. Wightman, Quantum field theory in terms of vacuum expectation values, Phys. Rev. 101, 860 (1956)",
+      "doi": "10.1103/PhysRev.101.860",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1961–62). Not formalized (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Given the Källén–Lehmann-type representation (OU-QFT-095), the conclusion reduces to a short argument using current conservation."
+  ],
+  "known_limitations": [
+    "Gauge theories evade the theorem through loss of manifest locality or positivity (Higgs mechanism); the statement must exclude them."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-095",
+    "OU-QFT-093"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: symmetry breaking and its massless remnants are central to the Standard Model and to model building beyond it.",
+  "points": {
+    "value": 60,
+    "rationale": "Mid C range."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

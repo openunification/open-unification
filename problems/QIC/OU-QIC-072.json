@@ -1,0 +1,82 @@
+{
+  "id": "OU-QIC-072",
+  "title": "Property F conjecture for braided fusion categories (universality of anyonic braiding)",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove the Naidu–Rowell property F conjecture: the braid group representations associated with a simple object of a braided fusion category have finite image for all numbers of strands if and only if the object is weakly integral (its squared quantum dimension is an integer). This would characterize exactly which anyon models cannot achieve universal quantum computation by braiding alone (finite image) and is linked to density results establishing universality.",
+    "formal": "For a braided fusion category $\\mathcal C$ and simple $X\\in\\mathcal C$, the images $\\rho_X^{(n)}(B_n)\\subseteq U(\\mathrm{End}(X^{\\otimes n}))$ are finite for all $n$ iff $\\mathrm{FPdim}(X)^2\\in\\mathbb Z$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines which non-abelian anyons (e.g. Fibonacci versus Ising) support universal topological quantum computation by braiding.",
+  "references": [
+    {
+      "citation": "D. Naidu, E. C. Rowell, A finiteness property for braided fusion categories, Algebr. Represent. Theory 14 (2011) 837",
+      "arxiv": "0903.4157",
+      "arxiv_title": "A finiteness property for braided fusion categories",
+      "role": "original"
+    },
+    {
+      "citation": "M. H. Freedman, M. Larsen, Z. Wang, A modular functor which is universal for quantum computation, Commun. Math. Phys. 227 (2002) 605",
+      "arxiv": "quant-ph/0001108",
+      "arxiv_title": "A modular functor which is universal for quantum computation",
+      "role": "background"
+    },
+    {
+      "citation": "A. Yu. Kitaev, Fault-tolerant quantum computation by anyons, Ann. Phys. 303 (2003) 2",
+      "arxiv": "quant-ph/9707021",
+      "arxiv_title": "Fault-tolerant quantum computation by anyons",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Verified for many families (e.g. quantum group categories at various levels, group-theoretical categories satisfy property F); universality via density is known for Fibonacci anyons (Freedman–Larsen–Wang). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "representation theory",
+    "modular tensor categories"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-073"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: mathematics of topological phases and topological quantum field theory; related to the TQFT structures used in quantum gravity but not a unification problem.",
+  "points": {
+    "value": 1500,
+    "rationale": "Recognized open conjecture of quantum topology with clear physical meaning."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

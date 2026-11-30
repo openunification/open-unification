@@ -1,0 +1,84 @@
+{
+  "id": "OU-QF-063",
+  "title": "Conway–Kochen free will theorem (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Conway–Kochen free will theorem: from the SPIN axiom (squared spin-1 components in orthogonal triples take values 1,0,1), the TWIN axiom (perfect correlation for a maximally entangled pair of spin-1 particles) and the MIN axiom (relativistic independence of distant choices), it follows that if experimenters' choices of measurement directions are not functions of the past, neither are the particles' responses. The combinatorial core is a Kochen–Specker uncolourable set (Conway–Kochen 33 directions or Peres 33 rays).",
+    "formal": "Let $D$ be the Conway–Kochen set of 33 directions in $\\mathbb R^3$. (i) There is no $f:D\\to\\{0,1\\}$ with $f(x)+f(y)+f(z)=2$ for every orthogonal triple in $D$ and $f(x)=f(-x)$. (ii) Under formal versions of SPIN, TWIN and MIN in a model of responses as functions of choices and past information, the response of particle $a$ cannot be a function of the information available in its past light cone."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Sharpens the conflict between quantum predictions and deterministic local accounts of individual outcomes.",
+  "references": [
+    {
+      "citation": "J. Conway, S. Kochen, The free will theorem, Found. Phys. 36 (2006) 1441",
+      "arxiv": "quant-ph/0604079",
+      "role": "original",
+      "arxiv_title": "The Free Will Theorem"
+    },
+    {
+      "citation": "J. H. Conway, S. Kochen, The strong free will theorem, Notices AMS 56 (2009) 226",
+      "arxiv": "0807.3286",
+      "role": "original",
+      "arxiv_title": "The Strong Free Will Theorem"
+    },
+    {
+      "citation": "C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, J.-Å. Larsson, Kochen–Specker contextuality, Rev. Mod. Phys. 94 (2022) 045007",
+      "arxiv": "2102.13036",
+      "role": "review",
+      "arxiv_title": "Kochen-Specker Contextuality"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (its interpretation is debated, but the logical content is not). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Part (ii) requires a careful formal model of choice and information; part (i) is a finite check suitable for decision procedures."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "SAT certificates for part (i)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-005",
+    "OU-QF-006"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 80,
+    "rationale": "Finite core plus nontrivial modelling of the axioms."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

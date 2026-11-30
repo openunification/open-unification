@@ -1,0 +1,83 @@
+{
+  "id": "OU-AMO-057",
+  "title": "Mass-imbalanced fermionic few-body states: Kartavtsev–Malykh trimers and the four-body Efimov effect",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Observe experimentally the universal p-wave trimers of two heavy identical fermions and a light atom predicted for mass ratios 8.17 < m_h/m_l < 13.6, and the onset of the three-body Efimov effect above 13.6 and four-body Efimov effect predicted near 13.4–13.6, using suitable atomic mixtures (e.g. ¹⁶¹Dy–⁴⁰K, ⁵³Cr–⁶Li, ¹⁶⁷Er–⁶Li), and compute their properties.",
+    "formal": "Locate the critical mass ratios $\\lambda_c^{(3)} = 13.607$ and $\\lambda_c^{(4)}\\approx 13.384$ for the three-body and $3{+}1$ four-body Efimov effects and the trimer appearance threshold $\\lambda = 8.17$, and predict observable loss features."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Demonstrates how quantum statistics and mass ratio control universal few-body binding.",
+  "references": [
+    {
+      "citation": "Y. Castin, C. Mora, L. Pricoupenko, Four-body Efimov effect with fermions, Phys. Rev. Lett. 105, 223201 (2010)",
+      "arxiv": "1006.4720",
+      "role": "original",
+      "arxiv_title": "Four-body Efimov effect"
+    },
+    {
+      "citation": "R. Pires et al., Observation of Efimov resonances in a mixture with extreme mass imbalance, Phys. Rev. Lett. 112, 250404 (2014)",
+      "arxiv": "1403.7246",
+      "role": "partial-result",
+      "arxiv_title": "Observation of Efimov Resonances in a Mixture with Extreme Mass Imbalance"
+    },
+    {
+      "citation": "P. Naidon, S. Endo, Efimov physics: a review, Rep. Prog. Phys. 80, 056001 (2017)",
+      "arxiv": "1610.09805",
+      "role": "review",
+      "arxiv_title": "Efimov Physics: a review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open experimentally. Heteronuclear bosonic Efimov resonances (Li–Cs) are established; fermionic Kartavtsev–Malykh trimers have not been conclusively observed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "three-body scattering theory",
+    "mixture experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-054",
+    "OU-AMO-058"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

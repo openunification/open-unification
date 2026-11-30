@@ -1,0 +1,101 @@
+{
+  "id": "OU-XT-042",
+  "title": "Bounds on dilaton-like equivalence-principle-violating couplings from MICROSCOPE and atom interferometry",
+  "category": "XT",
+  "classification": "D",
+  "statement": {
+    "informal": "String-inspired light scalars (dilaton, moduli) generically couple non-universally to matter and violate the weak equivalence principle. Using the Damour–Donoghue parametrization of dilaton couplings to the Standard Model and the material compositions of test masses, reproduce the bounds on the coupling parameters implied by the final MICROSCOPE result and by state-of-the-art atom-interferometer tests, and present them as a function of the scalar mass.",
+    "formal": "With $\\eta_{AB}\\approx(\\alpha_A-\\alpha_B)\\alpha_E$ and $\\alpha_A=d_g^*+\\sum_i\\bar d_i\\,Q_i^A$ (dilatonic charges $Q_i^A$ for $i\\in\\{\\hat m,\\delta m,m_e,e\\}$ computed from composition), and the Yukawa range factor for mass $m_\\phi$, derive exclusion regions in $(d_i,m_\\phi)$ from $|\\eta_{\\rm Ti,Pt}|$ (MICROSCOPE) and $|\\eta_{\\rm {}^{85}Rb,{}^{87}Rb}|$ (atom interferometry)."
+  },
+  "definitions": [
+    "Eötvös parameter η; dilatonic charges; Damour–Donoghue couplings $d_e,d_{m_e},d_g,d_{hat m},d_{delta m}$."
+  ],
+  "assumptions": [
+    "Linear couplings; static scalar field sourced by the Earth; published measurement values and uncertainties."
+  ],
+  "physical_interpretation": "Equivalence-principle tests are among the most sensitive probes of new light fields predicted by unification frameworks.",
+  "references": [
+    {
+      "citation": "T. Damour, J. F. Donoghue, Equivalence principle violations and couplings of a light dilaton, Phys. Rev. D 82 (2010) 084033",
+      "arxiv": "1007.2792",
+      "role": "original",
+      "arxiv_title": "Equivalence Principle Violations and Couplings of a Light Dilaton"
+    },
+    {
+      "citation": "T. Damour, A. M. Polyakov, The string dilaton and a least coupling principle, Nucl. Phys. B 423 (1994) 532",
+      "arxiv": "hep-th/9401069",
+      "role": "background",
+      "arxiv_title": "The String Dilaton and a Least Coupling Principle"
+    },
+    {
+      "citation": "P. Touboul et al. (MICROSCOPE), MICROSCOPE mission: final results of the test of the equivalence principle, Phys. Rev. Lett. 129 (2022) 121102",
+      "arxiv": "2209.15487",
+      "role": "partial-result",
+      "arxiv_title": "MICROSCOPE mission: final results of the test of the Equivalence Principle"
+    },
+    {
+      "citation": "P. Asenbaum, C. Overstreet, M. Kim, J. Curti, M. A. Kasevich, Atom-interferometric test of the equivalence principle at the 10⁻¹² level, Phys. Rev. Lett. 125 (2020) 191101",
+      "arxiv": "2005.11624",
+      "role": "partial-result",
+      "arxiv_title": "Atom-interferometric test of the equivalence principle at the $10^{-12}$ level"
+    },
+    {
+      "citation": "J. Bergé et al., MICROSCOPE mission: first constraints on the violation of the weak equivalence principle by a light scalar dilaton, Phys. Rev. Lett. 120 (2018) 141101",
+      "arxiv": "1712.00483",
+      "role": "partial-result",
+      "arxiv_title": "MICROSCOPE mission: first constraints on the violation of the weak equivalence principle by a light scalar dilaton"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published bounds exist; objective is an independent, reproducible derivation with documented composition data and updated measurements. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Dilatonic charges for composite nuclei carry model uncertainties; numerical bounds are not proofs."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible script with composition tables, stated uncertainties and comparison with published exclusion curves."
+  },
+  "tools": [
+    "Python",
+    "nuclear binding-energy data"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-041",
+    "OU-STR-006"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Turns the generic light-scalar prediction of many unification frameworks into concrete, reproducible bounds.",
+  "points": {
+    "value": 100,
+    "rationale": "Moderate reproduction task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

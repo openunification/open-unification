@@ -1,0 +1,87 @@
+{
+  "id": "OU-MP-052",
+  "title": "Benchmark: Wigner–Dyson–Mehta bulk universality for Wigner matrices",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the theorem that local eigenvalue statistics in the bulk of the spectrum of Wigner matrices (independent entries up to symmetry, general distributions with suitable moments) coincide with those of the Gaussian ensembles (GOE/GUE), proved by Erdős–Schlein–Yau and collaborators via local laws and Dyson Brownian motion, and independently by Tao–Vu via a four-moment theorem.",
+    "formal": "For Wigner $H_N$ and $E$ in the bulk of the semicircle, the rescaled correlation functions $\\rho_N^{(k)}(E+\\frac{x_1}{N\\rho(E)},\\dots)/\\rho(E)^k$ converge (after averaging in $E$, or pointwise) to the sine-kernel determinants."
+  },
+  "definitions": [
+    "Local semicircle law; Dyson Brownian motion; sine kernel."
+  ],
+  "assumptions": [
+    "Entries with finite moments (or subexponential tails)."
+  ],
+  "physical_interpretation": "Mathematical basis for Wigner's random-matrix description of nuclear spectra and of complex quantum systems.",
+  "references": [
+    {
+      "citation": "T. Tao, V. Vu, Random matrices: universality of local eigenvalue statistics, Acta Math. 206 (2011) 127",
+      "arxiv": "0906.0510",
+      "role": "original",
+      "arxiv_title": "Random matrices: Universality of local eigenvalue statistics"
+    },
+    {
+      "citation": "L. Erdős, S. Péché, J. A. Ramírez, B. Schlein, H.-T. Yau, Bulk universality for Wigner matrices, Comm. Pure Appl. Math. 63 (2010) 895",
+      "arxiv": "0905.4176",
+      "role": "original",
+      "arxiv_title": "Bulk Universality for Wigner Matrices"
+    },
+    {
+      "citation": "L. Cipolloni, L. Erdős, D. Schröder, Eigenstate thermalization hypothesis for Wigner matrices, Commun. Math. Phys. 388 (2021) 1005",
+      "arxiv": "2012.13215",
+      "role": "background",
+      "arxiv_title": "Eigenstate Thermalization Hypothesis for Wigner Matrices"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2009–2012; many refinements since, including eigenvector thermalization for Wigner matrices). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "local laws",
+    "Dyson Brownian motion",
+    "Green function comparison"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-044",
+    "OU-MP-053"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for universality of quantum spectra.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

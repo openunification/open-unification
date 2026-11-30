@@ -1,0 +1,83 @@
+{
+  "id": "OU-QG-067",
+  "title": "In a locally finite partial order the links determine the order (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the basic fact underlying causal-set kinematics that a locally finite partial order (a causal set) is recovered from its covering relation (links): x ≺ y holds if and only if there is a finite chain of links from x to y. In particular two locally finite partial orders on the same set with the same links coincide.",
+    "formal": "Let $(C,\\preceq)$ be a partial order such that every interval $[x,y]=\\{z: x\\preceq z\\preceq y\\}$ is finite. Let $x\\lessdot y$ denote the covering relation. Prove $x\\prec y \\iff \\exists n\\ge1,\\,z_0=x\\lessdot z_1\\lessdot\\dots\\lessdot z_n=y$, i.e. $\\prec$ is the transitive closure of $\\lessdot$; deduce that locally finite orders with equal covering relations are equal."
+  },
+  "definitions": [
+    "Causal set: locally finite partially ordered set; link: covering pair $x\\lessdot y$."
+  ],
+  "assumptions": [
+    "Local finiteness."
+  ],
+  "physical_interpretation": "Justifies representing causal sets by their Hasse diagrams, as is standard in simulations and in the definition of causal-set d'Alembertians.",
+  "references": [
+    {
+      "citation": "L. Bombelli, J. Lee, D. Meyer, R. D. Sorkin, Space-time as a causal set, Phys. Rev. Lett. 59 (1987) 521",
+      "doi": "10.1103/PhysRevLett.59.521",
+      "role": "background"
+    },
+    {
+      "citation": "S. Surya, The causal set approach to quantum gravity, Living Rev. Rel. 22 (2019) 5",
+      "arxiv": "1903.11544",
+      "role": "review",
+      "arxiv_title": "The causal set approach to quantum gravity"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Elementary established result in order theory."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mathlib has `LocallyFiniteOrder` and `CovBy`, which should make this short."
+  ],
+  "known_limitations": [
+    "Fails without local finiteness (e.g. the rationals have no links)."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof using Mathlib's `LocallyFiniteOrder` and `CovBy`, without sorry."
+  },
+  "tools": [
+    "Lean 4 with Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-020",
+    "OU-QG-019"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Formalization infrastructure for causal-set kinematics; no bearing on unification.",
+  "points": {
+    "value": 20,
+    "rationale": "Elementary order-theory formalization; good Lean starter task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

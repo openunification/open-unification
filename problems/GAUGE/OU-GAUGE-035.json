@@ -1,0 +1,91 @@
+{
+  "id": "OU-GAUGE-035",
+  "title": "Rigorous proof of Svetitsky–Yaffe universality for the SU(2) deconfinement transition",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that the finite-temperature deconfinement transition of (3+1)-dimensional SU(2) lattice Yang–Mills theory (at fixed temporal extent N_t) is continuous and lies in the universality class of the three-dimensional Ising model, as conjectured by Svetitsky and Yaffe from the effective Z_2 center-symmetric theory of Polyakov loops; more generally, establish the Svetitsky–Yaffe correspondence between d+1 dimensional SU(N) deconfinement and d-dimensional Z_N spin models when the latter has a continuous transition.",
+    "formal": "For SU(2) Wilson action on $\\Lambda=\\mathbb{Z}^3\\times\\mathbb{Z}_{N_t}$, with Polyakov loop $P(\\vec x)$, show there exists $\\beta_c(N_t)$ such that $\\langle P\\rangle = 0$ for $\\beta<\\beta_c$, $\\langle P\\rangle\\neq0$ (with symmetry-broken boundary conditions) for $\\beta>\\beta_c$, and $\\langle P(\\vec x)P(0)\\rangle$ at $\\beta_c$ decays as $|\\vec x|^{-(1+\\eta)}$ with $\\eta=\\eta_{\\rm 3D\\,Ising}$, the critical exponents agreeing with those of the 3D Ising model."
+  },
+  "definitions": [
+    "Polyakov loop: trace of the holonomy around the thermal circle; order parameter for the Z_N center symmetry at finite temperature."
+  ],
+  "assumptions": [
+    "Fixed N_t lattice regularization; the continuum statement additionally requires N_t → ∞."
+  ],
+  "physical_interpretation": "Predicts universal critical behaviour of the pure-glue deconfinement transition (second order for SU(2), first order for SU(3) via the 3-state Potts model), confirmed by lattice Monte Carlo.",
+  "references": [
+    {
+      "citation": "B. Svetitsky, L. G. Yaffe, Critical behavior at finite-temperature confinement transitions, Nucl. Phys. B 210 (1982) 423",
+      "doi": "10.1016/0550-3213(82)90172-9",
+      "role": "original"
+    },
+    {
+      "citation": "C. Borgs, E. Seiler, Quark deconfinement at high temperature: a rigorous proof, Nucl. Phys. B 215 (1983) 125",
+      "doi": "10.1016/0550-3213(83)90270-5",
+      "role": "partial-result"
+    },
+    {
+      "citation": "B. Lucini, M. Teper, U. Wenger, The high temperature phase transition in SU(N) gauge theories, JHEP 01 (2004) 061",
+      "arxiv": "hep-lat/0307017",
+      "role": "partial-result",
+      "arxiv_title": "The high temperature phase transition in SU(N) gauge theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a theorem. Existence of a deconfined phase at high temperature for lattice gauge theories has rigorous results (e.g. Borgs–Seiler), and lattice Monte Carlo strongly supports 3D Ising exponents for SU(2); no proof of the universality class exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Rigorous existence of a deconfined phase at large β for fixed N_t (Borgs–Seiler).",
+    "High-precision lattice determinations of critical exponents compatible with 3D Ising."
+  ],
+  "known_limitations": [
+    "Proof would require controlling a strongly coupled 3D critical point, which is open even for the 3D Ising model itself (cf. OU-QFT-004)."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "cluster expansions",
+    "renormalization group",
+    "reflection positivity"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-004",
+    "OU-GAUGE-095"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Concerns the thermodynamics of the Standard Model gauge sector; indirect relevance to unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise subproblem whose difficulty is comparable to proving 3D Ising critical behaviour."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

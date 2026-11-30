@@ -1,0 +1,106 @@
+{
+  "id": "OU-GAUGE-032",
+  "title": "Gauge-independent characterization of dual superconductivity in Yang–Mills theory",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Give a gauge-invariant (or demonstrably abelian-projection-independent) definition of magnetic monopole condensation in four-dimensional SU(N) Yang–Mills theory and show that its order parameter is non-zero in the confined phase and vanishes in the deconfined phase, thereby turning the 't Hooft–Mandelstam dual superconductor picture into a precise statement.",
+    "formal": "Construct an operator $\\mu(x)$ creating magnetic charge with respect to an abelian projection (or a projection-independent analogue) such that, in the infinite-volume limit, $\\langle \\mu \\rangle \\neq 0$ for $T<T_c$ and $\\langle \\mu\\rangle = 0$ for $T>T_c$ in pure $SU(N)$ Yang–Mills theory, and show the result is independent of the choice of abelian projection."
+  },
+  "definitions": [
+    "Abelian projection ('t Hooft): partial gauge fixing to the maximal torus U(1)^{N−1}, at whose singularities magnetic monopoles appear.",
+    "Dual superconductivity: condensation of magnetic charges squeezing chromoelectric flux into tubes (dual Meissner effect)."
+  ],
+  "assumptions": [
+    "Pure SU(N) Yang–Mills theory, lattice-regularized; continuum limit required for the final statement."
+  ],
+  "physical_interpretation": "If confirmed, the confining vacuum is a condensate of magnetic monopoles and the string tension is the energy per length of a dual Abrikosov vortex. Seiberg–Witten theory exhibits this mechanism exactly after soft breaking of N=2 supersymmetry.",
+  "references": [
+    {
+      "citation": "G. 't Hooft, Topology of the gauge condition and new confinement phases in non-Abelian gauge theories, Nucl. Phys. B 190 (1981) 455",
+      "doi": "10.1016/0550-3213(81)90442-9",
+      "role": "original"
+    },
+    {
+      "citation": "S. Mandelstam, Vortices and quark confinement in non-Abelian gauge theories, Phys. Rept. 23 (1976) 245",
+      "doi": "10.1016/0370-1573(76)90043-0",
+      "role": "original"
+    },
+    {
+      "citation": "N. Seiberg, E. Witten, Electric-magnetic duality, monopole condensation, and confinement in N=2 supersymmetric Yang-Mills theory, Nucl. Phys. B 426 (1994) 19",
+      "arxiv": "hep-th/9407087",
+      "role": "partial-result",
+      "arxiv_title": "Monopole Condensation, And Confinement In N=2 Supersymmetric Yang-Mills Theory"
+    },
+    {
+      "citation": "A. Di Giacomo, B. Lucini, L. Montesi, G. Paffuti, Colour confinement and dual superconductivity of the vacuum. I, Phys. Rev. D 61 (2000) 034503",
+      "arxiv": "hep-lat/9906024",
+      "role": "partial-result",
+      "arxiv_title": "Colour confinement and dual superconductivity of the vacuum - I"
+    },
+    {
+      "citation": "J. Greensite, The confinement problem in lattice gauge theory, Prog. Part. Nucl. Phys. 51 (2003) 1",
+      "arxiv": "hep-lat/0301023",
+      "role": "review",
+      "arxiv_title": "The Confinement Problem in Lattice Gauge Theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Monopole-creation operators on the lattice show behaviour consistent with condensation in the confined phase for several abelian projections, and N=2 SYM softly broken to N=1 realizes monopole condensation exactly; a projection-independent formulation and a proof for non-supersymmetric Yang–Mills are lacking. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact monopole condensation in softly broken N=2 SU(2) super-Yang–Mills (Seiberg–Witten).",
+    "Lattice disorder-parameter studies of monopole condensation (Di Giacomo and collaborators)."
+  ],
+  "known_limitations": [
+    "Monopoles are gauge-dependent objects defined only after abelian projection; maximal abelian gauge results are not obviously physical.",
+    "Abelian dominance of the string tension does not by itself establish condensation."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "lattice gauge theory",
+    "disorder operators",
+    "duality"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-031",
+    "OU-GAUGE-001",
+    "OU-GAUGE-026"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Bears on how the non-abelian gauge sector of the Standard Model confines; electric–magnetic duality ideas used here recur in string and supersymmetric gauge theory, without implying unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Long-standing, precisely posable subproblem of confinement; partial lattice and supersymmetric evidence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

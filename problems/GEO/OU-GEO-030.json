@@ -1,0 +1,100 @@
+{
+  "id": "OU-GEO-030",
+  "title": "Sheaf-theoretic Gopakumar–Vafa invariants and their equality with Gromov–Witten predictions",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Gopakumar and Vafa predicted that Gromov–Witten invariants of a Calabi–Yau threefold are determined by integer BPS counts of M2-branes, obtained from an sl2×sl2 action on the cohomology of moduli spaces of one-dimensional sheaves. Ionel and Parker proved the integrality of the invariants defined through the Gromov–Witten side. Maulik and Toda proposed a direct definition via perverse sheaves of vanishing cycles on moduli of one-dimensional stable sheaves. Prove that the Maulik–Toda invariants are well defined (independent of choices) and coincide with the Gopakumar–Vafa invariants extracted from Gromov–Witten theory.",
+    "formal": "For a Calabi–Yau threefold $X$ and $\\beta\\in H_2(X,\\mathbb{Z})$, let $M_\\beta$ be the moduli space of one-dimensional stable sheaves with $[F]=\\beta$, $\\chi(F)=1$, with its Hilbert–Chow map $\\pi:M_\\beta\\to\\mathrm{Chow}_\\beta$ and DT perverse sheaf $\\phi_M$. Defining $n^g_\\beta$ by $\\sum_i\\chi(^p\\mathcal{H}^i(R\\pi_*\\phi_M))y^i=\\sum_g n^g_\\beta(y^{1/2}+y^{-1/2})^{2g}$, show these agree with the integers $n^g_\\beta$ defined from the Gromov–Witten potential by the Gopakumar–Vafa formula."
+  },
+  "definitions": [
+    "Gopakumar–Vafa formula: $F^{GW}=\\sum_{g,\\beta,k}n^g_\\beta\\frac1k(2\\sin\\frac{k\\lambda}2)^{2g-2}Q^{k\\beta}$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Identifies a mathematical counterpart of the counting of BPS M2-brane states in M-theory compactified on a Calabi–Yau threefold, the origin of integrality of topological string amplitudes.",
+  "references": [
+    {
+      "citation": "R. Gopakumar and C. Vafa, M-theory and topological strings I (1998)",
+      "arxiv": "hep-th/9809187",
+      "role": "original",
+      "arxiv_title": "M-Theory and Topological Strings--I"
+    },
+    {
+      "citation": "R. Gopakumar and C. Vafa, M-theory and topological strings II (1998)",
+      "arxiv": "hep-th/9812127",
+      "role": "original",
+      "arxiv_title": "M-Theory and Topological Strings--II"
+    },
+    {
+      "citation": "E.-N. Ionel and T. H. Parker, The Gopakumar–Vafa formula for symplectic manifolds, Ann. of Math. 187, 1 (2018)",
+      "arxiv": "1306.1516",
+      "role": "partial-result",
+      "arxiv_title": "The Gopakumar-Vafa formula for symplectic manifolds"
+    },
+    {
+      "citation": "D. Maulik and Y. Toda, Gopakumar–Vafa invariants via vanishing cycles, Invent. Math. 213, 1017 (2018)",
+      "arxiv": "1610.07303",
+      "role": "original",
+      "arxiv_title": "Gopakumar-Vafa invariants via vanishing cycles"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Integrality of GV invariants defined from GW theory is proved (Ionel–Parker); the sheaf-theoretic definition has been compared with GW predictions in several local and low-genus cases, but the general equality is open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Ionel–Parker: integrality and finiteness in genus for fixed class, for symplectic Calabi–Yau 6-manifolds.",
+    "Maulik–Toda: agreement for local curves and in genus zero in several cases."
+  ],
+  "known_limitations": [
+    "The perverse-sheaf definition requires orientation data; independence of choices is part of the problem."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "Donaldson–Thomas theory",
+    "perverse sheaves and vanishing cycles",
+    "symplectic Gromov–Witten theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-031"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Gives a mathematical foundation to a BPS-state counting principle of M-theory; indirect but structurally significant for string theory.",
+  "points": {
+    "value": 800,
+    "rationale": "Central open conjecture in enumerative geometry motivated directly by M-theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

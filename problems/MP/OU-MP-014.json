@@ -1,0 +1,86 @@
+{
+  "id": "OU-MP-014",
+  "title": "The crystallization conjecture for classical and quantum particle systems",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that ground states of large systems of interacting particles (classical particles with physically reasonable pair potentials such as Lennard-Jones, or quantum electrons and nuclei) are periodic in the thermodynamic limit, i.e. that matter crystallizes at zero temperature. Proofs exist only in one dimension and for special two-dimensional potentials.",
+    "formal": "For a pair potential $V$ let $E_N=\\min_{x_1,\\dots,x_N\\in\\mathbb{R}^d}\\sum_{i<j}V(x_i-x_j)$. Prove for $d=2,3$ that $\\lim_N E_N/N$ equals the minimal energy per particle over periodic configurations and that minimizers converge locally to a periodic (triangular for $d=2$; fcc or hcp expected for $d=3$) arrangement."
+  },
+  "definitions": [
+    "Crystallization: periodicity of minimizers in the thermodynamic limit."
+  ],
+  "assumptions": [
+    "Classical version: zero temperature, pair potentials. Quantum version: electrons and nuclei with Coulomb interactions."
+  ],
+  "physical_interpretation": "The existence of crystals is the most basic fact of solid-state physics, yet it has never been derived from first principles in three dimensions.",
+  "references": [
+    {
+      "citation": "X. Blanc, M. Lewin, The crystallization conjecture: a review, EMS Surv. Math. Sci. 2 (2015) 255",
+      "arxiv": "1504.01153",
+      "role": "review",
+      "arxiv_title": "The Crystallization Conjecture: A Review"
+    },
+    {
+      "citation": "M. Lewin, E. H. Lieb, R. Seiringer, Floating Wigner crystal with no boundary charge fluctuations, Phys. Rev. B 100 (2019) 035127",
+      "arxiv": "1905.09138",
+      "role": "background",
+      "arxiv_title": "Floating Wigner crystal with no boundary charge fluctuations"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in dimensions two and three for realistic potentials. Results include one dimension, Heitmann–Radin sticky disks, Theil's two-dimensional theorem for a class of short-range potentials, and universal optimality of E8 and the Leech lattice (Cohn–Kumar–Miller–Radchenko–Viazovska) in dimensions 8 and 24. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Theil (2006): triangular crystallization in 2D for a class of short-range potentials.",
+    "Universal optimality in dimensions 8 and 24."
+  ],
+  "known_limitations": [
+    "No method handles long-range or three-dimensional potentials; the Kepler problem (Hales) illustrates the difficulty of even the hard-sphere case."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "calculus of variations",
+    "discrete geometry",
+    "linear programming bounds"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-015",
+    "OU-MP-016"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: derivation of ordered phases of matter from microscopic laws; no direct bearing on unification.",
+  "points": {
+    "value": 4000,
+    "rationale": "Field-level open problem of mathematical physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

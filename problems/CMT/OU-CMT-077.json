@@ -1,0 +1,80 @@
+{
+  "id": "OU-CMT-077",
+  "title": "Formalize Majorana zero modes and twofold ground-state degeneracy of the Kitaev chain at the ideal point",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the open Kitaev chain at the ideal point $t=\\Delta$, $\\mu=0$ can be written as $H=it\\sum_{j=1}^{N-1}\\gamma_{j}'\\gamma_{j+1}$ in terms of Majorana operators, so that the end Majoranas $\\gamma_1$ and $\\gamma_N'$ commute with $H$, and the ground state is exactly twofold degenerate with opposite fermion parity.",
+    "formal": "With $c_j=\\frac12(\\gamma_j+i\\gamma'_j)$, $\\{\\gamma_a,\\gamma_b\\}=2\\delta_{ab}$, show $H=\\sum_j[-t(c_j^\\dagger c_{j+1}+h.c.)+\\Delta(c_jc_{j+1}+h.c.)]$ at $t=\\Delta$, $\\mu=0$ equals $it\\sum_{j}\\gamma'_j\\gamma_{j+1}$ (up to sign convention), $[H,\\gamma_1]=[H,\\gamma'_N]=0$, and the ground space of $H$ on the $2^N$-dimensional Fock space has dimension $2$, spanned by states of opposite parity."
+  },
+  "definitions": [
+    "Majorana operator: Hermitian fermionic operator squaring to one."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The minimal model of a topological superconductor and of Majorana zero modes.",
+  "references": [
+    {
+      "citation": "A. Yu. Kitaev, Unpaired Majorana fermions in quantum wires, Phys.-Usp. 44 (2001) 131",
+      "arxiv": "cond-mat/0010440",
+      "role": "original",
+      "arxiv_title": "Unpaired Majorana fermions in quantum wires"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Requires a formal model of a Clifford algebra or the Jordan-Wigner representation."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "Clifford algebras",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-048",
+    "OU-CMT-099",
+    "OU-CMT-076"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 70,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

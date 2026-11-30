@@ -1,0 +1,96 @@
+{
+  "id": "OU-DYN-079",
+  "title": "Well-posedness of rigid-body dynamics with Coulomb friction (Painlevé paradoxes)",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Rigid bodies in unilateral contact with Coulomb friction can have no solution or multiple solutions (Painlevé paradoxes; dynamic jam / tangential impact). Formulate the rigid-body-with-friction-and-impact dynamics so that it is well-posed (existence and uniqueness, or a canonical selection) for general multi-contact three-dimensional systems, consistent with limits of compliant contact models.",
+    "formal": "For a mechanical system $M(q)\\ddot q=f(q,\\dot q)+\\sum_kW_k(q)\\lambda_k$ with unilateral constraints $g_k(q)\\ge0$ and Coulomb friction cones $|\\lambda_{k,T}|\\le\\mu_k\\lambda_{k,N}$, define a solution concept (measure differential inclusion with impact law) for which existence and uniqueness hold for generic data, and show it is the limit of stiff-compliance regularizations as the stiffness tends to infinity."
+  },
+  "definitions": [
+    "Painlevé paradox: inconsistency/indeterminacy of the rigid contact problem at large friction coefficients.",
+    "Dynamic jam; impact without collision (Génot–Brogliato)."
+  ],
+  "assumptions": [
+    "Rigid bodies; dry Coulomb friction; unilateral contacts."
+  ],
+  "physical_interpretation": "Underpins simulation of robotics, granular media and machinery; it is a genuine gap in the foundations of Newtonian mechanics of rigid bodies.",
+  "references": [
+    {
+      "citation": "D. E. Stewart, Rigid-body dynamics with friction and impact, SIAM Rev. 42 (2000) 3–39",
+      "doi": "10.1137/S0036144599360110",
+      "role": "review"
+    },
+    {
+      "citation": "A. R. Champneys, P. L. Várkonyi, The Painlevé paradox in contact mechanics, IMA J. Appl. Math. 81 (2016) 538–588",
+      "arxiv": "1601.03545",
+      "role": "review",
+      "arxiv_title": "The Painleve paradox in contact mechanics"
+    },
+    {
+      "citation": "A. Nordmark, P. L. Várkonyi, A. R. Champneys, Dynamics beyond dynamic jam; unfolding the Painlevé paradox singularity, SIAM J. Appl. Dyn. Syst. 17 (2018) 1267–1309",
+      "arxiv": "1707.08343",
+      "role": "partial-result",
+      "arxiv_title": "Dynamics beyond dynamic jam; unfolding the Painlevé paradox singularity"
+    },
+    {
+      "citation": "P. L. Várkonyi, Dynamics of mechanical systems with multiple sliding contacts: new faces of Painlevé's paradox (2016)",
+      "arxiv": "1602.04043",
+      "role": "partial-result",
+      "arxiv_title": "Dynamics of mechanical systems with multiple sliding contacts: new faces of Painlevé's paradox"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Planar single-contact cases are understood via impact-without-collision and compliant-contact regularization; multi-contact and three-dimensional problems remain without a general well-posedness theory. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Génot–Brogliato: impact without collision resolves the planar rod paradox.",
+    "Regularization analyses (Champneys, Nordmark, Várkonyi).",
+    "Non-existence paradox not resolvable by impulsive forces in some multi-contact systems (Várkonyi)."
+  ],
+  "known_limitations": [
+    "Rigid limits of compliant models may depend on the regularization."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "non-smooth dynamics",
+    "complementarity problems",
+    "measure differential inclusions"
+  ],
+  "prerequisites": [],
+  "related": [],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: foundational gap in classical rigid-body mechanics; no bearing on fundamental interactions.",
+  "points": {
+    "value": 1500,
+    "rationale": "Recognized open foundational problem in contact mechanics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

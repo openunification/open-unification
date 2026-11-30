@@ -1,0 +1,98 @@
+{
+  "id": "OU-GAUGE-068",
+  "title": "Baryon-number violation in electroweak scattering at energies above the sphaleron barrier",
+  "category": "GAUGE",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the cross-section for baryon- plus lepton-number-violating 2 → many processes in the electroweak theory, exponentially suppressed by e^{−4π/α_W} at low energies ('t Hooft), grows to unsuppressed values at centre-of-mass energies near or above the sphaleron energy (≈ 9 TeV), i.e. compute the 'holy-grail' function F(E/E_sph) in σ ∝ exp[−(4π/α_W) F(E/E_sph)] including multiparticle unitarity effects.",
+    "formal": "For $qq\\to (\\Delta B=\\Delta L=3)$ + many $W,Z,H$, write $\\sigma(E)\\simeq\\exp\\!\\big[-\\frac{4\\pi}{\\alpha_W}F(E/E_{\\rm sph})\\big]$ with $F(0)=1$. Determine $F(\\epsilon)$ for $\\epsilon\\in(0,\\sim2]$ beyond the leading low-energy expansion, and in particular whether $\\min_\\epsilon F(\\epsilon)$ is $0$, a positive constant (e.g. $\\approx 1/2$), or reached only asymptotically."
+  },
+  "definitions": [
+    "Sphaleron: unstable static saddle point of the electroweak energy functional at the top of the barrier between vacua of different Chern–Simons number.",
+    "Holy-grail function: the energy-dependent exponent of the instanton-induced cross section."
+  ],
+  "assumptions": [
+    "Weak coupling α_W ≪ 1; Standard Model electroweak sector."
+  ],
+  "physical_interpretation": "Unsuppressed electroweak B+L violation at high energies would be observable at future hadron colliders and test the vacuum structure of the electroweak theory.",
+  "references": [
+    {
+      "citation": "G. 't Hooft, Symmetry breaking through Bell-Jackiw anomalies, Phys. Rev. Lett. 37 (1976) 8",
+      "doi": "10.1103/PhysRevLett.37.8",
+      "role": "background"
+    },
+    {
+      "citation": "A. Ringwald, High energy breakdown of perturbation theory in the electroweak instanton sector, Nucl. Phys. B 330 (1990) 1",
+      "doi": "10.1016/0550-3213(90)90300-3",
+      "role": "original"
+    },
+    {
+      "citation": "F. R. Klinkhamer, N. S. Manton, A saddle-point solution in the Weinberg-Salam theory, Phys. Rev. D 30 (1984) 2212",
+      "doi": "10.1103/PhysRevD.30.2212",
+      "role": "background"
+    },
+    {
+      "citation": "S.-H. H. Tye, S. S. C. Wong, Bloch wave function for the periodic sphaleron potential and unsuppressed baryon and lepton number violating processes, Phys. Rev. D 92 (2015) 045005",
+      "arxiv": "1505.03690",
+      "role": "partial-result",
+      "arxiv_title": "Bloch Wave Function for the Periodic Sphaleron Potential and Unsuppressed Baryon and Lepton Number Violating Processes"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Leading-order instanton calculations suggested exponential growth of σ with energy; multi-instanton and unitarity corrections indicate F stays bounded away from zero (estimates ≳ 1/2) for 2 → many processes; a periodic-potential (Bloch-wave) argument for unsuppression has been proposed but is contested. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Low-energy expansion of F(ε) from instanton perturbation theory.",
+    "Semiclassical and numerical studies of few-to-many transitions bounding the suppression."
+  ],
+  "known_limitations": [
+    "Initial states with few particles are not semiclassical; controlled methods are lacking."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or proof (or controlled computation where stated) subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "semiclassics",
+    "instanton calculus",
+    "numerical real-time methods"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-089",
+    "OU-GAUGE-103"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Concerns nonperturbative dynamics of the electroweak gauge theory; indirect relevance to unification.",
+  "points": {
+    "value": 450,
+    "rationale": "Long-debated quantitative question with experimental relevance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

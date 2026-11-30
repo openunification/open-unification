@@ -1,0 +1,103 @@
+{
+  "id": "OU-STR-030",
+  "title": "The swampland distance conjecture: light towers at infinite distance in moduli space",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "Ooguri and Vafa conjectured that in any effective field theory consistent with quantum gravity, the moduli space has infinite geodesic distance limits, and as a point at distance $\\Delta$ from a reference point is approached an infinite tower of states becomes light with masses $m\\sim m_0e^{-\\lambda\\Delta}$ for some $\\lambda>0$ of order one in Planck units. Prove this for all string compactifications (or from general quantum-gravity principles), and determine what fixes $\\lambda$.",
+    "formal": "Let $\\mathcal{M}$ be a moduli space with metric $g$ read off from the kinetic terms in Planck units, and $p_n\\to\\infty$ along a path of geodesic length $\\Delta(p_n)\\to\\infty$. Show there is an infinite tower of states with masses $m_k(p)\\le m_k(p_0)\\,e^{-\\lambda\\Delta(p)}$ with $\\lambda>0$ independent of the path."
+  },
+  "definitions": [
+    "Moduli space: space of massless scalar vevs (vacua) of a theory.",
+    "Tower of states: infinitely many particles (e.g. Kaluza–Klein modes or string excitations) whose masses scale uniformly."
+  ],
+  "assumptions": [
+    "Low-energy effective theory with moduli, coupled to Einstein gravity in $d\\ge4$ dimensions."
+  ],
+  "physical_interpretation": "Limits the range of validity of any fixed effective field theory in field space; constrains large-field inflation and quintessence models embedded in quantum gravity.",
+  "references": [
+    {
+      "citation": "H. Ooguri, C. Vafa, On the geometry of the string landscape and the swampland, Nucl. Phys. B 766 (2007) 21",
+      "arxiv": "hep-th/0605264",
+      "role": "original",
+      "arxiv_title": "On the Geometry of the String Landscape and the Swampland"
+    },
+    {
+      "citation": "T. W. Grimm, E. Palti, I. Valenzuela, Infinite distances in field space and massless towers of states, JHEP 08 (2018) 143",
+      "arxiv": "1802.08264",
+      "role": "partial-result",
+      "arxiv_title": "Infinite Distances in Field Space and Massless Towers of States"
+    },
+    {
+      "citation": "E. Palti, The swampland: introduction and review, Fortsch. Phys. 67 (2019) 1900037",
+      "arxiv": "1903.06239",
+      "role": "review",
+      "arxiv_title": "The Swampland: Introduction and Review"
+    },
+    {
+      "citation": "M. van Beest, J. Calderón-Infante, D. Mirfendereski, I. Valenzuela, Lectures on the swampland program in string compactifications, Phys. Rept. 989 (2022) 1",
+      "arxiv": "2102.01111",
+      "role": "review",
+      "arxiv_title": "Lectures on the Swampland Program in String Compactifications"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Verified in large classes of string compactifications (e.g. Calabi–Yau complex structure moduli using asymptotic Hodge theory, Kähler moduli limits, toroidal compactifications). No derivation from quantum gravity principles independent of string theory is known (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof for infinite-distance limits in complex structure moduli spaces of Calabi–Yau threefolds via the nilpotent orbit theorem (Grimm–Palti–Valenzuela and follow-ups).",
+    "Classification of limits in Kähler moduli spaces of Calabi–Yau threefolds (Lee–Lerche–Weigand)."
+  ],
+  "known_limitations": [
+    "The conjecture is formulated for exact moduli spaces; extension to potentials is less clear.",
+    "Without string theory it is unclear what principle would imply the tower."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Mathematical proof within a specified class of compactifications, or a derivation from stated quantum-gravity axioms, reviewed by experts."
+  },
+  "tools": [
+    "asymptotic Hodge theory",
+    "string compactification",
+    "black hole arguments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-031",
+    "OU-STR-032",
+    "OU-QG-025",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Would establish a general, falsifiable constraint linking effective field theory to quantum gravity; it is a consistency condition, not a unified theory.",
+  "points": {
+    "value": 2500,
+    "rationale": "Central, widely studied swampland conjecture; proven only in restricted settings."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

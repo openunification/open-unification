@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-079",
+  "title": "Formalize self-adjointness of the ideal MHD force operator (energy principle)",
+  "category": "PLAS",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that the linearized ideal MHD force operator $\\mathbf F(\\boldsymbol\\xi)$ about a static equilibrium is symmetric with respect to the $L^2$ inner product, $\\int\\boldsymbol\\eta\\cdot\\mathbf F(\\boldsymbol\\xi)=\\int\\boldsymbol\\xi\\cdot\\mathbf F(\\boldsymbol\\eta)$, for displacements vanishing on a perfectly conducting wall; this underlies the energy principle $\\delta W=-\\frac12\\int\\boldsymbol\\xi\\cdot\\mathbf F(\\boldsymbol\\xi)$.",
+    "formal": "For $\\mathbf F(\\xi)=\\nabla(\\gamma p\\nabla\\cdot\\xi+\\xi\\cdot\\nabla p)+\\mu_0^{-1}[(\\nabla\\times Q)\\times B+(\\nabla\\times B)\\times Q]$, $Q=\\nabla\\times(\\xi\\times B)$, with $J\\times B=\\nabla p$ and $\\xi\\cdot n|_{\\partial D}=0$, prove $\\langle\\eta,F\\xi\\rangle=\\langle\\xi,F\\eta\\rangle$."
+  },
+  "definitions": [
+    "Plasma displacement $\\boldsymbol\\xi$."
+  ],
+  "assumptions": [
+    "Static ideal equilibrium; fixed-boundary wall."
+  ],
+  "physical_interpretation": "Foundation of ideal MHD stability analysis of fusion devices.",
+  "references": [
+    {
+      "citation": "I. B. Bernstein, E. A. Frieman, M. D. Kruskal, R. M. Kulsrud, An energy principle for hydromagnetic stability problems, Proc. R. Soc. Lond. A 244, 17 (1958)",
+      "doi": "10.1098/rspa.1958.0023",
+      "role": "original"
+    },
+    {
+      "citation": "J. P. Freidberg, Ideal magnetohydrodynamic theory of magnetic fusion systems, Rev. Mod. Phys. 54, 801 (1982)",
+      "doi": "10.1103/RevModPhys.54.801",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; derived in the cited original reference and standard reviews."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Integration-by-parts proof."
+  ],
+  "known_limitations": [
+    "Requires vector calculus and integration by parts on domains in Lean."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1,
+      4
+    ],
+    "requirements": "Machine-checked formal statement and proof (or a fully explicit symbolic derivation where formal definitions are not yet available); this reproduces a known result and is not a discovery."
+  },
+  "tools": [
+    "Lean 4 / Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-067",
+    "OU-PLAS-063"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formalization of a classical result; no bearing on unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Formalization task."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

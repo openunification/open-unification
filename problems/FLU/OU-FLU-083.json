@@ -1,0 +1,86 @@
+{
+  "id": "OU-FLU-083",
+  "title": "Validity of Miller–Robert–Sommeria statistical equilibria for 2D Euler relaxation",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "Statistical-mechanics theories (Onsager point vortices; Miller–Robert–Sommeria for continuous vorticity) predict the final coherent state of freely evolving 2D Euler flows as a maximum-entropy state. Determine when these predictions are correct, and characterise the failures (incomplete relaxation, dependence on dynamics).",
+    "formal": "For 2D Euler with initial vorticity $\\omega_0$, compare the weak-* limit $\\bar\\omega_\\infty$ (if it exists) with the MRS maximiser of the mixing entropy subject to energy and Casimir constraints; identify a class of $\\omega_0$ for which they coincide."
+  },
+  "definitions": [
+    "Casimir invariants: $\\int f(\\omega)$ for any $f$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Would give a thermodynamic-type prediction of the large-scale circulation in ideal 2D flows.",
+  "references": [
+    {
+      "citation": "L. Onsager, Statistical hydrodynamics, Nuovo Cimento 6 (Suppl. 2) (1949) 279–287",
+      "doi": "10.1007/BF02780991",
+      "role": "original"
+    },
+    {
+      "citation": "F. Bouchet, A. Venaille, Statistical mechanics of two-dimensional and geophysical flows, Phys. Rep. (2012)",
+      "arxiv": "1110.6245",
+      "role": "review",
+      "arxiv_title": "Statistical mechanics of two-dimensional and geophysical flows"
+    },
+    {
+      "citation": "T. D. Drivas, T. M. Elgindi, Singularity formation in the incompressible Euler equation in finite and infinite time, EMS Surv. Math. Sci. (2023)",
+      "arxiv": "2203.17221",
+      "role": "background",
+      "arxiv_title": "Singularity formation in the incompressible Euler equation in finite and infinite time"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Theory successful in some numerical and geophysical cases, fails in others; no general criterion. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "statistical mechanics",
+    "large-deviation theory",
+    "DNS"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-018",
+    "OU-FLU-082",
+    "OU-FLU-084"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: statistical mechanics of continuous fields with infinitely many invariants.",
+  "points": {
+    "value": 400,
+    "rationale": "Specific test of a statistical-mechanics theory of 2D flows."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

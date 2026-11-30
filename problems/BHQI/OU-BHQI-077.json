@@ -1,0 +1,99 @@
+{
+  "id": "OU-BHQI-077",
+  "title": "Entropy of dynamical black holes and the second law in higher-curvature gravity beyond linear order",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "In general relativity the horizon area obeys a second law. For higher-curvature theories Wald's entropy satisfies the first law for stationary black holes, and Wall constructed a corrected entropy functional (with extrinsic-curvature terms, related to the Dong entropy) that obeys a second law at linear order in perturbations; Hollands, Kovács and Reall extended this to non-linear order within effective field theory, and Hollands, Wald and Zhang proposed an entropy for dynamical black holes satisfying a first law. Determine whether a dynamical black-hole entropy exists that obeys a classical second law non-perturbatively in the amplitude of perturbations for general higher-curvature theories (within the regime of validity of effective field theory), and relate it to the generalized entropy of the quantum theory.",
+    "formal": "For a diffeomorphism-invariant Lagrangian $L=R+\\sum_n\\ell^{2n}L^{(n)}(R_{abcd},\\nabla)$ treated as an EFT, construct a functional $S_{\\rm dyn}[\\sigma]$ of horizon cuts $\\sigma$ such that (i) $S_{\\rm dyn}=S_{\\rm Wald}$ on bifurcation surfaces of stationary black holes, (ii) $\\frac{d}{dv}S_{\\rm dyn}[\\sigma_v]\\ge0$ for solutions obeying the null energy condition for matter, to all orders in perturbation amplitude at fixed order in $\\ell$, and (iii) it satisfies a dynamical first law."
+  },
+  "definitions": [
+    "Wald entropy; Iyer–Wald ambiguities; Dong/Wall entropy functional; effective field theory regime."
+  ],
+  "assumptions": [
+    "Effective field theory with higher-derivative corrections small; null energy condition for matter."
+  ],
+  "physical_interpretation": "Clarifies whether black-hole thermodynamics, and in particular the second law, is a robust property of gravitational effective field theories.",
+  "references": [
+    {
+      "citation": "A. C. Wall, A Second Law for Higher Curvature Gravity, Int. J. Mod. Phys. D 24 (2015) 1544014",
+      "arxiv": "1504.08040",
+      "role": "original",
+      "arxiv_title": "A Second Law for Higher Curvature Gravity"
+    },
+    {
+      "citation": "S. Hollands, A. D. Kovács, H. S. Reall, The second law of black hole mechanics in effective field theory, JHEP 08 (2022) 155",
+      "arxiv": "2205.15341",
+      "role": "partial-result",
+      "arxiv_title": "The second law of black hole mechanics in effective field theory"
+    },
+    {
+      "citation": "S. Hollands, R. M. Wald, V. G. Zhang, The Entropy of Dynamical Black Holes",
+      "arxiv": "2402.00818",
+      "role": "partial-result",
+      "arxiv_title": "The Entropy of Dynamical Black Holes"
+    },
+    {
+      "citation": "R. M. Wald, Black hole entropy is the Noether charge, Phys. Rev. D 48 (1993) R3427",
+      "arxiv": "gr-qc/9307038",
+      "role": "background",
+      "arxiv_title": "Black Hole Entropy is Noether Charge"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Linear-order and EFT-order results exist; a non-perturbative (in amplitude) second law for general higher-curvature theories is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Second law at linear order (Wall).",
+    "Non-linear second law order by order in EFT (Hollands–Kovács–Reall).",
+    "Dynamical first law with a modified entropy (Hollands–Wald–Zhang)."
+  ],
+  "known_limitations": [
+    "Outside the EFT regime higher-curvature theories can violate causality, so the question must be posed within EFT."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous derivation with explicit assumptions; expert review."
+  },
+  "tools": [
+    "covariant phase space",
+    "effective field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-016",
+    "OU-BHQI-070"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Bears on whether black-hole thermodynamics constrains ultraviolet completions of gravity; indirect.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed theorem target with substantial partial results."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

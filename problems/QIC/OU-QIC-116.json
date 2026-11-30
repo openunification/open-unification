@@ -1,0 +1,76 @@
+{
+  "id": "OU-QIC-116",
+  "title": "Benchmark: SIC-POVMs in dimensions 2 and 3 (tetrahedron and Hesse configuration)",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Construct the SIC-POVMs in dimension 2 (the vertices of a regular tetrahedron on the Bloch sphere) and in dimension 3 (including the one-parameter family of Weyl–Heisenberg SICs and the Hesse configuration), and verify the equal-overlap conditions symbolically and that the resulting POVM elements sum to the identity.",
+    "formal": "Verify $|\\langle\\psi_j,\\psi_k\\rangle|^2=1/(d+1)$ for $j\\ne k$ and $\\sum_j\\frac1d|\\psi_j\\rangle\\langle\\psi_j|=I$ for $d=2,3$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The smallest examples of SIC measurements.",
+  "references": [
+    {
+      "citation": "J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, Symmetric informationally complete quantum measurements, J. Math. Phys. 45 (2004) 2171",
+      "arxiv": "quant-ph/0310075",
+      "arxiv_title": "Symmetric Informationally Complete Quantum Measurements",
+      "role": "original"
+    },
+    {
+      "citation": "C. A. Fuchs, M. C. Hoang, B. C. Stacey, The SIC question: history and state of play, Axioms 6 (2017) 21",
+      "arxiv": "1703.07901",
+      "arxiv_title": "The SIC Question: History and State of Play",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-112",
+    "OU-QIC-117"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: benchmark; no bearing on unification.",
+  "points": {
+    "value": 6,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

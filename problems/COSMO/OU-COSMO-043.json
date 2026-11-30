@@ -1,0 +1,92 @@
+{
+  "id": "OU-COSMO-043",
+  "title": "The eta problem: protecting slow roll from Planck-suppressed corrections",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "In supergravity and string compactifications, a generic Kähler potential gives the inflaton a mass of order the Hubble scale, so $\\eta=M_{\\rm Pl}^2V''/V=O(1)$ and slow roll fails. Determine which mechanisms (shift symmetries, no-scale structures, monodromy, fine-tuned cancellations) reliably keep $|\\eta|\\lesssim10^{-2}$ when all corrections in a controlled UV construction are included, and quantify the residual tuning.",
+    "formal": "In 4D $\\mathcal N=1$ supergravity with $V=e^{K/M_{\\rm Pl}^2}(K^{i\\bar j}D_iWD_{\\bar j}\\bar W-3|W|^2/M_{\\rm Pl}^2)$, a canonical $K\\supset\\phi\\bar\\phi$ gives $\\Delta\\eta=1$. Classify constructions in which all contributions with $\\Delta\\eta\\ge10^{-2}$, including those from moduli stabilization, are computed and cancelled or forbidden by symmetry."
+  },
+  "definitions": [
+    "$\\eta$: second slow-roll parameter."
+  ],
+  "assumptions": [
+    "$\\mathcal N=1$ supergravity effective theory."
+  ],
+  "physical_interpretation": "Explains why inflation model building is UV sensitive even for small-field models.",
+  "references": [
+    {
+      "citation": "E. J. Copeland, A. R. Liddle, D. H. Lyth, E. D. Stewart, D. Wands, False vacuum inflation with Einstein gravity, Phys. Rev. D 49 (1994) 6410",
+      "arxiv": "astro-ph/9401011",
+      "role": "original",
+      "arxiv_title": "False Vacuum Inflation with Einstein Gravity"
+    },
+    {
+      "citation": "D. Baumann, L. McAllister, Inflation and string theory (2015)",
+      "arxiv": "1404.2601",
+      "role": "review",
+      "arxiv_title": "Inflation and String Theory"
+    },
+    {
+      "citation": "S. Kachru et al., Towards inflation in string theory, JCAP 10 (2003) 013",
+      "arxiv": "hep-th/0308055",
+      "role": "partial-result",
+      "arxiv_title": "Towards Inflation in String Theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general. Shift symmetries solve it at tree level in specific models, but full control including moduli stabilization effects is model-dependent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Shift-symmetric Kähler potentials; no-scale models; detailed D3-brane computations."
+  ],
+  "known_limitations": [
+    "Requires full knowledge of compactification corrections."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Explicit supergravity/string computation with expert review."
+  },
+  "tools": [
+    "supergravity",
+    "string compactifications"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-031",
+    "OU-COSMO-044",
+    "OU-STR-006"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Tests whether candidate UV theories accommodate inflation. This is a consistency check, not a unification step.",
+  "points": {
+    "value": 600,
+    "rationale": "Classic subproblem of inflation model building."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

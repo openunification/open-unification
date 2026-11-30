@@ -1,0 +1,80 @@
+{
+  "id": "OU-GAUGE-085",
+  "title": "Benchmark: the Gross–Witten–Wadia third-order phase transition",
+  "category": "GAUGE",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark: verify that the large-N free energy of the unitary one-plaquette model Z = ∫ dU exp[(N/λ) tr(U + U†)] (equivalently two-dimensional U(N) lattice gauge theory with Wilson action) is F(λ) = −1/λ² for λ ≥ 2 and F(λ) = −2/λ − ½ log(λ/2) + 3/4 for λ ≤ 2, with F = −lim N⁻² log Z, and that F and its first two derivatives are continuous at λ = 2 while the third derivative jumps.",
+    "formal": "Check $F_<(2)=F_>(2)=-\\tfrac14$, $F'_<(2)=F'_>(2)=\\tfrac14$, $F''_<(2)=F''_>(2)=-\\tfrac38$, and $F'''_<(2)=\\tfrac58\\neq F'''_>(2)=\\tfrac34$; optionally reproduce $F$ numerically from the eigenvalue density at finite $N$ and extrapolate."
+  },
+  "definitions": [
+    "Third-order transition: discontinuity first appearing in the third derivative of the free energy."
+  ],
+  "assumptions": [
+    "'t Hooft limit with λ fixed."
+  ],
+  "physical_interpretation": "Shows that large-N gauge theories can have phase transitions absent at finite N, separating strong- and weak-coupling regimes; a model for large-N transitions in Wilson loops and in holography.",
+  "references": [
+    {
+      "citation": "D. J. Gross, E. Witten, Possible third-order phase transition in the large-N lattice gauge theory, Phys. Rev. D 21 (1980) 446",
+      "doi": "10.1103/PhysRevD.21.446",
+      "role": "original"
+    },
+    {
+      "citation": "S. R. Wadia, A study of U(N) lattice gauge theory in 2-dimensions (1979 preprint, posted 2012)",
+      "arxiv": "1212.2906",
+      "role": "original",
+      "arxiv_title": "A Study of U(N) Lattice Gauge Theory in 2-dimensions"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a benchmark, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Reproducible symbolic or numerical derivation matching the stated established values within stated tolerances."
+  },
+  "tools": [
+    "SymPy",
+    "matrix-model numerics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-053",
+    "OU-GAUGE-081",
+    "OU-GAUGE-079"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Benchmark of exact large-N results; no direct bearing on unification.",
+  "points": {
+    "value": 10,
+    "rationale": "Symbolic benchmark with optional numerics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

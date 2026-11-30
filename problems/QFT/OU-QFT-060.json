@@ -1,0 +1,92 @@
+{
+  "id": "OU-QFT-060",
+  "title": "Resummed six-loop ε-expansion of O(n) critical exponents versus the conformal bootstrap",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Kompaniets and Panzer computed the renormalization-group functions of O(n)-symmetric φ⁴ theory in minimal subtraction to six loops and gave resummed critical exponents in d = 3. Reproduce the resummation (Borel transform with conformal mapping or equivalent) for n = 1, 2, 3, with an explicit and justified error estimate, and compare quantitatively with the bootstrap values for n = 1 (Ising) and n = 2, 3.",
+    "formal": "Given the six-loop $\\epsilon$-expansions of $\\eta(\\epsilon)$, $1/\\nu(\\epsilon)$ and $\\omega(\\epsilon)$ for $n=1,2,3$, apply a documented resummation using the known large-order behaviour (Lipatov asymptotics) and report $\\nu,\\eta,\\omega$ at $\\epsilon=1$ with uncertainties; compare with $\\nu_{\\mathrm{Ising}}=0.62997(1)$, $\\eta_{\\mathrm{Ising}}=0.03630(1)$ (bootstrap)."
+  },
+  "definitions": [
+    "ε-expansion: perturbative expansion of critical exponents in ε = 4 − d around the Gaussian fixed point."
+  ],
+  "assumptions": [
+    "Published series coefficients; resummation assumptions (Borel summability, large-order parameters) stated explicitly."
+  ],
+  "physical_interpretation": "Assesses the reliability of the perturbative RG, historically the main tool for critical exponents, against non-perturbative bootstrap determinations.",
+  "references": [
+    {
+      "citation": "M. V. Kompaniets and E. Panzer, Minimally subtracted six-loop renormalization of O(n)-symmetric φ⁴ theory and critical exponents, Phys. Rev. D 96 (2017) 036016",
+      "arxiv": "1705.06483",
+      "role": "original",
+      "arxiv_title": "Minimally subtracted six loop renormalization of $O(n)$-symmetric $φ^4$ theory and critical exponents"
+    },
+    {
+      "citation": "K. G. Wilson and M. E. Fisher, Critical exponents in 3.99 dimensions, Phys. Rev. Lett. 28 (1972) 240",
+      "doi": "10.1103/PhysRevLett.28.240",
+      "role": "background"
+    },
+    {
+      "citation": "F. Kos, D. Poland, D. Simmons-Duffin and A. Vichi, Precision islands in the Ising and O(N) models, JHEP 08 (2016) 036",
+      "arxiv": "1603.04436",
+      "role": "status",
+      "arxiv_title": "Precision Islands in the Ising and $O(N)$ Models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established published results; objective is an independent, reproducible resummation with honest error analysis."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Lower-order (five-loop) resummations give agreement with bootstrap at the 10⁻³ level."
+  ],
+  "known_limitations": [
+    "Error estimates from resummation are not rigorous; different methods give different nominal uncertainties."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "Borel resummation",
+    "conformal mapping",
+    "Padé approximants"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-028",
+    "OU-QFT-029",
+    "OU-QFT-097",
+    "OU-QFT-030"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: calibrates perturbative QFT methods that are also used for running couplings in unification studies.",
+  "points": {
+    "value": 80,
+    "rationale": "Lower D range: well-defined computation on published data."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "OU-PLAS-030",
+  "title": "Sharp regularity threshold for nonlinear Landau damping on the torus",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the minimal regularity of perturbations of a Penrose-stable homogeneous equilibrium for which nonlinear Landau damping holds for the Vlasov–Poisson system on $\\mathbb T^d\\times\\mathbb R^d$. Damping is known in Gevrey classes $\\mathcal G^{s}$ with $s<3$ (index convention of Bedrossian–Masmoudi–Mouhot), while plasma echoes obstruct it in finite Sobolev regularity on long time scales.",
+    "formal": "Let $f=f^0(v)+h$ solve Vlasov–Poisson on $\\mathbb T^d\\times\\mathbb R^d$ with $f^0$ Penrose stable. Find the critical Gevrey index $s_*$ such that $\\|h_0\\|_{\\mathcal G^{s}}\\ll1$ with $s<s_*$ implies weak convergence of $f$ and exponential-type decay of the electric field, while for $s>s_*$ (or in $H^\\sigma$) there exist small data without damping. Is $s_*=3$?"
+  },
+  "definitions": [
+    "Gevrey class $\\mathcal G^{s}$: $|\\hat g(k,\\eta)|\\lesssim e^{-c|k,\\eta|^{1/s}}$.",
+    "Penrose stability: no growing solutions of the linearized problem."
+  ],
+  "assumptions": [
+    "Periodic in space; Coulomb or smoother interaction."
+  ],
+  "physical_interpretation": "Determines whether collisionless damping of plasma waves is robust or relies on unrealistically smooth data; links to echo experiments.",
+  "references": [
+    {
+      "citation": "C. Mouhot, C. Villani, On Landau damping, Acta Math. 207, 29 (2011)",
+      "arxiv": "0904.2760",
+      "role": "original",
+      "arxiv_title": "On Landau damping"
+    },
+    {
+      "citation": "J. Bedrossian, N. Masmoudi, C. Mouhot, Landau damping: paraproducts and Gevrey regularity, Ann. PDE 2, 4 (2016)",
+      "arxiv": "1311.2870",
+      "role": "partial-result",
+      "arxiv_title": "Landau damping: paraproducts and Gevrey regularity"
+    },
+    {
+      "citation": "J. Bedrossian, Nonlinear echoes and Landau damping with insufficient regularity, Tunisian J. Math. 3, 121 (2021)",
+      "arxiv": "1605.06841",
+      "role": "partial-result",
+      "arxiv_title": "Nonlinear echoes and Landau damping with insufficient regularity"
+    },
+    {
+      "citation": "E. Grenier, T. T. Nguyen, I. Rodnianski, Landau damping for analytic and Gevrey data, Math. Res. Lett. 28, 1679 (2021)",
+      "arxiv": "2004.05979",
+      "role": "partial-result",
+      "arxiv_title": "Landau damping for analytic and Gevrey data"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: damping proven for Gevrey index below 3; Bedrossian constructed Sobolev data for which echoes prevent damping for long times. Whether index 3 is sharp is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mouhot–Villani: analytic and Gevrey data.",
+    "Bedrossian–Masmoudi–Mouhot: simplified proof, Gevrey-$(1/3)^{-}$.",
+    "Echo chain counterexamples in Sobolev regularity (Bedrossian)."
+  ],
+  "known_limitations": [
+    "Results on the torus; physically relevant unconfined settings behave differently."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "harmonic analysis",
+    "paraproduct decompositions"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-035",
+    "OU-PLAS-032",
+    "OU-PLAS-031",
+    "OU-PLAS-042"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: rigorous irreversibility in reversible Hamiltonian kinetic equations; conceptually related to relaxation in other mean-field systems.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise mathematical subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

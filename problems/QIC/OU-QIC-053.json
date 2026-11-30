@@ -1,0 +1,104 @@
+{
+  "id": "OU-QIC-053",
+  "title": "Minimal space-time overhead of fault-tolerant quantum computation",
+  "category": "QIC",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the asymptotically optimal overhead of fault-tolerant quantum computation: how few physical qubits per logical qubit and how small a time slowdown are needed to simulate an ideal circuit with n qubits and depth T to total error epsilon under constant local stochastic noise below threshold, and whether constant space overhead can be achieved simultaneously with polylogarithmic (or constant) time overhead and with geometric locality constraints.",
+    "formal": "Characterize the achievable pairs $(\\text{space overhead }s(n,T),\\ \\text{time overhead }t(n,T))$ for fault-tolerant simulation of size-$nT$ circuits under i.i.d. or local stochastic noise of rate $p<p^*$; e.g. is $s=O(1)$, $t=O(\\mathrm{polylog}(nT))$ achievable, and what lower bounds hold?"
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Overhead determines whether large-scale quantum computation is physically realistic; it is also a quantitative statement about how much redundancy is needed to sustain quantum coherence against thermal-like noise.",
+  "references": [
+    {
+      "citation": "D. Gottesman, Fault-tolerant quantum computation with constant overhead, Quantum Inf. Comput. 14 (2014) 1338",
+      "arxiv": "1310.2984",
+      "arxiv_title": "Fault-Tolerant Quantum Computation with Constant Overhead",
+      "role": "original"
+    },
+    {
+      "citation": "O. Fawzi, A. Grospellier, A. Leverrier, Constant overhead quantum fault-tolerance with quantum expander codes, FOCS 2018",
+      "arxiv": "1808.03821",
+      "arxiv_title": "Constant overhead quantum fault-tolerance with quantum expander codes",
+      "role": "partial-result"
+    },
+    {
+      "citation": "D. Aharonov, M. Ben-Or, Fault-tolerant quantum computation with constant error, STOC 1997",
+      "arxiv": "quant-ph/9611025",
+      "arxiv_title": "Fault Tolerant Quantum Computation with Constant Error",
+      "role": "background"
+    },
+    {
+      "citation": "E. Knill, R. Laflamme, W. H. Zurek, Threshold accuracy for quantum computation",
+      "arxiv": "quant-ph/9610011",
+      "arxiv_title": "Threshold Accuracy for Quantum Computation",
+      "role": "background"
+    },
+    {
+      "citation": "A. Yu. Kitaev, Fault-tolerant quantum computation by anyons, Ann. Phys. 303 (2003) 2",
+      "arxiv": "quant-ph/9707021",
+      "arxiv_title": "Fault-tolerant quantum computation by anyons",
+      "role": "background"
+    },
+    {
+      "citation": "S. Bravyi, A. W. Cross, J. M. Gambetta, D. Maslov, P. Rall, T. J. Yoder, High-threshold and low-overhead fault-tolerant quantum memory, Nature 627 (2024) 778",
+      "arxiv": "2308.07915",
+      "arxiv_title": "High-threshold and low-overhead fault-tolerant quantum memory",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Gottesman (2013) showed constant space overhead is possible using qLDPC codes with polynomial time overhead in some steps; Fawzi–Grospellier–Leverrier gave constant space overhead with quantum expander codes; subsequent work reduces time overhead. Tight lower bounds, especially with 2D locality constraints, are open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Geometric locality in 2D forces codes to obey Bravyi–Poulin–Terhal bounds, conflicting with constant overhead."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or disproof with structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "quantum codes",
+    "fault-tolerance proofs"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-051",
+    "OU-QIC-063",
+    "OU-QIC-054",
+    "OU-QIC-055"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: concerns scalability of quantum information processing in the physical world; no direct bearing on unification.",
+  "points": {
+    "value": 2500,
+    "rationale": "Major open problem of fault tolerance."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

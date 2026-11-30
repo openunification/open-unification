@@ -1,0 +1,84 @@
+{
+  "id": "OU-STR-095",
+  "title": "Derivation of the exact interpolating function h(λ) of ABJM theory",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "In the integrability description of planar ABJM theory, all observables depend on the coupling through a non-trivial function $h(\\lambda)$ which is not fixed by integrability. Gromov and Sizov conjectured an exact formula for $h(\\lambda)$ by comparing localization and integrability. Derive this formula from first principles, and extend to ABJ theory.",
+    "formal": "Prove $\\lambda=\\frac{\\sinh(2\\pi h)}{2\\pi}\\,{}_3F_2\\left(\\tfrac12,\\tfrac12,\\tfrac12;1,\\tfrac32;-\\sinh^2(2\\pi h)\\right)$ for the planar ABJM coupling $\\lambda=N/k$."
+  },
+  "definitions": [
+    "Interpolating function $h(\\lambda)$; magnon dispersion $E=\\frac12\\sqrt{1+16h^2\\sin^2\\frac p2}$."
+  ],
+  "assumptions": [
+    "Planar ABJM; integrability assumed."
+  ],
+  "physical_interpretation": "Completes the exact solution of a second holographic integrable theory, connecting localization and integrability.",
+  "references": [
+    {
+      "citation": "N. Gromov, G. Sizov, Exact slope and interpolating functions in ABJM theory, Phys. Rev. Lett. 113 (2014) 121601",
+      "arxiv": "1403.1894",
+      "role": "original",
+      "arxiv_title": "Exact Slope and Interpolating Functions in ABJM Theory"
+    },
+    {
+      "citation": "A. Cavaglià, N. Gromov, F. Levkovich-Maslyuk, On the exact interpolating function in ABJ theory, JHEP 12 (2016) 086",
+      "arxiv": "1605.04888",
+      "role": "partial-result",
+      "arxiv_title": "On the Exact Interpolating Function in ABJ Theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Conjecture supported by weak- and strong-coupling checks; no derivation (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Checks at weak and strong coupling; ABJ generalization."
+  ],
+  "known_limitations": [
+    "Requires matching two different exact methods."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation reviewed by experts."
+  },
+  "tools": [
+    "integrability",
+    "localization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-057",
+    "OU-STR-090"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise conjecture awaiting derivation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

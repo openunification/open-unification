@@ -1,0 +1,83 @@
+{
+  "id": "OU-PLAS-065",
+  "title": "Physics of the pedestal width: kinetic ballooning constraint and its validity",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Derive from first principles the observed pedestal width scaling $\\Delta_{\\rm ped}\\approx0.076\\sqrt{\\beta_{p,\\rm ped}}$ (in normalized poloidal flux) used in the EPED model, and determine whether kinetic-ballooning-mode turbulence, microtearing or other mechanisms set it.",
+    "formal": "Show that local stiff transport near kinetic-ballooning-mode marginal stability implies $\\Delta_\\psi=c\\,\\beta_{p,\\rm ped}^{1/2}$ and compute $c$ from gyrokinetics; identify regimes where this constraint fails."
+  },
+  "definitions": [
+    "$\\beta_{p,\\rm ped}$: poloidal beta at the pedestal top."
+  ],
+  "assumptions": [
+    "Type-I ELMy H-mode."
+  ],
+  "physical_interpretation": "Pedestal height controls global confinement through profile stiffness.",
+  "references": [
+    {
+      "citation": "P. B. Snyder et al., Development and validation of a predictive model for the pedestal height, Phys. Plasmas 16, 056118 (2009)",
+      "doi": "10.1063/1.3122146",
+      "role": "original"
+    },
+    {
+      "citation": "A. W. Leonard, Edge-localized-modes in tokamaks, Phys. Plasmas 21, 090501 (2014)",
+      "doi": "10.1063/1.4894742",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The scaling is empirically robust across devices; gyrokinetic analyses support KBM-limited gradients in some cases but not uniformly. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "EPED predictions validated within ~20%."
+  ],
+  "known_limitations": [
+    "Gyrokinetics in steep-gradient pedestal is challenging (see edge gyrokinetics record)."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "gyrokinetics",
+    "ideal MHD"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-063",
+    "OU-PLAS-053"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: fusion physics; no bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

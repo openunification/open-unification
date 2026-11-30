@@ -1,0 +1,89 @@
+{
+  "id": "OU-GEO-058",
+  "title": "The GPPV invariants Ẑ of 3-manifolds: definition for all closed 3-manifolds and recovery of WRT invariants",
+  "category": "GEO",
+  "classification": "B",
+  "statement": {
+    "informal": "Gukov, Pei, Putrov and Vafa proposed q-series invariants Ẑ_b(M; q) with integer coefficients of closed oriented 3-manifolds M, arising from the 3d N=2 theory T[M] and BPS states of M5-branes, whose radial limits q → e^{2πi/k} recover the Witten–Reshetikhin–Turaev invariants. They have been defined rigorously for plumbed (e.g. negative-definite) 3-manifolds. Define Ẑ for all closed 3-manifolds, prove it is a topological invariant, and prove the radial-limit relation with WRT invariants in general.",
+    "formal": "Construct, for each closed oriented 3-manifold $M$ and $b\\in\\mathrm{Spin}^c(M)$, a series $\\hat Z_b(M;q)\\in 2^{-c}q^{\\Delta_b}\\mathbb{Z}[[q]]$ convergent in $|q|<1$, invariant under homeomorphism, such that $\\lim_{q\\to e^{2\\pi i/k}}$ of a fixed linear combination of $\\hat Z_b$ (with $S$-matrix weights) equals the $SU(2)$ WRT invariant $\\tau_k(M)$ up to normalization."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Ẑ counts BPS states of the 3d N=2 theory T[M] on D^2 ×_q S^1; it would give a non-perturbative, integer-valued completion of Chern–Simons theory.",
+  "references": [
+    {
+      "citation": "S. Gukov, D. Pei, P. Putrov and C. Vafa, BPS spectra and 3-manifold invariants, J. Knot Theory Ramif. 29, 2040003 (2020)",
+      "arxiv": "1701.06567",
+      "role": "original",
+      "arxiv_title": "BPS spectra and 3-manifold invariants"
+    },
+    {
+      "citation": "S. Gukov, P. Putrov and C. Vafa, Fivebranes and 3-manifold homology, JHEP 07, 071 (2017)",
+      "arxiv": "1602.05302",
+      "role": "original",
+      "arxiv_title": "Fivebranes and 3-manifold homology"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Defined for plumbed 3-manifolds (with invariance under Neumann moves proven in the negative-definite case) and related to WRT via quantum modular forms in examples; general definition open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Negative-definite plumbings: invariance and WRT limits (Gukov–Manolescu and others).",
+    "Knot-complement version F_K and surgery formulas conjectured and verified in examples."
+  ],
+  "known_limitations": [
+    "A general definition likely needs a categorified or resurgent framework."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem subject to structured expert review."
+  },
+  "tools": [
+    "plumbing calculus",
+    "quantum modular forms",
+    "resurgence"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-014",
+    "OU-GEO-059",
+    "OU-GEO-060"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "A proposed non-perturbative completion of Chern–Simons theory from M-theory; indirect.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise and active physics-derived program."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

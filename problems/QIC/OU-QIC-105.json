@@ -1,0 +1,77 @@
+{
+  "id": "OU-QIC-105",
+  "title": "Benchmark: three-qubit SLOCC classes (GHZ versus W) and the three-tangle",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Dür–Vidal–Cirac classification of three-qubit pure states under stochastic LOCC into six classes, with GHZ and W the two genuinely tripartite classes, by computing local ranks and the three-tangle for sampled states and verifying the invariance properties.",
+    "formal": "Verify that the three-tangle $\\tau_3(\\psi)=4|d_1-2d_2+4d_3|$ is nonzero on the GHZ class and zero on the W class, and that SLOCC orbits are separated by $(\\mathrm{rank}\\rho_A,\\mathrm{rank}\\rho_B,\\mathrm{rank}\\rho_C,\\tau_3\\ne0)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Shows that multipartite entanglement comes in inequivalent kinds even for three qubits.",
+  "references": [
+    {
+      "citation": "W. Dür, G. Vidal, J. I. Cirac, Three qubits can be entangled in two inequivalent ways, Phys. Rev. A 62 (2000) 062314",
+      "arxiv": "quant-ph/0005115",
+      "arxiv_title": "Three qubits can be entangled in two inequivalent ways",
+      "role": "original"
+    },
+    {
+      "citation": "V. Coffman, J. Kundu, W. K. Wootters, Distributed entanglement, Phys. Rev. A 61 (2000) 052306",
+      "arxiv": "quant-ph/9907047",
+      "arxiv_title": "Distributed Entanglement",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2000)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "SymPy",
+    "NumPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-104",
+    "OU-QIC-106"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: entanglement theory concerns the structure of quantum correlations; it informs, but does not directly address, questions about spacetime and unification.",
+  "points": {
+    "value": 8,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

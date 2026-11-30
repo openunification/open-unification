@@ -1,0 +1,106 @@
+{
+  "id": "OU-ASTRO-110",
+  "title": "The solar dynamo: origin of the 11-year magnetic cycle",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Construct a predictive, first-principles theory of the solar dynamo that explains the 11-year (22-year magnetic) cycle, equatorward migration of sunspot belts (butterfly diagram), Hale's polarity laws, Joy's law tilts, polar-field reversals and cycle-to-cycle variability, specifying where toroidal field is generated (tachocline or bulk convection zone) and the roles of the Babcock–Leighton mechanism and turbulent $\\alpha$-effect.",
+    "formal": "Find a dynamo model — mean-field $\\partial_t\\bar{\\mathbf{B}} = \\nabla\\times(\\bar{\\mathbf{u}}\\times\\bar{\\mathbf{B}} + \\boldsymbol{\\mathcal{E}} - \\eta\\nabla\\times\\bar{\\mathbf{B}})$ with closure $\\boldsymbol{\\mathcal{E}}=\\alpha\\bar{\\mathbf{B}}-\\beta\\nabla\\times\\bar{\\mathbf{B}}$ derived from, or validated against, 3D MHD convection — that, with the helioseismically measured differential rotation $\\Omega(r,\\theta)$, reproduces the period ($\\approx11$ yr), the migration pattern and parity, with parameters not tuned per cycle."
+  },
+  "definitions": [
+    "$\\alpha\\Omega$ dynamo; Babcock–Leighton mechanism (poloidal field from decay of tilted active regions)."
+  ],
+  "assumptions": [
+    "Mean-field electrodynamics; anelastic MHD."
+  ],
+  "physical_interpretation": "The solar dynamo is the best-observed astrophysical dynamo and a test case for magnetic-field generation throughout the universe.",
+  "references": [
+    {
+      "citation": "H. W. Babcock, The topology of the Sun's magnetic field and the 22-year cycle, Astrophys. J. 133 (1961) 572",
+      "doi": "10.1086/147060",
+      "role": "original"
+    },
+    {
+      "citation": "E. N. Parker, Hydromagnetic dynamo models, Astrophys. J. 122 (1955) 293",
+      "doi": "10.1086/146087",
+      "role": "original"
+    },
+    {
+      "citation": "A. Brandenburg and K. Subramanian, Astrophysical magnetic fields and nonlinear dynamo theory, Phys. Rep. 417 (2005) 1",
+      "arxiv": "astro-ph/0405052",
+      "role": "review",
+      "arxiv_title": "Astrophysical magnetic fields and nonlinear dynamo theory"
+    },
+    {
+      "citation": "D. H. Hathaway, The solar cycle, Living Rev. Sol. Phys. 12 (2015) 4",
+      "arxiv": "1502.07020",
+      "role": "review",
+      "arxiv_title": "The Solar Cycle"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Babcock–Leighton flux-transport models reproduce many features with tuned parameters; global 3D simulations produce cycles but not yet solar-like ones robustly. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Polar field at minimum is the best predictor of the next cycle, supporting Babcock–Leighton dynamos.",
+    "Global MHD simulations produce cyclic large-scale fields."
+  ],
+  "known_limitations": [
+    "Simulations operate at unrealistic parameters (Reynolds numbers, Prandtl numbers).",
+    "Meridional flow profile at depth uncertain."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "mean-field theory",
+    "global MHD simulations",
+    "helioseismology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-107",
+    "OU-ASTRO-111",
+    "OU-ASTRO-112",
+    "OU-ASTRO-113",
+    "OU-ASTRO-115",
+    "OU-ASTRO-117",
+    "OU-PLAS-098",
+    "OU-ASTRO-118"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: solar physics is plasma astrophysics with no direct bearing on unification; the Sun is, however, a calibrated laboratory for neutrino physics and stellar-structure inputs.",
+  "points": {
+    "value": 3500,
+    "rationale": "Classic major open problem of solar physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

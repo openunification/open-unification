@@ -1,0 +1,108 @@
+{
+  "id": "OU-DYN-043",
+  "title": "Boltzmann–Sinai ergodic hypothesis for hard-ball systems",
+  "category": "DYN",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that the system of N ≥ 2 hard balls of arbitrary positive masses and radius r moving on the flat torus T^d (d ≥ 2), with elastic collisions, is ergodic (indeed Bernoulli) on every connected component of the energy–momentum level set, for all admissible radii — not only for typical masses or radii.",
+    "formal": "For $N\\ge2$, $d\\ge2$, masses $m_i>0$ and radius $r$ such that the configuration space $Q=\\{q\\in\\mathbb{T}^{dN}: |q_i-q_j|\\ge2r\\}$ is connected, the billiard flow on $\\{\\sum m_i|v_i|^2=1,\\ \\sum m_iv_i=0\\}\\times Q$ (after factoring the centre-of-mass translation) is ergodic with respect to Liouville measure."
+  },
+  "definitions": [
+    "Semi-dispersing billiard; Chernov–Sinai ansatz (almost every singular orbit is sufficient/hyperbolic); K and Bernoulli properties."
+  ],
+  "assumptions": [
+    "Hard balls on a torus; elastic collisions; the reduced phase space is connected."
+  ],
+  "physical_interpretation": "The rigorous form of Boltzmann's ergodic hypothesis for the simplest mechanical gas: justifies replacing time averages by microcanonical averages.",
+  "references": [
+    {
+      "citation": "N. Simányi, D. Szász, Hard ball systems are completely hyperbolic, Ann. of Math. 149 (1999) 35–96",
+      "arxiv": "math/9704229",
+      "role": "partial-result",
+      "arxiv_title": "Hard ball systems are completely hyperbolic"
+    },
+    {
+      "citation": "N. Simányi, Conditional proof of the Boltzmann–Sinai ergodic hypothesis, Invent. Math. 177 (2009) 381–413",
+      "arxiv": "math/0605358",
+      "role": "partial-result",
+      "arxiv_title": "Conditional Proof of the Boltzmann-Sinai Ergodic Hypothesis"
+    },
+    {
+      "citation": "N. Simányi, Unconditional proof of the Boltzmann–Sinai ergodic hypothesis (preprint)",
+      "arxiv": "0803.3112",
+      "role": "status",
+      "arxiv_title": "Unconditional Proof of the Boltzmann-Sinai Ergodic Hypothesis"
+    },
+    {
+      "citation": "N. Simányi, Further developments of Sinai's ideas: the Boltzmann–Sinai hypothesis (survey, 2015)",
+      "arxiv": "1512.08272",
+      "role": "review",
+      "arxiv_title": "Further Developments of Sinai's Ideas: The Boltzmann-Sinai Hypothesis"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Proved for N = 2 (Sinai 1970; Sinai–Chernov), N = 3 and N = 4 in various settings, complete hyperbolicity in general (Simányi–Szász 1999), ergodicity for almost every choice of masses and radii (Simányi 2003–2004), and ergodicity conditional on the Chernov–Sinai ansatz (Simányi 2009). Simányi has posted an unconditional proof; its status in the community should be checked. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Sinai 1970: two discs on T^2.",
+    "Simányi–Szász: complete hyperbolicity for typical masses.",
+    "Simányi: ergodicity for generic (m, r) and conditional proof for all."
+  ],
+  "known_limitations": [
+    "Exceptional masses/radii and singular orbit structure are the core difficulty.",
+    "Hard balls in a container with walls (rather than a torus) are not covered by these results."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or decisive disproof) subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hyperbolic billiards",
+    "local ergodic theorem",
+    "algebraic geometry of singularities"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-044",
+    "OU-DYN-049",
+    "OU-DYN-040",
+    "OU-DYN-051"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: foundation of equilibrium statistical mechanics from Newtonian dynamics; statistical ensembles themselves belong to STAT.",
+  "points": {
+    "value": 7000,
+    "rationale": "Century-old foundational problem; very high field value."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

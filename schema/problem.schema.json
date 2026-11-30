@@ -6,9 +6,9 @@
   "additionalProperties": false,
   "required": ["id", "title", "category", "classification", "statement", "definitions", "assumptions", "physical_interpretation", "references", "status", "literature_verified", "partial_results", "known_limitations", "difficulty", "verification", "tools", "prerequisites", "related", "branches", "unification_relevance", "points", "formalization", "review_status", "history"],
   "properties": {
-    "id": { "type": "string", "pattern": "^OU-(QG|GR|QFT|GAUGE|BHQI|GEO|COSMO|STR|QF|XT)-[0-9]{3}$", "description": "Permanent identifier. Never reused or renumbered." },
+    "id": { "type": "string", "pattern": "^OU-(QG|GR|QFT|GAUGE|BHQI|GEO|COSMO|STR|QF|XT|CMT|STAT|FLU|PHEN|NUC|ASTRO|PLAS|QIC|AMO|DYN|MP)-[0-9]{3}$", "description": "Permanent identifier. Never reused or renumbered." },
     "title": { "type": "string", "minLength": 8, "maxLength": 160 },
-    "category": { "enum": ["QG", "GR", "QFT", "GAUGE", "BHQI", "GEO", "COSMO", "STR", "QF", "XT"] },
+    "category": { "enum": ["QG", "GR", "QFT", "GAUGE", "BHQI", "GEO", "COSMO", "STR", "QF", "XT", "CMT", "STAT", "FLU", "PHEN", "NUC", "ASTRO", "PLAS", "QIC", "AMO", "DYN", "MP"] },
     "classification": { "enum": ["A", "B", "C", "D", "E", "F"] },
     "statement": {
       "type": "object", "additionalProperties": false, "required": ["informal", "formal"],

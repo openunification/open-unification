@@ -1,0 +1,86 @@
+{
+  "id": "OU-FLU-110",
+  "title": "Speculative: undecidability of long-time questions for Euler and Navier–Stokes flows",
+  "category": "FLU",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative question, not an established conjecture: Cardona, Miranda, Peralta-Salas and Presas constructed Turing-complete stationary Euler flows on Riemannian 3-manifolds, and Tao proposed using fluid \"computers\" to engineer blow-up. Could questions such as blow-up or the long-time behaviour of Navier–Stokes in $\\mathbb{R}^3$ be undecidable, or could a fluid-computation construction produce Navier–Stokes blow-up?",
+    "formal": null
+  },
+  "definitions": [
+    "Turing-complete flow: a flow whose trajectories simulate an arbitrary Turing machine."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Would indicate intrinsic limits on predicting fluid behaviour.",
+  "references": [
+    {
+      "citation": "R. Cardona, E. Miranda, D. Peralta-Salas, F. Presas, Constructing Turing complete Euler flows in dimension 3, Proc. Natl. Acad. Sci. USA (2021)",
+      "arxiv": "2012.12828",
+      "role": "background",
+      "arxiv_title": "Constructing Turing complete Euler flows in dimension $3$"
+    },
+    {
+      "citation": "T. Tao, Finite time blowup for an averaged three-dimensional Navier–Stokes equation, J. Amer. Math. Soc. (2016)",
+      "arxiv": "1402.0290",
+      "role": "background",
+      "arxiv_title": "Finite time blowup for an averaged three-dimensional Navier-Stokes equation"
+    },
+    {
+      "citation": "T. Tao, Finite time blowup for Lagrangian modifications of the three-dimensional Euler equation, Ann. PDE (2016)",
+      "arxiv": "1606.08481",
+      "role": "background",
+      "arxiv_title": "Finite time blowup for Lagrangian modifications of the three-dimensional Euler equation"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative. Turing completeness is proved for stationary Euler on suitable manifolds; no result for NS in Euclidean space."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No precise formulation (formal field null)."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Written argument subject to expert review."
+  },
+  "tools": [
+    "contact topology",
+    "computability theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-001",
+    "OU-FLU-012"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 0,
+    "rationale": "Speculative research direction; F-class."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

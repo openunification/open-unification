@@ -1,0 +1,87 @@
+{
+  "id": "OU-ASTRO-124",
+  "title": "The cooling-flow problem in galaxy clusters",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Explain why gas in cool-core galaxy clusters, whose radiative cooling times are much shorter than the Hubble time, does not cool and form stars at the predicted rates of hundreds to thousands of solar masses per year: establish how AGN jet feedback heats the gas, how the heating is distributed and self-regulated, and the role of thermal instability and multiphase condensation.",
+    "formal": "Show that a feedback loop with jet power $P_{\\rm jet}(\\dot M_{\\rm cold})$ balances cooling $L_{\\rm cool} = \\int n_en_H\\Lambda(T)dV$ to within a factor of a few over Gyr timescales, distributing heat isotropically enough (via turbulence, sound waves, cosmic rays or mixing) to keep $t_{\\rm cool}/t_{\\rm ff}\\gtrsim10$, and reproduces observed star-formation rates of $\\sim1$–$10\\%$ of the classical cooling rate."
+  },
+  "definitions": [
+    "Cool core: cluster centre with short cooling time and central temperature drop."
+  ],
+  "assumptions": [
+    "Hydrostatic intracluster medium."
+  ],
+  "physical_interpretation": "A key observed case of AGN feedback regulating galaxy growth.",
+  "references": [
+    {
+      "citation": "B. R. McNamara and P. E. J. Nulsen, Heating hot atmospheres with active galactic nuclei, Ann. Rev. Astron. Astrophys. 45 (2007) 117",
+      "arxiv": "0709.2152",
+      "role": "review",
+      "arxiv_title": "Heating Hot Atmospheres with Active Galactic Nuclei"
+    },
+    {
+      "citation": "A. C. Fabian, Observational evidence of active galactic nuclei feedback, Ann. Rev. Astron. Astrophys. 50 (2012) 455",
+      "arxiv": "1204.4114",
+      "role": "review",
+      "arxiv_title": "Observational Evidence of AGN Feedback"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: AGN feedback is energetically sufficient; the heating-distribution mechanism remains debated. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "X-ray cavities show jet power comparable to cooling luminosity."
+  ],
+  "known_limitations": [
+    "Microphysics of the intracluster plasma (conduction, viscosity) uncertain."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "hydrodynamic simulations",
+    "X-ray spectroscopy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-049",
+    "OU-ASTRO-074"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: astrophysical.",
+  "points": {
+    "value": 400,
+    "rationale": "Recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

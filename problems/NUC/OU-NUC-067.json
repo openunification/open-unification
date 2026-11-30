@@ -1,0 +1,70 @@
+{
+  "id": "OU-NUC-067",
+  "title": "Speculative: quantum simulation as a route to real-time and finite-density QCD",
+  "category": "NUC",
+  "classification": "F",
+  "statement": {
+    "informal": "Speculative direction, not an established conjecture: whether quantum computers or analogue quantum simulators can, in the foreseeable future, compute real-time dynamics (e.g. thermalization, transport, fragmentation) or finite-density properties of QCD in 3+1 dimensions with controlled errors, sidestepping the sign problem, and which Hamiltonian formulations of lattice gauge theory make this resource-efficient.",
+    "formal": null
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would open regimes of QCD (dense matter, non-equilibrium dynamics) closed to Euclidean Monte Carlo.",
+  "references": [
+    {
+      "citation": "C. W. Bauer et al., Quantum simulation for high-energy physics, PRX Quantum 4, 027001 (2023)",
+      "arxiv": "2204.03381",
+      "role": "review",
+      "arxiv_title": "Quantum Simulation for High Energy Physics"
+    }
+  ],
+  "status": {
+    "state": "speculative",
+    "summary": "Speculative: demonstrations are limited to low-dimensional, small gauge theories; resource estimates for 3+1D QCD are far beyond current hardware. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review of any concrete, testable formulation; this is a speculative direction, not an established conjecture."
+  },
+  "tools": [
+    "Hamiltonian lattice gauge theory",
+    "quantum algorithms"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-064"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Speculative and indirect.",
+  "points": {
+    "value": 0,
+    "rationale": "Class F."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

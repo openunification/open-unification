@@ -1,0 +1,81 @@
+{
+  "id": "OU-PHEN-104",
+  "title": "Formalize the tree-level ρ = 1 relation for Higgs doublets and its generalization to arbitrary multiplets",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that, for scalar multiplets of weak isospin T_i and hypercharge Y_i with neutral-component VEVs v_i, the tree-level parameter ρ = m_W²/(m_Z² cos²θ_W) equals Σ_i [T_i(T_i+1) − Y_i²] v_i² / Σ_i 2Y_i² v_i², and in particular ρ = 1 exactly whenever every multiplet with a VEV satisfies T(T+1) = 3Y² (e.g. doublets with Y = ±1/2, or the septet with Y = 2).",
+    "formal": "For finite families $(T_i,Y_i,v_i)$ with $T_i\\in\\frac12\\mathbb{N}$, $v_i\\in\\mathbb{R}$, define $\\rho=\\frac{\\sum_i[T_i(T_i+1)-Y_i^2]v_i^2}{2\\sum_iY_i^2v_i^2}$. Prove: if $T_i(T_i+1)=3Y_i^2$ for all $i$ with $v_i\\ne0$ then $\\rho=1$; and classify the solutions $(T,Y)$ with $T\\le 3$."
+  },
+  "definitions": [
+    "Custodial symmetry: the approximate SU(2) symmetry protecting ρ = 1."
+  ],
+  "assumptions": [
+    "Tree level; VEVs in neutral components (T₃ = −Y)."
+  ],
+  "physical_interpretation": "Explains why electroweak precision data strongly favour doublet Higgs fields.",
+  "references": [
+    {
+      "citation": "M. E. Peskin, T. Takeuchi, Estimation of oblique electroweak corrections, Phys. Rev. D 46 (1992) 381",
+      "doi": "10.1103/PhysRevD.46.381",
+      "role": "background"
+    },
+    {
+      "citation": "J. Haller et al. (Gfitter), Update of the global electroweak fit and constraints on two-Higgs-doublet models, Eur. Phys. J. C 78 (2018) 675",
+      "arxiv": "1803.01853",
+      "role": "background",
+      "arxiv_title": "Update of the global electroweak fit and constraints on two-Higgs-doublet models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; the algebraic statement and the small Diophantine classification are good Lean targets."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "The formula for ρ in terms of (T, Y, v) is taken as a definition; deriving it from the gauge-boson mass matrix is a further stage."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-101",
+    "OU-PHEN-100"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Formalization benchmark.",
+  "points": {
+    "value": 25,
+    "rationale": "Short formalization with small Diophantine classification."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

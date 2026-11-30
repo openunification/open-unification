@@ -1,0 +1,95 @@
+{
+  "id": "OU-STR-090",
+  "title": "Proof of all-loop integrability of planar N=4 super-Yang–Mills theory",
+  "category": "STR",
+  "classification": "A",
+  "statement": {
+    "informal": "The spectrum of planar $\\mathcal{N}=4$ SYM is computed exactly by assuming integrability: a factorized S-matrix, Bethe ansatz, TBA and quantum spectral curve. Integrability of the dilatation operator is established only at low loops. Prove that the planar dilatation operator is integrable to all orders in the 't Hooft coupling (and non-perturbatively), i.e. that it belongs to a commuting family of higher charges with the assumed Yangian symmetry.",
+    "formal": "Show that the planar dilatation generator $\\mathfrak{D}(g)=\\sum_{\\ell}g^{2\\ell}\\mathfrak{D}_{2\\ell}$ admits, for all $\\ell$, higher charges $\\mathcal{Q}_k(g)$ with $[\\mathfrak{D},\\mathcal{Q}_k]=[\\mathcal{Q}_j,\\mathcal{Q}_k]=0$ and a Yangian $Y(\\mathfrak{psu}(2,2|4))$-type symmetry, at the level of the field theory (not only in a spin-chain ansatz)."
+  },
+  "definitions": [
+    "Dilatation operator; spin chain; Yangian symmetry; asymptotic Bethe ansatz."
+  ],
+  "assumptions": [
+    "Planar limit; operators of finite length with wrapping corrections included."
+  ],
+  "physical_interpretation": "Integrability provides the most detailed exact results in a four-dimensional gauge theory with a string dual.",
+  "references": [
+    {
+      "citation": "J. A. Minahan, K. Zarembo, The Bethe ansatz for N=4 super Yang-Mills, JHEP 03 (2003) 013",
+      "arxiv": "hep-th/0212208",
+      "role": "original",
+      "arxiv_title": "The Bethe-Ansatz for N=4 Super Yang-Mills"
+    },
+    {
+      "citation": "N. Beisert, B. Eden, M. Staudacher, Transcendentality and crossing, J. Stat. Mech. (2007) P01021",
+      "arxiv": "hep-th/0610251",
+      "role": "partial-result",
+      "arxiv_title": "Transcendentality and Crossing"
+    },
+    {
+      "citation": "N. Beisert et al., Review of AdS/CFT integrability: an overview, Lett. Math. Phys. 99 (2012) 3",
+      "arxiv": "1012.3982",
+      "role": "review",
+      "arxiv_title": "Review of AdS/CFT Integrability: An Overview"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Integrability is established at one and two loops in subsectors and supported by many high-loop checks against Feynman diagrams; no all-loop proof exists (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "One-loop integrability (Minahan–Zarembo; Beisert–Staudacher).",
+    "Agreement of QSC predictions with Feynman-diagram results to high loop order in several cases."
+  ],
+  "known_limitations": [
+    "The higher-loop dilatation operator is not known in closed form."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof reviewed by experts; perturbative checks alone are insufficient."
+  },
+  "tools": [
+    "integrability",
+    "Yangian symmetry",
+    "perturbative QFT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-091",
+    "OU-STR-001",
+    "OU-STR-092"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Progress would clarify the consistency and structure of string theory as a candidate framework for quantum gravity and unification; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 3000,
+    "rationale": "Central open problem: integrability is assumed, not derived, beyond low loops."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

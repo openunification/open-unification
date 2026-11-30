@@ -1,0 +1,86 @@
+{
+  "id": "OU-FLU-097",
+  "title": "Divergence of the hydrodynamic gradient expansion and hydrodynamic attractors",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "In boost-invariant (Bjorken) flow, the hydrodynamic gradient expansion has zero radius of convergence, with Borel singularities linked to non-hydrodynamic modes, and solutions approach an attractor before the gradient expansion becomes valid. Determine how general these phenomena are (beyond Bjorken flow and specific microscopic models) and whether attractors explain the early applicability of hydrodynamics in heavy-ion collisions.",
+    "formal": "For Bjorken flow in a given microscopic theory, with $\\epsilon(\\tau)$ expanded as $\\sum_n a_n(\\tau T)^{-2n/3}$-type series, determine the large-order growth $a_n\\sim n!\\,A^{-n}$ and the Borel-plane singularities; extend to flows without boost invariance."
+  },
+  "definitions": [
+    "Hydrodynamic attractor: a solution to which others converge before gradients become small."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explains why hydrodynamics works far from equilibrium in small, rapidly expanding systems.",
+  "references": [
+    {
+      "citation": "M. P. Heller, M. Spaliński, Hydrodynamics beyond the gradient expansion: resurgence and resummation, Phys. Rev. Lett. (2015)",
+      "arxiv": "1503.07514",
+      "role": "original",
+      "arxiv_title": "Hydrodynamics Beyond the Gradient Expansion: Resurgence and Resummation"
+    },
+    {
+      "citation": "P. Romatschke, U. Romatschke, Relativistic fluid dynamics in and out of equilibrium (Cambridge University Press, 2019)",
+      "arxiv": "1712.05815",
+      "role": "review",
+      "arxiv_title": "Relativistic Fluid Dynamics In and Out of Equilibrium -- Ten Years of Progress in Theory and Numerical Simulations of Nuclear Collisions"
+    },
+    {
+      "citation": "S. Bhattacharyya, V. E. Hubeny, S. Minwalla, M. Rangamani, Nonlinear fluid dynamics from gravity, JHEP (2008)",
+      "arxiv": "0712.2456",
+      "role": "background",
+      "arxiv_title": "Nonlinear Fluid Dynamics from Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Established in specific models; general theory open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "resurgence",
+    "kinetic theory",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-095",
+    "OU-FLU-104"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: relates to strongly coupled QFT dynamics via holography; does not bear directly on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise, active question bridging kinetic theory and holography."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "OU-QF-084",
+  "title": "Hegerfeldt's theorem: instantaneous spreading of positive-energy states (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the analytic core of Hegerfeldt's theorem: if the Hamiltonian is bounded below and $A$ is a positive bounded operator (e.g. a localization observable for a region), then the probability $\\langle\\psi_t,A\\psi_t\\rangle$ is either identically zero or nonzero for all but a set of times with no accumulation in any interval. Hence a state strictly localized in a region at one time immediately has nonzero probability far away, so strict localization conflicts with relativistic causality for positive-energy theories.",
+    "formal": "Let $H\\ge0$ be self-adjoint, $A\\ge0$ bounded, $\\psi$ a unit vector, $\\psi_t=e^{-iHt}\\psi$. If $\\langle\\psi_t,A\\psi_t\\rangle=0$ for all $t$ in a nonempty open interval, then $\\langle\\psi_t,A\\psi_t\\rangle=0$ for all $t\\in\\mathbb R$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Shows the tension between particle localization and relativistic causality, motivating field-theoretic notions of locality.",
+  "references": [
+    {
+      "citation": "G. C. Hegerfeldt, Instantaneous spreading and Einstein causality in quantum theory, Ann. Phys. (Leipzig) 7 (1998) 716",
+      "arxiv": "quant-ph/9809030",
+      "role": "original",
+      "arxiv_title": "Instantaneous Spreading and Einstein Causality in Quantum Theory"
+    },
+    {
+      "citation": "H. Halvorson, R. Clifton, No place for particles in relativistic quantum theories?, Phil. Sci. 69 (2002) 1",
+      "arxiv": "quant-ph/0103041",
+      "role": "background",
+      "arxiv_title": "No place for particles in relativistic quantum theories?"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "complex analysis (Schwarz reflection / Hardy spaces)",
+    "spectral theorem"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-018",
+    "OU-QF-042"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Formalizes a structural constraint relating quantum theory and relativity; indirect relevance.",
+  "points": {
+    "value": 70,
+    "rationale": "Needs unbounded operators and analytic continuation."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

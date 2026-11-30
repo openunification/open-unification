@@ -1,0 +1,87 @@
+{
+  "id": "OU-FLU-057",
+  "title": "Theory of polymer drag reduction: origin of the maximum drag reduction asymptote and elastic turbulence",
+  "category": "FLU",
+  "classification": "A",
+  "statement": {
+    "informal": "Dilute polymer additives reduce turbulent wall friction up to a universal maximum drag reduction (Virk) asymptote, apparently independent of polymer type. Separately, polymer solutions exhibit elastic turbulence at vanishing Reynolds number. Explain from viscoelastic flow equations why the Virk asymptote is universal and what flow state realises it.",
+    "formal": null
+  },
+  "definitions": [
+    "Virk asymptote: empirical upper limit of mean velocity profile in drag-reduced pipe flow.",
+    "Elastic turbulence: chaotic flow driven by polymer stresses at low Reynolds number."
+  ],
+  "assumptions": [
+    "Oldroyd-B or FENE-P constitutive models as starting points."
+  ],
+  "physical_interpretation": "Practical drag reduction in pipelines; a test of how microstructure alters turbulence.",
+  "references": [
+    {
+      "citation": "I. Procaccia, V. S. L'vov, R. Benzi, Colloquium: Theory of drag reduction by polymers in wall-bounded turbulence, Rev. Mod. Phys. 80 (2008) 225–247",
+      "doi": "10.1103/RevModPhys.80.225",
+      "role": "review"
+    },
+    {
+      "citation": "C. M. White, M. G. Mungal, Mechanics and prediction of turbulent drag reduction with polymer additives, Annu. Rev. Fluid Mech. 40 (2008) 235–256",
+      "doi": "10.1146/annurev.fluid.40.111406.102156",
+      "role": "review"
+    },
+    {
+      "citation": "A. Groisman, V. Steinberg, Elastic turbulence in a polymer solution flow, Nature 405 (2000) 53–55",
+      "doi": "10.1038/35011019",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; competing explanations include marginal turbulence and elasto-inertial turbulence. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "No precise formulation; empirical asymptote (formal field null)."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof or derivation subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "DNS of viscoelastic flows",
+    "experiments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-053",
+    "OU-FLU-050"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: applied fluid physics.",
+  "points": {
+    "value": 1500,
+    "rationale": "Long-standing unexplained universality in non-Newtonian turbulence."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

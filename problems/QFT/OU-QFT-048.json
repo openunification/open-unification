@@ -1,0 +1,87 @@
+{
+  "id": "OU-QFT-048",
+  "title": "Strong a-theorem: a monotonic a-function and gradient-flow structure of four-dimensional RG flows",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "The four-dimensional a-theorem (Komargodski–Schwimmer) states that the Euler anomaly coefficient satisfies a_UV > a_IR between the endpoints of an RG flow. A stronger statement asks for a function ã on the space of couplings that decreases monotonically along the entire flow and equals a at fixed points, and, more strongly, for the beta functions to be a gradient flow of ã with respect to a positive-definite metric. Prove the existence of such a function non-perturbatively, or determine the precise extent to which perturbative results extend.",
+    "formal": "For a unitary 4D QFT with couplings $g^I$ and beta functions $\\beta^I$, show there exist a function $\\tilde a(g)$ and a symmetric tensor $\\chi_{IJ}(g)$ with $\\partial_I\\tilde a=\\chi_{IJ}\\beta^J+\\omega_{IJ}\\beta^J$ ($\\omega$ antisymmetric), $\\chi$ positive definite, so that $\\mu\\frac{d\\tilde a}{d\\mu}=\\chi_{IJ}\\beta^I\\beta^J\\ge0$, with $\\tilde a=a$ at fixed points."
+  },
+  "definitions": [
+    "Weyl consistency conditions (Osborn): integrability conditions of the local renormalization group equation that relate ∂_I ã to the beta functions."
+  ],
+  "assumptions": [
+    "Unitary, renormalizable four-dimensional theories (perturbative or non-perturbative)."
+  ],
+  "physical_interpretation": "A monotonic a-function along the full flow would make the irreversibility of RG flows in four dimensions as strong as in two dimensions, ruling out limit cycles and constraining the space of four-dimensional QFTs.",
+  "references": [
+    {
+      "citation": "Z. Komargodski and A. Schwimmer, On renormalization group flows in four dimensions, JHEP 12 (2011) 099",
+      "arxiv": "1107.3987",
+      "role": "background",
+      "arxiv_title": "On Renormalization Group Flows in Four Dimensions"
+    },
+    {
+      "citation": "I. Jack and C. Poole, The a-function for gauge theories, JHEP 01 (2015) 005",
+      "arxiv": "1411.1301",
+      "role": "partial-result",
+      "arxiv_title": "The a-function for gauge theories"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. The weak (endpoint) a-theorem is established. Perturbatively, Osborn's local RG equation gives an ã satisfying the gradient-flow relation with χ positive at leading orders; positivity of χ at higher orders and non-perturbatively is not established (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Endpoint a-theorem (2011).",
+    "Perturbative a-function to several loop orders in general gauge–Yukawa–scalar theories (Jack–Osborn; Jack–Poole)."
+  ],
+  "known_limitations": [
+    "χ_IJ is scheme-dependent beyond leading orders, so positivity statements need a scheme-independent formulation."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "local renormalization group",
+    "dilaton effective action",
+    "multi-loop perturbation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-011",
+    "OU-QFT-047",
+    "OU-QFT-100"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: constrains the space of possible four-dimensional RG flows and hence possible UV completions of particle physics.",
+  "points": {
+    "value": 500,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

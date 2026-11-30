@@ -1,0 +1,118 @@
+{
+  "id": "OU-ASTRO-021",
+  "title": "The dense-matter equation of state from neutron-star observations",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine the pressure–density relation of cold, catalysed matter above nuclear saturation density, up to the central densities of the most massive neutron stars, by combining neutron-star mass measurements, X-ray pulse-profile radii, tidal deformabilities from gravitational waves and other observables, with controlled systematic uncertainties.",
+    "formal": "Infer $P(\\varepsilon)$ for $\\varepsilon\\in[\\varepsilon_{\\rm sat}, \\varepsilon_{\\rm TOV}]$ from data $D$ via $p(P(\\cdot)\\mid D)\\propto p(D\\mid M(R)[P],\\Lambda(M)[P])\\,\\pi(P)$, where $M(R)$ and $\\Lambda(M)$ follow from the TOV equations $\\frac{dP}{dr} = -\\frac{G(\\varepsilon+P)(m+4\\pi r^3P/c^2)}{c^2 r^2(1-2Gm/rc^2)}$ and the tidal perturbation equations, and quantify prior dependence and the inferred speed of sound $c_s^2 = dP/d\\varepsilon$."
+  },
+  "definitions": [
+    "Tidal deformability $\\Lambda = \\frac{2}{3}k_2 (Rc^2/GM)^5$.",
+    "Catalysed matter: cold, beta-equilibrated."
+  ],
+  "assumptions": [
+    "General relativity; neutron stars cold and slowly rotating (for most observables)."
+  ],
+  "physical_interpretation": "Neutron stars are the only laboratory for cold matter at several times nuclear density; their equation of state constrains the QCD phase diagram and possible deconfined quark matter.",
+  "references": [
+    {
+      "citation": "F. Özel and P. Freire, Masses, radii, and the equation of state of neutron stars, Ann. Rev. Astron. Astrophys. 54 (2016) 401",
+      "arxiv": "1603.02698",
+      "role": "review",
+      "arxiv_title": "Masses, Radii, and Equation of State of Neutron Stars"
+    },
+    {
+      "citation": "LIGO Scientific and Virgo Collaborations, GW170817: Measurements of neutron star radii and equation of state, Phys. Rev. Lett. 121 (2018) 161101",
+      "arxiv": "1805.11581",
+      "role": "partial-result",
+      "arxiv_title": "GW170817: Measurements of Neutron Star Radii and Equation of State"
+    },
+    {
+      "citation": "T. E. Riley et al., A NICER view of the massive pulsar PSR J0740+6620 informed by radio timing and XMM-Newton spectroscopy, Astrophys. J. Lett. 918 (2021) L27",
+      "arxiv": "2105.06980",
+      "role": "partial-result",
+      "arxiv_title": "A NICER View of the Massive Pulsar PSR J0740+6620 Informed by Radio Timing and XMM-Newton Spectroscopy"
+    },
+    {
+      "citation": "M. C. Miller et al., The radius of PSR J0740+6620 from NICER and XMM-Newton data, Astrophys. J. Lett. 918 (2021) L28",
+      "arxiv": "2105.06979",
+      "role": "partial-result",
+      "arxiv_title": "The Radius of PSR J0740+6620 from NICER and XMM-Newton Data"
+    },
+    {
+      "citation": "H. T. Cromartie et al., Relativistic Shapiro delay measurements of an extremely massive millisecond pulsar, Nature Astron. 4 (2020) 72",
+      "arxiv": "1904.06759",
+      "role": "partial-result",
+      "arxiv_title": "Relativistic Shapiro delay measurements of an extremely massive millisecond pulsar"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Open, with rapidly improving constraints: radii of about 11–13 km for a 1.4 solar-mass star and maximum masses at least about 2 solar masses are favored; the high-density part remains poorly constrained and prior-dependent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Precise masses near $2M_\\odot$ from Shapiro delay.",
+    "NICER radii for PSR J0030+0451 and PSR J0740+6620.",
+    "Tidal deformability bound from GW170817."
+  ],
+  "known_limitations": [
+    "Pulse-profile modelling systematics (hot-spot geometry).",
+    "Inference depends on equation-of-state parametrization and priors.",
+    "Theory input (chiral EFT, pQCD) belongs to NUC; this record concerns the observational inference."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "Bayesian inference",
+    "TOV solvers",
+    "X-ray pulse-profile modelling",
+    "gravitational-wave parameter estimation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-022",
+    "OU-ASTRO-023",
+    "OU-ASTRO-024",
+    "OU-ASTRO-025",
+    "OU-ASTRO-032",
+    "OU-ASTRO-033",
+    "OU-NUC-038"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: constrains the phase diagram of QCD at high baryon density, a regime inaccessible to lattice methods; it does not bear on gravity–quantum unification except through tests of general relativity in strong fields.",
+  "points": {
+    "value": 4000,
+    "rationale": "Central open problem of nuclear astrophysics with major observational programmes."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

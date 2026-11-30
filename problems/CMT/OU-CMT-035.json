@@ -1,0 +1,92 @@
+{
+  "id": "OU-CMT-035",
+  "title": "Intermediate phase of the Kitaev honeycomb model in a [111] magnetic field",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the nature of the intermediate phase that appears between the non-Abelian Kitaev spin liquid and the polarized phase in the antiferromagnetic Kitaev honeycomb model under a uniform field along [111]: whether it is a gapless U(1) spin liquid with a spinon Fermi surface, a gapped chiral phase, or another state.",
+    "formal": "For $H=K\\sum_{\\langle ij\\rangle_\\gamma}S_i^\\gamma S_j^\\gamma-\\mathbf h\\cdot\\sum_i\\mathbf S_i$ with $K>0$ and $\\mathbf h\\parallel[111]$, determine the ground state for $h_{c1}<h<h_{c2}$ in the thermodynamic limit, including its gap and topological order."
+  },
+  "definitions": [
+    "[111] field: field equally coupled to all three spin components."
+  ],
+  "assumptions": [
+    "Pure Kitaev interactions; spin 1/2."
+  ],
+  "physical_interpretation": "A minimal model in which fractionalized phases are driven by a field; relevant to Kitaev materials.",
+  "references": [
+    {
+      "citation": "Z. Zhu, I. Kimchi, D. N. Sheng, L. Fu, Robust non-Abelian spin liquid and a possible intermediate phase in the antiferromagnetic Kitaev model with magnetic field, Phys. Rev. B 97 (2018) 241110",
+      "arxiv": "1710.07595",
+      "role": "partial-result",
+      "arxiv_title": "Robust non-Abelian spin liquid and possible intermediate phase in antiferromagnetic Kitaev model with magnetic field"
+    },
+    {
+      "citation": "C. Hickey, S. Trebst, Emergence of a field-driven U(1) spin liquid in the Kitaev honeycomb model, Nat. Commun. 10 (2019) 530",
+      "arxiv": "1805.05953",
+      "role": "partial-result",
+      "arxiv_title": "Emergence of a Field-Driven U(1) Spin Liquid in the Kitaev Honeycomb Model"
+    },
+    {
+      "citation": "A. Kitaev, Anyons in an exactly solved model and beyond, Ann. Phys. 321 (2006) 2",
+      "arxiv": "cond-mat/0506438",
+      "role": "original",
+      "arxiv_title": "Anyons in an exactly solved model and beyond"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; numerical studies disagree on whether the intermediate phase is gapless. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "ED and DMRG identification of the intermediate phase."
+  ],
+  "known_limitations": [
+    "Finite-size limitations and small energy scales."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "DMRG",
+    "exact diagonalization",
+    "parton mean-field theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-034",
+    "OU-CMT-078"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: topological phases realize emergent gauge fields, anyons and anomaly constraints that also appear in high-energy theory; progress sharpens shared mathematical tools (anomalies, cobordism, TQFT) but does not bear directly on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Well-posed model subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

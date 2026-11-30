@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-010",
+  "title": "Undecidability of the spectral gap for small local dimension or physically natural models",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine whether the spectral gap remains undecidable for translation-invariant Hamiltonians with small local dimension (e.g. spin-1/2 or spin-1 on a square lattice) or for physically motivated families such as Hubbard-type or frustrated Heisenberg models with tunable couplings, and conversely identify the largest families for which the gap is decidable.",
+    "formal": "Find the minimal $d$ (local dimension) and interaction range for which the gap problem of translation-invariant nearest-neighbour Hamiltonians on $\\mathbb{Z}^D$ ($D=1,2$) is undecidable; or prove decidability for all $d\\le d_0$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Would show whether undecidability is a curiosity of engineered models or can affect realistic condensed-matter Hamiltonians.",
+  "references": [
+    {
+      "citation": "T. S. Cubitt, D. Perez-Garcia, M. M. Wolf, Undecidability of the spectral gap, Nature 528 (2015) 207",
+      "arxiv": "1502.04573",
+      "arxiv_title": "Undecidability of the Spectral Gap (full version)",
+      "role": "original"
+    },
+    {
+      "citation": "J. Bausch, T. S. Cubitt, A. Lucia, D. Perez-Garcia, Undecidability of the spectral gap in one dimension, Phys. Rev. X 10 (2020) 031038",
+      "arxiv": "1810.01858",
+      "arxiv_title": "Undecidability of the Spectral Gap in One Dimension",
+      "role": "partial-result"
+    },
+    {
+      "citation": "D. Gottesman, S. Irani, The quantum and classical complexity of translationally invariant tiling and Hamiltonian problems, FOCS 2009",
+      "arxiv": "0905.2419",
+      "arxiv_title": "The Quantum and Classical Complexity of Translationally Invariant Tiling and Hamiltonian Problems",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Known constructions require very large local dimension; decidability is known for some special classes (e.g. frustration-free 1D qubit chains). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-009"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: bears on the limits of deriving phases of matter from microscopic Hamiltonians; no direct bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Natural strengthening of an established undecidability theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

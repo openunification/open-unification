@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-069",
+  "title": "Can degenerate quantum codes beat the quantum Hamming bound?",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "The quantum Hamming (sphere-packing) bound limits nondegenerate quantum codes. Determine whether any degenerate quantum code (in which distinct correctable errors act identically on the code space) can exceed it, for qubit codes of small or asymptotically large length, and determine the asymptotic rate limits of degenerate codes.",
+    "formal": "For a qubit code $[[n,k,d]]$ correcting $t=\\lfloor(d-1)/2\\rfloor$ errors, the quantum Hamming bound is $2^{n-k}\\ge\\sum_{j=0}^t\\binom nj3^j$. Does any (degenerate) code violate it?"
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Degeneracy is a uniquely quantum feature of error correction; whether it improves on classical packing limits is a basic question about quantum redundancy.",
+  "references": [
+    {
+      "citation": "P. Sarvepalli, A. Klappenecker, Degenerate quantum codes and the quantum Hamming bound, Phys. Rev. A 81 (2010) 032318",
+      "arxiv": "0812.2674",
+      "arxiv_title": "Degenerate quantum codes and the quantum Hamming bound",
+      "role": "partial-result"
+    },
+    {
+      "citation": "G. Smith, J. A. Smolin, Degenerate quantum codes for Pauli channels, Phys. Rev. Lett. 98 (2007) 030501",
+      "arxiv": "quant-ph/0604107",
+      "arxiv_title": "Degenerate Quantum Codes for Pauli Channels",
+      "role": "partial-result"
+    },
+    {
+      "citation": "E. Knill, R. Laflamme, A theory of quantum error-correcting codes, Phys. Rev. A 55 (1997) 900",
+      "arxiv": "quant-ph/9604034",
+      "arxiv_title": "A Theory of Quantum Error-Correcting Codes",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Known to hold for some families and small parameter ranges (e.g. single- and double-error-correcting codes, impure codes of small length); degenerate codes are known to beat the hashing bound for very noisy Pauli channels, which is a different but related phenomenon. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-082",
+    "OU-QIC-067"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: coding theory; no bearing on unification.",
+  "points": {
+    "value": 400,
+    "rationale": "Classic open problem in quantum coding theory."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

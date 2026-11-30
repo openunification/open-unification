@@ -1,0 +1,82 @@
+{
+  "id": "OU-DYN-078",
+  "title": "Formalize the MacKay–Aubry existence theorem for discrete breathers at weak coupling",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the anti-continuum-limit theorem: for a lattice of identical anharmonic oscillators with weak nearest-neighbour coupling, a time-periodic spatially localized solution (breather) exists, obtained by continuation from a single excited oscillator via the implicit function theorem, provided the frequency and its harmonics avoid the linear phonon band.",
+    "formal": "Consider $\\ddot x_n+V'(x_n)+\\epsilon\\,W'(x_n-x_{n\\pm1})=0$, $n\\in\\mathbb{Z}$, with $V$ anharmonic. If the uncoupled oscillator has a periodic orbit of frequency $\\omega$ with $k\\omega\\ne\\omega_0$ for all $k\\in\\mathbb{Z}$ and non-degenerate frequency–amplitude relation, then for small $\\epsilon$ there is an exponentially localized $2\\pi/\\omega$-periodic solution continuing it."
+  },
+  "definitions": [
+    "Anti-continuum limit; non-resonance condition; exponential localization in ℓ²."
+  ],
+  "assumptions": [
+    "Smooth on-site potential; time-reversible or Hamiltonian lattice."
+  ],
+  "physical_interpretation": "Discrete breathers (intrinsic localized modes) are observed in Josephson arrays, micromechanical cantilevers, and optical waveguides, and slow down thermalization in FPUT-like lattices.",
+  "references": [
+    {
+      "citation": "R. S. MacKay, S. Aubry, Proof of existence of breathers for time-reversible or Hamiltonian networks of weakly coupled oscillators, Nonlinearity 7 (1994) 1623–1643",
+      "doi": "10.1088/0951-7715/7/6/006",
+      "role": "original"
+    },
+    {
+      "citation": "D. Bambusi, Asymptotic stability of breathers in some Hamiltonian networks of weakly coupled oscillators (2012)",
+      "arxiv": "1209.1012",
+      "role": "background",
+      "arxiv_title": "Asymptotic stability of breathers in some Hamiltonian networks of weakly coupled oscillators"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (1994); no open question remains, the task is reproduction or formalization."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Needs implicit function theorem on Banach spaces of periodic ℓ²-valued functions (available in Mathlib in principle)."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "implicit function theorem"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-074"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: formal verification of a nonlinear lattice result.",
+  "points": {
+    "value": 80,
+    "rationale": "Moderately large functional-analytic formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

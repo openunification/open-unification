@@ -1,0 +1,87 @@
+{
+  "id": "OU-AMO-080",
+  "title": "Deterministic high-fidelity photon–photon gates for travelling optical pulses",
+  "category": "AMO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine whether a deterministic controlled-phase gate of phase π with fidelity approaching unity can be realized between two travelling single-photon wave packets using a local nonlinear medium (Kerr, Rydberg EIT, or a single emitter in a cavity or waveguide), given no-go results showing that local, causal, instantaneous Kerr-type nonlinearities introduce phase noise and spectral entanglement that limit fidelity, and identify the minimal physical resources (e.g. stored-photon, quantum memory or multi-emitter schemes) that circumvent them.",
+    "formal": "For a scattering map $S$ on two single-photon wave packets $\\xi_{1,2}$ produced by a local, causal interaction Hamiltonian, bound $F = |\\langle\\xi_1\\xi_2|S|\\xi_1\\xi_2\\rangle e^{-i\\pi}\\langle\\ldots\\rangle|$ for a conditional phase of $\\pi$; decide whether $\\sup F = 1$ in the travelling-wave setting without temporary storage."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Photons interact only through matter; strong deterministic photon–photon interactions are a key goal of quantum nonlinear optics.",
+  "references": [
+    {
+      "citation": "D. E. Chang, V. Vuletić, M. D. Lukin, Quantum nonlinear optics — photon by photon, Nature Photon. 8, 685 (2014)",
+      "doi": "10.1038/nphoton.2014.192",
+      "role": "review"
+    },
+    {
+      "citation": "J. Gea-Banacloche, Impossibility of large phase shifts via the giant Kerr effect with single-photon wave packets, Phys. Rev. A 81, 043823 (2010)",
+      "arxiv": "0911.4682",
+      "role": "partial-result",
+      "arxiv_title": "Impossibility of large phase shifts via the \"giant Kerr effect\" with single-photon wavepackets"
+    },
+    {
+      "citation": "B. Hacker, S. Welte, G. Rempe, S. Ritter, A photon-photon quantum gate based on a single atom in an optical resonator, Nature 536, 193 (2016)",
+      "arxiv": "1605.05261",
+      "role": "partial-result",
+      "arxiv_title": "A photon-photon quantum gate based on a single atom in an optical resonator"
+    },
+    {
+      "citation": "T. Peyronel et al., Quantum nonlinear optics with single photons enabled by strongly interacting atoms, Nature 488, 57 (2012)",
+      "doi": "10.1038/nature11361",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Gates based on cavity-reflection of photons from a single atom and Rydberg polaritons work probabilistically or with modest fidelity; whether a purely travelling-wave scheme can be ideal remains open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the full experimental and theoretical literature; claims remain provisional until independent expert acceptance and, where relevant, independent experimental confirmation."
+  },
+  "tools": [
+    "input–output theory",
+    "waveguide QED",
+    "Rydberg EIT"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-086",
+    "OU-AMO-087"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: quantum-optics results underpin the experimental tools (lasers, cavities, detectors) used in precision tests of fundamental physics; no direct unification relevance.",
+  "points": {
+    "value": 1200,
+    "rationale": "Recognized open problem in quantum nonlinear optics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

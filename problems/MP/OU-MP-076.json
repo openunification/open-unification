@@ -1,0 +1,85 @@
+{
+  "id": "OU-MP-076",
+  "title": "Effective mass of the Fröhlich polaron at strong coupling: the Landau–Pekar α^4 law",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that the effective mass of the Fröhlich polaron grows like m_eff(α) ≈ c α^4 as α → ∞, with the constant predicted by Landau and Pekar from the classical (Pekar) theory, as conjectured by Spohn.",
+    "formal": "With $E_\\alpha(P)$ the bottom of the spectrum of the fiber Hamiltonian at total momentum $P$, $m_{\\rm eff}(\\alpha)^{-1}=\\partial_P^2E_\\alpha(0)$; show $\\lim_{\\alpha\\to\\infty}\\alpha^{-4}m_{\\rm eff}(\\alpha)=m_{LP}$, where $m_{LP}>0$ is the Landau–Pekar constant determined by the Pekar minimizer."
+  },
+  "definitions": [
+    "Fiber decomposition with respect to total momentum."
+  ],
+  "assumptions": [
+    "Fröhlich model, three dimensions."
+  ],
+  "physical_interpretation": "Heavy polarons have been observed; the α^4 law is the textbook strong-coupling prediction.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, R. Seiringer, Divergence of the effective mass of a polaron in the strong coupling limit, J. Stat. Phys. 180 (2020) 23",
+      "arxiv": "1902.04025",
+      "role": "partial-result",
+      "arxiv_title": "Divergence of the effective mass of a polaron in the strong coupling limit"
+    },
+    {
+      "citation": "M. Brooks, R. Seiringer, The Fröhlich polaron at strong coupling – Part II: Energy–momentum relation and effective mass",
+      "arxiv": "2211.03353",
+      "role": "partial-result",
+      "arxiv_title": "The Fröhlich Polaron at Strong Coupling -- Part II: Energy-Momentum Relation and Effective Mass"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Largely resolved: divergence of the effective mass (Lieb–Seiringer 2020), α^4 lower bounds (Bazaes–Mukherjee–Sellke–Varadhan type results) and the energy–momentum relation with the Landau–Pekar mass for a suitable definition (Brooks–Seiringer, 2022 preprint). Status of the exact definitional match requires verification. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Divergence of m_eff (Lieb–Seiringer).",
+    "Landau–Pekar mass in Brooks–Seiringer Part II."
+  ],
+  "known_limitations": [
+    "Different definitions (spectral curvature vs. path-integral) of the effective mass may need reconciliation."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "fiber decomposition",
+    "Pekar functional",
+    "Bogoliubov-type analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-075"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: dressed-particle mass renormalization in a solvable-ish model; the analogy with mass renormalization in QFT is pedagogical only.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem, possibly recently resolved."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

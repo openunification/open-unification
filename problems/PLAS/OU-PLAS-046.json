@@ -1,0 +1,108 @@
+{
+  "id": "OU-PLAS-046",
+  "title": "First-principles prediction of anomalous transport and energy confinement in tokamaks",
+  "category": "PLAS",
+  "classification": "A",
+  "statement": {
+    "informal": "Predict, from gyrokinetic and related first-principles theory, the turbulent (anomalous) heat, particle and momentum fluxes in magnetically confined plasmas with quantitative accuracy across devices, and thereby derive (or explain the limits of) empirical confinement-time scalings such as IPB98(y,2) for extrapolation to reactors.",
+    "formal": "Given magnetic geometry, sources and boundary conditions, compute steady profiles $n(r),T_{e,i}(r),\\Omega(r)$ from flux-matched gyrokinetic turbulence and predict $\\tau_E$ within experimental uncertainty; derive the dependence $\\tau_E\\propto\\rho_*^{a}\\beta^{b}\\nu_*^{c}\\ldots$ and in particular whether transport is gyro-Bohm ($a=-3$ in $\\Omega_i\\tau_E$) at reactor-relevant $\\rho_*$."
+  },
+  "definitions": [
+    "Anomalous transport: transport exceeding neoclassical (collisional) predictions, attributed to microturbulence.",
+    "Gyro-Bohm scaling: diffusivity $\\sim\\rho_*\\,T/(eB)$."
+  ],
+  "assumptions": [
+    "Toroidal geometry; gyrokinetic ordering in the core."
+  ],
+  "physical_interpretation": "Determines the size and cost of fusion reactors.",
+  "references": [
+    {
+      "citation": "E. J. Doyle et al., Progress in the ITER Physics Basis, Chapter 2: Plasma confinement and transport, Nucl. Fusion 47, S18 (2007)",
+      "doi": "10.1088/0029-5515/47/6/S02",
+      "role": "review"
+    },
+    {
+      "citation": "ITER Physics Expert Groups on Confinement and Transport et al., ITER Physics Basis, Chapter 2: Plasma confinement and transport, Nucl. Fusion 39, 2175 (1999)",
+      "doi": "10.1088/0029-5515/39/12/302",
+      "role": "original"
+    },
+    {
+      "citation": "W. Horton, Drift waves and transport, Rev. Mod. Phys. 71, 735 (1999)",
+      "doi": "10.1103/RevModPhys.71.735",
+      "role": "review"
+    },
+    {
+      "citation": "X. Garbet, Y. Idomura, L. Villard, T. H. Watanabe, Gyrokinetic simulations of turbulent transport, Nucl. Fusion 50, 043002 (2010)",
+      "doi": "10.1088/0029-5515/50/4/043002",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Flux-tube and global gyrokinetic codes reproduce core ion transport in many conditions (often within experimental uncertainty after tuning gradients), but electron transport, edge/pedestal, isotope effects and multi-scale cases remain problematic; no first-principles derivation of global confinement scalings exists. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Stiff ITG-driven core ion transport well captured by gyrokinetics.",
+    "Reduced models (TGLF, QuaLiKiz) used for predictive integrated modelling."
+  ],
+  "known_limitations": [
+    "Computational cost of multi-scale, global, electromagnetic simulations.",
+    "Edge and boundary physics outside standard gyrokinetic validity."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete argument or theory subject to structured expert review, including recovery of established limits and comparison with simulation and experiment; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "gyrokinetic codes",
+    "integrated modelling",
+    "validation against experiment"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-047",
+    "OU-PLAS-048",
+    "OU-PLAS-049",
+    "OU-PLAS-050",
+    "OU-PLAS-061",
+    "OU-PLAS-057",
+    "OU-PLAS-056",
+    "OU-PLAS-058"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: applied plasma physics relevant to energy production; no direct bearing on unification of fundamental interactions.",
+  "points": {
+    "value": 6000,
+    "rationale": "Field-defining problem of magnetic-confinement fusion."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

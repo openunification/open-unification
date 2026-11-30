@@ -1,0 +1,81 @@
+{
+  "id": "OU-AMO-021",
+  "title": "Formalize the leading nuclear finite-size shift of hydrogenic S levels",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Prove that, to first order in perturbation theory, the energy shift of a nonrelativistic hydrogenic nS state due to a spherically symmetric nuclear charge distribution with mean-square radius ⟨r²⟩, small compared with the Bohr radius, equals (2/3n³)(Zα)⁴ m_r³ c⁴ ⟨r²⟩/(ħc)², while P states are unaffected at this order.",
+    "formal": "With $|\\psi_{n0}(0)|^2 = \\frac{(Z\\alpha m_r c/\\hbar)^3}{\\pi n^3}$ and $\\delta V = V_{\\rm ext} - V_{\\rm point}$ satisfying $\\int \\delta V\\,d^3r = \\frac{2\\pi}{3}Z\\alpha\\hbar c\\,\\langle r^2\\rangle$, show $\\Delta E_{nS} = \\frac{2\\pi}{3}Z\\alpha\\hbar c\\,\\langle r^2\\rangle\\,|\\psi_{n0}(0)|^2 = \\frac{2}{3n^3}\\frac{(Z\\alpha)^4 m_r^3c^4}{(\\hbar c)^2}\\langle r^2\\rangle$ to leading order."
+  },
+  "definitions": [
+    "Mean-square charge radius ⟨r²⟩ = ∫ r² ρ(r) d³r for a normalized charge density ρ."
+  ],
+  "assumptions": [
+    "Contact approximation: wave function constant over the nucleus."
+  ],
+  "physical_interpretation": "This term is the dependence on r_p used in muonic-hydrogen and hydrogen extractions of the proton radius.",
+  "references": [
+    {
+      "citation": "M. I. Eides, H. Grotch, V. A. Shelyuto, Theory of light hydrogenlike atoms, Phys. Rep. 342, 63 (2001)",
+      "arxiv": "hep-ph/0002158",
+      "role": "review",
+      "arxiv_title": "Theory of Light Hydrogenlike Atoms"
+    },
+    {
+      "citation": "R. Pohl, R. Gilman, G. A. Miller, K. Pachucki, Muonic hydrogen and the proton radius puzzle, Annu. Rev. Nucl. Part. Sci. 63, 175 (2013)",
+      "arxiv": "1301.0905",
+      "role": "review",
+      "arxiv_title": "Muonic hydrogen and the proton radius puzzle"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established textbook result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib measure theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-005",
+    "OU-NUC-008"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a formal check of the link between spectroscopy and nuclear size.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary formalization with a nontrivial integral identity."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

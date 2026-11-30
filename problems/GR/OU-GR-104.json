@@ -1,0 +1,85 @@
+{
+  "id": "OU-GR-104",
+  "title": "Formalize the existence of closed timelike curves in the Gödel universe",
+  "category": "GR",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize: in Gödel's rotating dust solution written in cylindrical coordinates, ds² = 4a²(dt² − dr² − dz² + (sinh⁴r − sinh²r) dφ² + 2√2 sinh²r dφ dt) with signature (+,−,−,−), the coordinate circles {t, r, z constant} are timelike exactly when r > ln(1 + √2), i.e. when sinh r > 1; hence closed timelike curves pass through every point (by homogeneity) even though the spacetime is regular.",
+    "formal": "Let $f(r)=\\sinh^4r-\\sinh^2r$. Then (i) $f(r)>0\\iff\\sinh r>1\\iff r>\\ln(1+\\sqrt2)$ for $r>0$; (ii) $f(\\ln(1+\\sqrt2))=0$; consequently the closed curve $\\varphi\\mapsto(t_0,r_0,\\varphi,z_0)$, $\\varphi\\in[0,2\\pi]$, has tangent of positive norm $4a^2f(r_0)>0$ (timelike in signature $(+,-,-,-)$) exactly for $r_0>\\ln(1+\\sqrt2)$."
+  },
+  "definitions": [
+    "Gödel universe: a homogeneous rotating solution of Einstein's equations with dust and a negative cosmological constant."
+  ],
+  "assumptions": [
+    "The metric form above, which is taken from the literature; verifying that it solves the field equations is a separate symbolic task."
+  ],
+  "physical_interpretation": "The first exact solution showing that GR permits closed timelike curves through every point, motivating questions about chronology protection.",
+  "references": [
+    {
+      "citation": "K. Gödel, An example of a new type of cosmological solutions of Einstein's field equations of gravitation, Rev. Mod. Phys. 21 (1949) 447",
+      "doi": "10.1103/RevModPhys.21.447",
+      "role": "original"
+    },
+    {
+      "citation": "M. Visser, The quantum physics of chronology protection (2002)",
+      "arxiv": "gr-qc/0204022",
+      "role": "background",
+      "arxiv_title": "The quantum physics of chronology protection"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established classical fact; formalization not yet done."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Uses $\\sinh(\\ln(1+\\sqrt2))=1$, which follows from $\\sinh x=(e^x-e^{-x})/2$ and $(1+\\sqrt2)^{-1}=\\sqrt2-1$."
+  ],
+  "known_limitations": [
+    "Only the inequality is formalized; the field equations are not."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib, with hypotheses matching the stated theorem."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real.sinh, Real.log)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-102",
+    "OU-GR-103"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Formalization benchmark; no direct unification relevance.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary Lean formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

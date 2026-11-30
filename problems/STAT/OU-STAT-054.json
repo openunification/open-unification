@@ -1,0 +1,85 @@
+{
+  "id": "OU-STAT-054",
+  "title": "Realistic bounds on equilibration times of isolated quantum many-body systems",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "General theorems show that isolated quantum systems equilibrate (expectation values stay near their time average for most times), but generic bounds on the equilibration time are either astronomically large or valid only for special observables. Derive equilibration-time bounds for physically relevant local observables in local Hamiltonians that match observed timescales (independent of or polynomial in system size).",
+    "formal": "For a local Hamiltonian $H$ on $L$ sites with non-degenerate gaps, a local observable $O$ and an initial state $\\rho_0$ with finite energy density, find $T_{eq}(L)$ such that $\\frac{1}{T}\\int_0^T|\\mathrm{Tr}(\\rho(t)O)-\\overline{\\mathrm{Tr}(\\rho O)}|\\,dt\\le\\epsilon$ for all $T\\ge T_{eq}$, with $T_{eq}$ polynomially bounded (or $L$-independent)."
+  },
+  "definitions": [
+    "Equilibration: closeness of ⟨O(t)⟩ to its infinite-time average for most times."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Connects abstract equilibration theorems with the experimentally observed rapid relaxation of macroscopic systems.",
+  "references": [
+    {
+      "citation": "A. J. Short and T. C. Farrelly, Quantum equilibration in finite time, New J. Phys. 14 (2012) 013063",
+      "arxiv": "1110.5759",
+      "arxiv_title": "Quantum equilibration in finite time",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Popescu, A. J. Short and A. Winter, Entanglement and the foundations of statistical mechanics, Nat. Phys. 2 (2006) 754",
+      "arxiv": "quant-ph/0511225",
+      "arxiv_title": "The foundations of statistical mechanics from entanglement: Individual states vs. averages",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; finite-time bounds exist but are generally far from physical timescales except in special models (random matrix, free fermions)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "General equilibration-on-average theorems.",
+    "Finite-time bounds depending on energy-gap distributions."
+  ],
+  "known_limitations": [
+    "There are constructed examples with extremely long equilibration times, so additional physical assumptions are required."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "quantum information theory",
+    "Lieb–Robinson bounds",
+    "random matrix theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-055",
+    "OU-CMT-063"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: concerns foundations of quantum statistical mechanics.",
+  "points": {
+    "value": 500,
+    "rationale": "Recognized subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

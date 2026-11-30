@@ -1,0 +1,90 @@
+{
+  "id": "OU-PLAS-103",
+  "title": "Saturation of cosmic-ray-driven magnetic field amplification upstream of shocks",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the saturation level, spectrum and scale of the magnetic fields amplified upstream of strong shocks by cosmic-ray currents (non-resonant Bell instability and resonant streaming instabilities), and hence the maximum energy that DSA can achieve in supernova remnants.",
+    "formal": "For cosmic-ray current $j_{CR}$ upstream of a shock with velocity $u_{sh}$, find the saturated $\\delta B/B_0$ and outer scale, and derive $E_{\\max}(u_{sh},n,B_0,t)$; compare with order-of-magnitude saturation estimates of the form $\\delta B^2/(8\\pi)\\sim(u_{sh}/c)P_{CR}$."
+  },
+  "definitions": [
+    "Bell (non-resonant hybrid) instability: instability driven by the cosmic-ray return current."
+  ],
+  "assumptions": [
+    "Strong, nonrelativistic shocks."
+  ],
+  "physical_interpretation": "Sets whether supernova remnants can accelerate protons to the PeV 'knee'.",
+  "references": [
+    {
+      "citation": "A. R. Bell, Turbulent amplification of magnetic field and diffusive shock acceleration of cosmic rays, Mon. Not. R. Astron. Soc. 353, 550 (2004)",
+      "doi": "10.1111/j.1365-2966.2004.08097.x",
+      "role": "original"
+    },
+    {
+      "citation": "D. Caprioli, A. Spitkovsky, Simulations of ion acceleration at non-relativistic shocks. I. Acceleration efficiency, Astrophys. J. 783, 91 (2014)",
+      "arxiv": "1310.2943",
+      "role": "background",
+      "arxiv_title": "Simulations of Ion Acceleration at Non-relativistic Shocks. I. Acceleration Efficiency"
+    },
+    {
+      "citation": "A. Marcowith et al., The microphysics of collisionless shock waves, Rep. Prog. Phys. 79, 046901 (2016)",
+      "arxiv": "1604.00318",
+      "role": "review",
+      "arxiv_title": "The microphysics of collisionless shock waves"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Simulations confirm strong amplification; saturation physics and resulting maximum energies (likely below PeV for typical remnants) remain uncertain. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Linear theory and MHD/hybrid simulations of Bell instability."
+  ],
+  "known_limitations": [
+    "Simulations cannot follow the full range of scales."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "MHD-PIC and hybrid simulation",
+    "analytic theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-101",
+    "OU-PLAS-105"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-ASTRO"
+  ],
+  "unification_relevance": "Indirect: plasma astrophysics; no bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Open subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

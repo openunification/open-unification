@@ -1,0 +1,99 @@
+{
+  "id": "OU-BHQI-043",
+  "title": "Complexity growth-rate bounds and the second law of quantum complexity",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Brown, Roberts, Susskind, Swingle and Zhao conjectured that the late-time rate of complexity growth obeys a Lloyd-type bound $d\\mathcal C/dt\\le2M/\\pi\\hbar$, saturated by neutral black holes in the complexity=action proposal, and Brown and Susskind formulated a second law of complexity for chaotic systems. Explicit computations later found that the action grows faster than this bound at intermediate times, approaching it from above. Formulate a correct, precise upper bound on the rate of complexity growth for a specified definition of complexity and prove it, and give a precise version of the second law of complexity.",
+    "formal": "For a definition of state complexity $\\mathcal C$ and Hamiltonian $H$ with ground energy $E_0$, prove or disprove $\\big|\\tfrac{d}{dt}\\mathcal C(e^{-iHt}|\\psi\\rangle)\\big|\\le\\kappa\\,(\\langle H\\rangle-E_0)/\\hbar$ with universal $\\kappa$, and state conditions on $H$ under which $\\mathcal C$ approaches its maximal value and stays near it with overwhelming probability for times up to doubly exponential recurrences (the \"second law\")."
+  },
+  "definitions": [
+    "Lloyd bound; Margolus–Levitin bound; switchback effect."
+  ],
+  "assumptions": [
+    "Finite-dimensional or regularized systems; chaotic Hamiltonians for the second-law statement."
+  ],
+  "physical_interpretation": "Would put the description of black holes as the fastest computers in nature on a firm footing, or show what replaces it.",
+  "references": [
+    {
+      "citation": "A. R. Brown, D. A. Roberts, L. Susskind, B. Swingle, Y. Zhao, Complexity, action, and black holes, Phys. Rev. D 93 (2016) 086006",
+      "arxiv": "1512.04993",
+      "role": "original",
+      "arxiv_title": "Complexity, action, and black holes"
+    },
+    {
+      "citation": "A. R. Brown, L. Susskind, The Second Law of Quantum Complexity, Phys. Rev. D 97 (2018) 086015",
+      "arxiv": "1701.01107",
+      "role": "original",
+      "arxiv_title": "The Second Law of Quantum Complexity"
+    },
+    {
+      "citation": "D. Carmi, S. Chapman, H. Marrochio, R. C. Myers, S. Sugishita, On the Time Dependence of Holographic Complexity, JHEP 11 (2017) 188",
+      "arxiv": "1709.10184",
+      "role": "partial-result",
+      "arxiv_title": "On the Time Dependence of Holographic Complexity"
+    },
+    {
+      "citation": "N. Margolus, L. B. Levitin, The maximum speed of dynamical evolution, Physica D 120 (1998) 188",
+      "arxiv": "quant-ph/9710043",
+      "role": "background",
+      "arxiv_title": "The maximum speed of dynamical evolution"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "The naive bound is violated in complexity=action at intermediate times; a correct general bound is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Late-time saturation by CA for Schwarzschild–AdS.",
+    "Counterexamples to the naive Lloyd-type bound (Carmi et al.)."
+  ],
+  "known_limitations": [
+    "Complexity is not uniquely defined, so any bound depends on the definition chosen."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof with explicit definitions; expert review."
+  },
+  "tools": [
+    "quantum complexity",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-042",
+    "OU-BHQI-044",
+    "OU-QIC-127"
+  ],
+  "branches": [
+    "B-QINFO",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Indirect: relates gravitational dynamics behind horizons to universal limits on quantum computation.",
+  "points": {
+    "value": 450,
+    "rationale": "Precise subproblem with known counterexamples to the naive version."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

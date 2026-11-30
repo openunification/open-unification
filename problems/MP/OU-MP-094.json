@@ -1,0 +1,80 @@
+{
+  "id": "OU-MP-094",
+  "title": "Formalize the Lieb–Robinson bound for finite one-dimensional spin chains with nearest-neighbour interactions",
+  "category": "MP",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize in Lean 4 the Lieb–Robinson bound for a finite chain of qudits with nearest-neighbour Hamiltonian H = Σ h_{i,i+1}, ‖h‖ ≤ J: for observables A at site 0 and B at site r, ‖[e^{itH}Ae^{−itH}, B]‖ ≤ 2‖A‖‖B‖ (2J|t|)^r / r!. All objects are finite-dimensional matrices, and the proof is a Dyson-series or differential-inequality argument.",
+    "formal": "For $H=\\sum_{i=0}^{L-1}h_{i,i+1}$ on $(\\mathbb{C}^d)^{\\otimes(L+1)}$ with $\\|h_{i,i+1}\\|\\le J$, $A$ supported on site $0$ and $B$ on site $r$: $\\|[e^{itH}Ae^{-itH},B]\\|\\le 2\\|A\\|\\|B\\|\\frac{(2J|t|)^r}{r!}$."
+  },
+  "definitions": [
+    "Support of an operator on a tensor product."
+  ],
+  "assumptions": [
+    "Finite chain; operator norm."
+  ],
+  "physical_interpretation": "The finite speed of information propagation in non-relativistic lattice systems.",
+  "references": [
+    {
+      "citation": "B. Nachtergaele, R. Sims, Lieb–Robinson bounds and the exponential clustering theorem, Commun. Math. Phys. 265 (2006) 119",
+      "arxiv": "math-ph/0506030",
+      "role": "original",
+      "arxiv_title": "Lieb-Robinson Bounds and the Exponential Clustering Theorem"
+    },
+    {
+      "citation": "M. B. Hastings, T. Koma, Spectral gap and exponential decay of correlations, Commun. Math. Phys. 265 (2006) 781",
+      "arxiv": "math-ph/0507008",
+      "role": "original",
+      "arxiv_title": "Spectral Gap and Exponential Decay of Correlations"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Lieb–Robinson 1972; the stated combinatorial form is standard). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, or, until the needed definitions exist, a precise formal statement plus a written proof outline for review."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Matrix exponential, tensor products, operator norms)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-078"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: formal infrastructure for quantum many-body locality.",
+  "points": {
+    "value": 80,
+    "rationale": "Finite-dimensional formalization requiring tensor-product support infrastructure."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

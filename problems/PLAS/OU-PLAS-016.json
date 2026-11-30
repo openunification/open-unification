@@ -1,0 +1,84 @@
+{
+  "id": "OU-PLAS-016",
+  "title": "Numerically verify the S^{1/4} plasmoid-instability growth-rate scaling of Sweet–Parker sheets",
+  "category": "PLAS",
+  "classification": "D",
+  "statement": {
+    "informal": "Compute the linear tearing spectrum of a Sweet–Parker-like current sheet including outflow, and verify numerically the predicted scalings of the maximum growth rate $\\gamma_{\\max}\\tau_A\\sim S^{1/4}$ and of the fastest-growing wavenumber $k_{\\max}L\\sim S^{3/8}$.",
+    "formal": "For a sheet with $a/L=S^{-1/2}$, solve the linearized visco-resistive MHD eigenvalue problem for $S\\in[10^4,10^8]$ and fit $\\gamma_{\\max}\\tau_A=c_1S^{\\alpha}$, $k_{\\max}L=c_2S^{\\beta}$, testing $\\alpha=1/4$, $\\beta=3/8$."
+  },
+  "definitions": [
+    "$\\tau_A=L/v_A$ based on sheet length."
+  ],
+  "assumptions": [
+    "Harris-type profile; outflow effects optionally included."
+  ],
+  "physical_interpretation": "Confirms the linear basis for fast plasmoid-mediated reconnection.",
+  "references": [
+    {
+      "citation": "N. F. Loureiro, A. A. Schekochihin, S. C. Cowley, Instability of current sheets and formation of plasmoid chains, Phys. Plasmas 14, 100703 (2007)",
+      "arxiv": "astro-ph/0703631",
+      "role": "original",
+      "arxiv_title": "Instability of current sheets and formation of plasmoid chains"
+    },
+    {
+      "citation": "A. Bhattacharjee, Y.-M. Huang, H. Yang, B. Rogers, Fast reconnection in high-Lundquist-number plasmas due to the plasmoid instability, Phys. Plasmas 16, 112102 (2009)",
+      "arxiv": "0906.5599",
+      "role": "background",
+      "arxiv_title": "Fast Reconnection in High-Lundquist-Number Plasmas Due to Secondary Tearing Instabilities"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Scalings derived analytically and supported by simulations; independent reproducible verification is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Analytic derivation by Loureiro et al. 2007."
+  ],
+  "known_limitations": [
+    "Static-sheet analysis ignores dynamic formation."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with convergence and resolution studies, documented parameters and error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "spectral eigenvalue solvers",
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-003",
+    "OU-PLAS-014"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: classical MHD; no bearing on unification.",
+  "points": {
+    "value": 80,
+    "rationale": "Well-scoped computational task."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

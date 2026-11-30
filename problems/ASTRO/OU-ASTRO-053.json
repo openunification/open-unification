@@ -1,0 +1,103 @@
+{
+  "id": "OU-ASTRO-053",
+  "title": "The final-parsec problem for supermassive black-hole binaries",
+  "category": "ASTRO",
+  "classification": "A",
+  "statement": {
+    "informal": "Determine how supermassive black-hole binaries formed in galaxy mergers shrink from separations of about a parsec, where dynamical friction becomes inefficient and the stellar loss cone is depleted, to the milliparsec separations where gravitational-wave emission drives coalescence within a Hubble time, through stellar scattering in non-spherical potentials, gas-driven migration, or triple interactions.",
+    "formal": "For a binary of masses $(M_1,M_2)$ in a galaxy with stellar density $\\rho$ and velocity dispersion $\\sigma$, show whether the hardening rate $\\frac{d}{dt}\\left(\\frac1a\\right) = \\frac{G\\rho H}{\\sigma}$ with dimensionless $H\\approx15$–$20$ is sustained (loss-cone refilling rate independent of particle number $N$) in realistic triaxial or rotating merger remnants, or whether gas torques reduce $a$ from $\\sim1$ pc to $a_{\\rm GW}$ where $t_{\\rm GW}(a) = \\frac{5c^5a^4}{256G^3M_1M_2(M_1+M_2)} < 1$ Gyr."
+  },
+  "definitions": [
+    "Loss cone: region of phase space of stars on orbits passing close enough to interact with the binary.",
+    "Hardening parameter $H$."
+  ],
+  "assumptions": [
+    "Newtonian dynamics plus post-Newtonian radiation reaction at small separations."
+  ],
+  "physical_interpretation": "Resolution determines the rate of supermassive black-hole mergers detectable by pulsar timing arrays and LISA.",
+  "references": [
+    {
+      "citation": "M. C. Begelman, R. D. Blandford, M. J. Rees, Massive black hole binaries in active galactic nuclei, Nature 287 (1980) 307",
+      "doi": "10.1038/287307a0",
+      "role": "original"
+    },
+    {
+      "citation": "M. Milosavljević and D. Merritt, The final parsec problem, AIP Conf. Proc. 686 (2003) 201",
+      "arxiv": "astro-ph/0212270",
+      "role": "original",
+      "arxiv_title": "The Final Parsec Problem"
+    },
+    {
+      "citation": "D. Merritt and M. Milosavljević, Massive black hole binary evolution, Living Rev. Relativ. 8 (2005) 8",
+      "arxiv": "astro-ph/0410364",
+      "role": "review",
+      "arxiv_title": "Massive Black Hole Binary Evolution"
+    },
+    {
+      "citation": "E. Vasiliev, F. Antonini, D. Merritt, The final-parsec problem in the collisionless limit, Astrophys. J. 810 (2015) 49",
+      "arxiv": "1505.05480",
+      "role": "partial-result",
+      "arxiv_title": "The final-parsec problem in the collisionless limit"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: N-body studies indicate efficient loss-cone refilling in non-spherical merger remnants for many systems, and gas can help; the efficiency across the full population and in gas-poor spherical systems remains uncertain. The PTA background suggests binaries do merge. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Triaxial and rotating remnants sustain $N$-independent hardening rates in simulations."
+  ],
+  "known_limitations": [
+    "Numerical relaxation in N-body simulations can mimic refilling.",
+    "Circumbinary disk torques are debated (they can even widen binaries)."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Written argument or model subject to structured expert review, with explicit comparison against observational data; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "N-body simulations",
+    "Fokker–Planck methods",
+    "hydrodynamics of circumbinary disks"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-049",
+    "OU-ASTRO-054",
+    "OU-ASTRO-055",
+    "OU-ASTRO-057"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: galactic dynamics question determining low-frequency gravitational-wave sources.",
+  "points": {
+    "value": 2000,
+    "rationale": "Classic open problem of galactic dynamics, partly addressed."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

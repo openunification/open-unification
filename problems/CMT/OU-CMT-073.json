@@ -1,0 +1,91 @@
+{
+  "id": "OU-CMT-073",
+  "title": "Anomalous metals: the failed-superconductor ground state of two-dimensional systems",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Explain the 'anomalous metal' phase observed in many two-dimensional superconducting films and Josephson arrays, where resistance saturates at a value far below the normal-state resistance as $T\\to 0$ instead of vanishing (superconductor) or diverging (insulator), contrary to conventional theory of the superconductor-insulator transition.",
+    "formal": "Determine whether a 2D system of superconducting grains or a disordered film can have a $T=0$ ground state with finite, non-zero resistance $0<R(T\\to 0)\\ll R_N$, and identify the mechanism (e.g. quantum phase fluctuations with dissipation, vortex metals, or extrinsic heating and noise)."
+  },
+  "definitions": [
+    "Superconductor-insulator transition: quantum transition in 2D films tuned by thickness, disorder or field.",
+    "Dirty-boson duality: Cooper pairs and vortices as dual bosons."
+  ],
+  "assumptions": [
+    "Two-dimensional films or arrays at low temperature."
+  ],
+  "physical_interpretation": "Challenges the standard dichotomy between superconducting and insulating ground states in 2D.",
+  "references": [
+    {
+      "citation": "A. Kapitulnik, S. A. Kivelson, B. Spivak, Colloquium: Anomalous metals: failed superconductors, Rev. Mod. Phys. 91 (2019) 011002",
+      "arxiv": "1712.07215",
+      "role": "review",
+      "arxiv_title": "Anomalous metals -- failed superconductors"
+    },
+    {
+      "citation": "M. P. A. Fisher, P. B. Weichman, G. Grinstein, D. S. Fisher, Boson localization and the superfluid-insulator transition, Phys. Rev. B 40 (1989) 546",
+      "doi": "10.1103/PhysRevB.40.546",
+      "role": "background"
+    },
+    {
+      "citation": "M. P. A. Fisher, Quantum phase transitions in disordered two-dimensional superconductors, Phys. Rev. Lett. 65 (1990) 923",
+      "doi": "10.1103/PhysRevLett.65.923",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open; some experiments attribute the effect to insufficient filtering of external noise, while others report robust anomalous metals after careful filtering. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Improved filtering removes the anomalous metal in some systems but not others."
+  ],
+  "known_limitations": [
+    "Extrinsic heating can mimic the effect."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "quantum phase-fluctuation models",
+    "dissipative quantum mechanics",
+    "transport"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-072",
+    "OU-CMT-008"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 1200,
+    "rationale": "Recognized open problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

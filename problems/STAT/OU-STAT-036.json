@@ -1,0 +1,82 @@
+{
+  "id": "OU-STAT-036",
+  "title": "Number of ground-state pairs of the two-dimensional Edwards–Anderson spin glass",
+  "category": "STAT",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that the two-dimensional EA spin glass with continuous (e.g. Gaussian) couplings has a unique pair of infinite-volume ground states (related by global spin flip), or show that there are infinitely many. Uniqueness has been proven in the half-plane with certain boundary conditions.",
+    "formal": "For i.i.d. continuous couplings on $\\mathbb{Z}^2$, show that the metastate on infinite-volume ground-state pairs (limits of finite-volume ground states with periodic or free boundary conditions) is supported on a single pair $\\{\\sigma,-\\sigma\\}$ almost surely."
+  },
+  "definitions": [
+    "Infinite-volume ground state: a configuration whose energy cannot be lowered by flipping any finite set of spins."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "A rigorous foothold on the ordering question, since the 2D model has no positive-temperature transition but its zero-temperature structure is still debated.",
+  "references": [
+    {
+      "citation": "L.-P. Arguin, M. Damron, C. M. Newman and D. L. Stein, Uniqueness of ground states for short-range spin glasses in the half-plane, Commun. Math. Phys. 300 (2010) 641",
+      "arxiv": "0911.4201",
+      "arxiv_title": "Uniqueness of Ground States for Short-Range Spin Glasses in the Half-Plane",
+      "role": "partial-result"
+    },
+    {
+      "citation": "C. M. Newman and D. L. Stein, Ordering and broken symmetry in short-ranged spin glasses, J. Phys.: Condens. Matter 15 (2003) R1319",
+      "arxiv": "cond-mat/0301403",
+      "arxiv_title": "Ordering and Broken Symmetry in Short-Ranged Spin Glasses",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open on the full plane; proven uniqueness in the half-plane setting."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Half-plane uniqueness (Arguin–Damron–Newman–Stein).",
+    "Numerical evidence for uniqueness in 2D."
+  ],
+  "known_limitations": [
+    "Techniques rely on planar geometry of domain walls."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or decisive analysis of the stated subproblem (or controlled computation where stated), subject to structured expert review; numerical evidence alone is not a proof."
+  },
+  "tools": [
+    "metastates",
+    "geodesic/domain-wall percolation arguments"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-071"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise rigorous subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

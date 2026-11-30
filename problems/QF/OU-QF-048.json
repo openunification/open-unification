@@ -1,0 +1,86 @@
+{
+  "id": "OU-QF-048",
+  "title": "KCBS pentagon inequality: noncontextual bound 2 and quantum maximum √5 (formalization)",
+  "category": "QF",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Klyachko–Can–Binicioğlu–Shumovsky (KCBS) inequality: for five events cyclically exclusive in pairs, noncontextual assignments give total probability at most 2 (the independence number of the 5-cycle), while quantum projectors give at most $\\sqrt5$ (the Lovász theta number of the 5-cycle), attained in dimension 3.",
+    "formal": "(i) For $v:\\mathbb Z_5\\to\\{0,1\\}$ with $v_i+v_{i+1}\\le1$: $\\sum_iv_i\\le2$. (ii) For projectors $P_0,\\dots,P_4$ on a Hilbert space with $P_iP_{i+1}=0$ (indices mod 5) and any state $\\rho$: $\\sum_i\\mathrm{Tr}(\\rho P_i)\\le\\sqrt5$. (iii) Equality in (ii) is attained by rank-one projectors in $\\mathbb C^3$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The simplest state-dependent proof of contextuality, testable with a single qutrit.",
+  "references": [
+    {
+      "citation": "A. A. Klyachko, M. A. Can, S. Binicioğlu, A. S. Shumovsky, Simple test for hidden variables in spin-1 systems, Phys. Rev. Lett. 101 (2008) 020403",
+      "arxiv": "0706.0126",
+      "role": "original",
+      "arxiv_title": "A simple test for hidden variables in spin-1 system"
+    },
+    {
+      "citation": "A. Cabello, S. Severini, A. Winter, Graph-theoretic approach to quantum correlations, Phys. Rev. Lett. 112 (2014) 040401",
+      "arxiv": "1401.7081",
+      "role": "original",
+      "arxiv_title": "Graph-Theoretic Approach to Quantum Correlations"
+    },
+    {
+      "citation": "L. Lovász, On the Shannon capacity of a graph, IEEE Trans. Inf. Theory 25 (1979) 1",
+      "doi": "10.1109/TIT.1979.1055985",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Part (i) is a finite check; part (iii) is an explicit construction."
+  ],
+  "known_limitations": [
+    "Part (ii) in arbitrary dimension needs the Lovász theta bound or an equivalent sum-of-squares argument."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Kernel-checked Lean proof of the stated theorem against the pinned Mathlib, with all definitions reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib finite-dimensional inner product spaces"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-005",
+    "OU-QF-047",
+    "OU-QF-003"
+  ],
+  "branches": [
+    "B-FOUND"
+  ],
+  "unification_relevance": "Formalization only; no direct unification content.",
+  "points": {
+    "value": 50,
+    "rationale": "Mix of a finite check and an analytic bound."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

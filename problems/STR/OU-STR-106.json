@@ -1,0 +1,92 @@
+{
+  "id": "OU-STR-106",
+  "title": "Vacuum stability of non-supersymmetric string theories and their dilaton tadpoles",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "Non-supersymmetric tachyon-free string theories in ten dimensions (the $O(16)\\times O(16)$ heterotic string, the Sugimoto $USp(32)$ string with brane supersymmetry breaking, and type 0'B) have one-loop dilaton tadpoles, so flat space is not a solution. Determine the true vacua of these theories (e.g. via Fischler–Susskind resummation or exact time-dependent/compactified backgrounds), their stability, and whether any lead to controlled lower-dimensional vacua.",
+    "formal": "Find solutions of the string-corrected equations of motion including the tadpole potential $V\\propto e^{\\gamma\\phi}$ (in string frame) that are stable against perturbative and non-perturbative decays, and determine whether string perturbation theory around them is under control ($g_s\\to0$, curvature $\\ll1/\\alpha'$)."
+  },
+  "definitions": [
+    "Dilaton tadpole; Fischler–Susskind mechanism; brane supersymmetry breaking."
+  ],
+  "assumptions": [
+    "Ten-dimensional non-supersymmetric string theories without tachyons."
+  ],
+  "physical_interpretation": "The observed universe is non-supersymmetric; understanding non-supersymmetric string vacua is necessary for realistic model building.",
+  "references": [
+    {
+      "citation": "E. Dudas, J. Mourad, Brane solutions in strings with broken supersymmetry and dilaton tadpoles, Phys. Lett. B 486 (2000) 172",
+      "arxiv": "hep-th/0004165",
+      "role": "partial-result",
+      "arxiv_title": "Brane solutions in strings with broken supersymmetry and dilaton tadpoles"
+    },
+    {
+      "citation": "J. Mourad, A. Sagnotti, An update on brane supersymmetry breaking",
+      "arxiv": "1711.11494",
+      "role": "review",
+      "arxiv_title": "An Update on Brane Supersymmetry Breaking"
+    },
+    {
+      "citation": "I. Basile, J. Mourad, A. Sagnotti, On classical stability with broken supersymmetry, JHEP 01 (2019) 174",
+      "arxiv": "1811.11448",
+      "role": "partial-result",
+      "arxiv_title": "On Classical Stability with Broken Supersymmetry"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Dudas–Mourad solutions with compact intervals and AdS×S flux solutions exist but have regions of strong coupling or instabilities; a controlled vacuum is not known (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Dudas–Mourad static solutions.",
+    "AdS flux vacua and their perturbative stability analysis."
+  ],
+  "known_limitations": [
+    "Strong coupling or high curvature regions are generic."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic results with expert review."
+  },
+  "tools": [
+    "string effective actions",
+    "stability analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-038",
+    "OU-STR-009"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Concrete open question about string theories without spacetime supersymmetry."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "OU-GEO-103",
+  "title": "BPS spectra of Kronecker quivers from the Kontsevich–Soibelman wall-crossing formula",
+  "category": "GEO",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement the Kontsevich–Soibelman wall-crossing formula (or Reineke's formula / the MPS formula) to compute numerical and motivic (refined) Donaldson–Thomas invariants of the m-Kronecker quiver across the wall of marginal stability for m = 2, 3, 4, and reproduce: for m = 2 the spectrum of pure SU(2) Seiberg–Witten theory (hypermultiplets of charges (n, n±1) and a single W-boson vector multiplet), and for m ≥ 3 the known exponential growth and the dense cone of charges with non-zero indices.",
+    "formal": "For $K_m$ with dimension vectors $(a,b)$, compute $\\Omega(a,b)$ from the factorization identity $\\prod^{\\curvearrowright}_{\\gamma}U_\\gamma^{\\Omega(\\gamma)}=U_{(0,1)}U_{(1,0)}$ in the quantum torus with $\\langle(1,0),(0,1)\\rangle=m$; verify $\\Omega(n,n\\pm1)=1$, $\\Omega(1,1)=-2$ (vector multiplet, convention-dependent sign) for $m=2$, and tabulate $m=3$ values for $a+b\\le 20$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The 2-Kronecker quiver encodes the strong-coupling BPS spectrum of pure SU(2) N=2 gauge theory; wall-crossing explains how BPS states decay across walls of marginal stability.",
+  "references": [
+    {
+      "citation": "M. Kontsevich and Y. Soibelman, Stability structures, motivic Donaldson–Thomas invariants and cluster transformations (2008)",
+      "arxiv": "0811.2435",
+      "role": "original",
+      "arxiv_title": "Stability structures, motivic Donaldson-Thomas invariants and cluster transformations"
+    },
+    {
+      "citation": "D. Gaiotto, G. W. Moore and A. Neitzke, Four-dimensional wall-crossing via three-dimensional field theory, Commun. Math. Phys. 299, 163 (2010)",
+      "arxiv": "0807.4723",
+      "role": "background",
+      "arxiv_title": "Four-dimensional wall-crossing via three-dimensional field theory"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a reproducibility objective; results for m=2 are classical and m ≥ 3 tables exist in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Sign conventions for vector multiplets and refined indices vary."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with stated precision, error analysis and independent reproduction; numerical evidence is not a proof."
+  },
+  "tools": [
+    "noncommutative series computation",
+    "SymPy",
+    "Reineke formula"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GEO-035",
+    "OU-GEO-085",
+    "OU-GAUGE-026"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Computational benchmark for BPS spectra of supersymmetric gauge theories; indirect.",
+  "points": {
+    "value": 90,
+    "rationale": "Reproducible symbolic computation with known targets."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

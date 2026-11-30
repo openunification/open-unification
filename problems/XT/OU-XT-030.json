@@ -1,0 +1,102 @@
+{
+  "id": "OU-XT-030",
+  "title": "Relating the asymptotic-safety fixed point to the low-energy EFT of gravity and to physical observables",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "Couplings computed with the functional renormalization group depend on an artificial cutoff scale k, while the low-energy effective field theory of gravity makes universal, cutoff-independent predictions (e.g. non-analytic logarithms in amplitudes). Construct a controlled matching between the asymptotic-safety flow and physical quantities: compute, from a fixed-point trajectory, the form factors of the quantum effective action and the resulting gauge-invariant scattering amplitudes, and show that they reproduce the universal EFT logarithms at low energy. (Unitarity of the resulting theory is a separate question, OU-QG-059.)",
+    "formal": "From a trajectory $\\Gamma_k$ of the Wetterich equation terminating at $k\\to0$ on $\\Gamma_0[g]=\\int\\sqrt g\\,[\\frac{1}{16\\pi G}(2\\Lambda-R)+R\\,f_1(\\Box)R+C\\,f_2(\\Box)C+\\dots]$, compute the form factors $f_i(p^2)$ and show (i) $f_i(p^2)\\to c_i\\ln(p^2/\\mu^2)$ with the universal EFT coefficients $c_i$ (fixed by the light field content) as $p^2\\to0$, and (ii) that physical, gauge-independent observables (e.g. the long-distance quantum correction to the Newtonian potential) computed from $\\Gamma_0$ agree with the EFT results."
+  },
+  "definitions": [
+    "Quantum effective action $Gamma_0$; curvature form factors; Wetterich equation."
+  ],
+  "assumptions": [
+    "Euclidean FRG with stated truncation; analytic continuation to Lorentzian momenta where needed."
+  ],
+  "physical_interpretation": "Without such matching it is unclear what the asymptotic-safety fixed point predicts for experiments, and whether it is compatible with the established EFT of gravity.",
+  "references": [
+    {
+      "citation": "J. F. Donoghue, A critique of the asymptotic safety program, Front. Phys. 8 (2020) 56",
+      "arxiv": "1911.02967",
+      "role": "status",
+      "arxiv_title": "A Critique of the Asymptotic Safety Program"
+    },
+    {
+      "citation": "A. Bonanno, A. Eichhorn, H. Gies, J. M. Pawlowski, R. Percacci, M. Reuter, F. Saueressig, G. P. Vacca, Critical reflections on asymptotically safe gravity, Front. Phys. 8 (2020) 269",
+      "arxiv": "2004.06810",
+      "role": "status",
+      "arxiv_title": "Critical reflections on asymptotically safe gravity"
+    },
+    {
+      "citation": "B. Knorr, C. Ripken, F. Saueressig, Form factors in asymptotic safety: conceptual ideas and computational toolbox, Class. Quantum Grav. 36 (2019) 234001",
+      "arxiv": "1907.02903",
+      "role": "partial-result",
+      "arxiv_title": "Form Factors in Asymptotic Safety: conceptual ideas and computational toolbox"
+    },
+    {
+      "citation": "T. Draper, B. Knorr, C. Ripken, F. Saueressig, Finite quantum gravity amplitudes: no strings attached, Phys. Rev. Lett. 125 (2020) 181301",
+      "arxiv": "2007.00733",
+      "role": "partial-result",
+      "arxiv_title": "Finite Quantum Gravity Amplitudes -- no strings attached"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Form-factor computations and amplitude models have begun; a complete matching from the fixed point to EFT logarithms with unitarity is not available. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Form-factor programme; first reconstructions of curvature form factors from the flow."
+  ],
+  "known_limitations": [
+    "Lorentzian signature and gauge-independence are unresolved technical issues."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Computations with explicit truncation, regulator and gauge dependence; comparison with EFT benchmark OU-QG-002; expert review."
+  },
+  "tools": [
+    "functional renormalization group",
+    "heat-kernel and form-factor techniques",
+    "scattering amplitudes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-005",
+    "OU-QG-002",
+    "OU-QG-059",
+    "OU-QG-060",
+    "OU-QG-062",
+    "OU-QG-079"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Connects a UV candidate for gravity to the universally accepted low-energy EFT; necessary for any comparison of asymptotic safety with other approaches.",
+  "points": {
+    "value": 700,
+    "rationale": "Central technical gap of an approach, posed as a cross-framework matching problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

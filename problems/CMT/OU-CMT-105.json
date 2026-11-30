@@ -1,0 +1,85 @@
+{
+  "id": "OU-CMT-105",
+  "title": "Reproducible multi-method ground-state energies of the doped 2D Hubbard model",
+  "category": "CMT",
+  "classification": "D",
+  "statement": {
+    "informal": "Produce thermodynamic-limit ground-state energies per site, with error bars, of the square-lattice Hubbard model at $U/t\\in\\{4,8,12\\}$ and densities $n\\in\\{0.875,0.8\\}$ ($t'=0$ and $t'=-0.2t$) using at least two independent methods (e.g. AFQMC with constraint release, DMRG with width extrapolation, iPEPS), extending the 2015 Simons-collaboration benchmark.",
+    "formal": "Report $e_0(U,n,t')$ with combined systematic and statistical uncertainty below $0.002t$, and the associated charge and spin structure factors, with documented extrapolations in system size, bond dimension and constraint bias."
+  },
+  "definitions": [
+    "AFQMC: auxiliary-field quantum Monte Carlo, here with a constraint to control the sign problem."
+  ],
+  "assumptions": [
+    "Model, parameters and observables exactly as stated; all code and data released."
+  ],
+  "physical_interpretation": "Precise energies are the arbiter between competing stripe and superconducting states.",
+  "references": [
+    {
+      "citation": "J. P. F. LeBlanc et al., Solutions of the two-dimensional Hubbard model: benchmarks and results from a wide range of numerical algorithms, Phys. Rev. X 5 (2015) 041041",
+      "arxiv": "1505.02290",
+      "role": "original",
+      "arxiv_title": "Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms"
+    },
+    {
+      "citation": "M. Qin, T. Schäfer, S. Andergassen, P. Corboz, E. Gull, The Hubbard model: a computational perspective, Annu. Rev. Condens. Matter Phys. 13 (2022) 275",
+      "arxiv": "2104.00064",
+      "role": "review",
+      "arxiv_title": "The Hubbard model: A computational perspective"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Benchmarks exist at several parameters; the $t'\\neq0$ regime is less settled. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Simons collaboration benchmarks at $t'=0$."
+  ],
+  "known_limitations": [
+    "Methods carry different, hard-to-quantify biases."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Independent reproduction of the numerics with documented finite-size, truncation and statistical error analysis, followed by expert review; numerical evidence is never a proof."
+  },
+  "tools": [
+    "AFQMC",
+    "DMRG",
+    "iPEPS"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-003",
+    "OU-CMT-106"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a reproducible computation on a many-body model that informs an open condensed-matter question; no bearing on unification.",
+  "points": {
+    "value": 200,
+    "rationale": "Computational investigation; credit for reproducible, error-controlled results, not for resolving the parent problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

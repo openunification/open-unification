@@ -1,0 +1,76 @@
+{
+  "id": "OU-FLU-082",
+  "title": "Structure and universality of the large-scale condensate in bounded 2D turbulence",
+  "category": "FLU",
+  "classification": "B",
+  "statement": {
+    "informal": "In bounded 2D turbulence with weak friction, the inverse cascade accumulates energy in a coherent condensate (vortex dipole or jets). Derive the condensate's mean velocity profile, its dependence on forcing and friction, and its fluctuation statistics, testing the prediction of a universal vortex profile with nearly constant azimuthal velocity (mean vorticity decaying as $1/r$).",
+    "formal": "For forced 2D NS on $\\mathbb{T}^2$ with friction $\\alpha\\to0$, show the mean azimuthal velocity of the condensate vortex obeys $U(r)\\approx\\sqrt{3\\varepsilon/\\alpha}$ in an intermediate range of $r$, and determine corrections."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Coherent structures emerging from turbulence model planetary jets and vortices.",
+  "references": [
+    {
+      "citation": "G. Boffetta, R. E. Ecke, Two-dimensional turbulence, Annu. Rev. Fluid Mech. 44 (2012) 427–451",
+      "doi": "10.1146/annurev-fluid-120710-101240",
+      "role": "review"
+    },
+    {
+      "citation": "F. Bouchet, A. Venaille, Statistical mechanics of two-dimensional and geophysical flows, Phys. Rep. (2012)",
+      "arxiv": "1110.6245",
+      "role": "background",
+      "arxiv_title": "Statistical mechanics of two-dimensional and geophysical flows"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Predicted profile supported numerically; rigorous derivation absent. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or derivation subject to structured expert review; numerical support, if any, with error analysis."
+  },
+  "tools": [
+    "quasilinear theory",
+    "DNS"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-079",
+    "OU-FLU-083",
+    "OU-FLU-093"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: concerns classical fluid dynamics; no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise problem with a predicted universal profile."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

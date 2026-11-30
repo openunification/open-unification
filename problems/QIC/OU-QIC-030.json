@@ -1,0 +1,70 @@
+{
+  "id": "OU-QIC-030",
+  "title": "Benchmark: polynomial equivalence of adiabatic and circuit quantum computation",
+  "category": "QIC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce numerically, for small circuits, the Aharonov et al. construction mapping a quantum circuit of T gates into an adiabatic path between a simple initial Hamiltonian and a history-state Hamiltonian whose minimal spectral gap along the path is bounded below by an inverse polynomial in T.",
+    "formal": "For $H(s)=(1-s)H_{\\rm init}+sH_{\\rm final}$ built from a $T$-gate circuit, compute $\\min_{s\\in[0,1]}\\Delta(s)$ and verify $\\Delta_{\\min}\\ge c/T^2$ for small $T$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Shows that adiabatic evolution of physical Hamiltonians is as computationally powerful as the circuit model.",
+  "references": [
+    {
+      "citation": "D. Aharonov, W. van Dam, J. Kempe, Z. Landau, S. Lloyd, O. Regev, Adiabatic quantum computation is equivalent to standard quantum computation, SIAM J. Comput. 37 (2007) 166",
+      "arxiv": "quant-ph/0405098",
+      "arxiv_title": "Adiabatic Quantum Computation is Equivalent to Standard Quantum Computation",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (2004/2007)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the published result with a reproducible script whose output matches the literature values."
+  },
+  "tools": [
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-006",
+    "OU-QIC-031"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: benchmark; no bearing on unification.",
+  "points": {
+    "value": 12,
+    "rationale": "Benchmark reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

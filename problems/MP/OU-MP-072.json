@@ -1,0 +1,96 @@
+{
+  "id": "OU-MP-072",
+  "title": "Rigorous Gell-Mann–Brueckner correlation energy of the high-density electron gas",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove the Gell-Mann–Brueckner formula for the correlation energy of jellium (electrons with Coulomb interaction in a neutralizing background) at high density, i.e. the term of order log(r_s) beyond Hartree–Fock in the thermodynamic limit, extending recent results on the random phase approximation in mean-field scaling.",
+    "formal": "For jellium with Wigner–Seitz radius $r_s\\to0$, show $e(r_s)=\\frac{2.21}{r_s^2}-\\frac{0.916}{r_s}+0.0622\\log r_s+O(1)$ (Rydberg units, per particle) in the thermodynamic limit."
+  },
+  "definitions": [
+    "Correlation energy: true ground state energy minus Hartree–Fock energy.",
+    "Random phase approximation (RPA)."
+  ],
+  "assumptions": [
+    "Three dimensions; spin-1/2 fermions; Coulomb interaction."
+  ],
+  "physical_interpretation": "The Gell-Mann–Brueckner result is a cornerstone of the theory of metals and density functional theory.",
+  "references": [
+    {
+      "citation": "N. Benedikter, P. T. Nam, M. Porta, B. Schlein, R. Seiringer, Correlation energy of a weakly interacting Fermi gas, Invent. Math. 225 (2021) 885",
+      "arxiv": "2005.08933",
+      "role": "partial-result",
+      "arxiv_title": "Correlation Energy of a Weakly Interacting Fermi Gas"
+    },
+    {
+      "citation": "M. R. Christiansen, C. Hainzl, P. T. Nam, The random phase approximation for interacting Fermi gases in the mean-field regime, Forum Math. Pi 11 (2023) e32",
+      "arxiv": "2106.11161",
+      "role": "partial-result",
+      "arxiv_title": "The Random Phase Approximation for Interacting Fermi Gases in the Mean-Field Regime"
+    },
+    {
+      "citation": "M. Lewin, E. H. Lieb, R. Seiringer, Statistical mechanics of the uniform electron gas, J. Éc. polytech. Math. 5 (2018) 79",
+      "arxiv": "1705.10676",
+      "role": "background",
+      "arxiv_title": "Statistical Mechanics of the Uniform Electron Gas"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in the thermodynamic limit; RPA correlation energy proved in mean-field scaling for regular potentials (Benedikter–Nam–Porta–Schlein–Seiringer; Christiansen–Hainzl–Nam), including some extensions toward Coulomb. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Optimal upper and lower bounds for the mean-field correlation energy via bosonization."
+  ],
+  "known_limitations": [
+    "Coulomb singularity and thermodynamic limit both break the mean-field structure."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "collective bosonization",
+    "Bogoliubov theory",
+    "semiclassical analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-073"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: foundations of the electronic structure of matter.",
+  "points": {
+    "value": 900,
+    "rationale": "Classic physical formula, rigorous derivation open."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

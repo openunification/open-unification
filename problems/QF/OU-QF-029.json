@@ -1,0 +1,112 @@
+{
+  "id": "OU-QF-029",
+  "title": "Closing the allowed parameter space of the CSL collapse model",
+  "category": "QF",
+  "classification": "B",
+  "statement": {
+    "informal": "The continuous spontaneous localization (CSL) model has two phenomenological parameters, a collapse rate $\\lambda$ and a correlation length $r_C$. Requiring that macroscopic superpositions collapse quickly gives lower bounds (from the original GRW choice to the much larger values Adler proposed based on latent-image formation), while matter-wave interferometry, cantilever and gravitational-wave-detector noise, X-ray emission and bulk heating give upper bounds. Open: determine whether the remaining allowed region of the white-noise, mass-proportional CSL model can be excluded entirely or a positive signal found, and identify experiments able to reach the original GRW values around $r_C\\approx10^{-7}$ m.",
+    "formal": "Let $\\mathcal E\\subset\\{(\\lambda,r_C)\\}$ be the union of experimentally excluded regions and $\\mathcal T$ the region excluded by the requirement that macroscopic pointers localize within perception times. Decide whether $\\mathcal E\\cup\\mathcal T$ covers the whole plane for white-noise mass-proportional CSL, and if not, find experiments whose projected sensitivity covers the complement, in particular the GRW point $\\lambda\\approx10^{-16}\\,\\mathrm{s}^{-1}$, $r_C=10^{-7}$ m."
+  },
+  "definitions": [
+    "CSL: a nonlinear stochastic modification of the Schrödinger equation driving collapse in the mass-density basis smeared over $r_C$."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Decides whether the most studied objective-collapse model remains a viable resolution of the measurement problem.",
+  "references": [
+    {
+      "citation": "G. C. Ghirardi, P. Pearle, A. Rimini, Markov processes in Hilbert space and continuous spontaneous localization of systems of identical particles, Phys. Rev. A 42 (1990) 78",
+      "doi": "10.1103/PhysRevA.42.78",
+      "role": "original"
+    },
+    {
+      "citation": "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht, Models of wave-function collapse, underlying theories, and experimental tests, Rev. Mod. Phys. 85 (2013) 471",
+      "arxiv": "1204.4325",
+      "role": "review",
+      "arxiv_title": "Models of Wave-function Collapse, Underlying Theories, and Experimental Tests"
+    },
+    {
+      "citation": "M. Carlesso, S. Donadi, L. Ferialdi, M. Paternostro, H. Ulbricht, A. Bassi, Present status and future challenges of non-interferometric tests of collapse models, Nat. Phys. 18 (2022) 243",
+      "arxiv": "2203.04231",
+      "role": "review",
+      "arxiv_title": "Present status and future challenges of non-interferometric tests of collapse models"
+    },
+    {
+      "citation": "S. L. Adler, Lower and upper bounds on CSL parameters from latent image formation and IGM heating, J. Phys. A 40 (2007) 2935",
+      "arxiv": "quant-ph/0605072",
+      "role": "partial-result",
+      "arxiv_title": "Lower and Upper Bounds on CSL Parameters from Latent Image Formation and IGM Heating"
+    },
+    {
+      "citation": "A. Vinante et al., Upper bounds on spontaneous wave-function collapse models using millikelvin-cooled nanocantilevers, Phys. Rev. Lett. 116 (2016) 090402",
+      "arxiv": "1510.05791",
+      "role": "partial-result",
+      "arxiv_title": "Upper bounds on spontaneous wave-function collapse models using millikelvin-cooled nanocantilevers"
+    },
+    {
+      "citation": "W. Feldmann, R. Tumulka, Parameter diagrams of the GRW and CSL theories of wavefunction collapse, J. Phys. A 45 (2012) 065304",
+      "arxiv": "1109.6579",
+      "role": "partial-result",
+      "arxiv_title": "Parameter Diagrams of the GRW and CSL Theories of Wave Function Collapse"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open: large parts of the parameter plane are excluded, and the strongest values proposed by Adler are under pressure, but the original GRW region remains allowed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Upper bounds from interferometry, mechanical noise, gravitational-wave detectors and spontaneous X-ray emission."
+  ],
+  "known_limitations": [
+    "Bounds depend on model variants (white vs coloured noise, dissipation); the lower theoretical bound is partly a matter of judgement."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Structured expert review against the cited literature; claims of resolution require independent verification."
+  },
+  "tools": [
+    "optomechanics",
+    "matter-wave interferometry",
+    "noise analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QF-011",
+    "OU-QG-041",
+    "OU-QF-030",
+    "OU-QF-032",
+    "OU-QF-087"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "A confirmed collapse signal would modify quantum dynamics at all scales and constrain any unified theory; current data show no such signal.",
+  "points": {
+    "value": 800,
+    "rationale": "Precise, experimentally decidable subproblem of the measurement problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

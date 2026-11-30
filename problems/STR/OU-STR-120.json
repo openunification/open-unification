@@ -1,0 +1,77 @@
+{
+  "id": "OU-STR-120",
+  "title": "Benchmark: the Hawking–Page transition in global AdS5",
+  "category": "STR",
+  "classification": "E",
+  "statement": {
+    "informal": "Compare the Euclidean on-shell actions of thermal $AdS_5$ and the global $AdS_5$–Schwarzschild black hole at temperature $T$ and show the black hole dominates for $T>T_{HP}=\\frac{3}{2\\pi L}$; interpret as a deconfinement transition of $\\mathcal{N}=4$ SYM on $S^3$ at large $N$ (Witten).",
+    "formal": "For $f(r)=1+\\frac{r^2}{L^2}-\\frac{\\mu}{r^2}$ with horizon $r_+$, $T=\\frac{2r_+^2+L^2}{2\\pi r_+L^2}$; show $\\Delta I\\propto r_+^3(L^2-r_+^2)$, so the transition is at $r_+=L$, i.e. $T_{HP}=\\frac{3}{2\\pi L}$."
+  },
+  "definitions": [
+    "Euclidean action; holographic renormalization; Hawking–Page transition."
+  ],
+  "assumptions": [
+    "Classical gravity; large $N$."
+  ],
+  "physical_interpretation": "Holographic realization of confinement/deconfinement in a gauge theory on a sphere.",
+  "references": [
+    {
+      "citation": "E. Witten, Anti-de Sitter space, thermal phase transition, and confinement in gauge theories, Adv. Theor. Math. Phys. 2 (1998) 505",
+      "arxiv": "hep-th/9803131",
+      "role": "original",
+      "arxiv_title": "Anti-de Sitter Space, Thermal Phase Transition, And Confinement In Gauge Theories"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Hawking–Page 1983; Witten 1998)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "Benchmark only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic script printing OU-CHECK PASS."
+  },
+  "tools": [
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-119",
+    "OU-STR-020"
+  ],
+  "branches": [
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "No discovery credit: benchmark of an established string/holography result for testing verification infrastructure.",
+  "points": {
+    "value": 8,
+    "rationale": "Established classical computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "OU-AMO-032",
+  "title": "Quantum tests of the weak equivalence principle with atom interferometers at 10⁻¹⁵ and beyond",
+  "category": "AMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Test universality of free fall for different atomic species or isotopes with atom interferometers at the 10⁻¹⁵–10⁻¹⁷ level in the Eötvös parameter, competitive with or surpassing torsion balances and MICROSCOPE, while controlling gravity-gradient, rotation and wavefront systematics, and test it for atoms in quantum superpositions of internal states.",
+    "formal": "Measure $\\eta_{AB} = 2\\frac{|g_A-g_B|}{g_A+g_B}$ with uncertainty $\\le10^{-15}$ using simultaneous dual-species interferometry."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Equivalence-principle violations are predicted by many models with new scalar fields.",
+  "references": [
+    {
+      "citation": "P. Asenbaum, C. Overstreet, M. Kim, J. Curti, M. A. Kasevich, Atom-interferometric test of the equivalence principle at the 10⁻¹² level, Phys. Rev. Lett. 125, 191101 (2020)",
+      "arxiv": "2005.11624",
+      "role": "status",
+      "arxiv_title": "Atom-interferometric test of the equivalence principle at the $10^{-12}$ level"
+    },
+    {
+      "citation": "M. S. Safronova, D. Budker, D. DeMille, D. F. Jackson Kimball, A. Derevianko, C. W. Clark, Search for new physics with atoms and molecules, Rev. Mod. Phys. 90, 025008 (2018)",
+      "arxiv": "1710.01833",
+      "role": "review",
+      "arxiv_title": "Search for New Physics with Atoms and Molecules"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Atom-interferometric tests reached about 10⁻¹²; MICROSCOPE (macroscopic masses) reached about 10⁻¹⁵. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible calculation or analysis with stated uncertainties, independent reproduction where numerical, and structured expert review; experimental claims require independent confirmation."
+  },
+  "tools": [
+    "long-baseline atom interferometry",
+    "gravity-gradient compensation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-004",
+    "OU-AMO-016",
+    "OU-AMO-035",
+    "OU-XT-041"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-FOUND"
+  ],
+  "unification_relevance": "Indirect: equivalence-principle tests constrain fifth forces and dilaton-like fields predicted in some unification scenarios.",
+  "points": {
+    "value": 450,
+    "rationale": "Experimental subproblem with clear figure of merit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

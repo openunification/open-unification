@@ -1,0 +1,92 @@
+{
+  "id": "OU-QFT-036",
+  "title": "Formalize the Aizenman–Fröhlich triviality of Ising and φ⁴ scaling limits above four dimensions",
+  "category": "QFT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that for ferromagnetic Ising models and φ⁴ lattice models in the Griffiths–Simon class on Z^d with d > 4, all scaling limits of the critical correlation functions are Gaussian. The argument combines the tree-diagram bound on the four-point Ursell function with the Fröhlich–Simon–Spencer infrared bound on the two-point function.",
+    "formal": "Tree-diagram bound: $|U_4(x_1,x_2,x_3,x_4)|\\le 2\\sum_{z\\in\\mathbb{Z}^d}\\prod_{i=1}^4\\langle\\sigma_{x_i}\\sigma_z\\rangle$. Infrared bound: $\\hat G(p)\\le \\frac{C}{\\beta |p|^2}$. Show that, for $d>4$ and the rescaled field $T_L(f)=\\Sigma_L^{-1/2}\\sum_x f(x/L)\\sigma_x$, the rescaled Ursell function $\\langle T_L(f_1)T_L(f_2)T_L(f_3)T_L(f_4)\\rangle^{T}\\to 0$ as $L\\to\\infty$, and hence (with Lebowitz/Newman inequalities) all limits are Gaussian."
+  },
+  "definitions": [
+    "Infrared bound: an upper bound on the Fourier transform of the two-point function by that of a massless Gaussian, valid for reflection-positive interactions."
+  ],
+  "assumptions": [
+    "Reflection-positive nearest-neighbour ferromagnetic interactions.",
+    "d ≥ 5."
+  ],
+  "physical_interpretation": "Above the upper critical dimension, critical fluctuations are described by mean-field theory and any continuum limit is a free field; this is the cleanest rigorous instance of triviality.",
+  "references": [
+    {
+      "citation": "M. Aizenman, Proof of the triviality of φ⁴_d field theory and some mean-field features of Ising models for d > 4, Phys. Rev. Lett. 47, 1 (1981)",
+      "doi": "10.1103/PhysRevLett.47.1",
+      "role": "original"
+    },
+    {
+      "citation": "J. Fröhlich, On the triviality of λφ⁴_d theories and the approach to the critical point in d ≥ 4 dimensions, Nucl. Phys. B 200 (1982) 281",
+      "doi": "10.1016/0550-3213(82)90088-8",
+      "role": "original"
+    },
+    {
+      "citation": "M. Aizenman and H. Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models (2019)",
+      "arxiv": "1912.07973",
+      "role": "review",
+      "arxiv_title": "Marginal triviality of the scaling limits of critical 4D Ising and $φ_4^4$ models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Aizenman 1981–82; Fröhlich 1982). Not formalized in a proof assistant (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The step from the two bounds to vanishing of the rescaled Ursell function is a finite-dimensional summation estimate suitable as a first Lean target, taking both bounds as hypotheses."
+  ],
+  "known_limitations": [
+    "The infrared bound requires reflection positivity, which needs a careful lattice formalization."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof against Mathlib of a trusted statement to be agreed with maintainers; no sorry or extra axioms."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "correlation inequalities",
+    "Fourier analysis on Z^d"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-035",
+    "OU-QFT-006",
+    "OU-QFT-002"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: a formal benchmark for the statement that scalar self-interactions alone cannot define interacting continuum theories in high dimensions.",
+  "points": {
+    "value": 70,
+    "rationale": "Mid C range: classical result with a short core argument but substantial lattice infrastructure."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "OU-GAUGE-074",
+  "title": "Formalize the Osterwalder–Seiler–Fradkin–Shenker analyticity theorem for gauge–Higgs models",
+  "category": "GAUGE",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the theorem that in lattice gauge–Higgs models where the Higgs field transforms in the fundamental representation (e.g. Z₂ or SU(2) gauge theory with a unit-length fundamental Higgs), the free energy and expectation values of local gauge-invariant observables are analytic in the couplings (β, κ) in a connected region containing both a strong-coupling (confinement-like) corner and a large-κ (Higgs-like) corner, so the two regimes are not separated by a phase transition.",
+    "formal": "For the action $S=-\\beta\\sum_P\\operatorname{Re}\\operatorname{tr}U_P-\\kappa\\sum_{\\langle xy\\rangle}\\operatorname{Re}(\\phi_x^\\dagger U_{xy}\\phi_y)$ in unitary gauge, show via convergent cluster (polymer) expansions that the infinite-volume pressure $p(\\beta,\\kappa)$ and local gauge-invariant correlations are real-analytic on a connected open set $\\mathcal{R}\\supset\\{(\\beta,\\kappa):\\beta<\\beta_0\\}\\cup\\{(\\beta,\\kappa):\\kappa>\\kappa_0(\\beta)\\}$ with suitable constants."
+  },
+  "definitions": [
+    "Polymer expansion: representation of the partition function as a gas of weakly interacting connected objects, convergent under a Kotecký–Preiss-type criterion."
+  ],
+  "assumptions": [
+    "Fundamental (not higher-charge) Higgs representation; compact gauge group."
+  ],
+  "physical_interpretation": "Shows there is no local gauge-invariant order parameter distinguishing confinement from the Higgs phase with fundamental matter, the starting point of OU-GAUGE-003.",
+  "references": [
+    {
+      "citation": "K. Osterwalder, E. Seiler, Gauge field theories on a lattice, Ann. Phys. 110 (1978) 440",
+      "doi": "10.1016/0003-4916(78)90039-8",
+      "role": "original"
+    },
+    {
+      "citation": "E. Fradkin, S. H. Shenker, Phase diagrams of lattice gauge theories with Higgs fields, Phys. Rev. D 19 (1979) 3682",
+      "doi": "10.1103/PhysRevD.19.3682",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; this record is a formalization task, not an open problem."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Cluster-expansion convergence proofs are long; formalizing a Kotecký–Preiss-type abstract polymer theorem is a natural first step."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; definitions introduced must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "cluster expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-003",
+    "OU-GAUGE-002",
+    "OU-GAUGE-064"
+  ],
+  "branches": [
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Formal statement about the phase structure of gauge–Higgs systems such as the electroweak sector; indirect relevance to unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Substantial formalization of a rigorous cluster-expansion result."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

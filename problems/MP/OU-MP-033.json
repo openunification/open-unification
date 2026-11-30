@@ -1,0 +1,79 @@
+{
+  "id": "OU-MP-033",
+  "title": "Generic non-degeneracy of spectral band edges for periodic operators",
+  "category": "MP",
+  "classification": "B",
+  "statement": {
+    "informal": "Prove that for generic periodic potentials (in a suitable Baire or measure sense), every spectral band edge of a periodic Schrödinger operator on R^d or on a periodic graph is attained at finitely many quasi-momenta and is non-degenerate (the band function has a non-degenerate quadratic extremum there). This conjecture underlies effective-mass approximations and Liouville-type theorems.",
+    "formal": "For generic $V\\in C^\\infty(\\mathbb{R}^d/\\mathbb{Z}^d)$, each band edge $\\lambda_*$ is attained by a single band function $\\lambda_j(k)$ at isolated points $k_*$ where $\\operatorname{Hess}\\lambda_j(k_*)$ is non-degenerate."
+  },
+  "definitions": [
+    "Band functions λ_j(k): eigenvalues of the Floquet operator at quasi-momentum k."
+  ],
+  "assumptions": [
+    "Genericity in the potential."
+  ],
+  "physical_interpretation": "The effective mass of electrons and holes near band edges is the Hessian of the band function; degeneracy would invalidate standard semiconductor physics.",
+  "references": [
+    {
+      "citation": "P. Kuchment, An overview of periodic elliptic operators, Bull. Amer. Math. Soc. 53 (2016) 343",
+      "arxiv": "1510.00971",
+      "role": "review",
+      "arxiv_title": "An overview of periodic elliptic operators"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open in general; known in one dimension and for some discrete models; counterexamples to non-degeneracy exist for specific periodic graphs (Filonov–Kachkovskiy), so genericity is essential. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "One dimension (classical).",
+    "Simplicity of band edges generically (Klopp–Ralston)."
+  ],
+  "known_limitations": [
+    "Degenerate edges do occur for special lattices."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or rigorous counterexample subject to structured expert review."
+  },
+  "tools": [
+    "Floquet theory",
+    "perturbation theory",
+    "algebraic geometry of Bloch varieties"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-032"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: foundations of band theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed conjecture from Kuchment's survey."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

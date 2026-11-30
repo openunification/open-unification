@@ -1,0 +1,91 @@
+{
+  "id": "OU-BHQI-047",
+  "title": "The black-hole interior at exponentially late times: non-perturbative saturation of the Einstein–Rosen bridge",
+  "category": "BHQI",
+  "classification": "B",
+  "statement": {
+    "informal": "Classically the Einstein–Rosen bridge of a two-sided AdS black hole grows forever, whereas the boundary Hilbert space in a fixed energy window is effectively finite, so complexity-like quantities must saturate after a time of order $e^{S}$. Iliesiu, Mezei and Sárosi defined a non-perturbative length of the bridge in JT gravity and showed that it saturates once higher-topology contributions are included. Extend this to higher-dimensional gravity, give an operational meaning to the saturated length, and determine whether late-time states contain white-hole-like or firewall-like features.",
+    "formal": "Define a non-perturbative observable $\\hat\\ell$ (the length operator in JT gravity, or a maximal-volume operator in higher dimensions) on the two-sided Hilbert space, compute $\\langle{\\rm TFD}(t)|\\hat\\ell|{\\rm TFD}(t)\\rangle$ including all topologies, and show that it grows linearly for $t\\lesssim e^{S_0}$ and plateaus afterwards at a value of order $e^{S_0}$; characterize the probability that the late-time state lies in a white-hole-like sector."
+  },
+  "definitions": [
+    "Length operator in JT gravity; spectral form factor; topology expansion."
+  ],
+  "assumptions": [
+    "JT gravity (dual to a double-scaled matrix integral) as a starting point; higher-dimensional generalization via SYK-like or holographic duals."
+  ],
+  "physical_interpretation": "Determines what the interior of an old black hole looks like once quantum-gravity effects of order $e^{-S}$ accumulate.",
+  "references": [
+    {
+      "citation": "L. V. Iliesiu, M. Mezei, G. Sárosi, The volume of the black hole interior at late times, JHEP 07 (2022) 073",
+      "arxiv": "2107.06286",
+      "role": "original",
+      "arxiv_title": "The volume of the black hole interior at late times"
+    },
+    {
+      "citation": "P. Saad, S. H. Shenker, D. Stanford, JT gravity as a matrix integral",
+      "arxiv": "1903.11115",
+      "role": "background",
+      "arxiv_title": "JT gravity as a matrix integral"
+    },
+    {
+      "citation": "L. Susskind, Computational Complexity and Black Hole Horizons, Fortsch. Phys. 64 (2016) 24",
+      "arxiv": "1402.5674",
+      "role": "background",
+      "arxiv_title": "Computational Complexity and Black Hole Horizons"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Partially resolved in JT gravity; open in higher dimensions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Saturation of the non-perturbative length in JT gravity."
+  ],
+  "known_limitations": [
+    "The definition of a length or volume operator in higher dimensions is not settled."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Analytic derivation with numerical checks in matrix models; expert review."
+  },
+  "tools": [
+    "JT gravity",
+    "random matrix theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-BHQI-042",
+    "OU-BHQI-051"
+  ],
+  "branches": [
+    "B-BHINFO",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Indirect: probes non-perturbative effects of topology change in quantum gravity.",
+  "points": {
+    "value": 550,
+    "rationale": "Solved in 2D; well-posed open generalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

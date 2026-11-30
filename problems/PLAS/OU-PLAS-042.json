@@ -1,0 +1,96 @@
+{
+  "id": "OU-PLAS-042",
+  "title": "Phase-space turbulence: Landau damping, plasma echoes and the velocity-space cascade in turbulent plasmas",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine how much free energy in a turbulent, weakly collisional plasma is transferred to fine velocity-space scales by linear phase mixing (Landau damping) versus returned by nonlinear plasma echoes, and hence whether Landau damping is an effective dissipation channel in turbulence.",
+    "formal": "In drift-kinetic or gyrokinetic turbulence, expand $\\delta f$ in Hermite polynomials $H_m(v_\\parallel/v_{th})$. Determine the steady-state Hermite spectrum $W(m)$ and the collisional dissipation rate $\\nu\\sum_m m W(m)$ in the limit $\\nu\\to0$; test the prediction that echo-dominated turbulence suppresses net phase mixing ($W(m)$ falls faster than $m^{-1/2}$)."
+  },
+  "definitions": [
+    "Hermite moment $m$: velocity-space scale; phase mixing transfers energy to large $m$.",
+    "Plasma echo: nonlinear unmixing returning energy to low $m$."
+  ],
+  "assumptions": [
+    "Weakly collisional, magnetized plasma; gyrokinetic or drift-kinetic ordering."
+  ],
+  "physical_interpretation": "Bears on heating of the solar wind and on transport in fusion plasmas.",
+  "references": [
+    {
+      "citation": "A. A. Schekochihin et al., Phase mixing versus nonlinear advection in drift-kinetic plasma turbulence, J. Plasma Phys. 82, 905820212 (2016)",
+      "arxiv": "1508.05988",
+      "role": "original",
+      "arxiv_title": "Phase mixing vs. nonlinear advection in drift-kinetic plasma turbulence"
+    },
+    {
+      "citation": "T. Adkins, A. A. Schekochihin, A solvable model of Vlasov-kinetic plasma turbulence in Fourier-Hermite phase space, J. Plasma Phys. 84, 905840107 (2018)",
+      "arxiv": "1709.03203",
+      "role": "partial-result",
+      "arxiv_title": "A solvable model of Vlasov-kinetic plasma turbulence in Fourier-Hermite phase space"
+    },
+    {
+      "citation": "T. Tatsuno et al., Nonlinear phase mixing and phase-space cascade of entropy in gyrokinetic plasma turbulence, Phys. Rev. Lett. 103, 015003 (2009)",
+      "arxiv": "0811.2538",
+      "role": "background",
+      "arxiv_title": "Nonlinear phase mixing and phase-space cascade of entropy in gyrokinetic plasma turbulence"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Solvable models and simulations support echo-mediated suppression of Landau damping in strong turbulence; a general theory and observational confirmation are incomplete. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Solvable Fourier–Hermite model (Adkins–Schekochihin).",
+    "Gyrokinetic entropy cascade (Tatsuno et al.)."
+  ],
+  "known_limitations": [
+    "Results depend on the turbulence regime and on collision operators."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "gyrokinetic simulation",
+    "Hermite spectral methods",
+    "spacecraft data"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PLAS-030",
+    "OU-PLAS-088",
+    "OU-PLAS-086",
+    "OU-PLAS-089"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: kinetic irreversibility in classical plasmas; no direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Active research subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

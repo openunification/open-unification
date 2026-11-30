@@ -1,0 +1,94 @@
+{
+  "id": "OU-XT-029",
+  "title": "Emergent gravitons and the Weinberg–Witten theorem: which loopholes allow emergent gravity?",
+  "category": "XT",
+  "classification": "B",
+  "statement": {
+    "informal": "The Weinberg–Witten theorem forbids massless helicity-2 particles in theories with a Lorentz-covariant, conserved stress tensor, which constrains proposals in which the graviton emerges as a bound state or collective excitation of non-gravitational degrees of freedom. Known evasions include holography (the graviton lives in more dimensions than the boundary theory), absence of a covariant stress tensor (gauge redundancy, Lorentz violation in the UV) and nonlocality. Classify, under stated axioms, the possible routes to an emergent massless spin-2 particle with universal coupling, and decide whether Marolf’s argument that emergent dynamical gravity requires kinematic nonlocality of the fundamental theory holds in general.",
+    "formal": "Within a quantum theory on a Hilbert space with a unitary representation of the Poincaré group and a net of local observable algebras (or a weakened version that is stated explicitly), determine necessary and sufficient conditions under which the one-particle spectrum contains a massless helicity-$\\pm2$ state whose low-energy couplings reproduce linearized GR (universal coupling to energy–momentum). In particular, show or refute: if the fundamental theory has local observables in $D$ spacetime dimensions with a conserved local $T_{\\mu\\nu}$ and the emergent graviton propagates in the same $D$ dimensions, no such state exists."
+  },
+  "definitions": [
+    "Weinberg–Witten theorem; kinematic locality (local operators commuting at spacelike separation independent of dynamics); emergent (composite) graviton."
+  ],
+  "assumptions": [
+    "Flat asymptotic spacetime; S-matrix or Haag–Kastler framework; the precise weakening of the Weinberg–Witten assumptions must be stated."
+  ],
+  "physical_interpretation": "Decides which emergent-gravity scenarios are even kinematically possible, and why holography is the best-understood example.",
+  "references": [
+    {
+      "citation": "S. Weinberg, E. Witten, Limits on massless particles, Phys. Lett. B 96 (1980) 59",
+      "doi": "10.1016/0370-2693(80)90212-9",
+      "role": "original"
+    },
+    {
+      "citation": "D. Marolf, Emergent gravity requires kinematic nonlocality, Phys. Rev. Lett. 114 (2015) 031104",
+      "arxiv": "1409.2509",
+      "role": "partial-result",
+      "arxiv_title": "Emergent Gravity requires (kinematic) non-locality"
+    },
+    {
+      "citation": "C. Barceló, S. Liberati, M. Visser, Analogue gravity, Living Rev. Relativ. 8 (2005) 12",
+      "arxiv": "gr-qc/0505065",
+      "role": "background",
+      "arxiv_title": "Analogue Gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open as a general classification. The theorem and its holographic evasion are well understood; condensed-matter and analogue models produce spin-2 modes only with Lorentz violation or without universal coupling. Marolf’s nonlocality argument is influential but relies on assumptions about the gravitational Gauss law. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Holographic dualities realize an emergent graviton in one more dimension, consistent with the theorem.",
+    "Analogue models give emergent effective metrics for perturbations but not Einstein dynamics with universal coupling."
+  ],
+  "known_limitations": [
+    "Statements depend strongly on the axiomatic framework (S-matrix versus local algebras) and on what counts as emergence."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Theorem-level argument with explicit axioms, subject to structured expert review."
+  },
+  "tools": [
+    "axiomatic QFT",
+    "representation theory of the Poincaré group",
+    "holography"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-XT-007",
+    "OU-XT-020",
+    "OU-STR-001",
+    "OU-XT-022"
+  ],
+  "branches": [
+    "B-SPACETIME",
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Sharpens which emergent-gravity routes to unification are logically viable; it rules options in or out rather than producing a theory.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise conceptual subproblem with a well-defined theorem-level target."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

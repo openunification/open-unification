@@ -1,0 +1,68 @@
+{
+  "id": "OU-AMO-095",
+  "title": "Formalize the Thomas–Reiche–Kuhn oscillator-strength sum rule",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Prove that for an N-electron Hamiltonian H = ∑p_i²/2m + V(x₁,…,x_N) with a local potential, the dipole oscillator strengths from any bound state sum to N, via the double-commutator identity [X,[H,X]] = Nħ²/m for X = ∑x_i, under suitable domain assumptions.",
+    "formal": "With $f_{n0} = \\frac{2m}{\\hbar^2}(E_n-E_0)|\\langle n|X|0\\rangle|^2$, prove $\\sum_n f_{n0} = N$ (sum including integrals over the continuum) given $[X,[H,X]] = N\\hbar^2/m$ on a suitable core and $|0\\rangle$ in the domain of $X$ and $HX$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "The sum rule constrains atomic polarizabilities and photoabsorption cross sections.",
+  "references": [
+    {
+      "citation": "H. A. Bethe, E. E. Salpeter, Quantum Mechanics of One- and Two-Electron Atoms (Springer, 1957)",
+      "doi": "10.1007/978-3-662-12869-5",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result. Reproducing or formalizing it is valuable but is not a discovery."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "spectral theorem for unbounded operators"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-096"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: formal check of a standard atomic-physics identity.",
+  "points": {
+    "value": 40,
+    "rationale": "Formalization: algebraic core is easy; domain issues require unbounded-operator theory."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

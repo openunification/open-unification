@@ -1,0 +1,103 @@
+{
+  "id": "OU-QG-070",
+  "title": "Renormalizability of four-dimensional tensorial group field theories with gravitational (simplicity-constrained) data",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Tensorial group field theories (TGFTs) on U(1)^d or SU(2)^d with suitable gauge (closure) constraints have been shown to be perturbatively renormalizable in several cases. Determine whether a TGFT whose Feynman amplitudes are those of a four-dimensional gravitational spin-foam model (e.g. with SL(2,C) or Spin(4) data and EPRL-type simplicity constraints) is perturbatively renormalizable, and whether it is asymptotically free or safe.",
+    "formal": "For a TGFT $S[\\phi,\\bar\\phi]=\\int\\bar\\phi\\,\\mathcal K\\,\\phi+\\sum_b\\lambda_b\\,\\mathrm{Tr}_b(\\bar\\phi,\\phi)$ on $G^4$ with propagator implementing gauge and simplicity constraints and Feynman amplitudes equal to EPRL amplitudes, prove a power-counting theorem classifying divergent graphs and show that a finite set of tensor-invariant interactions closes under renormalization (or exhibit an obstruction), and compute the one-loop beta functions."
+  },
+  "definitions": [
+    "Tensor invariant interaction: a contraction pattern of tensor indices labelled by a bubble graph $b$."
+  ],
+  "assumptions": [
+    "Perturbative multi-scale analysis."
+  ],
+  "physical_interpretation": "A renormalizable GFT would supply a well-defined generating function for spin foams summed over 2-complexes, giving a route to their continuum limit.",
+  "references": [
+    {
+      "citation": "J. Ben Geloun and V. Rivasseau, A renormalizable 4-dimensional tensor field theory, Commun. Math. Phys. 318 (2013) 69",
+      "arxiv": "1111.4997",
+      "role": "original",
+      "arxiv_title": "A Renormalizable 4-Dimensional Tensor Field Theory"
+    },
+    {
+      "citation": "S. Carrozza, D. Oriti, V. Rivasseau, Renormalization of a SU(2) tensorial group field theory in three dimensions, Commun. Math. Phys. 330 (2014) 581",
+      "arxiv": "1303.6772",
+      "role": "partial-result",
+      "arxiv_title": "Renormalization of an SU(2) Tensorial Group Field Theory in Three Dimensions"
+    },
+    {
+      "citation": "S. Carrozza, Flowing in group field theory space: a review, SIGMA 12 (2016) 070",
+      "arxiv": "1603.01902",
+      "role": "review",
+      "arxiv_title": "Flowing in Group Field Theory Space: a Review"
+    },
+    {
+      "citation": "D. Oriti, The group field theory approach to quantum gravity, in Approaches to Quantum Gravity (CUP 2009)",
+      "arxiv": "gr-qc/0607032",
+      "role": "review",
+      "arxiv_title": "The group field theory approach to quantum gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for gravitational models; renormalizability is established for several simpler TGFTs. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Just-renormalizable TGFTs with gauge constraints in 3D and 4D; asymptotic freedom in some models."
+  ],
+  "known_limitations": [
+    "Lorentzian (non-compact) groups complicate the analysis."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Rigorous power counting and renormalization proof, subject to expert review."
+  },
+  "tools": [
+    "multi-scale analysis",
+    "tensor combinatorics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-011",
+    "OU-QG-055",
+    "OU-QG-072"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Concerns the definition of one approach; indirect bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem of the group field theory programme."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

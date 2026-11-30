@@ -1,0 +1,94 @@
+{
+  "id": "OU-COSMO-037",
+  "title": "Self-tuning of the cosmological constant evading Weinberg's no-go theorem",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "Weinberg's theorem excludes adjustment mechanisms in which constant fields cancel vacuum energy. Some scalar–tensor theories (the \"Fab Four\" subset of Horndeski theory, well-tempered models) and relaxation mechanisms evade the theorem through time-dependent fields or non-standard couplings. Determine whether any such model gives a radiatively stable self-tuning that is compatible with a realistic cosmological history (radiation and matter eras, structure growth) and with solar-system and gravitational-wave tests.",
+    "formal": "Find a scalar–tensor theory in which, for any vacuum energy $\\rho_{\\rm vac}$ (including shifts by phase transitions), there exists an attractor solution with $H\\to H_{\\rm obs}\\ll\\sqrt{\\rho_{\\rm vac}}/M_{\\rm Pl}$, while matter-era expansion and perturbation growth agree with observation and $|c_T-1|\\lesssim10^{-15}$."
+  },
+  "definitions": [
+    "Fab Four: the four Horndeski terms permitting self-tuning to Minkowski for any vacuum energy."
+  ],
+  "assumptions": [
+    "Four-dimensional local effective field theory."
+  ],
+  "physical_interpretation": "Self-tuning would solve the cosmological constant problem dynamically rather than by fine-tuning.",
+  "references": [
+    {
+      "citation": "C. Charmousis, E. J. Copeland, A. Padilla, P. M. Saffin, General second order scalar-tensor theory, self tuning, and the Fab Four, Phys. Rev. Lett. 108 (2012) 051101",
+      "arxiv": "1106.2000",
+      "role": "original",
+      "arxiv_title": "General second order scalar-tensor theory, self tuning, and the Fab Four"
+    },
+    {
+      "citation": "P. W. Graham, D. E. Kaplan, S. Rajendran, Relaxation of the cosmological constant, Phys. Rev. D 100 (2019) 015048",
+      "arxiv": "1902.06793",
+      "role": "partial-result",
+      "arxiv_title": "Relaxation of the Cosmological Constant"
+    },
+    {
+      "citation": "S. Weinberg, The cosmological constant problem, Rev. Mod. Phys. 61 (1989) 1",
+      "doi": "10.1103/RevModPhys.61.1",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Fab Four models self-tune to Minkowski, which is too strong to be realistic, and are largely excluded by $c_T=c$. Well-tempered and relaxation models give partial mechanisms with other tunings or with very long relaxation times. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Classification of Horndeski self-tuning terms."
+  ],
+  "known_limitations": [
+    "Gravitational-wave speed constraints remove most of the Fab Four.",
+    "Radiative stability of the self-tuning terms is generally not established."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Explicit model, demonstration of attractor and radiative stability, and comparison with data."
+  },
+  "tools": [
+    "scalar–tensor theory",
+    "dynamical systems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-001",
+    "OU-COSMO-014",
+    "OU-COSMO-020",
+    "OU-XT-036"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a dynamical cancellation of vacuum energy would change the requirements on any fundamental theory's vacuum structure.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem of the cosmological constant problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

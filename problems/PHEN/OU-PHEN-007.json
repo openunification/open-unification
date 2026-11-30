@@ -1,0 +1,103 @@
+{
+  "id": "OU-PHEN-007",
+  "title": "Determination of the Higgs trilinear self-coupling and the shape of the Higgs potential",
+  "category": "PHEN",
+  "classification": "A",
+  "statement": {
+    "informal": "Measure, or constrain at the level of tens of percent or better, the Higgs boson trilinear self-coupling λ₃ (and ultimately the quartic), thereby testing whether the electroweak symmetry-breaking potential has the Standard Model form V = −μ²|H|² + λ|H|⁴, and develop the theoretical predictions (higher-order corrections to di-Higgs production, EFT interpretation) needed to interpret such measurements.",
+    "formal": "Determine $\\kappa_\\lambda=\\lambda_3/\\lambda_3^{\\rm SM}$ with $\\lambda_3^{\\rm SM}=m_H^2/(2v^2)$ from $pp\\to HH$ and from loop effects in single-Higgs processes, with combined uncertainty $\\delta\\kappa_\\lambda\\lesssim 0.5$ at the HL-LHC and $\\lesssim 0.1$ at proposed future colliders; interpret in SMEFT including $c_6\\,(H^\\dagger H)^3/\\Lambda^2$."
+  },
+  "definitions": [
+    "κ_λ: ratio of the trilinear Higgs coupling to its Standard Model value."
+  ],
+  "assumptions": [
+    "Interpretation in the SM-EFT or in specified BSM models."
+  ],
+  "physical_interpretation": "Determines whether the Higgs potential is the minimal one, which bears on vacuum stability, the order of the electroweak phase transition and electroweak baryogenesis.",
+  "references": [
+    {
+      "citation": "B. Di Micco et al., Higgs boson potential at colliders: status and perspectives, Rev. Phys. 9 (2020) 100045",
+      "arxiv": "1910.00012",
+      "role": "review",
+      "arxiv_title": "Higgs boson potential at colliders: status and perspectives"
+    },
+    {
+      "citation": "M. Cepeda et al., Higgs Physics at the HL-LHC and HE-LHC, CERN Yellow Rep. Monogr. 7 (2019) 221",
+      "arxiv": "1902.00134",
+      "role": "status",
+      "arxiv_title": "Higgs Physics at the HL-LHC and HE-LHC"
+    },
+    {
+      "citation": "ATLAS Collaboration, Constraints on the Higgs boson self-coupling from single- and double-Higgs production with the ATLAS detector, Phys. Lett. B 843 (2023) 137745",
+      "arxiv": "2211.01216",
+      "role": "status",
+      "arxiv_title": "Constraints on the Higgs boson self-coupling from single- and double-Higgs production with the ATLAS detector using $pp$ collisions at $\\sqrt{s}=13$ TeV"
+    },
+    {
+      "citation": "CMS Collaboration, A portrait of the Higgs boson by the CMS experiment ten years after the discovery, Nature 607 (2022) 60",
+      "arxiv": "2207.00043",
+      "role": "status",
+      "arxiv_title": "A portrait of the Higgs boson by the CMS experiment ten years after the discovery"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "LHC combinations constrain κ_λ to an interval of order −1 to 7 at 95% CL; HL-LHC projections suggest roughly 50% precision. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "NLO QCD with full top-mass dependence for gg→HH is available.",
+    "Single-Higgs electroweak corrections give indirect sensitivity."
+  ],
+  "known_limitations": [
+    "Di-Higgs cross section is small and suffers destructive interference.",
+    "Model-independent extraction requires global EFT fits."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of any claimed resolution against the literature; empirical claims require independent experimental confirmation. Claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "collider phenomenology",
+    "SMEFT",
+    "multi-loop calculations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-008",
+    "OU-GAUGE-021",
+    "OU-PHEN-015"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Establishes the form of the scalar potential of the Standard Model, a necessary input for any embedding of the Higgs in a larger theory.",
+  "points": {
+    "value": 2000,
+    "rationale": "Field-recognized open problem of the post-discovery Higgs programme; long-term experimental and theoretical effort."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

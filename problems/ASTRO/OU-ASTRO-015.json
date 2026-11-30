@@ -1,0 +1,79 @@
+{
+  "id": "OU-ASTRO-015",
+  "title": "Formalize the virial theorem for self-gravitating systems and the Jeans instability criterion",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify (i) the scalar virial theorem $\\frac12\\ddot I = 2K + W$ for a finite system of point masses interacting by Newtonian gravity, and hence $2\\langle K\\rangle + \\langle W\\rangle = 0$ for bounded motion; and (ii) the Jeans dispersion relation $\\omega^2 = c_s^2k^2 - 4\\pi G\\rho_0$ for linear perturbations of a uniform isothermal medium (with the 'Jeans swindle'), giving instability for $k < k_J = \\sqrt{4\\pi G\\rho_0}/c_s$.",
+    "formal": "(i) For $I=\\sum_i m_i|\\mathbf{x}_i|^2$, $K=\\frac12\\sum_i m_i|\\dot{\\mathbf{x}}_i|^2$, $W=-\\sum_{i<j}\\frac{Gm_im_j}{|\\mathbf{x}_i-\\mathbf{x}_j|}$, prove $\\frac12\\ddot I = 2K+W$ along solutions of Newton's equations, and if $I,\\dot I$ are bounded then the long-time averages satisfy $2\\bar K + \\bar W = 0$. (ii) Show that plane-wave perturbations $\\propto e^{i(kx-\\omega t)}$ of the linearized continuity, Euler and Poisson equations satisfy $\\omega^2 = c_s^2k^2-4\\pi G\\rho_0$."
+  },
+  "definitions": [
+    "Jeans swindle: ignoring the background gravitational field of the infinite uniform medium."
+  ],
+  "assumptions": [
+    "Newtonian gravity; isothermal gas with sound speed $c_s$."
+  ],
+  "physical_interpretation": "The virial theorem underlies mass estimates of galaxies and clusters; the Jeans criterion is the starting point of star-formation theory.",
+  "references": [
+    {
+      "citation": "J. H. Jeans, The stability of a spherical nebula, Phil. Trans. R. Soc. Lond. A 199 (1902) 1",
+      "doi": "10.1098/rsta.1902.0012",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Part (i) uses Euler's theorem for the degree-minus-one homogeneous potential."
+  ],
+  "known_limitations": [
+    "The Jeans swindle is not a consistent equilibrium; formal treatment should state it as a linearization assumption."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (calculus, inner product spaces)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-122",
+    "OU-ASTRO-123"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical gravitational dynamics; formalization exercise.",
+  "points": {
+    "value": 60,
+    "rationale": "Formalization with nontrivial bookkeeping."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

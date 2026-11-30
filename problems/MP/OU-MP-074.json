@@ -1,0 +1,75 @@
+{
+  "id": "OU-MP-074",
+  "title": "Formalize the Lieb–Mattis theorem on ground states of bipartite Heisenberg antiferromagnets",
+  "category": "MP",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize, for a finite connected bipartite graph with sublattices A and B and antiferromagnetic couplings J_xy ≥ 0 between sublattices (and ferromagnetic within), the Lieb–Mattis theorem: the ground state of the spin-1/2 Heisenberg Hamiltonian is unique within each total-S^z sector and has total spin S = |(|A| − |B|)|/2, and the ground energies E(S) are monotone in S above that value. The proof uses the Marshall sign rule and the Perron–Frobenius theorem in finite dimension.",
+    "formal": "For $H=\\sum_{x,y}J_{xy}\\vec S_x\\cdot\\vec S_y$ on $(\\mathbb{C}^2)^{\\otimes V}$ with $J$ as above and the graph connected, the ground state is unique and has total spin $S_0=\\frac12\\big||A|-|B|\\big|$; moreover $E(S+1)>E(S)$ for $S\\ge S_0$."
+  },
+  "definitions": [
+    "Marshall sign rule: a unitary sign change making off-diagonal entries non-positive.",
+    "Perron–Frobenius theorem for irreducible non-negative matrices."
+  ],
+  "assumptions": [
+    "Finite graph; spin 1/2 (the theorem extends to general spin)."
+  ],
+  "physical_interpretation": "Explains antiferromagnetic singlet ground states and ferrimagnetism in bipartite magnets; also used in LSM-type arguments.",
+  "references": [
+    {
+      "citation": "B. Nachtergaele, R. Sims, A multi-dimensional Lieb–Schultz–Mattis theorem, Commun. Math. Phys. 276 (2007) 437",
+      "arxiv": "math-ph/0608046",
+      "role": "background",
+      "arxiv_title": "A Multi-Dimensional Lieb-Schultz-Mattis Theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result (Lieb–Mattis 1962). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib, or, until the needed definitions exist, a precise formal statement plus a written proof outline for review."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Matrix, Perron–Frobenius may need to be added, tensor products)"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-085",
+    "OU-MP-089"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: formal infrastructure for quantum spin systems.",
+  "points": {
+    "value": 80,
+    "rationale": "Finite-dimensional theorem; needs Perron–Frobenius and tensor product infrastructure."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

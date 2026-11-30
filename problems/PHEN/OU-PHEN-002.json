@@ -1,0 +1,95 @@
+{
+  "id": "OU-PHEN-002",
+  "title": "Minimal tuning of composite pseudo-Goldstone Higgs models given top-partner and Higgs-coupling bounds",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the minimal fine-tuning achievable in composite Higgs models in which the Higgs is a pseudo-Nambu–Goldstone boson of a strongly coupled sector (e.g. SO(5)/SO(4)), given LHC bounds on fermionic top partners, electroweak precision tests and Higgs coupling measurements, and identify whether any realistic UV completion with partial compositeness meets this bound.",
+    "formal": "In models with misalignment $\\xi=v^2/f^2$ and top partners of mass $m_T$, find the region allowed by data in $(\\xi, m_T, g_\\rho)$ and the minimal tuning $\\Delta\\gtrsim 1/\\xi\\times F(m_T/f)$, with $F$ derived from the radiatively generated Higgs potential."
+  },
+  "definitions": [
+    "Partial compositeness: elementary fermions mix linearly with composite operators.",
+    "Misalignment angle: ξ = v²/f² measures the separation between electroweak and compositeness scales."
+  ],
+  "assumptions": [
+    "Minimal coset SO(5)/SO(4) or stated alternative."
+  ],
+  "physical_interpretation": "Asks whether a strongly coupled sector analogous to QCD could generate the Higgs as a composite state without severe tuning.",
+  "references": [
+    {
+      "citation": "K. Agashe, R. Contino, A. Pomarol, The minimal composite Higgs model, Nucl. Phys. B 719 (2005) 165",
+      "arxiv": "hep-ph/0412089",
+      "role": "original",
+      "arxiv_title": "The Minimal Composite Higgs Model"
+    },
+    {
+      "citation": "G. Panico, A. Wulzer, The Composite Nambu-Goldstone Higgs, Lect. Notes Phys. 913 (2016)",
+      "arxiv": "1506.01961",
+      "role": "review",
+      "arxiv_title": "The Composite Nambu-Goldstone Higgs"
+    },
+    {
+      "citation": "R. Contino, The Higgs as a Composite Nambu-Goldstone Boson (TASI lectures, 2010)",
+      "arxiv": "1005.4269",
+      "role": "review",
+      "arxiv_title": "Tasi 2009 lectures: The Higgs as a Composite Nambu-Goldstone Boson"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Higgs coupling fits bound ξ at roughly the 0.1 level and top-partner searches exclude masses below about 1.3–1.5 TeV, implying tuning of order ten percent or worse in minimal models. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Light top partners are generically required for a light Higgs, sharpening the tension with direct searches."
+  ],
+  "known_limitations": [
+    "Four-dimensional UV completions with the needed operator dimensions are not established."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "effective field theory",
+    "lattice gauge theory (for UV completions)",
+    "LHC recasting"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-008",
+    "OU-PHEN-001",
+    "OU-PHEN-003"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: concerns whether the electroweak scale arises from new strong dynamics; it does not by itself address gravity.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-defined subproblem of naturalness with clear experimental handles."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

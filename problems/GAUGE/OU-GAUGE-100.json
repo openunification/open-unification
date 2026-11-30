@@ -1,0 +1,80 @@
+{
+  "id": "OU-GAUGE-100",
+  "title": "Numerical solution of the 't Hooft equation for two-dimensional large-N QCD",
+  "category": "GAUGE",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproducibly solve the 't Hooft bound-state equation μ²φ(x) = (α₁/x + α₂/(1−x))φ(x) − P∫₀¹ φ(y)/(x−y)² dy (units g²N/π = 1, α_i = m_i² − 1) for the meson spectrum, verify the linear Regge behaviour μ_n² ≈ π²n at large n, the light-pion behaviour μ_π² ≈ (π/√3)(m₁ + m₂) for small quark masses, and compare with the analytic large-n expansions of Fateev, Lukyanov and Zamolodchikov.",
+    "formal": "Using a basis expansion (e.g. Multhopp or $x^{\\beta}(1-x)^\\beta$-type functions with $\\pi\\beta\\cot\\pi\\beta=1-m^2$), compute the lowest 20 eigenvalues for several $(m_1,m_2)$ to relative accuracy $10^{-6}$, and fit the asymptotic and small-mass behaviours."
+  },
+  "definitions": [
+    "'t Hooft model: two-dimensional QCD in the planar limit, exactly reducible to a single integral equation for mesons."
+  ],
+  "assumptions": [
+    "Planar limit; quark masses in units of √(g²N/π)."
+  ],
+  "physical_interpretation": "The only exactly reducible confining gauge theory with quarks; benchmark for light-front, Hamiltonian-truncation and large-N methods.",
+  "references": [
+    {
+      "citation": "G. 't Hooft, A two-dimensional model for mesons, Nucl. Phys. B 75 (1974) 461",
+      "doi": "10.1016/0550-3213(74)90088-1",
+      "role": "original"
+    },
+    {
+      "citation": "V. A. Fateev, S. L. Lukyanov, A. B. Zamolodchikov, On mass spectrum in 't Hooft's 2D model of mesons, J. Phys. A 42 (2009) 304012",
+      "arxiv": "0905.2280",
+      "role": "partial-result",
+      "arxiv_title": "On mass spectrum in 't Hooft's 2D model of mesons"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established methodology and published results exist; this record asks for an independent reproducible computation."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented inputs, systematic error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "spectral methods",
+    "numerical linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GAUGE-053",
+    "OU-GAUGE-056"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Computational benchmark of an exactly solvable confining theory; indirect relevance to unification.",
+  "points": {
+    "value": 70,
+    "rationale": "Moderate numerical task with known reference values."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

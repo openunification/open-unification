@@ -1,0 +1,94 @@
+{
+  "id": "OU-QG-060",
+  "title": "Lorentzian formulation of asymptotically safe gravity",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Most functional renormalization group studies of gravity are carried out in Euclidean signature, but for gravity there is no general Osterwalder–Schrader-type reconstruction to justify the Wick rotation. Determine whether the asymptotic-safety scenario (existence of a non-Gaussian fixed point with finitely many relevant directions) holds when the flow is formulated directly in Lorentzian signature, e.g. in ADM or foliated variables or via spectral functions, and whether critical exponents agree with the Euclidean results.",
+    "formal": "Define a Lorentzian functional RG flow $\\partial_t\\Gamma_k=\\frac{i}{2}\\mathrm{STr}[(\\Gamma_k^{(2)}+R_k)^{-1}\\partial_tR_k]$ (or an ADM-foliated version), show it admits a non-Gaussian fixed point in a stated truncation family whose critical exponents converge with truncation order, and compare with the Euclidean exponents."
+  },
+  "definitions": [
+    "ADM decomposition: lapse, shift and spatial metric; foliated FRG."
+  ],
+  "assumptions": [
+    "A regulator compatible with the Lorentzian structure."
+  ],
+  "physical_interpretation": "The physical theory is Lorentzian; a Euclidean fixed point may not imply a Lorentzian one for gravity.",
+  "references": [
+    {
+      "citation": "E. Manrique, S. Rechenberger, F. Saueressig, Asymptotically safe Lorentzian gravity, Phys. Rev. Lett. 106 (2011) 251302",
+      "arxiv": "1102.5012",
+      "role": "original",
+      "arxiv_title": "Asymptotically Safe Lorentzian Gravity"
+    },
+    {
+      "citation": "J. Fehre, D. F. Litim, J. M. Pawlowski, M. Reichert, Lorentzian quantum gravity and the graviton spectral function, Phys. Rev. Lett. 130 (2023) 081501",
+      "arxiv": "2111.13232",
+      "role": "partial-result",
+      "arxiv_title": "Lorentzian quantum gravity and the graviton spectral function"
+    },
+    {
+      "citation": "A. Bonanno et al., Critical reflections on asymptotically safe gravity, Front. Phys. 8 (2020) 269",
+      "arxiv": "2004.06810",
+      "role": "review",
+      "arxiv_title": "Critical reflections on asymptotically safe gravity"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: fixed points have been found in foliated and Lorentzian truncations; a systematic Lorentzian treatment is incomplete. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Fixed points in ADM-type truncations.",
+    "First direct Lorentzian computations of the graviton spectral function."
+  ],
+  "known_limitations": [
+    "Regulator choices in Lorentzian signature are subtle; results are truncation dependent."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Reproducible symbolic derivation of the flow equations and fixed-point analysis, with review."
+  },
+  "tools": [
+    "functional RG",
+    "xAct/FORM"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-005",
+    "OU-QG-059",
+    "OU-QG-022"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Bears on whether asymptotic safety is a viable UV completion of gravity; no direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise subproblem with recent partial progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "OU-PHEN-023",
+  "title": "Formalize the leading-order chiral perturbation theory formula for the QCD axion mass",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize that in two-flavour leading-order chiral perturbation theory with the axion coupled through θ̄ → a/f_a, the axion potential V(a) = −m_π²f_π² √(1 − 4 m_u m_d/(m_u+m_d)² sin²(a/2f_a)) has its minimum at a = 0 and curvature m_a² f_a² = m_u m_d/(m_u+m_d)² m_π² f_π².",
+    "formal": "For $V(x)=-m_\\pi^2f_\\pi^2\\sqrt{1-\\frac{4z}{(1+z)^2}\\sin^2(x/2)}$ with $z=m_u/m_d>0$ and $x=a/f_a$, prove $V$ is minimized at $x=0$ and $V''(0)/f_a^2=\\frac{z}{(1+z)^2}\\frac{m_\\pi^2f_\\pi^2}{f_a^2}$."
+  },
+  "definitions": [
+    "z = m_u/m_d."
+  ],
+  "assumptions": [
+    "Leading-order chiral Lagrangian; NLO corrections excluded."
+  ],
+  "physical_interpretation": "Gives the standard relation m_a ≈ 5.7 μeV × (10¹² GeV / f_a).",
+  "references": [
+    {
+      "citation": "G. Grilli di Cortona, E. Hardy, J. Pardo Vega, G. Villadoro, The QCD axion, precisely, JHEP 01 (2016) 034",
+      "arxiv": "1511.02867",
+      "role": "original",
+      "arxiv_title": "The QCD axion, precisely"
+    },
+    {
+      "citation": "S. Weinberg, A New Light Boson?, Phys. Rev. Lett. 40 (1978) 223",
+      "doi": "10.1103/PhysRevLett.40.223",
+      "role": "original"
+    },
+    {
+      "citation": "F. Wilczek, Problem of Strong P and T Invariance in the Presence of Instantons, Phys. Rev. Lett. 40 (1978) 279",
+      "doi": "10.1103/PhysRevLett.40.279",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; a calculus formalization target."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "NLO corrections are known at the percent level."
+  ],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-022",
+    "OU-PHEN-021",
+    "OU-PHEN-029"
+  ],
+  "branches": [
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Formalization benchmark for axion phenomenology.",
+  "points": {
+    "value": 30,
+    "rationale": "Short real-analysis formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

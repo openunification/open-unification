@@ -1,0 +1,83 @@
+{
+  "id": "OU-PHEN-061",
+  "title": "Discriminating radiative neutrino mass models",
+  "category": "PHEN",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine which radiative neutrino-mass models (Zee, Zee–Babu, scotogenic and others, in which masses arise at one to three loops) remain viable given oscillation data, charged-lepton flavour violation, collider bounds and dark-matter constraints, and identify observables that distinguish them from tree-level seesaws.",
+    "formal": "For each model class $\\mathcal{M}$ in a stated catalogue (e.g. generated from $\\Delta L=2$ operators up to dimension 11), determine whether the region reproducing $(m_\\nu, U_{\\rm PMNS})$ is consistent with ${\\rm BR}(\\mu\\to e\\gamma)$, collider limits and, where applicable, relic abundance, and list distinguishing signatures."
+  },
+  "definitions": [
+    "Radiative mass: generated only at loop level due to symmetry or field content."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Explores whether neutrino masses are small because they arise from loops at the TeV scale.",
+  "references": [
+    {
+      "citation": "Y. Cai, J. Herrero-García, M. A. Schmidt, A. Vicente, R. R. Volkas, From the trees to the forest: a review of radiative neutrino mass models, Front. Phys. 5 (2017) 63",
+      "arxiv": "1706.08524",
+      "role": "review",
+      "arxiv_title": "From the trees to the forest: a review of radiative neutrino mass models"
+    },
+    {
+      "citation": "E. Ma, Verifiable radiative seesaw mechanism of neutrino mass and dark matter, Phys. Rev. D 73 (2006) 077301",
+      "arxiv": "hep-ph/0601225",
+      "role": "original",
+      "arxiv_title": "Verifiable Radiative Seesaw Mechanism of Neutrino Mass and Dark Matter"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Many models remain viable; the original Zee model is excluded, others are constrained. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Large model space; results are catalogue dependent."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review; computational or phenomenological components must be reproducible with stated inputs and uncertainties."
+  },
+  "tools": [
+    "model scans",
+    "loop calculations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-060",
+    "OU-PHEN-039",
+    "OU-PHEN-072"
+  ],
+  "branches": [
+    "B-UNIFY",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: classifies mechanisms for neutrino mass generation.",
+  "points": {
+    "value": 350,
+    "rationale": "Well-posed subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

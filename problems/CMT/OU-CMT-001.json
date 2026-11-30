@@ -1,0 +1,105 @@
+{
+  "id": "OU-CMT-001",
+  "title": "Microscopic mechanism of high-temperature superconductivity in the copper oxides",
+  "category": "CMT",
+  "classification": "A",
+  "statement": {
+    "informal": "Identify the microscopic mechanism responsible for d-wave superconductivity with transition temperatures above 100 K in the hole-doped copper-oxide (cuprate) superconductors, in a form that explains the doping dependence of the transition temperature and makes quantitative, falsifiable predictions for the superconducting and normal states.",
+    "formal": "Find a minimal lattice Hamiltonian $H$ (e.g. a multi-orbital Hubbard or $t$-$J$-type model of the CuO$_2$ plane) and a controlled analysis of it showing a $d_{x^2-y^2}$ superconducting ground state with $T_c(p)$ of the observed dome shape as a function of hole doping $p$, together with an identification of the dominant pairing interaction (spin fluctuations, resonating valence bonds, phonons, or another channel)."
+  },
+  "definitions": [
+    "Cuprate: layered compound whose low-energy physics is dominated by CuO$_2$ planes; the parent compound is an antiferromagnetic charge-transfer (Mott) insulator.",
+    "Hole doping $p$: number of added holes per planar Cu atom."
+  ],
+  "assumptions": [
+    "The relevant physics is captured by electrons in the CuO$_2$ planes with weak interlayer coupling."
+  ],
+  "physical_interpretation": "Explains why copper oxides superconduct at temperatures far above conventional phonon-mediated superconductors and whether strong electron repulsion can itself be the source of pairing.",
+  "references": [
+    {
+      "citation": "P. A. Lee, N. Nagaosa, X.-G. Wen, Doping a Mott insulator: physics of high-temperature superconductivity, Rev. Mod. Phys. 78 (2006) 17",
+      "arxiv": "cond-mat/0410445",
+      "role": "review",
+      "arxiv_title": "Doping a Mott Insulator: Physics of High Temperature Superconductivity"
+    },
+    {
+      "citation": "B. Keimer, S. A. Kivelson, M. R. Norman, S. Uchida, J. Zaanen, From quantum matter to high-temperature superconductivity in copper oxides, Nature 518 (2015) 179",
+      "arxiv": "1409.4673",
+      "role": "review",
+      "arxiv_title": "High Temperature Superconductivity in the Cuprates"
+    },
+    {
+      "citation": "P. W. Anderson, The resonating valence bond state in La2CuO4 and superconductivity, Science 235 (1987) 1196",
+      "doi": "10.1126/science.235.4793.1196",
+      "role": "original"
+    },
+    {
+      "citation": "D. J. Scalapino, A common thread: the pairing interaction for unconventional superconductors, Rev. Mod. Phys. 84 (2012) 1383",
+      "arxiv": "1207.4093",
+      "role": "review",
+      "arxiv_title": "A Common Thread: the pairing interaction for the unconventional superconductors"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open after nearly four decades. The d-wave gap symmetry is firmly established experimentally, and spin-fluctuation and RVB-type pictures capture many features, but no theory has achieved consensus or quantitative predictive power for $T_c$. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "d-wave order-parameter symmetry established by phase-sensitive experiments.",
+    "Spin-fluctuation-mediated pairing reproduces the d-wave channel in weak-coupling and cluster calculations.",
+    "Numerical studies of Hubbard and $t$-$J$ models find d-wave pairing tendencies competing closely with stripe order."
+  ],
+  "known_limitations": [
+    "Strong coupling removes small parameters; competing orders lie within small energy differences.",
+    "Model dependence: whether the one-band Hubbard model is sufficient is itself unsettled."
+  ],
+  "difficulty": 10,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "quantum Monte Carlo",
+    "DMRG",
+    "dynamical mean-field theory",
+    "diagrammatic methods",
+    "ARPES/STM phenomenology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-003",
+    "OU-CMT-002",
+    "OU-CMT-005",
+    "OU-CMT-004"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: an answer would clarify how emergent pairing arises from strong repulsion, a question about effective field theories of strongly coupled fermions; it has no direct bearing on the unification of fundamental interactions.",
+  "points": {
+    "value": 8500,
+    "rationale": "Field-defining problem of condensed-matter physics."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

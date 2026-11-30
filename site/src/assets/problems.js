@@ -11,7 +11,7 @@
     let n = 0;
     for (const r of rows) {
       const d = r.dataset;
-      const ok = (!f.category || d.category === f.category) && (!f.classification || d.classification === f.classification) &&
+      const ok = (!f.section || d.section === f.section) && (!f.category || d.category === f.category) && (!f.classification || d.classification === f.classification) &&
         (!f.difficulty || d.difficulty === f.difficulty) && (!f.review || d.review === f.review) && (!f.formal || d.formal === f.formal) &&
         (!f.progress || d.progress === f.progress) && q.every((w) => d.text.includes(w));
       r.hidden = !ok; if (ok) n++;

@@ -1,0 +1,89 @@
+{
+  "id": "OU-STAT-063",
+  "title": "General characterization of nonequilibrium steady states of driven many-body systems",
+  "category": "STAT",
+  "classification": "A",
+  "statement": {
+    "informal": "Equilibrium statistical mechanics is based on the Gibbs measure. No comparable general principle determines the stationary state of a system driven out of equilibrium by boundary reservoirs or external fields. Find a general characterization (or variational principle) of nonequilibrium steady states (NESS) of interacting systems, including their generic long-range correlations and large-deviation functionals, beyond the exactly solvable and macroscopic-fluctuation-theory cases.",
+    "formal": "For a diffusive lattice gas on $\\{1,\\dots,N\\}$ coupled to reservoirs at densities $\\rho_a\\ne\\rho_b$, characterize the stationary measure $\\mu_N$ by computing the density large-deviation functional $\\mathcal{F}[\\rho]=-\\lim_N\\frac1N\\log\\mu_N(\\rho_N\\approx\\rho)$ for general (non-solvable) models; more broadly, give conditions under which $\\mathcal{F}$ is local, differentiable, or exhibits phase transitions."
+  },
+  "definitions": [
+    "NESS: time-invariant state with non-zero currents and entropy production.",
+    "Macroscopic fluctuation theory (MFT): a variational theory of large deviations for diffusive systems, determined by the diffusivity D(ρ) and mobility σ(ρ)."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "Most natural and technological systems carry currents; a general theory would extend thermodynamics beyond equilibrium.",
+  "references": [
+    {
+      "citation": "B. Derrida, Non-equilibrium steady states: fluctuations and large deviations of the density and of the current, J. Stat. Mech. (2007) P07023",
+      "arxiv": "cond-mat/0703762",
+      "arxiv_title": "Non equilibrium steady states: fluctuations and large deviations of the density and of the current",
+      "role": "review"
+    },
+    {
+      "citation": "L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio and C. Landim, Macroscopic fluctuation theory, Rev. Mod. Phys. 87 (2015) 593",
+      "arxiv": "1404.6466",
+      "arxiv_title": "Macroscopic fluctuation theory",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Exact steady states known for some models (SSEP, ASEP, zero-range); MFT gives a general framework for diffusive systems, but solving its variational problem and extending beyond diffusive/Markovian settings remain open."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact large-deviation functionals for SSEP (Derrida–Lebowitz–Speer) and other solvable models.",
+    "MFT framework (Bertini et al.).",
+    "Generic long-range correlations in driven diffusive systems."
+  ],
+  "known_limitations": [
+    "No unique analogue of the Gibbs measure; dependence on microscopic dynamics, not only on energy."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive analysis subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "large deviations",
+    "matrix product ansatz",
+    "macroscopic fluctuation theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-064",
+    "OU-STAT-065",
+    "OU-STAT-092",
+    "OU-STAT-070"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: concerns the extension of statistical mechanics beyond equilibrium; no bearing on fundamental interactions.",
+  "points": {
+    "value": 2500,
+    "rationale": "Field-level open problem, stated as a programme."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "OU-CMT-078",
+  "title": "Formalize the conserved plaquette operators of the Kitaev honeycomb model",
+  "category": "CMT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that in the Kitaev honeycomb model $H=-\\sum_{\\gamma}J_\\gamma\\sum_{\\langle ij\\rangle_\\gamma}\\sigma_i^\\gamma\\sigma_j^\\gamma$ the hexagonal plaquette operators $W_p=\\sigma_1^x\\sigma_2^y\\sigma_3^z\\sigma_4^x\\sigma_5^y\\sigma_6^z$ (with the standard bond labelling) commute with $H$ and with each other, and square to the identity.",
+    "formal": "On a finite honeycomb lattice with periodic boundary conditions, for Pauli operators on each site, prove $[W_p,H]=0$, $[W_p,W_{p'}]=0$ and $W_p^2=1$ for all plaquettes $p,p'$."
+  },
+  "definitions": [
+    "Kitaev honeycomb model: spin-1/2 model with bond-dependent Ising couplings, exactly solvable by Majorana fermions."
+  ],
+  "assumptions": [
+    "Standard finite-dimensional or lattice setting as stated."
+  ],
+  "physical_interpretation": "The conserved fluxes make the model exactly solvable and underlie its spin-liquid phases.",
+  "references": [
+    {
+      "citation": "A. Kitaev, Anyons in an exactly solved model and beyond, Ann. Phys. 321 (2006) 2",
+      "arxiv": "cond-mat/0506438",
+      "role": "original",
+      "arxiv_title": "Anyons in an exactly solved model and beyond"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Textbook result. The statement is an established result in the cited literature; this task is formal verification only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The result is established in the cited literature; the task is formal verification, not discovery."
+  ],
+  "known_limitations": [
+    "Requires a combinatorial description of the honeycomb lattice and Pauli algebra."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof checked against the pinned Mathlib; the trusted statement must be reviewed for faithfulness to the physics before a proof is accepted."
+  },
+  "tools": [
+    "Pauli algebra",
+    "graph combinatorics",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-034",
+    "OU-CMT-035",
+    "OU-CMT-100"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: a benchmark for verifying computational and formal infrastructure on a standard many-body model; no bearing on unification.",
+  "points": {
+    "value": 50,
+    "rationale": "Formalization of an established result; no discovery credit."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

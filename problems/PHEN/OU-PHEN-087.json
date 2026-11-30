@@ -1,0 +1,79 @@
+{
+  "id": "OU-PHEN-087",
+  "title": "Formalize the sphaleron conversion factor B = (28/79)(B − L) in the Standard Model",
+  "category": "PHEN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the chemical-equilibrium calculation that, in the symmetric phase of the Standard Model with three generations and one Higgs doublet, fast sphaleron, Yukawa and gauge interactions together with hypercharge neutrality imply that the baryon number is related to the conserved B − L by B = (28/79)(B − L).",
+    "formal": "Solve the linear system of chemical-potential constraints for $(\\mu_{Q},\\mu_u,\\mu_d,\\mu_L,\\mu_e,\\mu_H)$ with $N_g=3$, $N_H=1$: $\\mu_u=\\mu_Q+\\mu_H$, $\\mu_d=\\mu_Q-\\mu_H$, $\\mu_e=\\mu_L-\\mu_H$, $3\\mu_Q+\\mu_L=0$ (sphaleron, per generation), $Y=0$; prove $B=\\frac{8N_g+4N_H}{22N_g+13N_H}(B-L)=\\frac{28}{79}(B-L)$."
+  },
+  "definitions": [
+    "Chemical potentials in the high-temperature plasma."
+  ],
+  "assumptions": [
+    "Flavour-universal chemical potentials; massless limit."
+  ],
+  "physical_interpretation": "Converts a lepton asymmetry from leptogenesis into the observed baryon asymmetry.",
+  "references": [
+    {
+      "citation": "J. A. Harvey, M. S. Turner, Cosmological baryon and lepton number in the presence of electroweak fermion number violation, Phys. Rev. D 42 (1990) 3344",
+      "doi": "10.1103/PhysRevD.42.3344",
+      "role": "original"
+    },
+    {
+      "citation": "S. Yu. Khlebnikov, M. E. Shaposhnikov, The Statistical Theory of Anomalous Fermion Number Nonconservation, Nucl. Phys. B 308 (1988) 885",
+      "doi": "10.1016/0550-3213(88)90133-2",
+      "role": "original"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established; a rational linear-algebra statement ideal for Lean."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean 4 proof against Mathlib of the stated formal statement (or, as a first stage, a SymPy-checked derivation), with all physical hypotheses stated explicitly."
+  },
+  "tools": [
+    "Lean 4 / Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-083",
+    "OU-PHEN-082",
+    "OU-PHEN-088"
+  ],
+  "branches": [
+    "B-UNIFY"
+  ],
+  "unification_relevance": "Formalization benchmark.",
+  "points": {
+    "value": 25,
+    "rationale": "Short linear-algebra formalization."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

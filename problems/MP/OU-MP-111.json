@@ -1,0 +1,87 @@
+{
+  "id": "OU-MP-111",
+  "title": "Benchmark: derivation of the Hartree equation as the mean-field limit of bosonic dynamics",
+  "category": "MP",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the theorem that for N bosons with pair interaction (1/N)v, with v allowed to be as singular as Coulomb, initially in a condensate φ^{⊗N}, the one-body reduced density matrix at time t converges to |φ_t⟩⟨φ_t| with φ_t solving the Hartree equation, with explicit rate O(1/N) (Rodnianski–Schlein; Pickl; Knowles–Pickl; Chen–Lee–Schlein), together with the de Finetti-based energy derivation (Lewin–Nam–Rougerie).",
+    "formal": "$\\operatorname{Tr}|\\gamma^{(1)}_{N,t}-|\\varphi_t\\rangle\\langle\\varphi_t||\\le\\frac{Ce^{Ct}}{N}$-type bounds, where $i\\partial_t\\varphi_t=-\\Delta\\varphi_t+(v*|\\varphi_t|^2)\\varphi_t$."
+  },
+  "definitions": [
+    "Mean-field scaling; one-body reduced density matrix."
+  ],
+  "assumptions": [
+    "Interaction bounded by the Laplacian (Coulomb allowed)."
+  ],
+  "physical_interpretation": "Justifies the Hartree/Schrödinger–Newton-type mean-field equations used for condensates and for boson stars.",
+  "references": [
+    {
+      "citation": "I. Rodnianski, B. Schlein, Quantum fluctuations and rate of convergence towards mean field dynamics, Commun. Math. Phys. 291 (2009) 31",
+      "arxiv": "0711.3087",
+      "role": "original",
+      "arxiv_title": "Quantum Fluctuations and Rate of Convergence towards Mean Field Dynamics"
+    },
+    {
+      "citation": "P. Pickl, A simple derivation of mean field limits for quantum systems, Lett. Math. Phys. 97 (2011) 151 (arXiv title: Mean-field dynamics: singular potentials and rate of convergence)",
+      "arxiv": "0907.4313",
+      "role": "original",
+      "arxiv_title": "Mean-Field Dynamics: Singular Potentials and Rate of Convergence"
+    },
+    {
+      "citation": "M. Lewin, P. T. Nam, N. Rougerie, Derivation of Hartree's theory for generic mean-field Bose systems, Adv. Math. 254 (2014) 570",
+      "arxiv": "1303.0981",
+      "role": "partial-result",
+      "arxiv_title": "Derivation of Hartree's theory for generic mean-field Bose systems"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established results (2007–2014; earlier Spohn, Erdős–Yau). (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Faithful reproduction of the established result (statement, hypotheses and key steps) with correct attribution; no discovery credit."
+  },
+  "tools": [
+    "coherent states in Fock space",
+    "Pickl's counting functional",
+    "quantum de Finetti theorems"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-112",
+    "OU-MP-113"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: benchmark for derivations of effective equations.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of established theorems."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

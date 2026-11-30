@@ -1,0 +1,113 @@
+{
+  "id": "OU-COSMO-022",
+  "title": "The cosmic coincidence problem: why dark energy and matter densities are comparable today",
+  "category": "COSMO",
+  "classification": "A",
+  "statement": {
+    "informal": "In ΛCDM the ratio of dark-energy to matter density scales as a^3 and has passed through order unity only within the last few billion years, i.e. close to the epoch at which observers exist. Explain why we live in this short window: find a dynamical mechanism (tracking or coupled dark energy, a link to structure formation) or a selection argument that makes the coincidence natural, or argue rigorously that the question is ill-posed.",
+    "formal": "With $r(a)\\equiv\\rho_{\\rm DE}(a)/\\rho_m(a)$, ΛCDM gives $r(a)=r_0a^3$ with $r_0\\approx 2.2$. Find a dynamical model or a well-defined probability measure over observer epochs under which $\\mathcal P(0.1<r<10\\mid\\text{observers exist})$ is not small, without tuning initial conditions or couplings by amounts comparable to the original problem."
+  },
+  "definitions": [
+    "Coincidence problem: the near-equality $\\Omega_{\\rm DE}\\sim\\Omega_m$ at the present epoch.",
+    "Tracker solution: a scalar-field attractor whose late-time evolution is insensitive to initial conditions."
+  ],
+  "assumptions": [
+    "Spatially flat FLRW background with matter and dark energy.",
+    "The value of the vacuum energy itself (OU-COSMO-001) is treated as a separate problem."
+  ],
+  "physical_interpretation": "A pure cosmological constant makes the present epoch special. Either the dark-energy sector has dynamics tied to matter, or the coincidence is explained by when observers can form, or it is an accident.",
+  "references": [
+    {
+      "citation": "I. Zlatev, L. Wang, P. J. Steinhardt, Quintessence, cosmic coincidence, and the cosmological constant, Phys. Rev. Lett. 82 (1999) 896",
+      "arxiv": "astro-ph/9807002",
+      "role": "original",
+      "arxiv_title": "Quintessence, Cosmic Coincidence, and the Cosmological Constant"
+    },
+    {
+      "citation": "C. Armendariz-Picon, V. Mukhanov, P. J. Steinhardt, A dynamical solution to the problem of a small cosmological constant and late-time cosmic acceleration, Phys. Rev. Lett. 85 (2000) 4438",
+      "arxiv": "astro-ph/0004134",
+      "role": "partial-result",
+      "arxiv_title": "A Dynamical Solution to the Problem of a Small Cosmological Constant and Late-time Cosmic Acceleration"
+    },
+    {
+      "citation": "L. Amendola, Coupled quintessence, Phys. Rev. D 62 (2000) 043511",
+      "arxiv": "astro-ph/9908023",
+      "role": "partial-result",
+      "arxiv_title": "Coupled Quintessence"
+    },
+    {
+      "citation": "H. E. S. Velten, R. F. vom Marttens, W. Zimdahl, Aspects of the cosmological \"coincidence problem\", Eur. Phys. J. C 74 (2014) 3160",
+      "arxiv": "1410.2509",
+      "role": "review",
+      "arxiv_title": "Aspects of the cosmological \"coincidence problem\""
+    },
+    {
+      "citation": "E. J. Copeland, M. Sami, S. Tsujikawa, Dynamics of dark energy, Int. J. Mod. Phys. D 15 (2006) 1753",
+      "arxiv": "hep-th/0603057",
+      "role": "review",
+      "arxiv_title": "Dynamics of dark energy"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Tracker quintessence removes sensitivity to initial conditions but not the fine-tuning of the present scale. Coupled models are constrained by CMB and growth data. Anthropic arguments depend on the measure (OU-COSMO-005). Some authors argue the problem has no well-defined probabilistic content. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Tracker attractors make late-time dark energy independent of initial field values.",
+    "k-essence models link the onset of acceleration to matter–radiation equality.",
+    "Observer-selection estimates (Garriga, Livio, Vilenkin and others) give order-unity probabilities for the coincidence under particular measures."
+  ],
+  "known_limitations": [
+    "Tracker and k-essence models still require a tuned mass or energy scale of order meV.",
+    "Couplings between dark energy and dark matter are tightly bounded by CMB, BAO and growth data.",
+    "There is no agreed measure over observer epochs, so the question may lack a precise probabilistic formulation."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4,
+      5
+    ],
+    "requirements": "Structured review of the mechanism or the probabilistic argument, and checks of consistency with CMB, BAO, supernova and growth data."
+  },
+  "tools": [
+    "Boltzmann codes (CLASS, CAMB)",
+    "dynamical-systems analysis",
+    "MCMC samplers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-001",
+    "OU-COSMO-008",
+    "OU-COSMO-005",
+    "OU-COSMO-033"
+  ],
+  "branches": [
+    "B-EMPIRICAL",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Bears on what kind of dark-energy sector a fundamental theory must supply. It is distinct from the magnitude problem and is not a unification problem in itself.",
+  "points": {
+    "value": 2000,
+    "rationale": "A widely recognized naturalness puzzle of late-time cosmology. It is less sharply posed than the cosmological constant problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

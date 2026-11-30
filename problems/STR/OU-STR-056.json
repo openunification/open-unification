@@ -1,0 +1,87 @@
+{
+  "id": "OU-STR-056",
+  "title": "Microscopic origin of the N³ scaling of M5-brane degrees of freedom",
+  "category": "STR",
+  "classification": "B",
+  "statement": {
+    "informal": "The entropy of $N$ coincident near-extremal M5-branes and the anomaly coefficients of the $A_{N-1}$ (2,0) theory scale as $N^3$, whereas $N$ coincident D-branes have $N^2$ degrees of freedom from open strings. Give a microscopic accounting of the $N^3$ degrees of freedom (e.g. in terms of M2-branes stretched between triples of M5-branes or other constituents) that reproduces the thermal entropy coefficient, not only protected anomaly coefficients.",
+    "formal": "Derive the free energy $F=-\\frac{2^7}{3^6}\\pi^2N^3VT^6$ of the $A_{N-1}$ (2,0) theory at large $N$ (the near-extremal M5-brane result) from a microscopic description, rather than from supergravity."
+  },
+  "definitions": [
+    "Near-extremal M5-brane thermodynamics; anomaly polynomial of the (2,0) theory."
+  ],
+  "assumptions": [
+    "Large $N$; (2,0) theory on flat space at finite temperature."
+  ],
+  "physical_interpretation": "Understanding $N^3$ would reveal the nature of the degrees of freedom of M-theory branes.",
+  "references": [
+    {
+      "citation": "I. R. Klebanov, A. A. Tseytlin, Entropy of near-extremal black p-branes, Nucl. Phys. B 475 (1996) 164",
+      "arxiv": "hep-th/9604089",
+      "role": "original",
+      "arxiv_title": "Entropy of Near-Extremal Black p-branes"
+    },
+    {
+      "citation": "K. Intriligator, Anomaly matching and a Hopf-Wess-Zumino term in 6d, N=(2,0) field theories, Nucl. Phys. B 581 (2000) 257",
+      "arxiv": "hep-th/0001205",
+      "role": "partial-result",
+      "arxiv_title": "Anomaly Matching and a Hopf-Wess-Zumino Term in 6d, N=(2,0) Field Theories"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "$N^3$ is reproduced for protected quantities (anomalies, Casimir energies, some indices); a microscopic derivation of the thermal entropy is not available (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Anomaly-based derivation of $N^3$ scaling.",
+    "Heuristic picture of M2-branes stretched between three M5-branes."
+  ],
+  "known_limitations": [
+    "Thermal entropy is unprotected; it is computed only at strong coupling via supergravity."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation reviewed by experts."
+  },
+  "tools": [
+    "anomaly matching",
+    "holography",
+    "M-theory branes"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-055",
+    "OU-STR-013",
+    "OU-STR-057"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Indirect: a precise step toward understanding string theory as a candidate quantum theory of gravity; it would not by itself establish a unified theory.",
+  "points": {
+    "value": 600,
+    "rationale": "Well-known puzzle with protected-quantity derivations but no microscopic counting."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

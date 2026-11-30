@@ -1,0 +1,86 @@
+{
+  "id": "OU-QFT-059",
+  "title": "Reproduce the 3D Ising conformal spectrum from fuzzy-sphere regularization",
+  "category": "QFT",
+  "classification": "D",
+  "statement": {
+    "informal": "Zhu, Han, Huffman, Hofmann and He realized the 3D Ising transition in a model of interacting fermions in the lowest Landau level on a sphere with a magnetic monopole (fuzzy sphere), and found that the energy spectrum at the transition is organized into conformal multiplets matching the 3D Ising CFT via the state–operator correspondence. Independently reproduce the exact-diagonalization spectrum, extract Δ_σ, Δ_ε and several descendants, and quantify finite-size corrections in comparison with bootstrap values.",
+    "formal": "For the fuzzy-sphere Hamiltonian with $N$ orbitals ($N$ up to at least 12) at the tuned critical transverse field, compute the low-lying spectrum $E_n$, rescale as $\\Delta_n=(E_n-E_0)/(E_T-E_0)\\cdot 3$ using the stress tensor, and compare $\\Delta_\\sigma,\\Delta_\\epsilon$ and descendant spacings with $0.518149$ and $1.41263$, with an extrapolation in $1/N$ and stated uncertainties."
+  },
+  "definitions": [
+    "State–operator correspondence: energies on S²×ℝ equal scaling dimensions of local operators (in units of the sphere radius)."
+  ],
+  "assumptions": [
+    "Model parameters as in the reference; finite-size scaling ansatz stated explicitly."
+  ],
+  "physical_interpretation": "Provides direct evidence for emergent conformal symmetry at the 3D Ising transition, complementary to bootstrap and Monte Carlo.",
+  "references": [
+    {
+      "citation": "W. Zhu, C. Han, E. Huffman, J. S. Hofmann and Y.-C. He, Uncovering conformal symmetry in the 3D Ising transition: state-operator correspondence from a quantum fuzzy sphere regularization, Phys. Rev. X 13 (2023) 021009",
+      "arxiv": "2210.13482",
+      "role": "original",
+      "arxiv_title": "Uncovering conformal symmetry in the $3D$ Ising transition: State-operator correspondence from a fuzzy sphere regularization"
+    },
+    {
+      "citation": "F. Kos, D. Poland, D. Simmons-Duffin and A. Vichi, Precision islands in the Ising and O(N) models, JHEP 08 (2016) 036",
+      "arxiv": "1603.04436",
+      "role": "status",
+      "arxiv_title": "Precision Islands in the Ising and $O(N)$ Models"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Published numerical result (2022–2023); objective is independent reproduction with finite-size analysis."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "The spectrum is reported to match conformal towers at the percent level for modest N."
+  ],
+  "known_limitations": [
+    "Exact diagonalization is limited to small N; density-matrix renormalization group extends the range but adds truncation error."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with documented numerical precision and error analysis; independent reproduction. Numerical evidence is never a proof."
+  },
+  "tools": [
+    "exact diagonalization",
+    "DMRG",
+    "finite-size scaling"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-004",
+    "OU-QFT-028"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: tests emergence of spacetime (conformal) symmetry from lattice-regularized quantum systems.",
+  "points": {
+    "value": 120,
+    "rationale": "Mid D range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "OU-GR-068",
+  "title": "Benchmark: positivity of the Brown–York quasi-local mass (Shi–Tam theorem)",
+  "category": "GR",
+  "classification": "E",
+  "statement": {
+    "informal": "Benchmark statement: let (Ω, g) be a compact Riemannian 3-manifold with nonnegative scalar curvature whose boundary has finitely many components, each with positive Gauss curvature and positive mean curvature H. Then each boundary component Σ satisfies ∫_Σ H dA ≤ ∫_Σ H₀ dA, where H₀ is the mean curvature of the isometric embedding of Σ in Euclidean space, with equality iff Ω is a flat domain in ℝ³.",
+    "formal": "Shi–Tam (2002): under the hypotheses above, $m_{BY}(\\Sigma)=\\frac{1}{8\\pi}\\int_\\Sigma(H_0-H)\\,dA\\ge0$, with equality iff $\\partial\\Omega$ is connected and $(\\Omega,g)$ is isometric to a domain in $\\mathbb{R}^3$."
+  },
+  "definitions": [
+    "$H_0$: mean curvature of the unique (up to rigid motions) isometric embedding of Σ into ℝ³, which exists by the Weyl embedding theorem (Nirenberg, Pogorelov)."
+  ],
+  "assumptions": [
+    "Time-symmetric data (nonnegative scalar curvature); convex boundary."
+  ],
+  "physical_interpretation": "Gives the Brown–York energy the key positivity property of a quasi-local mass in the time-symmetric case.",
+  "references": [
+    {
+      "citation": "Y. Shi, L.-F. Tam, Positive mass theorem and the boundary behaviors of compact manifolds with nonnegative scalar curvature, J. Diff. Geom. 62 (2002) 79",
+      "arxiv": "math/0301047",
+      "role": "original",
+      "arxiv_title": "Positive mass theorem and the boundary behaviors of compact manifolds with nonnegative scalar curvature"
+    },
+    {
+      "citation": "J. D. Brown, J. W. York, Quasilocal energy and conserved charges derived from the gravitational action, Phys. Rev. D 47 (1993) 1407",
+      "arxiv": "gr-qc/9209012",
+      "role": "background",
+      "arxiv_title": "Quasilocal Energy and Conserved Charges Derived from the Gravitational Action"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established (Shi–Tam 2002)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Proof glues a quasi-spherical asymptotically flat extension (Bartnik) and applies the positive mass theorem with a monotone quantity."
+  ],
+  "known_limitations": [
+    "Requires positive Gauss curvature of Σ; non-convex surfaces are not covered."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Benchmark: reproduce a precise statement with correct hypotheses and references; reviewers check fidelity to the literature."
+  },
+  "tools": [
+    "positive mass theorem",
+    "quasi-spherical metrics",
+    "Weyl embedding"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-066",
+    "OU-GR-017",
+    "OU-GR-013"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Benchmark for quasi-local energy positivity; minimal direct unification relevance.",
+  "points": {
+    "value": 15,
+    "rationale": "Benchmark of an established theorem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

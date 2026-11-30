@@ -1,0 +1,93 @@
+{
+  "id": "OU-QFT-043",
+  "title": "Non-perturbative scattering theory for electrically charged particles (the infraparticle problem)",
+  "category": "QFT",
+  "classification": "A",
+  "statement": {
+    "informal": "In theories with a massless gauge field and Gauss's law, such as quantum electrodynamics, electrically charged particles are not described by sharp-mass eigenstates of the mass operator: they are accompanied by clouds of soft photons and the Lorentz symmetry is spontaneously broken in charged sectors. Consequently the Haag–Ruelle/LSZ scattering theory does not apply. Develop a non-perturbative, mathematically rigorous collision theory for such \"infraparticles\" within a general framework of local relativistic QFT, yielding well-defined (inclusive) cross sections that agree with the infrared-finite predictions of perturbation theory.",
+    "formal": "In a Poincaré-covariant theory on $\\mathbb{R}^{1,3}$ with a massless vector field and a charge $Q$ satisfying Gauss's law, construct for each charged sector asymptotic observables (e.g. particle weights or asymptotic charged fields with dressing) such that for scattering states $\\Psi$ the limits $\\lim_{t\\to\\pm\\infty}\\langle\\Psi_t, C\\,\\Psi_t\\rangle$ exist for a suitable class of detector observables $C$, define positive inclusive cross sections, and reproduce, to every order of perturbation theory, the Bloch–Nordsieck/Kulish–Faddeev infrared-finite rates."
+  },
+  "definitions": [
+    "Infraparticle: a charged particle whose energy-momentum spectrum has no discrete mass shell because of soft-photon dressing.",
+    "Particle weight (Buchholz): a positive functional on a suitable algebra describing an asymptotic particle without assuming a mass eigenvalue."
+  ],
+  "assumptions": [
+    "A local, Poincaré-covariant QFT with massless vector bosons and long-range (Gauss law) charges.",
+    "Existence of the underlying theory may be assumed axiomatically (the 4D construction of QED is a separate problem, OU-QFT-003)."
+  ],
+  "physical_interpretation": "Every scattering experiment involving charged particles is affected; the problem asks for a first-principles account of why inclusive cross sections are well defined and how charged asymptotic states should be described.",
+  "references": [
+    {
+      "citation": "D. Buchholz and J. E. Roberts, New light on infrared problems: sectors, statistics, symmetries and spectrum, Commun. Math. Phys. 330 (2014) 935",
+      "arxiv": "1304.2794",
+      "role": "status",
+      "arxiv_title": "New Light on Infrared Problems: Sectors, Statistics, Symmetries and Spectrum"
+    },
+    {
+      "citation": "W. Dybalski, From Faddeev–Kulish to LSZ. Towards a non-perturbative description of colliding electrons, Nucl. Phys. B 925 (2017) 455",
+      "arxiv": "1706.09057",
+      "role": "partial-result",
+      "arxiv_title": "From Faddeev-Kulish to LSZ. Towards a non-perturbative description of colliding electrons"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Model-independent results establish that charged sectors have no sharp mass and break Lorentz symmetry (Buchholz 1986; Fröhlich–Morchio–Strocchi 1979). Constructions of infraparticle scattering states exist in non-relativistic models with massless bosons, and Dybalski proposed a non-perturbative LSZ-type formalism related to Kulish–Faddeev dressing. A complete relativistic collision theory is not available (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Model-independent no-go results on sharp masses of charged states.",
+    "Infraparticle scattering in non-relativistic QED-type models (Chen–Fröhlich–Pizzo and others).",
+    "Proposals for non-perturbative dressed asymptotic fields (Dybalski 2017)."
+  ],
+  "known_limitations": [
+    "Standard Haag–Ruelle methods need an isolated mass shell.",
+    "No interacting relativistic model with massless photons and charges is constructed in four dimensions, so results must be axiomatic or based on lower-dimensional or non-relativistic models."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive counterexample subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "algebraic QFT",
+    "scattering theory",
+    "spectral analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-003",
+    "OU-QFT-013",
+    "OU-QFT-044",
+    "OU-QFT-045"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-GAUGE"
+  ],
+  "unification_relevance": "Massless gauge fields (photons and gravitons) are part of any realistic unified framework; a rigorous scattering theory with long-range forces is also a prerequisite for a non-perturbative understanding of gravitational scattering.",
+  "points": {
+    "value": 2500,
+    "rationale": "Lower-middle A range: long-standing and recognized foundational problem, not Millennium-level."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

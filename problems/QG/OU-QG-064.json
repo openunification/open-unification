@@ -1,0 +1,100 @@
+{
+  "id": "OU-QG-064",
+  "title": "Covariant dynamical model of 'everpresent Λ' from causal-set discreteness",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Heuristic arguments from causal set theory, combining unimodular-like conjugacy between Λ and spacetime volume with Poisson fluctuations in the number of elements, predict a fluctuating cosmological constant of magnitude about 1/√V in Planck units, of the right order today. Construct a covariant dynamical model realizing this idea, derive its predictions for the expansion history and perturbations, and determine whether it is consistent with CMB, BAO and supernova data.",
+    "formal": "Find a stochastic, generally covariant dynamics for $\\Lambda(x)$ with $\\langle\\Delta\\Lambda^2\\rangle^{1/2}\\sim V^{-1/2}$ (Planck units, $V$ the past four-volume) that is compatible with energy-momentum conservation and yields computable $H(z)$ and perturbation spectra, then confront it with data."
+  },
+  "definitions": [
+    "Everpresent Λ: the proposal that Λ fluctuates about zero with magnitude set by the inverse square root of the spacetime volume."
+  ],
+  "assumptions": [
+    "Causal-set discreteness at the Planck scale; a unimodular-type relation between Λ and volume."
+  ],
+  "physical_interpretation": "One of the few predictions attributed to a discrete quantum gravity approach that preceded the observation of cosmic acceleration.",
+  "references": [
+    {
+      "citation": "M. Ahmed, S. Dodelson, P. B. Greene, R. Sorkin, Everpresent Λ, Phys. Rev. D 69 (2004) 103523",
+      "arxiv": "astro-ph/0209274",
+      "role": "original",
+      "arxiv_title": "Everpresent Lambda"
+    },
+    {
+      "citation": "R. D. Sorkin, Is the cosmological 'constant' a nonlocal quantum residue of discreteness of the causal set type?, AIP Conf. Proc. 957 (2007) 142",
+      "arxiv": "0710.1675",
+      "role": "original",
+      "arxiv_title": "Is the cosmological \"constant\" a nonlocal quantum residue of discreteness of the causal set type?"
+    },
+    {
+      "citation": "N. Zwane, N. Afshordi, R. D. Sorkin, Cosmological tests of everpresent Λ, Class. Quant. Grav. 35 (2018) 194002",
+      "arxiv": "1703.06265",
+      "role": "partial-result",
+      "arxiv_title": "Cosmological Tests of Everpresent $Λ$"
+    },
+    {
+      "citation": "S. Surya, The causal set approach to quantum gravity, Living Rev. Rel. 22 (2019) 5",
+      "arxiv": "1903.11544",
+      "role": "review",
+      "arxiv_title": "The causal set approach to quantum gravity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Phenomenological models exist and have been compared with data with mixed results; no covariant model derived from causal-set dynamics is known. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Phenomenological stochastic models consistent with some data sets."
+  ],
+  "known_limitations": [
+    "The argument is heuristic and depends on unproven features of causal-set quantum dynamics.",
+    "Spatial homogeneity of Λ fluctuations is an assumption."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "A model with explicit equations, reproducible fits to public data, and review."
+  },
+  "tools": [
+    "cosmological perturbation theory",
+    "MCMC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-018",
+    "OU-COSMO-001",
+    "OU-QG-110"
+  ],
+  "branches": [
+    "B-QGRAV",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Would bear on the cosmological constant problem from a quantum gravity perspective; no claim of unification.",
+  "points": {
+    "value": 300,
+    "rationale": "Precise but model-building subproblem with observational tests."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

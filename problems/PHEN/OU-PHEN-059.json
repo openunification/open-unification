@@ -1,0 +1,82 @@
+{
+  "id": "OU-PHEN-059",
+  "title": "Three-flavour oscillation probabilities in matter for DUNE and Hyper-Kamiokande baselines",
+  "category": "PHEN",
+  "classification": "D",
+  "statement": {
+    "informal": "Implement and cross-validate exact numerical three-flavour oscillation probabilities in matter (constant density and realistic PREM profiles) against analytic perturbative expansions, and reproduce the published sensitivity of DUNE (1300 km) and Hyper-Kamiokande (295 km) appearance probabilities to the mass ordering and δ_CP.",
+    "formal": "Compute $P(\\nu_\\mu\\to\\nu_e;E,L,\\rho)$ by exact diagonalization of $H=\\frac{1}{2E}U{\\rm diag}(0,\\Delta m^2_{21},\\Delta m^2_{31})U^\\dagger+{\\rm diag}(V,0,0)$, compare with second-order expansions in $\\alpha=\\Delta m^2_{21}/\\Delta m^2_{31}$ and $s_{13}$, and report maximal deviations."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Standard three-flavour framework."
+  ],
+  "physical_interpretation": "Provides the theoretical predictions underlying the sensitivity of next-generation experiments.",
+  "references": [
+    {
+      "citation": "E. K. Akhmedov, R. Johansson, M. Lindner, T. Ohlsson, T. Schwetz, Series expansions for three-flavor neutrino oscillation probabilities in matter, JHEP 04 (2004) 078",
+      "arxiv": "hep-ph/0402175",
+      "role": "original",
+      "arxiv_title": "Series expansions for three-flavor neutrino oscillation probabilities in matter"
+    },
+    {
+      "citation": "B. Abi et al. (DUNE), Deep Underground Neutrino Experiment (DUNE) Far Detector Technical Design Report, Volume II: DUNE Physics (2020)",
+      "arxiv": "2002.03005",
+      "role": "background",
+      "arxiv_title": "Deep Underground Neutrino Experiment (DUNE), Far Detector Technical Design Report, Volume II: DUNE Physics"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Standard computation; the objective is a documented, open reproduction."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Open, reproducible code with documented inputs, comparison with published results and an error analysis; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python/NumPy",
+    "GLoBES"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-PHEN-047",
+    "OU-PHEN-048",
+    "OU-PHEN-057",
+    "OU-PHEN-058",
+    "OU-PHEN-063"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: phenomenological tool.",
+  "points": {
+    "value": 60,
+    "rationale": "Small reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

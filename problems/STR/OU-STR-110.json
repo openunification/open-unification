@@ -1,0 +1,78 @@
+{
+  "id": "OU-STR-110",
+  "title": "Formalization: SO(24) decomposition of the closed bosonic string massless level",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "At the massless level of the closed bosonic string in light-cone gauge, the states $\\alpha^i_{-1}\\tilde\\alpha^j_{-1}|0\\rangle$ ($i,j=1,\\ldots,24$) span $24\\times24=576$ states, decomposing into a symmetric traceless tensor (graviton, 299), an antisymmetric tensor ($B$-field, 276) and a trace (dilaton, 1). Formalize this decomposition as a direct-sum decomposition of $V\\otimes V$ for $V=\\mathbb{R}^{24}$ (or any field of characteristic 0), with the dimension count $299+276+1=576$.",
+    "formal": "For a vector space $V$ with $\\dim V=n$ over a field of characteristic $0$ with a non-degenerate symmetric form, $V\\otimes V\\cong S^2_0V\\oplus\\Lambda^2V\\oplus\\mathbb{K}$ with dimensions $\\frac{n(n+1)}{2}-1$, $\\frac{n(n-1)}{2}$, $1$; for $n=24$: $299,276,1$."
+  },
+  "definitions": [
+    "Light-cone gauge; little group $SO(24)$ of a massless particle in 26 dimensions."
+  ],
+  "assumptions": [
+    "Characteristic zero; non-degenerate symmetric bilinear form."
+  ],
+  "physical_interpretation": "Shows the universal presence of a massless spin-2 state (the graviton) in closed string theory.",
+  "references": [
+    {
+      "citation": "D. Tong, Lectures on string theory",
+      "arxiv": "0908.0333",
+      "role": "background",
+      "arxiv_title": "Lectures on String Theory"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Elementary linear algebra; formalization only."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Standard result."
+  ],
+  "known_limitations": [
+    "Does not formalize the string quantization itself."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof compiling against the pinned Mathlib."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib linear algebra"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-017",
+    "OU-STR-111"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "No discovery credit: formal verification of an established ingredient of string-theoretic arguments.",
+  "points": {
+    "value": 25,
+    "rationale": "Elementary representation-theoretic counting suitable for Lean."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

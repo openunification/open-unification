@@ -1,0 +1,109 @@
+{
+  "id": "OU-GR-087",
+  "title": "Second-order gravitational self-force for generic bound orbits in Kerr",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "Extreme-mass-ratio inspirals require waveforms accurate to post-adiabatic order, which needs the second-order gravitational self-force. Second-order results now exist for quasicircular orbits in Schwarzschild. Extend the second-order self-force and post-adiabatic waveform computation to generic (eccentric and inclined) bound orbits in Kerr, with a consistent treatment of the transition to plunge.",
+    "formal": "For a point-particle (or small compact body) of mass $m$ orbiting a Kerr black hole of mass $M\\gg m$ and spin $a$, compute the metric perturbation $h=\\epsilon h^{(1)}+\\epsilon^2h^{(2)}+O(\\epsilon^3)$, $\\epsilon=m/M$, in a puncture/effective-source or equivalent scheme for generic bound geodesic orbits, and the resulting first-order post-adiabatic forcing functions in the two-timescale expansion, such that the phase error of the waveform over the inspiral is $O(\\epsilon)$ radians."
+  },
+  "definitions": [
+    "Post-adiabatic order: inclusion of second-order dissipative and first-order conservative self-force effects, needed for phase accuracy of order unity over the inspiral.",
+    "Two-timescale expansion: separation of orbital and radiation-reaction timescales."
+  ],
+  "assumptions": [
+    "Vacuum Kerr background; small body treated through matched asymptotic expansions."
+  ],
+  "physical_interpretation": "The space-based detector LISA is expected to observe EMRIs whose science (tests of the Kerr metric) depends on waveform phase accuracy only achievable at this order.",
+  "references": [
+    {
+      "citation": "A. Pound, Second-order gravitational self-force, Phys. Rev. Lett. 109 (2012) 051101",
+      "arxiv": "1201.5089",
+      "role": "original",
+      "arxiv_title": "Second-order gravitational self-force"
+    },
+    {
+      "citation": "A. Pound, B. Wardell, N. Warburton, J. Miller, Second-order self-force calculation of gravitational binding energy in compact binaries, Phys. Rev. Lett. 124 (2020) 021101",
+      "arxiv": "1908.07419",
+      "role": "partial-result",
+      "arxiv_title": "Second-order self-force calculation of the gravitational binding energy in compact binaries"
+    },
+    {
+      "citation": "B. Wardell, A. Pound, N. Warburton, J. Miller, L. Durkan, A. Le Tiec, Gravitational waveforms for compact binaries from second-order self-force theory, Phys. Rev. Lett. 130 (2023) 241402",
+      "arxiv": "2112.12265",
+      "role": "partial-result",
+      "arxiv_title": "Gravitational waveforms for compact binaries from second-order self-force theory"
+    },
+    {
+      "citation": "L. Barack, A. Pound, Self-force and radiation reaction in general relativity, Rep. Prog. Phys. 82 (2019) 016904",
+      "arxiv": "1805.10385",
+      "role": "review",
+      "arxiv_title": "Self-force and radiation reaction in general relativity"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open for generic Kerr orbits. Second-order waveforms are available for quasicircular, non-spinning-primary inspirals; extensions to spinning primaries, eccentricity and inclination are in progress (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Formalism for second-order self-force (Pound; Gralla; Detweiler; Rosenthal).",
+    "First second-order binding-energy and flux results (Pound et al. 2020).",
+    "Post-adiabatic quasicircular Schwarzschild waveforms (Wardell et al.)."
+  ],
+  "known_limitations": [
+    "Strong singularities at second order and infrared problems near the horizon and at large radius complicate numerical implementation.",
+    "Generic Kerr orbits involve three orbital frequencies and resonances."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "matched asymptotic expansions",
+    "puncture/effective-source methods",
+    "Teukolsky and Lorenz-gauge solvers"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-088",
+    "OU-GR-089",
+    "OU-GR-090",
+    "OU-GR-096"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: precise EMRI waveforms enable tests of the Kerr geometry and of deviations from GR in the strong-field regime, where hypothetical quantum-gravity corrections would be constrained observationally.",
+  "points": {
+    "value": 900,
+    "rationale": "Major and precise open computational-analytic problem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
+    }
+  ]
+}

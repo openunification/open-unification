@@ -1,0 +1,75 @@
+{
+  "id": "OU-NUC-082",
+  "title": "Benchmark: Golec-Biernat–Wüsthoff saturation-model fit to HERA small-x data",
+  "category": "NUC",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Golec-Biernat–Wüsthoff dipole-model description of the inclusive γ*p cross section at x < 0.01, with σ_qq̄(x, r) = σ₀[1 − exp(−r²Q_s²(x)/4)] and Q_s²(x) = (x₀/x)^λ GeV², fitting σ₀, x₀ and λ to combined HERA reduced cross sections and recovering λ ≈ 0.25–0.3.",
+    "formal": "Compute $\\sigma_{T,L}^{\\gamma^*p}=\\int d^2r\\int_0^1 dz\\,|\\Psi_{T,L}(r,z,Q^2)|^2\\sigma_{q\\bar q}(x,r)$ with light-cone photon wavefunctions, fit to HERA data with $x<0.01$, $Q^2<45$ GeV$^2$, and report $\\chi^2/{\\rm dof}$ and parameter values."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "A minimal saturation model that captures geometric scaling of HERA data.",
+  "references": [
+    {
+      "citation": "K. Golec-Biernat and M. Wüsthoff, Saturation effects in deep inelastic scattering at low Q² and its implications on diffraction, Phys. Rev. D 59, 014017 (1998)",
+      "arxiv": "hep-ph/9807513",
+      "role": "original",
+      "arxiv_title": "Saturation Effects in Deep Inelastic Scattering at low $Q^2$ and its Implications on Diffraction"
+    },
+    {
+      "citation": "H. Abramowicz et al. (H1 and ZEUS), Combination of measurements of inclusive deep inelastic e±p scattering cross sections and QCD analysis of HERA data, Eur. Phys. J. C 75, 580 (2015)",
+      "arxiv": "1506.06042",
+      "role": "background",
+      "arxiv_title": "Combination of Measurements of Inclusive Deep Inelastic $e^{\\pm}p$ Scattering Cross Sections and QCD Analysis of HERA Data"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established model fit (1998), refit to combined data in later work."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproduce the stated result with a self-contained symbolic or numerical script that prints OU-CHECK PASS lines; tolerances and inputs must be explicit."
+  },
+  "tools": [
+    "Python/SciPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-079"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Benchmark only; it has no direct bearing on unification.",
+  "points": {
+    "value": 15,
+    "rationale": "Moderate numerical reproduction."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

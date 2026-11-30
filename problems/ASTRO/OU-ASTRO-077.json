@@ -1,0 +1,86 @@
+{
+  "id": "OU-ASTRO-077",
+  "title": "Computational study: magnetically arrested accretion and jet efficiency with open GRMHD codes",
+  "category": "ASTRO",
+  "classification": "D",
+  "statement": {
+    "informal": "Using an open-source GRMHD code, simulate accretion onto Kerr black holes for several spins in the magnetically arrested state, measure the dimensionless horizon flux $\\phi_{\\rm BH}$ and jet efficiency $\\eta = P_{\\rm jet}/\\dot Mc^2$ versus spin, and compare with published code-comparison results and the Blandford–Znajek scaling.",
+    "formal": "Compute time-averaged $\\phi_{\\rm BH} = \\Phi_{\\rm BH}/\\sqrt{\\dot Mr_g^2c}$ and $\\eta(a) = \\frac{\\dot M c^2 - \\dot E}{\\langle\\dot M\\rangle c^2}$ for $a\\in\\{-0.9,0,0.5,0.9,0.98\\}$ at two or more resolutions, and fit $\\eta \\approx \\frac{\\kappa}{4\\pi}\\phi_{\\rm BH}^2\\Omega_H^2 r_g^2/c^2 f(\\Omega_H)$."
+  },
+  "definitions": [
+    "$r_g = GM/c^2$."
+  ],
+  "assumptions": [
+    "Ideal GRMHD; adiabatic gas; torus initial conditions with large poloidal flux."
+  ],
+  "physical_interpretation": "Independent reproduction tests numerical robustness of jet-power claims used to interpret EHT and jet observations.",
+  "references": [
+    {
+      "citation": "A. Tchekhovskoy, R. Narayan, J. C. McKinney, Efficient generation of jets from magnetically arrested accretion on a rapidly spinning black hole, Mon. Not. R. Astron. Soc. 418 (2011) L79",
+      "arxiv": "1108.0412",
+      "role": "partial-result",
+      "arxiv_title": "Efficient Generation of Jets from Magnetically Arrested Accretion on a Rapidly Spinning Black Hole"
+    },
+    {
+      "citation": "O. Porth et al., The Event Horizon General Relativistic Magnetohydrodynamic Code Comparison Project, Astrophys. J. Suppl. 243 (2019) 26",
+      "arxiv": "1904.04923",
+      "role": "background",
+      "arxiv_title": "The Event Horizon General Relativistic Magnetohydrodynamic Code Comparison Project"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Published results exist; reproduction with convergence analysis is the objective."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "MAD efficiencies above 100\\% at high spin reported."
+  ],
+  "known_limitations": [
+    "Computationally expensive; results depend on floors and resolution."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible numerical study with stated resolution, convergence tests and error analysis, independently rerunnable; numerical evidence is never a proof."
+  },
+  "tools": [
+    "open GRMHD codes",
+    "HPC"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-074",
+    "OU-ASTRO-076",
+    "OU-ASTRO-079"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: jets probe the extraction of rotational energy from Kerr black holes, a strong-field general-relativistic effect, but the open questions are magnetohydrodynamic and plasma-physical.",
+  "points": {
+    "value": 200,
+    "rationale": "Substantial computational objective."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

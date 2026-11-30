@@ -1,0 +1,101 @@
+{
+  "id": "OU-CMT-051",
+  "title": "Theory of the half-filled Landau level: HLR composite fermions versus Dirac composite fermions",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish the correct effective theory of the compressible state at Landau-level filling $\\nu=1/2$: the Halperin-Lee-Read theory of non-relativistic composite fermions coupled to a Chern-Simons gauge field, or Son's particle-hole-symmetric theory of Dirac composite fermions, and determine whether they are equivalent at low energy.",
+    "formal": "Determine whether the HLR theory, with appropriate treatment of particle-hole symmetry in the lowest Landau level, yields the same low-energy observables (e.g. $\\sigma_{xy}=e^2/2h$ in the PH-symmetric limit, a $\\pi$ Berry phase of composite fermions around the Fermi surface) as the Dirac theory $\\mathcal L=i\\bar\\psi\\gamma^\\mu(\\partial_\\mu+2ia_\\mu)\\psi+\\frac{1}{4\\pi}adA+\\dots$, and test against geometric-resonance experiments."
+  },
+  "definitions": [
+    "Composite fermion: electron bound to two flux quanta.",
+    "Particle-hole symmetry: exact symmetry of the lowest Landau level projected Hamiltonian with two-body interactions."
+  ],
+  "assumptions": [
+    "Lowest Landau level; negligible Landau-level mixing."
+  ],
+  "physical_interpretation": "A prominent example of non-Fermi liquids and of field-theory dualities in $2+1$ dimensions.",
+  "references": [
+    {
+      "citation": "B. I. Halperin, P. A. Lee, N. Read, Theory of the half-filled Landau level, Phys. Rev. B 47 (1993) 7312",
+      "doi": "10.1103/PhysRevB.47.7312",
+      "role": "original"
+    },
+    {
+      "citation": "D. T. Son, Is the composite fermion a Dirac particle?, Phys. Rev. X 5 (2015) 031027",
+      "arxiv": "1502.03446",
+      "role": "original",
+      "arxiv_title": "Is the Composite Fermion a Dirac Particle?"
+    },
+    {
+      "citation": "C. Wang, T. Senthil, Dual Dirac liquid on the surface of the electron topological insulator, Phys. Rev. X 5 (2015) 041031",
+      "arxiv": "1505.05141",
+      "role": "partial-result",
+      "arxiv_title": "Dual Dirac liquid on the surface of the electron topological insulator"
+    },
+    {
+      "citation": "M. A. Metlitski, A. Vishwanath, Particle-vortex duality of two-dimensional Dirac fermion from electric-magnetic duality of three-dimensional topological insulators, Phys. Rev. B 93 (2016) 245151",
+      "arxiv": "1505.05142",
+      "role": "partial-result",
+      "arxiv_title": "Particle-vortex duality of 2d Dirac fermion from electric-magnetic duality of 3d topological insulators"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: subsequent work argues that a careful HLR treatment reproduces many Dirac predictions at long wavelengths; full equivalence and the role of the Berry phase in experiments remain discussed. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Numerical evidence for the $\\pi$ Berry phase of composite fermions."
+  ],
+  "known_limitations": [
+    "Non-perturbative control of the gauge-field fluctuations is lacking."
+  ],
+  "difficulty": 8,
+  "verification": {
+    "tiers": [
+      2,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "Chern-Simons theory",
+    "dualities",
+    "exact diagonalization"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-024",
+    "OU-CMT-050",
+    "OU-CMT-055"
+  ],
+  "branches": [
+    "B-MANYBODY",
+    "B-GAUGE",
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: quantum critical points realize strongly coupled quantum field theories in condensed matter; methods and dualities developed here are shared with high-energy theory, without direct bearing on unification.",
+  "points": {
+    "value": 700,
+    "rationale": "Precise field-theory subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

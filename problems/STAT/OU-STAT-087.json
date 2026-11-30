@@ -1,0 +1,82 @@
+{
+  "id": "OU-STAT-087",
+  "title": "Formalization: critical probability of bond percolation on Z^2 is 1/2 (Harris–Kesten theorem)",
+  "category": "STAT",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Harris–Kesten theorem: for Bernoulli bond percolation on the square lattice, there is no infinite cluster at p = 1/2 (Harris) and there is one almost surely for p > 1/2 (Kesten), so p_c = 1/2.",
+    "formal": "For Bernoulli bond percolation on $\\mathbb{Z}^2$ with $\\theta(p)=\\mathbb{P}_p(0\\leftrightarrow\\infty)$: $\\theta(1/2)=0$ and $\\theta(p)>0$ for all $p>1/2$; hence $p_c(\\mathbb{Z}^2)=1/2$."
+  },
+  "definitions": [
+    "Planar duality: open dual crossings block primal crossings in the square lattice."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The first exact percolation threshold of a two-dimensional lattice.",
+  "references": [
+    {
+      "citation": "H. Kesten, The critical probability of bond percolation on the square lattice equals 1/2, Commun. Math. Phys. 74 (1980) 41",
+      "doi": "10.1007/BF01197577",
+      "role": "original"
+    },
+    {
+      "citation": "H. Duminil-Copin, Sixty years of percolation, Proc. ICM 2018",
+      "arxiv": "1712.04651",
+      "arxiv_title": "Sixty years of percolation",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established result; modern short proofs (e.g. via sharp-threshold or OSSS inequalities and RSW) make formalization realistic."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Needs product measures on infinite edge sets and planar duality."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against the pinned Mathlib; any new definitions must be reviewed for faithfulness to the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "probability theory",
+    "planar duality"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STAT-017",
+    "OU-STAT-019",
+    "OU-STAT-024"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: no bearing on fundamental physics.",
+  "points": {
+    "value": 90,
+    "rationale": "Moderate-to-large formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

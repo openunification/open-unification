@@ -1,0 +1,78 @@
+{
+  "id": "OU-STR-048",
+  "title": "Formalization: the Maldacena–Núñez no-go theorem for de Sitter compactifications",
+  "category": "STR",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the analytic core of the Maldacena–Núñez argument. For a warped compactification $ds^2=e^{2A(y)}g_{\\mu\\nu}dx^\\mu dx^\\nu+g_{mn}dy^mdy^n$ on a closed internal manifold $M$, the trace of the external Einstein equations, combined with the condition that fluxes and sources have non-negative energy (no orientifold planes), can be written as $\\Delta_M h=a\\,R_4\\,u+\\rho$ with $h$ a power of the warp factor, a constant $a>0$, a positive function $u$ and a non-negative function $\\rho$. Integrating over $M$ gives $R_4\\le0$: no de Sitter solutions. Formalize this lemma and state the physics hypotheses explicitly.",
+    "formal": "Let $(M,g)$ be a closed (compact, boundaryless) smooth Riemannian manifold, $h,u,\\rho\\in C^\\infty(M)$ with $u>0$, $\\rho\\ge0$, and $a>0$, $R_4\\in\\mathbb{R}$ with $\\Delta_g h=a R_4 u+\\rho$. Then $R_4=-\\frac{\\int_M\\rho}{a\\int_M u}\\le0$, with equality iff $\\rho\\equiv0$. (Key input: $\\int_M\\Delta_g h\\,d\\mathrm{vol}_g=0$.)"
+  },
+  "definitions": [
+    "Warp factor $A(y)$; trace-reversed Einstein equations; divergence theorem on closed manifolds."
+  ],
+  "assumptions": [
+    "Compact internal manifold without boundary; smooth fields; sources with the sign stated."
+  ],
+  "physical_interpretation": "The theorem explains why negative-tension objects (orientifold planes) or quantum effects are needed for de Sitter compactifications.",
+  "references": [
+    {
+      "citation": "J. M. Maldacena, C. Núñez, Supergravity description of field theories on curved manifolds and a no go theorem, Int. J. Mod. Phys. A 16 (2001) 822",
+      "arxiv": "hep-th/0007018",
+      "role": "original",
+      "arxiv_title": "Supergravity description of field theories on curved manifolds and a no go theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical theorem; the formalization task is to state the analytic core (divergence theorem plus sign condition) faithfully in Lean."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Original proof (2000); widely generalized."
+  ],
+  "known_limitations": [
+    "The physics input (the identity and the sign of the source term) is an assumption of the formal statement, not derived from supergravity.",
+    "The exact powers of the warp factor in $h$ and $u$ should be taken from the reference when stating the physics corollary."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of the abstract lemma; review that hypotheses match the physics statement."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib manifolds and integration"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-STR-047"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formal verification of a no-go theorem constraining string vacua; no discovery credit.",
+  "points": {
+    "value": 60,
+    "rationale": "Established short argument; suitable for a careful formal statement."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

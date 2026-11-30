@@ -1,0 +1,84 @@
+{
+  "id": "OU-ASTRO-097",
+  "title": "Benchmark: Hillas criterion and maximum energies of candidate cosmic-ray accelerators",
+  "category": "ASTRO",
+  "classification": "E",
+  "statement": {
+    "informal": "Reproduce the Hillas confinement estimate $E_{\\max}\\approx Z\\beta\\,(B/1\\,\\mu{\\rm G})(R/1\\,{\\rm kpc})\\times 0.9\\times10^{18}$ eV and evaluate it for representative parameters of supernova remnants, AGN jets and lobes, galaxy clusters, gamma-ray-burst shocks and magnetars, identifying which classes can reach $10^{20}$ eV for protons and iron.",
+    "formal": "From the Larmor radius $r_L = \\frac{E}{ZeBc}$ and $r_L\\le R/\\beta$ (allowing for the shock speed), derive $E_{\\max} = Z e B R \\beta c$ and evaluate in practical units; tabulate for at least five source classes."
+  },
+  "definitions": [
+    "Larmor radius."
+  ],
+  "assumptions": [
+    "Ultra-relativistic particles; order-of-magnitude source parameters."
+  ],
+  "physical_interpretation": "A standard necessary (not sufficient) condition for cosmic-ray sources.",
+  "references": [
+    {
+      "citation": "A. M. Hillas, The origin of ultra-high-energy cosmic rays, Ann. Rev. Astron. Astrophys. 22 (1984) 425",
+      "doi": "10.1146/annurev.aa.22.090184.002233",
+      "role": "original"
+    },
+    {
+      "citation": "K. Kotera and A. V. Olinto, The astrophysics of ultrahigh-energy cosmic rays, Ann. Rev. Astron. Astrophys. 49 (2011) 119",
+      "arxiv": "1101.4256",
+      "role": "review",
+      "arxiv_title": "The Astrophysics of Ultrahigh Energy Cosmic Rays"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established estimate; standard result in the cited literature."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary."
+  ],
+  "known_limitations": [
+    "Ignores energy losses; necessary condition only."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      2
+    ],
+    "requirements": "Symbolic or numerical script that reproduces the stated result to the stated precision and prints explicit checks."
+  },
+  "tools": [
+    "Python"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-086",
+    "OU-ASTRO-090",
+    "OU-PLAS-106"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: cosmic accelerators reach energies far above terrestrial colliders, so cosmic-ray observations probe hadronic interactions and possible new physics at extreme energies; the source-identification problem itself is astrophysical.",
+  "points": {
+    "value": 6,
+    "rationale": "Elementary benchmark."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

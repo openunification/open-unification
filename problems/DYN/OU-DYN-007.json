@@ -1,0 +1,77 @@
+{
+  "id": "OU-DYN-007",
+  "title": "Formalize Moulton's theorem: exactly n!/2 collinear central configurations",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "For any n positive masses on a line, there is exactly one collinear central configuration (up to translation and scaling) for each ordering of the bodies modulo reversal, giving n!/2 classes. Formalize the statement and a proof (e.g. the strict convexity argument for the restricted potential on each ordering cell).",
+    "formal": "For $m\\in\\mathbb{R}^n_{>0}$, the function $U(x)=\\sum_{i<j}m_im_j/|x_i-x_j|$ restricted to $\\{x\\in\\mathbb{R}^n: \\sum m_ix_i=0,\\ \\sum m_ix_i^2=1\\}$ has exactly one critical point in each connected component $\\{x_{\\sigma(1)}<\\dots<x_{\\sigma(n)}\\}$; hence there are exactly $n!/2$ collinear central configurations modulo similarity and reflection."
+  },
+  "definitions": [
+    "Collinear central configuration: a central configuration with all bodies on one line."
+  ],
+  "assumptions": [
+    "Newtonian potential, positive masses."
+  ],
+  "physical_interpretation": "Gives the complete classification of straight-line homographic solutions of the n-body problem.",
+  "references": [
+    {
+      "citation": "E. Iturriaga, E. Maderna, Generic uniqueness of the minimal Moulton central configuration (2014)",
+      "arxiv": "1406.6887",
+      "role": "background",
+      "arxiv_title": "Generic uniqueness of the minimal Moulton central configuration"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical theorem (Moulton 1910; Morse-theoretic proof by Smale 1970)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Needs a formal treatment of constrained critical points on open cells of the configuration space."
+  ],
+  "difficulty": 4,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "convex analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-001",
+    "OU-DYN-008"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formal verification of a classical-mechanics result; infrastructure value only.",
+  "points": {
+    "value": 60,
+    "rationale": "Moderate formalization: elementary analysis but nontrivial bookkeeping."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

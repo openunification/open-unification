@@ -1,0 +1,118 @@
+{
+  "id": "OU-QFT-047",
+  "title": "Does scale invariance imply conformal invariance in unitary four-dimensional quantum field theory beyond perturbation theory?",
+  "category": "QFT",
+  "classification": "A",
+  "statement": {
+    "informal": "In two dimensions, Zamolodchikov and Polchinski showed that a unitary, Poincaré-invariant QFT with a discrete spectrum of scaling dimensions that is scale invariant is automatically conformally invariant. In four spacetime dimensions the statement is established to all orders in perturbation theory and argued non-perturbatively under additional assumptions. Prove non-perturbatively that a unitary four-dimensional QFT with a well-defined local stress tensor that is scale invariant is conformally invariant (or construct a unitary, interacting, scale-invariant but non-conformal counterexample); the analogous question in d ≥ 5 is included. (The three-dimensional statistical-mechanics version is OU-STAT-003.)",
+    "formal": "Suppose a unitary QFT on $\\mathbb{R}^{1,d-1}$, $d\\ge4$, has a symmetric conserved stress tensor $T_{\\mu\\nu}$ and a conserved dilatation current $D_\\mu=x^\\nu T_{\\mu\\nu}-V_\\mu$, so that $T^\\mu{}_\\mu=\\partial^\\mu V_\\mu$ for a local virial current $V_\\mu$. Prove that $V_\\mu=\\partial^\\nu L_{\\nu\\mu}$ for some local operator $L$ (so the stress tensor can be improved to be traceless and the theory is conformal), or exhibit a counterexample."
+  },
+  "definitions": [
+    "Virial current V_μ: the local operator with T^μ_μ = ∂^μ V_μ in a scale-invariant theory.",
+    "Conformal theory: one in which the virial current is a total derivative, so an improved traceless stress tensor exists."
+  ],
+  "assumptions": [
+    "Unitarity (reflection positivity).",
+    "Existence of a local stress tensor; discreteness of the spectrum of scaling dimensions may be assumed."
+  ],
+  "physical_interpretation": "Determines whether fixed points of the renormalization group in physically sensible theories are always conformal field theories, which underlies the use of the conformal bootstrap for critical phenomena and RG fixed points.",
+  "references": [
+    {
+      "citation": "Y. Nakayama, Scale invariance vs conformal invariance, Phys. Rept. 569 (2015) 1",
+      "arxiv": "1302.0884",
+      "role": "review",
+      "arxiv_title": "Scale invariance vs conformal invariance"
+    },
+    {
+      "citation": "A. Dymarsky, Z. Komargodski, A. Schwimmer and S. Theisen, On scale and conformal invariance in four dimensions, JHEP 10 (2015) 171",
+      "arxiv": "1309.2921",
+      "role": "partial-result",
+      "arxiv_title": "On Scale and Conformal Invariance in Four Dimensions"
+    },
+    {
+      "citation": "M. A. Luty, J. Polchinski and R. Rattazzi, The a-theorem and the asymptotics of 4D quantum field theory, JHEP 01 (2013) 152",
+      "arxiv": "1204.5221",
+      "role": "partial-result",
+      "arxiv_title": "The $a$-theorem and the Asymptotics of 4D Quantum Field Theory"
+    },
+    {
+      "citation": "J.-F. Fortin, B. Grinstein and A. Stergiou, Limit cycles and conformal invariance, JHEP 01 (2013) 184",
+      "arxiv": "1208.3674",
+      "role": "partial-result",
+      "arxiv_title": "Limit Cycles and Conformal Invariance"
+    },
+    {
+      "citation": "V. Riva and J. Cardy, Scale and conformal invariance in field theory: a physical counterexample, Phys. Lett. B 622 (2005) 339",
+      "arxiv": "hep-th/0504197",
+      "role": "background",
+      "arxiv_title": "Scale and conformal invariance in field theory: a physical counterexample"
+    },
+    {
+      "citation": "S. El-Showk, Y. Nakayama and S. Rychkov, What Maxwell theory in d ≠ 4 teaches us about scale and conformal invariance, Nucl. Phys. B 848 (2011) 578",
+      "arxiv": "1101.5385",
+      "role": "background",
+      "arxiv_title": "What Maxwell Theory in D&lt;&gt;4 teaches us about scale and conformal invariance"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Proven in d = 2 under unitarity and discrete spectrum. In d = 4 it holds to all orders in perturbation theory (Fortin–Grinstein–Stergiou; Luty–Polchinski–Rattazzi), and Dymarsky–Komargodski–Schwimmer–Theisen gave a non-perturbative argument under additional assumptions on the dilaton amplitudes. Counterexamples are non-unitary (elasticity theory) or lack a gauge-invariant virial current (free Maxwell theory in d ≠ 4). No general proof or unitary interacting counterexample in d ≥ 4 (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "d = 2 theorem (Zamolodchikov 1986; Polchinski 1988).",
+    "Perturbative proof in d = 4; apparent limit cycles in perturbation theory turn out to be conformal (2012).",
+    "Non-perturbative argument in d = 4 using the a-theorem machinery (DKST)."
+  ],
+  "known_limitations": [
+    "The DKST argument assumes properties of the dilaton scattering amplitude (e.g. absence of certain non-analytic terms) that are not established in general; in d ≥ 5 there is no comparable argument.",
+    "Theories without a local stress tensor (e.g. long-range models, OU-QFT-037) lie outside the scope."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Full proof or decisive counterexample subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "dilaton effective action",
+    "dispersion relations",
+    "entanglement methods",
+    "perturbative RG"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-011",
+    "OU-QFT-048",
+    "OU-QFT-052",
+    "OU-QFT-037",
+    "OU-STAT-003"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: the structure of RG fixed points constrains possible ultraviolet completions of field theories, including asymptotically safe proposals for gravity and matter.",
+  "points": {
+    "value": 2000,
+    "rationale": "Lower A range: a widely discussed structural question of QFT with substantial partial results; the 3D statistical version is a separate record."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

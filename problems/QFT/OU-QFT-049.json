@@ -1,0 +1,94 @@
+{
+  "id": "OU-QFT-049",
+  "title": "The generalized F-theorem in five dimensions and in continuous dimension",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "Giombi and Klebanov proposed that the quantity F̃ = sin(πd/2) log Z_{S^d}, built from the round-sphere partition function of a CFT, decreases along any unitary RG flow in any dimension d; it reduces to the c-theorem, F-theorem and a-theorem quantities in d = 2, 3, 4. Prove the conjecture in d = 5 (where neither dilaton-scattering nor entanglement-entropy proofs are available), or find a unitary counterexample.",
+    "formal": "For a unitary RG flow between CFTs in $d=5$, show $\\tilde F_{\\mathrm{UV}}>\\tilde F_{\\mathrm{IR}}$ where $\\tilde F=\\sin(\\pi d/2)\\log Z_{S^d}$ is computed with the universal (scheme-independent) part of the sphere partition function."
+  },
+  "definitions": [
+    "Generalized F: F̃ = sin(πd/2) log Z_{S^d}; for odd d it is (up to sign convention) the finite part of the sphere free energy, for even d it is proportional to the a-anomaly."
+  ],
+  "assumptions": [
+    "Unitarity; flows between fixed points triggered by relevant deformations."
+  ],
+  "physical_interpretation": "A universal monotonic quantity would provide a uniform statement of RG irreversibility in all dimensions and constrain five-dimensional fixed points, which arise in string theory and in non-renormalizable gauge theories.",
+  "references": [
+    {
+      "citation": "S. Giombi and I. R. Klebanov, Interpolating between a and F, JHEP 03 (2015) 117",
+      "arxiv": "1409.1937",
+      "role": "original",
+      "arxiv_title": "Interpolating between $a$ and $F$"
+    },
+    {
+      "citation": "L. Fei, S. Giombi, I. R. Klebanov and G. Tarnopolsky, Generalized F-theorem and the ε expansion, JHEP 12 (2015) 155",
+      "arxiv": "1507.01960",
+      "role": "partial-result",
+      "arxiv_title": "Generalized $F$-Theorem and the $ε$ Expansion"
+    },
+    {
+      "citation": "C.-M. Chang, M. Fluder, Y.-H. Lin and Y. Wang, Spheres, charges, instantons, and bootstrap: a five-dimensional odyssey, JHEP 03 (2018) 123",
+      "arxiv": "1710.08418",
+      "role": "partial-result",
+      "arxiv_title": "Spheres, Charges, Instantons, and Bootstrap: A Five-Dimensional Odyssey"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Supported by perturbative and ε-expansion examples, large-N computations and supersymmetric five-dimensional flows; no general proof in d = 5 (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Checks in the ε-expansion and in large-N theories (2015).",
+    "Supersymmetric 5D examples via localization (2017)."
+  ],
+  "known_limitations": [
+    "The 4D proof relies on anomaly matching of a dilaton effective action, which has no analogue in odd dimensions; the 3D proof uses strong subadditivity, which seems insufficient in d ≥ 4."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "sphere partition functions",
+    "entanglement entropy",
+    "supersymmetric localization",
+    "ε-expansion"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-011",
+    "OU-QFT-051",
+    "OU-QFT-099"
+  ],
+  "branches": [
+    "B-NPQFT"
+  ],
+  "unification_relevance": "Indirect: constrains the RG structure of higher-dimensional field theories that arise in string compactifications.",
+  "points": {
+    "value": 450,
+    "rationale": "Mid B range."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

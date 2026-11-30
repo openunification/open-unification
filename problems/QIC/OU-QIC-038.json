@@ -1,0 +1,79 @@
+{
+  "id": "OU-QIC-038",
+  "title": "Computational power of noisy quantum circuits without error correction",
+  "category": "QIC",
+  "classification": "B",
+  "statement": {
+    "informal": "Characterize the computational power of polynomial-size quantum circuits subject to constant-rate local depolarizing noise without fresh ancillas or error correction. Such circuits lose all information after logarithmic depth; determine whether log-depth noisy circuits can still achieve superpolynomial advantage for some decision or sampling task, and which noise models with fresh qubits restore universality.",
+    "formal": "Let $\\mathcal C_{p,d}$ be circuits of depth $d$ with depolarizing noise rate $p$ after each gate and no fresh ancillas. Is every problem solved by $\\mathcal C_{p,O(\\log n)}$ in BPP? Characterize the classical complexity of sampling from $\\mathcal C_{p,d}$ as a function of $p$ and $d$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Defines what pre-fault-tolerant quantum hardware can and cannot do in principle.",
+  "references": [
+    {
+      "citation": "D. Aharonov, M. Ben-Or, R. Impagliazzo, N. Nisan, Limitations of noisy reversible computation",
+      "arxiv": "quant-ph/9611028",
+      "arxiv_title": "Limitations of Noisy Reversible Computation",
+      "role": "original"
+    },
+    {
+      "citation": "D. Aharonov, X. Gao, Z. Landau, Y. Liu, U. Vazirani, A polynomial-time classical algorithm for noisy random circuit sampling, STOC 2023",
+      "arxiv": "2211.03999",
+      "arxiv_title": "A polynomial-time classical algorithm for noisy random circuit sampling",
+      "role": "partial-result"
+    },
+    {
+      "citation": "S. Bravyi, D. Gosset, R. König, M. Tomamichel, Quantum advantage with noisy shallow circuits, Nature Phys. 16 (2020) 1040",
+      "arxiv": "1904.01502",
+      "arxiv_title": "Quantum advantage with noisy shallow circuits in 3D",
+      "role": "partial-result"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Without fresh qubits, noisy circuits are equivalent to log-depth computation (Aharonov–Ben-Or–Impagliazzo–Nisan); noisy random circuits are classically simulable; noisy shallow circuits can still show unconditional separations against shallow classical circuits. Advantage against general polynomial-time classical algorithms is open. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Proof or explicit counterexample, reviewed by experts; computational evidence is supporting only."
+  },
+  "tools": [],
+  "prerequisites": [],
+  "related": [
+    "OU-QIC-033",
+    "OU-QIC-042"
+  ],
+  "branches": [
+    "B-QINFO"
+  ],
+  "unification_relevance": "Indirect: limits of quantum computation in noisy physical devices; no direct bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed subproblem central to near-term quantum computing."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

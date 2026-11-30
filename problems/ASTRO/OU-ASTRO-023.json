@@ -1,0 +1,98 @@
+{
+  "id": "OU-ASTRO-023",
+  "title": "Systematic uncertainties in X-ray pulse-profile modelling of neutron-star radii",
+  "category": "ASTRO",
+  "classification": "B",
+  "statement": {
+    "informal": "Establish the reliability of neutron-star mass–radius measurements from NICER pulse-profile modelling: quantify the dependence on hot-spot geometry and temperature models, atmosphere composition, background treatment and instrument calibration, and reconcile differing analyses of the same sources.",
+    "formal": "For a pulse profile $F(\\phi, E) = \\mathcal{K}[M,R,\\Theta_{\\rm spot},\\mathrm{atm}](\\phi,E)$ computed by ray tracing in the Schwarzschild plus Doppler (oblate-Schwarzschild) approximation, quantify the shift and broadening of the posterior $p(M,R\\mid D)$ under alternative spot models and atmosphere assumptions, and determine whether independent pipelines agree within statistical errors."
+  },
+  "definitions": [
+    "Pulse-profile modelling: inference of $M/R$ and $R$ from energy-resolved rotational modulation of thermal emission."
+  ],
+  "assumptions": [
+    "Rotation-powered millisecond pulsars with polar-cap heating."
+  ],
+  "physical_interpretation": "Radius measurements are a key input to equation-of-state inference; unrecognized systematics would bias dense-matter conclusions.",
+  "references": [
+    {
+      "citation": "T. E. Riley et al., A NICER view of PSR J0030+0451: millisecond pulsar parameter estimation, Astrophys. J. Lett. 887 (2019) L21",
+      "arxiv": "1912.05702",
+      "role": "partial-result",
+      "arxiv_title": "A NICER View of PSR J0030+0451: Millisecond Pulsar Parameter Estimation"
+    },
+    {
+      "citation": "M. C. Miller et al., PSR J0030+0451 mass and radius from NICER data and implications for the properties of neutron star matter, Astrophys. J. Lett. 887 (2019) L24",
+      "arxiv": "1912.05705",
+      "role": "partial-result",
+      "arxiv_title": "PSR J0030+0451 Mass and Radius from NICER Data and Implications for the Properties of Neutron Star Matter"
+    },
+    {
+      "citation": "T. E. Riley et al., A NICER view of the massive pulsar PSR J0740+6620 informed by radio timing and XMM-Newton spectroscopy, Astrophys. J. Lett. 918 (2021) L27",
+      "arxiv": "2105.06980",
+      "role": "partial-result",
+      "arxiv_title": "A NICER View of the Massive Pulsar PSR J0740+6620 Informed by Radio Timing and XMM-Newton Spectroscopy"
+    },
+    {
+      "citation": "M. C. Miller et al., The radius of PSR J0740+6620 from NICER and XMM-Newton data, Astrophys. J. Lett. 918 (2021) L28",
+      "arxiv": "2105.06979",
+      "role": "partial-result",
+      "arxiv_title": "The Radius of PSR J0740+6620 from NICER and XMM-Newton Data"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Independent groups obtain broadly consistent but not identical radii; reanalyses with updated calibration have shifted results. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Two independent pipelines for J0030 and J0740 agree at the 1σ level for headline radii."
+  ],
+  "known_limitations": [
+    "Hot-spot configurations are far from simple polar caps; multimodal posteriors."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Reproducible analysis of public data with documented pipeline, priors, selection effects and error budget; results compared with published analyses."
+  },
+  "tools": [
+    "relativistic ray tracing",
+    "nested sampling",
+    "X-ray data analysis"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-021"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: constrains the phase diagram of QCD at high baryon density, a regime inaccessible to lattice methods; it does not bear on gravity–quantum unification except through tests of general relativity in strong fields.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise methodological subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

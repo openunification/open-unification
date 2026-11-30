@@ -1,0 +1,100 @@
+{
+  "id": "OU-COSMO-062",
+  "title": "Hemispherical power asymmetry: physical models of a dipolar modulation of primordial fluctuations",
+  "category": "COSMO",
+  "classification": "B",
+  "statement": {
+    "informal": "The CMB temperature map shows a dipolar modulation $\\Delta T(\\hat n)=(1+A\\,\\hat p\\cdot\\hat n)\\Delta T_{\\rm iso}(\\hat n)$ with $A\\approx0.07$ on large scales ($\\ell\\lesssim64$), which decreases at smaller scales. Determine whether any physical model, such as a superhorizon perturbation of a curvaton or of a modulating field, consistently produces a scale-dependent modulation of this size without violating bounds on the CMB dipole and quadrupole, on isocurvature and on non-Gaussianity. Determine also which independent tests (E-modes, LSS) could confirm or exclude such a model.",
+    "formal": "Find a model in which a superhorizon mode $\\delta\\sigma\\propto\\sin(\\mathbf k_L\\cdot\\mathbf x)$ with $k_L\\lesssim H_0$ induces $A(\\ell)$ with $A(\\ell\\lesssim64)\\approx0.07$ and $A(\\ell\\sim500)\\lesssim0.01$, while satisfying the Grishchuk–Zel'dovich bound and $f_{\\rm NL}$ constraints."
+  },
+  "definitions": [
+    "Erickcek–Kamionkowski–Carroll mechanism: modulation from a superhorizon curvaton perturbation."
+  ],
+  "assumptions": [
+    "Inflationary origin of perturbations."
+  ],
+  "physical_interpretation": "If physical, the asymmetry would probe scales beyond the observable universe.",
+  "references": [
+    {
+      "citation": "H. K. Eriksen, F. K. Hansen, A. J. Banday, K. M. Górski, P. B. Lilje, Asymmetries in the CMB anisotropy field, Astrophys. J. 605 (2004) 14",
+      "arxiv": "astro-ph/0307507",
+      "role": "original",
+      "arxiv_title": "Asymmetries in the CMB anisotropy field"
+    },
+    {
+      "citation": "A. L. Erickcek, M. Kamionkowski, S. M. Carroll, A hemispherical power asymmetry from inflation, Phys. Rev. D 78 (2008) 123520",
+      "arxiv": "0806.0377",
+      "role": "partial-result",
+      "arxiv_title": "A Hemispherical Power Asymmetry from Inflation"
+    },
+    {
+      "citation": "Y. Akrami et al., Power asymmetry in WMAP and Planck temperature sky maps as measured by a local variance estimator, Astrophys. J. Lett. 784 (2014) L42",
+      "arxiv": "1402.0870",
+      "role": "partial-result",
+      "arxiv_title": "Power asymmetry in WMAP and Planck temperature sky maps as measured by a local variance estimator"
+    },
+    {
+      "citation": "Planck Collaboration, Planck 2018 results. VII. Isotropy and statistics of the CMB, Astron. Astrophys. 641 (2020) A7",
+      "arxiv": "1906.02552",
+      "role": "status",
+      "arxiv_title": "Planck 2018 results. VII. Isotropy and Statistics of the CMB"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. The modulation persists in Planck at about 3σ in a posteriori terms. Simple curvaton models are constrained by non-Gaussianity bounds and are viable only with tuned parameters. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Scale-dependent curvaton constructions.",
+    "Forecasts for polarization tests."
+  ],
+  "known_limitations": [
+    "A posteriori nature of the statistic."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Explicit model calculations and data analysis with simulations."
+  },
+  "tools": [
+    "healpy",
+    "quadratic estimators",
+    "Gaussian simulations"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-COSMO-026",
+    "OU-COSMO-063",
+    "OU-COSMO-100"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: possible window on physics outside the observable horizon.",
+  "points": {
+    "value": 350,
+    "rationale": "Specific sub-anomaly with model-building content."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

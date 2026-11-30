@@ -1,0 +1,104 @@
+{
+  "id": "OU-PLAS-084",
+  "title": "Rigorous derivation and validity of the weak MHD turbulence kinetic equation",
+  "category": "PLAS",
+  "classification": "B",
+  "statement": {
+    "informal": "Justify mathematically the wave-kinetic equation for weak incompressible MHD turbulence (Galtier–Nazarenko–Newell–Pouquet), which predicts a $k_\\perp^{-2}$ spectrum, and establish its regime of validity, including the role of the $k_\\parallel=0$ modes that make the problem singular.",
+    "formal": "For RMHD on a large torus with random-phase initial data of amplitude $\\epsilon$, show that the energy density converges, on kinetic timescales $t\\sim\\epsilon^{-2}$ and in an appropriate joint limit of box size and $\\epsilon$, to solutions of the weak-turbulence kinetic equation, or identify why the $k_\\parallel=0$ singularity prevents this."
+  },
+  "definitions": [
+    "Weak turbulence: nonlinear time much longer than linear wave period.",
+    "Wave-kinetic equation for spectral energy density."
+  ],
+  "assumptions": [
+    "Random phases; small amplitude."
+  ],
+  "physical_interpretation": "Weak turbulence applies near the Sun and in some laboratory plasmas; rigorous justification connects to recent results for nonlinear Schrödinger.",
+  "references": [
+    {
+      "citation": "S. Galtier, S. V. Nazarenko, A. C. Newell, A. Pouquet, A weak turbulence theory for incompressible magnetohydrodynamics, J. Plasma Phys. 63, 447 (2000)",
+      "arxiv": "astro-ph/0008148",
+      "role": "original",
+      "arxiv_title": "A weak turbulence theory for incompressible MHD"
+    },
+    {
+      "citation": "A. A. Schekochihin, MHD turbulence: a biased review, J. Plasma Phys. 88, 155880501 (2022)",
+      "arxiv": "2010.00699",
+      "role": "background",
+      "arxiv_title": "MHD Turbulence: A Biased Review"
+    },
+    {
+      "citation": "Y. Deng, Z. Hani, Full derivation of the wave kinetic equation, Invent. Math. (2023)",
+      "arxiv": "2104.11204",
+      "role": "background",
+      "arxiv_title": "Full derivation of the wave kinetic equation"
+    },
+    {
+      "citation": "S. Nazarenko, Wave Turbulence, Lecture Notes in Physics 825 (Springer, 2011)",
+      "doi": "10.1007/978-3-642-15942-8",
+      "role": "review"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Wave-kinetic derivations for NLS-type equations have been made rigorous recently; no comparable MHD result known to the curator. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Formal derivation and $k_\\perp^{-2}$ prediction.",
+    "Numerical confirmation of $k_\\perp^{-2}$ in weak regime."
+  ],
+  "known_limitations": [
+    "Anisotropic, three-wave resonant manifold with singular $k_\\parallel=0$ modes."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Derivation or proof subject to structured expert review, with explicit assumptions and comparison against the cited numerical or experimental evidence; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "probability",
+    "dispersive PDE",
+    "simulation"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-074",
+    "OU-PLAS-082"
+  ],
+  "branches": [
+    "B-NONLINEAR",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: wave turbulence theory; no bearing on unification.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise mathematical subproblem."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-FLU-086, never published) into this one; its references and links were carried over."
+    }
+  ]
+}

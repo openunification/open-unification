@@ -1,0 +1,84 @@
+{
+  "id": "OU-AMO-074",
+  "title": "Formalize the Hepp–Lieb superradiant phase transition of the Dicke model",
+  "category": "AMO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the Dicke model of N two-level systems coupled to one bosonic mode, and prove that in the thermodynamic limit (with coupling scaled as λ/√N and without the A² term) the free energy per atom is given by a variational formula exhibiting a phase transition at the critical coupling λ_c = √(ωω₀)/2 at zero temperature, and at the corresponding critical temperature for λ > λ_c.",
+    "formal": "For $H_N = \\omega a^\\dagger a + \\omega_0 J_z + \\frac{2\\lambda}{\\sqrt N}(a+a^\\dagger)J_x$, prove $\\lim_{N\\to\\infty}\\frac{-1}{\\beta N}\\ln\\mathrm{Tr}\\,e^{-\\beta H_N} = \\inf_{\\alpha\\in\\mathbb C}\\left[\\omega|\\alpha|^2 - \\frac1\\beta\\ln\\left(2\\cosh\\frac\\beta2\\sqrt{\\omega_0^2 + 16\\lambda^2(\\mathrm{Re}\\,\\alpha)^2}\\right)\\right]$ and that the infimum is attained at $\\alpha\\ne0$ iff $\\frac{4\\lambda^2}{\\omega\\omega_0}\\tanh\\frac{\\beta\\omega_0}{2}>1$."
+  },
+  "definitions": [
+    "Collective spin J = (1/2)∑σ_i in the totally symmetric or full 2^N representation."
+  ],
+  "assumptions": [],
+  "physical_interpretation": "The canonical model of collective light–matter phase transitions, realized in driven-dissipative form with BECs in cavities.",
+  "references": [
+    {
+      "citation": "K. Hepp, E. H. Lieb, On the superradiant phase transition for molecules in a quantized radiation field: the Dicke maser model, Ann. Phys. 76, 360 (1973)",
+      "doi": "10.1016/0003-4916(73)90039-0",
+      "role": "original"
+    },
+    {
+      "citation": "K. Baumann, C. Guerlin, F. Brennecke, T. Esslinger, Dicke quantum phase transition with a superfluid gas in an optical cavity, Nature 464, 1301 (2010)",
+      "arxiv": "0912.3261",
+      "role": "partial-result",
+      "arxiv_title": "The Dicke Quantum Phase Transition with a Superfluid Gas in an Optical Cavity"
+    },
+    {
+      "citation": "P. Kirton, M. M. Roses, J. Keeling, E. G. Dalla Torre, Introduction to the Dicke model: from equilibrium to nonequilibrium, and vice versa, Adv. Quantum Technol. 2, 1800043 (2019)",
+      "arxiv": "1805.09828",
+      "role": "review",
+      "arxiv_title": "Introduction to the Dicke model: from equilibrium to nonequilibrium, and vice versa"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established theorem (Hepp–Lieb 1973; simplified by Wang–Hioe)."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and kernel-checked proof against Mathlib; definitions of the physical objects must be stated explicitly and reviewed for faithfulness."
+  },
+  "tools": [
+    "Lean 4",
+    "coherent-state bounds",
+    "Laplace method"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-073",
+    "OU-AMO-093"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: quantum-optics results underpin the experimental tools (lasers, cavities, detectors) used in precision tests of fundamental physics; no direct unification relevance.",
+  "points": {
+    "value": 70,
+    "rationale": "Substantial but well-scoped formalization; the scalar variational step is elementary."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

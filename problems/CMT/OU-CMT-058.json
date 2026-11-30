@@ -1,0 +1,94 @@
+{
+  "id": "OU-CMT-058",
+  "title": "Nature of the correlated insulating states of magic-angle twisted bilayer graphene",
+  "category": "CMT",
+  "classification": "B",
+  "statement": {
+    "informal": "Determine the ground states at integer fillings of magic-angle twisted bilayer graphene, including whether they are Kramers intervalley-coherent, valley-polarized, or incommensurate Kekulé spiral orders, and how heterostrain and lattice relaxation select among nearly degenerate candidates.",
+    "formal": "For the Bistritzer-MacDonald model with Coulomb interactions projected to the flat bands and realistic heterostrain $\\epsilon\\sim 0.1$–$0.3\\%$, determine the ground state at fillings $\\nu=\\pm1,\\pm2,\\pm3$ beyond Hartree-Fock, and compare with STM imaging of Kekulé patterns."
+  },
+  "definitions": [
+    "Intervalley coherence: order mixing the two graphene valleys.",
+    "Heterostrain: relative strain between the two layers."
+  ],
+  "assumptions": [
+    "Projection to the eight flat bands; screened Coulomb interaction."
+  ],
+  "physical_interpretation": "Correlated insulators are the parent states of superconductivity in moiré graphene.",
+  "references": [
+    {
+      "citation": "Y. Cao et al., Correlated insulator behaviour at half-filling in magic-angle graphene superlattices, Nature 556 (2018) 80",
+      "arxiv": "1802.00553",
+      "role": "original",
+      "arxiv_title": "Correlated Insulator Behaviour at Half-Filling in Magic Angle Graphene Superlattices"
+    },
+    {
+      "citation": "N. Bultinck et al., Ground state and hidden symmetry of magic-angle graphene at even integer filling, Phys. Rev. X 10 (2020) 031034",
+      "arxiv": "1911.02045",
+      "role": "partial-result",
+      "arxiv_title": "Ground State and Hidden Symmetry of Magic Angle Graphene at Even Integer Filling"
+    },
+    {
+      "citation": "Y. H. Kwan et al., Kekulé spiral order at all nonzero integer fillings in twisted bilayer graphene, Phys. Rev. X 11 (2021) 041063",
+      "arxiv": "2105.05857",
+      "role": "partial-result",
+      "arxiv_title": "Kekulé spiral order at all nonzero integer fillings in twisted bilayer graphene"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: strain-dependent ground states are predicted, and STM has imaged Kekulé-type patterns consistent with some predictions. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Exact eigenstates of the strong-coupling chiral flat-band limit.",
+    "STM observations of intervalley-coherent patterns."
+  ],
+  "known_limitations": [
+    "Results depend on the double-counting and screening choices."
+  ],
+  "difficulty": 5,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of a written theory together with quantitative comparison to experiment or controlled numerics; claims remain provisional until independent acceptance."
+  },
+  "tools": [
+    "Hartree-Fock",
+    "DMRG",
+    "STM phenomenology"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-CMT-057",
+    "OU-CMT-041"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: this is a question about emergent collective behaviour of many interacting degrees of freedom; it bears on fundamental physics only through shared methods and conceptual lessons about emergence.",
+  "points": {
+    "value": 400,
+    "rationale": "Precise subproblem."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

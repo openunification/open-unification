@@ -1,0 +1,82 @@
+{
+  "id": "OU-DYN-042",
+  "title": "Formalize Bertrand's theorem on closed orbits in central potentials",
+  "category": "DYN",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize Bertrand's theorem (1873): among central-force potentials for which bounded orbits exist, only the Kepler potential −k/r and the isotropic harmonic potential kr² have the property that every bounded orbit is closed.",
+    "formal": "Let $V:(0,\\infty)\\to\\mathbb{R}$ be smooth and suppose the planar motion $\\ddot q=-V'(|q|)q/|q|$ has bounded non-circular orbits and every bounded orbit is periodic. Then $V(r)=-k/r+c$ or $V(r)=kr^2+c$ with $k>0$."
+  },
+  "definitions": [
+    "Apsidal angle; effective potential."
+  ],
+  "assumptions": [
+    "Smooth attractive central potential admitting stable circular orbits."
+  ],
+  "physical_interpretation": "Explains why the Kepler problem and the harmonic oscillator have extra (hidden) symmetry: the Runge–Lenz vector and the SU(2)/SU(3) degeneracies.",
+  "references": [
+    {
+      "citation": "F. C. Santos, V. Soares, A. C. Tort, An English translation of Bertrand's theorem, Lat. Am. J. Phys. Educ. 5 (2011) 694–696",
+      "arxiv": "0704.2396",
+      "role": "original",
+      "arxiv_title": "An English translation o Bertrand's theorem"
+    },
+    {
+      "citation": "F. C. Santos, V. Soares, A. C. Tort, Determination of the apsidal angles and Bertrand's theorem, Phys. Rev. E 79 (2009) 036605",
+      "arxiv": "0809.2069",
+      "role": "background",
+      "arxiv_title": "The determination of the apsidal angles and Bertrand's theorem"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical theorem; no open question remains, the task is reproduction or formalization."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Standard proofs use perturbative apsidal-angle expansions that require careful formal treatment."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof compiling against the pinned Mathlib in formal/, with the trusted statement fixed by maintainers before submission."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib",
+    "ODE"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-DYN-013"
+  ],
+  "branches": [
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: formal verification; links classical closed orbits to the hidden symmetries also seen in quantum spectra.",
+  "points": {
+    "value": 70,
+    "rationale": "Moderate analytic formalization."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "OU-FLU-024",
+  "title": "Formalize Rayleigh's inflection-point criterion and Squire's theorem",
+  "category": "FLU",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize (i) Rayleigh's theorem that a necessary condition for inviscid linear instability of a parallel shear flow $U(y)$ between walls is that $U''$ vanishes somewhere, and (ii) Squire's theorem that for parallel viscous flows the first instability as the Reynolds number increases is two-dimensional.",
+    "formal": "(i) If the Rayleigh equation $(U-c)(\\phi''-k^2\\phi)-U''\\phi=0$, $\\phi(\\pm1)=0$, has a solution with $\\operatorname{Im}c>0$, then $U''(y_0)=0$ for some $y_0\\in(-1,1)$. (ii) If the Orr–Sommerfeld problem has an unstable 3D mode at $(\\alpha,\\beta,Re)$ then there is an unstable 2D mode at $(\\sqrt{\\alpha^2+\\beta^2},0,Re\\,\\alpha/\\sqrt{\\alpha^2+\\beta^2})$."
+  },
+  "definitions": [],
+  "assumptions": [
+    "Smooth $U$ on $[-1,1]$."
+  ],
+  "physical_interpretation": "Basic results of hydrodynamic stability theory explaining which velocity profiles can amplify disturbances.",
+  "references": [
+    {
+      "citation": "P. G. Drazin, W. H. Reid, Hydrodynamic Stability, 2nd ed. (Cambridge University Press, 2004)",
+      "doi": "10.1017/CBO9780511616938",
+      "role": "background"
+    },
+    {
+      "citation": "J. Bedrossian, N. Masmoudi, Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations, Publ. Math. IHÉS (2015)",
+      "arxiv": "1306.5028",
+      "role": "background",
+      "arxiv_title": "Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Classical (Rayleigh 1880; Squire 1933). Standard result in the literature."
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Part (i) needs only integration by parts on an interval and is a good Lean target."
+  ],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 statement and proof against the pinned Mathlib, or, until definitions exist, a structured formal statement with a dependency map reviewed by experts."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-FLU-065",
+    "OU-FLU-062"
+  ],
+  "branches": [
+    "B-NONLINEAR"
+  ],
+  "unification_relevance": "Indirect: formalization of classical fluid stability theory.",
+  "points": {
+    "value": 40,
+    "rationale": "Short, classical stability theorems; Lean candidates."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

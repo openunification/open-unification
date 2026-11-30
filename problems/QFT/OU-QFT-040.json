@@ -1,0 +1,101 @@
+{
+  "id": "OU-QFT-040",
+  "title": "The Bisognano–Wichmann property for general massive Haag–Kastler theories",
+  "category": "QFT",
+  "classification": "B",
+  "statement": {
+    "informal": "For Wightman theories, Bisognano and Wichmann proved that the Tomita–Takesaki modular group of the algebra of a Rindler wedge with respect to the vacuum is the one-parameter group of Lorentz boosts preserving the wedge, and the modular conjugation implements a CPT-type reflection. Determine natural conditions on a Haag–Kastler net (without assuming generating Wightman fields) under which this geometric modular action holds, and prove it in that generality; in particular for massive theories with a mass gap.",
+    "formal": "For the right wedge $W_R$ with boosts $\\Lambda_{W_R}(t)$, show $\\Delta^{it}_{\\mathfrak{A}(W_R),\\Omega}=U(\\Lambda_{W_R}(-2\\pi t))$ and $J_{\\mathfrak{A}(W_R),\\Omega}=\\Theta\\, U(R_1(\\pi))$ (CPT times a rotation), for every net satisfying conditions $(\\star)$ to be identified, where $\\Delta,J$ are the modular operator and conjugation."
+  },
+  "definitions": [
+    "Modular group: σ_t(A) = Δ^{it}AΔ^{−it}, defined for a von Neumann algebra with cyclic and separating vector.",
+    "Wedge duality: 𝔄(W)′ = 𝔄(W′), a consequence of the Bisognano–Wichmann property."
+  ],
+  "assumptions": [
+    "Vacuum representation with positive energy; Poincaré covariance; Reeh–Schlieder property."
+  ],
+  "physical_interpretation": "The Bisognano–Wichmann property is the algebraic content of the Unruh effect and underlies modular approaches to entanglement, CPT and spin–statistics; knowing when it holds clarifies which properties are universal in relativistic QFT.",
+  "references": [
+    {
+      "citation": "J. J. Bisognano and E. H. Wichmann, On the duality condition for a Hermitian scalar field, J. Math. Phys. 16 (1975) 985",
+      "doi": "10.1063/1.522605",
+      "role": "original"
+    },
+    {
+      "citation": "H. J. Borchers, On revolutionizing quantum field theory with Tomita's modular theory, J. Math. Phys. 41 (2000) 3604",
+      "doi": "10.1063/1.533323",
+      "role": "review"
+    },
+    {
+      "citation": "R. Brunetti, D. Guido and R. Longo, Modular structure and duality in conformal quantum field theory, Commun. Math. Phys. 156 (1993) 201",
+      "arxiv": "funct-an/9302008",
+      "role": "partial-result",
+      "arxiv_title": "Modular Structure and Duality in Conformal Quantum Field Theory"
+    },
+    {
+      "citation": "J. Mund, The Bisognano–Wichmann theorem for massive theories, Ann. Henri Poincaré 2 (2001) 907",
+      "arxiv": "hep-th/0101227",
+      "role": "partial-result",
+      "arxiv_title": "The Bisognano-Wichmann Theorem for Massive Theories"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. Proven for Wightman fields (Bisognano–Wichmann 1975–76), for conformal nets (Brunetti–Guido–Longo), and for massive theories under further assumptions such as asymptotic completeness and absence of exotic particle content (Mund 2001). Counterexamples are known for nets violating some natural conditions. A general characterization appears open (as of the curator's knowledge; requires literature verification)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Wightman-field case (1975–76).",
+    "Conformal nets: geometric modular action follows from positive energy (Brunetti–Guido–Longo 1993).",
+    "Massive theories with asymptotic completeness (Mund 2001)."
+  ],
+  "known_limitations": [
+    "Constructions with infinitely many particle species or non-standard Poincaré representations can violate the property, so assumptions must exclude them."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof (or disproof) of the stated subproblem, written up for structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "Tomita–Takesaki modular theory",
+    "Haag–Ruelle scattering theory",
+    "representation theory of the Poincaré group"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QFT-017",
+    "OU-QFT-027",
+    "OU-QFT-013",
+    "OU-QFT-039"
+  ],
+  "branches": [
+    "B-NPQFT",
+    "B-BHINFO"
+  ],
+  "unification_relevance": "Indirect: geometric modular action links entanglement of the vacuum to spacetime symmetries, an ingredient of several approaches to emergent spacetime and black hole thermodynamics.",
+  "points": {
+    "value": 450,
+    "rationale": "Mid B range: structural theorem with partial results and known counterexamples delimiting it."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

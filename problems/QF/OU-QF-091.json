@@ -1,0 +1,87 @@
+{
+  "id": "OU-QF-091",
+  "title": "Decoherence and Casimir-interaction budget for gravity-mediated entanglement experiments",
+  "category": "QF",
+  "classification": "D",
+  "statement": {
+    "informal": "Gravity-mediated entanglement proposals (Bose et al.; Marletto–Vedral) require two micron-scale masses in spatial superposition, held close enough for gravity to entangle them while Casimir–Polder and electromagnetic interactions remain negligible and decoherence from gas collisions and blackbody radiation stays slow. Produce reproducible parameter maps (mass, superposition size, separation, temperature, pressure, interaction time) showing where the gravitational entangling phase exceeds the competing effects, including conducting-plate screening configurations.",
+    "formal": "For spheres of mass $m$, radius $R$, superposition size $\\Delta x$, minimum separation $d$, time $\\tau$, compute the gravitational entangling phase $\\Delta\\phi_g$, the Casimir–Polder phase $\\Delta\\phi_{\\rm CP}$, and the decoherence rates $\\Gamma_{\\rm gas}(P,T)$ and $\\Gamma_{\\rm bb}(T)$; map the region $\\{\\Delta\\phi_g\\gtrsim0.1,\\ \\Delta\\phi_{\\rm CP}\\ll\\Delta\\phi_g,\\ (\\Gamma_{\\rm gas}+\\Gamma_{\\rm bb})\\tau\\ll1\\}$ with documented formulas and uncertainties."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Determines the experimental requirements for testing whether gravity can entangle masses.",
+  "references": [
+    {
+      "citation": "S. Bose et al., Spin entanglement witness for quantum gravity, Phys. Rev. Lett. 119 (2017) 240401",
+      "arxiv": "1707.06050",
+      "role": "original",
+      "arxiv_title": "A Spin Entanglement Witness for Quantum Gravity"
+    },
+    {
+      "citation": "C. Marletto, V. Vedral, Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity, Phys. Rev. Lett. 119 (2017) 240402",
+      "arxiv": "1707.06036",
+      "role": "original",
+      "arxiv_title": "Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity"
+    },
+    {
+      "citation": "T. W. van de Kamp, R. J. Marshman, S. Bose, A. Mazumdar, Quantum gravity witness via entanglement of masses: Casimir screening, Phys. Rev. A 102 (2020) 062807",
+      "arxiv": "2006.06931",
+      "role": "partial-result",
+      "arxiv_title": "Quantum Gravity Witness via Entanglement of Masses: Casimir Screening"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open computational task; partial analyses exist for specific parameter choices. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      2,
+      3
+    ],
+    "requirements": "Reproducible code and data with error analysis and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "Python",
+    "Casimir–Polder formulae",
+    "scattering decoherence models"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-039",
+    "OU-QG-040",
+    "OU-QF-092",
+    "OU-XT-046"
+  ],
+  "branches": [
+    "B-FOUND",
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Supports experiments on the quantum nature of gravity (see OU-QG-039 for what such tests establish); the computation itself is not a unification result.",
+  "points": {
+    "value": 120,
+    "rationale": "Moderate reproducible computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

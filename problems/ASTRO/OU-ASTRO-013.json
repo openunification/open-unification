@@ -1,0 +1,79 @@
+{
+  "id": "OU-ASTRO-013",
+  "title": "Formalize the exact solutions of the Lane–Emden equation for n = 0, 1 and 5",
+  "category": "ASTRO",
+  "classification": "C",
+  "statement": {
+    "informal": "Formally verify that the Lane–Emden equation has the closed-form solutions $\\theta_0 = 1-\\xi^2/6$, $\\theta_1 = \\sin\\xi/\\xi$ and $\\theta_5 = (1+\\xi^2/3)^{-1/2}$ with the regular boundary conditions, that the first zeros are $\\xi_1=\\sqrt6$ and $\\pi$ for $n=0,1$, and that the $n=5$ solution has no finite zero but finite total mass.",
+    "formal": "For $L_n[\\theta](\\xi) := \\frac{1}{\\xi^2}\\frac{d}{d\\xi}\\left(\\xi^2\\theta'(\\xi)\\right) + \\theta(\\xi)^n$, prove $L_n[\\theta_n]=0$ for $\\xi>0$, $\\lim_{\\xi\\to0}\\theta_n=1$, $\\lim_{\\xi\\to0}\\theta_n'=0$ for $n\\in\\{0,1,5\\}$; $\\theta_0(\\sqrt6)=0$, $\\theta_1(\\pi)=0$; $\\theta_5>0$ on $(0,\\infty)$ and $\\lim_{\\xi\\to\\infty}-\\xi^2\\theta_5'(\\xi)=\\sqrt3$."
+  },
+  "definitions": [
+    "Lane–Emden equation for a self-gravitating polytrope of index $n$."
+  ],
+  "assumptions": [
+    "Newtonian hydrostatic equilibrium; polytropic equation of state."
+  ],
+  "physical_interpretation": "These are the only closed-form polytropes and serve as checks of stellar-structure codes; $n=5$ marks the boundary between finite- and infinite-radius models.",
+  "references": [
+    {
+      "citation": "S. Chandrasekhar, The maximum mass of ideal white dwarfs, Astrophys. J. 74 (1931) 81",
+      "doi": "10.1086/143324",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established classical results (Lane, Emden, Schuster)."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Elementary real analysis suffices; derivatives of $\\sin\\xi/\\xi$ and rational powers are available in Mathlib."
+  ],
+  "known_limitations": [
+    "Requires handling the removable singularity at $\\xi=0$."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1,
+      2
+    ],
+    "requirements": "Lean/Mathlib formal statement and proof of the stated mathematical content, or a symbolic verification of each step."
+  },
+  "tools": [
+    "Lean 4",
+    "Mathlib (Real.sin, derivatives)",
+    "SymPy"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-ASTRO-012"
+  ],
+  "branches": [
+    "B-ASTRO",
+    "B-CLASSICAL"
+  ],
+  "unification_relevance": "Indirect: classical stellar structure; included as a formalization exercise.",
+  "points": {
+    "value": 40,
+    "rationale": "Elementary formalization with modest analytic content."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

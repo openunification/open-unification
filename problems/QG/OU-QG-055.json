@@ -1,0 +1,94 @@
+{
+  "id": "OU-QG-055",
+  "title": "Radiative (bubble) divergences and the self-energy of four-dimensional spin-foam models",
+  "category": "QG",
+  "classification": "B",
+  "statement": {
+    "informal": "Spin-foam amplitudes summed over internal spins can diverge on 2-complexes containing 'bubbles' (closed surfaces), analogous to loop divergences. For the Lorentzian EPRL/FK model, determine the precise degree of divergence of the elementary self-energy and vertex-correction configurations, its dependence on face and edge amplitudes, and whether the divergences can be absorbed in a renormalization of finitely many couplings consistent with a continuum limit.",
+    "formal": "For the melonic self-energy 2-complex with internal spin cutoff $K$, determine the asymptotic behaviour of the amplitude $W_K$ as $K\\to\\infty$ (e.g. $W_K\\sim K^{\\alpha}$ or $\\ln K$), the exponent's dependence on the face amplitude $\\mathcal A_f(j)=(2j+1)^{\\mu}$ and on $\\gamma$, and classify divergent subcomplexes in general."
+  },
+  "definitions": [
+    "Bubble: a closed 2-subcomplex enclosing a 3-cell; melon: the simplest self-energy 2-complex."
+  ],
+  "assumptions": [
+    "EPRL/FK vertex amplitude; Euclidean or Lorentzian signature stated explicitly."
+  ],
+  "physical_interpretation": "Controls whether spin-foam sums can be defined beyond a fixed triangulation.",
+  "references": [
+    {
+      "citation": "C. Perini, C. Rovelli, S. Speziale, Self-energy and vertex radiative corrections in LQG, Phys. Lett. B 682 (2009) 78",
+      "arxiv": "0810.1714",
+      "role": "original",
+      "arxiv_title": "Self-energy and vertex radiative corrections in LQG"
+    },
+    {
+      "citation": "A. Riello, Self-energy of the Lorentzian Engle–Pereira–Rovelli–Livine and Freidel–Krasnov model of quantum gravity, Phys. Rev. D 88 (2013) 024011",
+      "arxiv": "1302.1781",
+      "role": "partial-result",
+      "arxiv_title": "Self-Energy of the Lorentzian EPRL-FK Spin Foam Model of Quantum Gravity"
+    },
+    {
+      "citation": "V. Bonzom and B. Dittrich, Bubble divergences and gauge symmetries in spin foams, Phys. Rev. D 88 (2013) 124021",
+      "arxiv": "1304.6632",
+      "role": "partial-result",
+      "arxiv_title": "Bubble divergences and gauge symmetries in spin foams"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved: the degree of divergence of the elementary melon has been estimated (with results depending on amplitude conventions); a general power-counting theorem is not available. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Estimates of the Lorentzian EPRL melon divergence.",
+    "Relation of bubble divergences to residual diffeomorphism symmetry in 3D models."
+  ],
+  "known_limitations": [
+    "Results depend on unfixed face/edge normalizations."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      2,
+      3,
+      4
+    ],
+    "requirements": "Analytic bounds with numerical confirmation, subject to review."
+  },
+  "tools": [
+    "asymptotic analysis",
+    "spin foam numerics"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-011",
+    "OU-QG-054",
+    "OU-QG-070"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Technical consistency question within one approach; indirect bearing on unification.",
+  "points": {
+    "value": 600,
+    "rationale": "Precise technical subproblem relevant to renormalization of spin foams."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

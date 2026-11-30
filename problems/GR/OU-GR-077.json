@@ -1,0 +1,95 @@
+{
+  "id": "OU-GR-077",
+  "title": "Singularity theorems in low regularity and for synthetic Lorentzian spaces",
+  "category": "GR",
+  "classification": "B",
+  "statement": {
+    "informal": "The Hawking and Penrose theorems have been extended from C² to C^{1,1} metrics, and Hawking's theorem to C¹ metrics. Prove the singularity theorems for metrics of lower regularity (e.g. Lipschitz or continuous metrics with distributional curvature bounds), and for synthetic Lorentzian length spaces with timelike Ricci curvature bounds, and clarify the meaning of incompleteness in those settings.",
+    "formal": "Let $g$ be a $C^{0,1}$ (Lipschitz) Lorentzian metric on $M$, globally hyperbolic with non-compact Cauchy surface, satisfying the null energy condition in the distributional sense and containing a closed trapped surface (with mean curvature defined weakly). Show $(M,g)$ is null geodesically incomplete in an appropriate sense (e.g. inextendible causal curves of finite length in a synthetic sense); analogously for Hawking's theorem on Lorentzian length spaces with a timelike curvature-dimension condition."
+  },
+  "definitions": [
+    "Lorentzian length space: a synthetic generalization of spacetimes based on a time separation function (Kunzinger–Sämann).",
+    "Timelike curvature-dimension condition: an optimal-transport formulation of timelike Ricci lower bounds."
+  ],
+  "assumptions": [
+    "Global hyperbolicity in an appropriate low-regularity sense."
+  ],
+  "physical_interpretation": "Physical spacetimes with shells, impulsive waves or fluid boundaries have metrics of low regularity; whether the singularity theorems still predict incompleteness for them matters for their physical interpretation.",
+  "references": [
+    {
+      "citation": "M. Kunzinger, R. Steinbauer, M. Stojković, J. A. Vickers, Hawking's singularity theorem for C^{1,1}-metrics, Class. Quant. Grav. 32 (2015) 075012",
+      "arxiv": "1411.4689",
+      "role": "partial-result",
+      "arxiv_title": "Hawking's singularity theorem for $C^{1,1}$-metrics"
+    },
+    {
+      "citation": "M. Graf, Singularity theorems for C¹-Lorentzian metrics, Commun. Math. Phys. 378 (2020) 1417",
+      "arxiv": "1910.13915",
+      "role": "partial-result",
+      "arxiv_title": "Singularity theorems for $C^1$-Lorentzian metrics"
+    },
+    {
+      "citation": "M. Kunzinger, C. Sämann, Lorentzian length spaces, Ann. Global Anal. Geom. 54 (2018) 399",
+      "arxiv": "1711.08990",
+      "role": "background",
+      "arxiv_title": "Lorentzian length spaces"
+    }
+  ],
+  "status": {
+    "state": "partially-resolved",
+    "summary": "Partially resolved. C^{1,1} versions of all classical theorems and a C¹ version of Hawking's theorem are known; synthetic Hawking-type theorems on Lorentzian length spaces have been announced; Lipschitz and C⁰ versions of the Penrose theorem are open (as of the curator's knowledge; requires literature verification)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "C^{1,1} Hawking, Penrose and Hawking–Penrose theorems (Kunzinger–Steinbauer–Stojković–Vickers; Graf and coauthors).",
+    "C¹ Hawking theorem (Graf 2020)."
+  ],
+  "known_limitations": [
+    "Below C^{1,1} geodesics may branch and causal theory changes (e.g. bubbling of light cones for continuous metrics)."
+  ],
+  "difficulty": 7,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; partial results must state precisely which hypotheses are used."
+  },
+  "tools": [
+    "regularization of Lorentzian metrics",
+    "optimal transport",
+    "Lorentzian causality theory"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-GR-028",
+    "OU-GR-076",
+    "OU-GR-078"
+  ],
+  "branches": [
+    "B-CLASSICAL",
+    "B-SPACETIME"
+  ],
+  "unification_relevance": "Synthetic Lorentzian geometry is one framework proposed for describing spacetimes without smooth structure; extending singularity theorems there is a mathematically controlled step, not a quantum-gravity result.",
+  "points": {
+    "value": 500,
+    "rationale": "Precise subproblem with active recent progress."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

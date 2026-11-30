@@ -1,0 +1,76 @@
+{
+  "id": "OU-AMO-051",
+  "title": "Reproduce the critical phase-space density of the weakly interacting two-dimensional Bose gas",
+  "category": "AMO",
+  "classification": "D",
+  "statement": {
+    "informal": "Reproduce by classical-field Monte Carlo the universal constant ξ_c ≈ 380 in the BKT critical phase-space density n_cλ² = ln(ξ_c/g̃) of a weakly interacting 2D Bose gas, and compare with trapped-gas experiments.",
+    "formal": "Compute $\\xi_c$ in $n_c\\lambda_T^2 = \\ln(\\xi_c/\\tilde g)$ and $\\xi_\\mu$ in $\\mu_c = (k_BT\\tilde g/\\pi)\\ln(\\xi_\\mu/\\tilde g)$ for $\\tilde g\\to0$; published $\\xi_c = 380(3)$, $\\xi_\\mu = 13.2(4)$."
+  },
+  "definitions": [],
+  "assumptions": [],
+  "physical_interpretation": "Gives the location of the Berezinskii–Kosterlitz–Thouless transition in weakly interacting 2D gases.",
+  "references": [
+    {
+      "citation": "N. Prokof'ev, O. Ruebenacker, B. Svistunov, Critical point of a weakly interacting two-dimensional Bose gas, Phys. Rev. Lett. 87, 270402 (2001)",
+      "arxiv": "cond-mat/0106075",
+      "role": "original",
+      "arxiv_title": "Critical Point of a Weakly Interacting Two-Dimensional Bose Gas"
+    },
+    {
+      "citation": "Z. Hadzibabic, P. Krüger, M. Cheneau, B. Battelier, J. Dalibard, Berezinskii-Kosterlitz-Thouless crossover in a trapped atomic gas, Nature 441, 1118 (2006)",
+      "arxiv": "cond-mat/0605291",
+      "role": "partial-result",
+      "arxiv_title": "Berezinskii-Kosterlitz-Thouless Crossover in a Trapped Atomic Gas"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Established; reproduction is the objective. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [],
+  "difficulty": 3,
+  "verification": {
+    "tiers": [
+      3
+    ],
+    "requirements": "Reproducible code and data with a full error budget, comparison with published values, and independent reproduction; numerical evidence is never a proof."
+  },
+  "tools": [
+    "classical-field Monte Carlo",
+    "worm algorithm"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-AMO-050",
+    "OU-STAT-013"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: cold-atom many-body physics tests nonperturbative methods (quantum Monte Carlo, effective field theory, diagrammatics) that are also used in nuclear and particle physics; it does not bear directly on unification.",
+  "points": {
+    "value": 100,
+    "rationale": "Benchmark computation."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 3; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

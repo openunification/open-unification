@@ -1,0 +1,102 @@
+{
+  "id": "OU-MP-021",
+  "title": "The Lieb–Thirring conjecture for the sum of negative eigenvalues in three dimensions",
+  "category": "MP",
+  "classification": "A",
+  "statement": {
+    "informal": "Prove that the sharp constant in the Lieb–Thirring inequality for the sum of the negative eigenvalues of a Schrödinger operator −Δ + V in three dimensions equals the semiclassical (Weyl) constant. Via duality this is equivalent to the sharp kinetic energy inequality for fermions, the inequality that underlies the proof of stability of matter.",
+    "formal": "Show $\\sum_j|E_j(-\\Delta+V)|\\le L^{cl}_{1,3}\\int_{\\mathbb{R}^3}V_-^{5/2}\\,dx$ with $L^{cl}_{1,3}=\\frac{1}{15\\pi^2}$, i.e. $L_{1,3}=L^{cl}_{1,3}$. Equivalently, for orthonormal $\\phi_1,\\dots,\\phi_N$, $\\sum_i\\int|\\nabla\\phi_i|^2\\ge K^{cl}_3\\int\\rho^{5/3}$ with the Thomas–Fermi constant."
+  },
+  "definitions": [
+    "L_{γ,d}: best constant in Σ|E_j|^γ ≤ L_{γ,d} ∫ V_-^{γ+d/2}.",
+    "Semiclassical constant L^cl_{γ,d} from phase-space volume."
+  ],
+  "assumptions": [
+    "No spin degeneracy factor (or include it consistently)."
+  ],
+  "physical_interpretation": "The sharp inequality would state that the Thomas–Fermi kinetic energy is a true lower bound for fermion kinetic energy, the strongest possible quantitative form of the Pauli exclusion principle in this setting.",
+  "references": [
+    {
+      "citation": "E. H. Lieb, W. Thirring, Bound for the kinetic energy of fermions which proves the stability of matter, Phys. Rev. Lett. 35 (1975) 687",
+      "doi": "10.1103/PhysRevLett.35.687",
+      "role": "original"
+    },
+    {
+      "citation": "R. L. Frank, The Lieb–Thirring inequality: recent results and open problems, in: Nine Mathematical Challenges, Proc. Sympos. Pure Math. 104 (2021)",
+      "arxiv": "2007.09326",
+      "role": "review",
+      "arxiv_title": "The Lieb-Thirring inequalities: Recent results and open problems"
+    },
+    {
+      "citation": "R. L. Frank, D. Hundertmark, M. Jex, P. T. Nam, The Lieb–Thirring inequality revisited, J. Eur. Math. Soc. 23 (2021) 2583",
+      "arxiv": "1808.09017",
+      "role": "partial-result",
+      "arxiv_title": "The Lieb-Thirring inequality revisited"
+    },
+    {
+      "citation": "A. Laptev, T. Weidl, Sharp Lieb–Thirring inequalities in high dimensions, Acta Math. 184 (2000) 87",
+      "arxiv": "math-ph/9903007",
+      "role": "partial-result",
+      "arxiv_title": "Sharp Lieb-Thirring Inequalities in High Dimensions"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Open. Best known: L_{1,3} ≤ 1.456 L^cl_{1,3} (Frank–Hundertmark–Jex–Nam 2021, improving Dolbeault–Laptev–Loss). The semiclassical constant is a lower bound, so the conjectured value cannot be improved. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Laptev–Weidl: sharp constant for γ ≥ 3/2 in all dimensions.",
+    "Successive improvements of the ratio L_{1,3}/L^cl_{1,3}: Lieb–Thirring, Lieb, Eden–Foias, Dolbeault–Laptev–Loss, FHJN."
+  ],
+  "known_limitations": [
+    "Lifting arguments from γ = 3/2 lose a factor; new ideas are needed for γ < 3/2.",
+    "Frank–Gontier–Lewin found that the analogous conjecture fails in some (γ, d) ranges, so the d = 3, γ = 1 case is not settled by general principles."
+  ],
+  "difficulty": 9,
+  "verification": {
+    "tiers": [
+      4
+    ],
+    "requirements": "Complete proof subject to structured expert review; claims remain provisional until independent expert acceptance."
+  },
+  "tools": [
+    "spectral inequalities",
+    "phase-space analysis",
+    "operator-valued potentials"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-MP-008",
+    "OU-MP-022",
+    "OU-MP-023",
+    "OU-MP-024",
+    "OU-MP-025"
+  ],
+  "branches": [
+    "B-MANYBODY"
+  ],
+  "unification_relevance": "Indirect: sharpens the mathematical basis of stability of matter; no direct bearing on unification.",
+  "points": {
+    "value": 3500,
+    "rationale": "Famous sharp-constant conjecture of mathematical physics (Simon's problems; Lieb–Thirring 1976)."
+  },
+  "formalization": {
+    "status": "definitions-needed",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}

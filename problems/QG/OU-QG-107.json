@@ -1,0 +1,83 @@
+{
+  "id": "OU-QG-107",
+  "title": "Superficial degree of divergence of perturbative Einstein gravity: ω = (d − 2)L + 2 (formalization)",
+  "category": "QG",
+  "classification": "C",
+  "statement": {
+    "informal": "Formalize the power-counting argument showing that perturbative Einstein gravity is non-renormalizable: for a connected Feynman graph with L loops whose vertices carry two derivatives and whose propagators scale as 1/p², the superficial degree of divergence in d spacetime dimensions is (d − 2)L + 2, independent of the number of external legs, and grows with loop order for d > 2.",
+    "formal": "For a connected graph with $I$ internal edges, $V$ vertices and $L=I-V+1$, define $\\omega=dL-2I+2V$. Prove $\\omega=(d-2)L+2$, and hence for $d=4$, $\\omega=2L+2$, which is unbounded in $L$."
+  },
+  "definitions": [
+    "Superficial degree of divergence from momentum power counting."
+  ],
+  "assumptions": [
+    "Each vertex contributes two powers of momentum; each propagator $-2$; Euler relation for connected graphs."
+  ],
+  "physical_interpretation": "Records the elementary reason why Einstein gravity requires infinitely many counterterms as a QFT.",
+  "references": [
+    {
+      "citation": "J. F. Donoghue, General relativity as an effective field theory: The leading quantum corrections, Phys. Rev. D 50 (1994) 3874",
+      "arxiv": "gr-qc/9405057",
+      "role": "background",
+      "arxiv_title": "General relativity as an effective field theory: The leading quantum corrections"
+    },
+    {
+      "citation": "M. H. Goroff and A. Sagnotti, The ultraviolet behavior of Einstein gravity, Nucl. Phys. B 266 (1986) 709",
+      "doi": "10.1016/0550-3213(86)90193-8",
+      "role": "background"
+    }
+  ],
+  "status": {
+    "state": "established-result",
+    "summary": "Established elementary result."
+  },
+  "literature_verified": null,
+  "partial_results": [
+    "Mathlib has the Euler characteristic relation for connected simple graphs in some forms."
+  ],
+  "known_limitations": [
+    "Power counting ignores cancellations (e.g. on-shell one-loop finiteness, OU-QG-104)."
+  ],
+  "difficulty": 1,
+  "verification": {
+    "tiers": [
+      1
+    ],
+    "requirements": "Lean 4 proof of the identity for connected multigraphs, without sorry."
+  },
+  "tools": [
+    "Lean 4 with Mathlib"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-QG-001",
+    "OU-QG-104",
+    "OU-QG-086"
+  ],
+  "branches": [
+    "B-QGRAV"
+  ],
+  "unification_relevance": "Formalization only; no bearing on unification.",
+  "points": {
+    "value": 20,
+    "rationale": "Elementary Lean starter task with graph-theoretic content."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    }
+  ]
+}
