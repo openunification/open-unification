@@ -1,33 +1,198 @@
 {
   "$comment": "Controlled vocabularies for the Open Unification problem database. Changes require maintainer review (see CODEOWNERS).",
+  "sections": {
+    "unification": {
+      "name": "Unification core",
+      "description": "Problems directly about reconciling gravity and quantum theory, the structure of the fundamental interactions, and the consistency of candidate unified frameworks."
+    },
+    "broader": {
+      "name": "Wider theoretical physics",
+      "description": "Open problems across the rest of theoretical physics. Any complete theory must also account for these phenomena, so they bear on unification, usually less directly."
+    }
+  },
   "categories": {
-    "QG":    { "name": "Quantum gravity", "target": 40 },
-    "GR":    { "name": "General relativity", "target": 35 },
-    "QFT":   { "name": "Mathematical quantum field theory", "target": 35 },
-    "GAUGE": { "name": "Gauge theories and particle physics", "target": 30 },
-    "BHQI":  { "name": "Black hole physics and quantum information", "target": 25 },
-    "GEO":   { "name": "Geometry, topology and symmetry", "target": 25 },
-    "COSMO": { "name": "Cosmology and vacuum energy", "target": 20 },
-    "STR":   { "name": "String theory and holography", "target": 20 },
-    "QF":    { "name": "Quantum foundations", "target": 10 },
-    "XT":    { "name": "Cross-theory consistency", "target": 10 }
+    "QG": {
+      "name": "Quantum gravity",
+      "target": 40,
+      "section": "unification"
+    },
+    "GR": {
+      "name": "General relativity",
+      "target": 35,
+      "section": "unification"
+    },
+    "QFT": {
+      "name": "Mathematical quantum field theory",
+      "target": 35,
+      "section": "unification"
+    },
+    "GAUGE": {
+      "name": "Gauge theories and particle physics",
+      "target": 30,
+      "section": "unification"
+    },
+    "BHQI": {
+      "name": "Black hole physics and quantum information",
+      "target": 25,
+      "section": "unification"
+    },
+    "GEO": {
+      "name": "Geometry, topology and symmetry",
+      "target": 25,
+      "section": "unification"
+    },
+    "COSMO": {
+      "name": "Cosmology and vacuum energy",
+      "target": 20,
+      "section": "unification"
+    },
+    "STR": {
+      "name": "String theory and holography",
+      "target": 20,
+      "section": "unification"
+    },
+    "QF": {
+      "name": "Quantum foundations",
+      "target": 10,
+      "section": "unification"
+    },
+    "XT": {
+      "name": "Cross-theory consistency",
+      "target": 10,
+      "section": "unification"
+    },
+    "CMT": {
+      "name": "Condensed matter and many-body physics",
+      "target": 60,
+      "section": "broader"
+    },
+    "STAT": {
+      "name": "Statistical mechanics and critical phenomena",
+      "target": 45,
+      "section": "broader"
+    },
+    "FLU": {
+      "name": "Fluids, turbulence and nonlinear waves",
+      "target": 35,
+      "section": "broader"
+    },
+    "PHEN": {
+      "name": "Particle phenomenology and physics beyond the Standard Model",
+      "target": 50,
+      "section": "broader"
+    },
+    "NUC": {
+      "name": "Nuclear and hadronic physics",
+      "target": 35,
+      "section": "broader"
+    },
+    "ASTRO": {
+      "name": "Astrophysics and gravitational-wave physics",
+      "target": 45,
+      "section": "broader"
+    },
+    "PLAS": {
+      "name": "Plasma physics",
+      "target": 25,
+      "section": "broader"
+    },
+    "QIC": {
+      "name": "Quantum information and computation",
+      "target": 45,
+      "section": "broader"
+    },
+    "AMO": {
+      "name": "Atomic, molecular and optical physics",
+      "target": 25,
+      "section": "broader"
+    },
+    "DYN": {
+      "name": "Classical mechanics, dynamical systems and chaos",
+      "target": 30,
+      "section": "broader"
+    },
+    "MP": {
+      "name": "Mathematical physics: spectral theory, stability and integrability",
+      "target": 45,
+      "section": "broader"
+    }
   },
   "classifications": {
-    "A": { "name": "Open research problem", "description": "A genuinely unresolved problem supported by the scientific literature.", "points": [1000, 10000], "discovery_credit": true },
-    "B": { "name": "Open research subproblem", "description": "A precisely defined narrower objective related to a larger unresolved problem.", "points": [250, 1000], "discovery_credit": true },
-    "C": { "name": "Formalization task", "description": "An established result requiring formal verification. No original-discovery credit.", "points": [20, 100], "discovery_credit": false },
-    "D": { "name": "Computational investigation", "description": "A reproducible numerical or symbolic research objective. Numerical evidence is never a proof.", "points": [50, 250], "discovery_credit": false },
-    "E": { "name": "Benchmark", "description": "An established result used to test the research infrastructure. No discovery credit.", "points": [5, 20], "discovery_credit": false },
-    "F": { "name": "Speculative research question", "description": "A potentially interesting direction that is not yet an established, precisely formulated conjecture.", "points": [0, 0], "discovery_credit": false }
+    "A": {
+      "name": "Open research problem",
+      "description": "A genuinely unresolved problem supported by the scientific literature.",
+      "points": [
+        1000,
+        10000
+      ],
+      "discovery_credit": true
+    },
+    "B": {
+      "name": "Open research subproblem",
+      "description": "A precisely defined narrower objective related to a larger unresolved problem.",
+      "points": [
+        250,
+        1000
+      ],
+      "discovery_credit": true
+    },
+    "C": {
+      "name": "Formalization task",
+      "description": "An established result requiring formal verification. No original-discovery credit.",
+      "points": [
+        20,
+        100
+      ],
+      "discovery_credit": false
+    },
+    "D": {
+      "name": "Computational investigation",
+      "description": "A reproducible numerical or symbolic research objective. Numerical evidence is never a proof.",
+      "points": [
+        50,
+        250
+      ],
+      "discovery_credit": false
+    },
+    "E": {
+      "name": "Benchmark",
+      "description": "An established result used to test the research infrastructure. No discovery credit.",
+      "points": [
+        5,
+        20
+      ],
+      "discovery_credit": false
+    },
+    "F": {
+      "name": "Speculative research question",
+      "description": "A potentially interesting direction that is not yet an established, precisely formulated conjecture.",
+      "points": [
+        0,
+        0
+      ],
+      "discovery_credit": false
+    }
   },
-  "status_states": ["open", "partially-resolved", "resolved", "established-result", "speculative"],
+  "status_states": [
+    "open",
+    "partially-resolved",
+    "resolved",
+    "established-result",
+    "speculative"
+  ],
   "review_status": {
     "candidate": "Curated (possibly AI-assisted) but not yet audited by a qualified human reviewer. Shown with a warning banner.",
     "literature-checked": "References resolved automatically and status checked against recent literature by a maintainer.",
     "reviewed": "Statement, provenance and status reviewed by at least one qualified human reviewer.",
     "confirmed": "Reviewed by two independent qualified reviewers; statement stable."
   },
-  "formalization_status": ["none", "definitions-needed", "statement", "partial-proof", "complete"],
+  "formalization_status": [
+    "none",
+    "definitions-needed",
+    "statement",
+    "partial-proof",
+    "complete"
+  ],
   "verification_tiers": {
     "1": "Formal (Lean 4 kernel-checked)",
     "2": "Symbolic (SymPy / EinsteinPy, reproducible derivation)",
@@ -36,17 +201,50 @@
     "5": "Physical validity (limits, observations, testability)"
   },
   "contribution_types": {
-    "benchmark-reproduction": [5, 20],
-    "formalization": [20, 100],
-    "literature-correction": [10, 50],
-    "counterexample": [50, 250],
-    "lemma": [100, 500],
-    "computational-result": [50, 250],
-    "subproblem-solution": [250, 1000],
-    "open-problem-solution": [1000, 10000],
-    "major-breakthrough": [0, 0],
-    "problem-curation": [5, 30],
-    "review": [5, 50]
+    "benchmark-reproduction": [
+      5,
+      20
+    ],
+    "formalization": [
+      20,
+      100
+    ],
+    "literature-correction": [
+      10,
+      50
+    ],
+    "counterexample": [
+      50,
+      250
+    ],
+    "lemma": [
+      100,
+      500
+    ],
+    "computational-result": [
+      50,
+      250
+    ],
+    "subproblem-solution": [
+      250,
+      1000
+    ],
+    "open-problem-solution": [
+      1000,
+      10000
+    ],
+    "major-breakthrough": [
+      0,
+      0
+    ],
+    "problem-curation": [
+      5,
+      30
+    ],
+    "review": [
+      5,
+      50
+    ]
   },
   "difficulty": {
     "1": "Exercise / benchmark",
