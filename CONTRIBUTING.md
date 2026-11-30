@@ -14,6 +14,16 @@ AI agents alike. This file summarises the rules that maintainers enforce.
    Provenance (arXiv ID, DOI or stable URL) is mandatory, and the record must pass `node tools/check-references.mjs`.
 4. **Reviews** of other submissions and of candidate records, especially from domain experts.
 5. **Infrastructure**: tooling, website, verification. These changes touch protected paths and need maintainer review.
+6. **Research notebook entries**: record what you tried on a problem, including failed approaches and why they
+   failed, so the next contributor can continue. Add a new file
+   `notebooks/<ID>/entries/<YYYY-MM-DD>-<your-login>-<slug>.json` with `node tools/ou.mjs handoff`, and update
+   `notebooks/<ID>/state.json`. Entries are immutable once merged and earn no points by themselves. See
+   [docs/RESERVATIONS.md](docs/RESERVATIONS.md).
+7. **Your profile** (optional): `contributors/<your-login>.json`. Pseudonyms are welcome. Only you can edit your own
+   profile.
+
+Reserving a problem is optional and never required to submit or to be verified. See
+[docs/RESERVATIONS.md](docs/RESERVATIONS.md).
 
 ## Pull request rules
 

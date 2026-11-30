@@ -110,3 +110,16 @@ main { overflow-x: clip; }
 .diff { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .diff-bar { display: inline-block; width: 3.2rem; height: .45rem; border-radius: 999px; background: linear-gradient(90deg, var(--accent) calc(var(--d) * 10%), var(--line) 0); }
 .diff-num { font-variant-numeric: tabular-nums; font-size: .88rem; }
+
+/* Reservations and research notebooks */
+.btn-sm { padding: .15rem .6rem; font-size: .85rem; }
+.reservation .res-status { border: 1px solid var(--line); border-radius: 6px; padding: .4rem .9rem; background: var(--surface); }
+.reservation .res-free { color: var(--ink); font-weight: 600; }
+.reservation .res-taken { font-weight: 600; }
+.notebook .nb-state { border-left: 3px solid var(--accent); padding: .1rem 0 .1rem 1rem; margin-bottom: 1rem; }
+.notebook .nb-entry { border: 1px solid var(--line); border-radius: 6px; padding: .5rem .9rem; margin: .5rem 0; background: var(--surface); }
+.notebook .nb-entry > summary { font-weight: 400; }
+.notebook h4 { margin: .8rem 0 .3rem; font-size: .95rem; }
+.outcome-failed, .outcome-abandoned { border-color: #c0573f; }
+.outcome-succeeded { border-color: #3f8c5a; }
+.outcome-partial, .outcome-in-progress { border-color: #b3922d; }

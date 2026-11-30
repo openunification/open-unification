@@ -1,0 +1,51 @@
+# Problem reservations. Applies /reserve, /renew, /release, /join, /leave, /status and /override commands posted on
+# issues labelled "reservations", and expires stale reservations on a schedule.
+#
+# Security: issue_comment and schedule workflows always run the workflow file and code of the default branch, so the
+# commenter cannot change what runs. The comment is untrusted data: it reaches the bot only through an environment
+# variable and is parsed by a strict grammar (tools/lib/reservations.mjs); nothing from it is interpolated into a shell.
+# The job can push only to the coordination branch (main is protected and needs a reviewed PR).
+name: reservations
+
+on:
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  apply:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (contains(github.event.issue.labels.*.name, 'reservations') && !github.event.issue.pull_request && github.event.comment.user.type == 'User' && startsWith(github.event.comment.body, '/'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: main
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: coordination
+          fetch-depth: 1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Apply reservation commands
+        working-directory: main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OU_REPO: ${{ github.repository }}
+          OU_COORD_DIR: ${{ github.workspace }}/coordination
+          OU_EVENT: ${{ github.event_name == 'issue_comment' && 'comment' || 'sweep' }}
+          OU_COMMENT_BODY: ${{ github.event.comment.body }}
+          OU_ACTOR: ${{ github.event.comment.user.login }}
+          OU_ACTOR_TYPE: ${{ github.event.comment.user.type }}
+          OU_ISSUE: ${{ github.event.issue.number }}
+        run: node tools/reserve-bot.mjs

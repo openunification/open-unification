@@ -223,6 +223,18 @@
       50,
       250
     ],
+    "special-case": [
+      50,
+      300
+    ],
+    "approach-elimination": [
+      20,
+      150
+    ],
+    "complexity-reduction": [
+      50,
+      300
+    ],
     "lemma": [
       100,
       500
@@ -292,6 +304,29 @@
         9,
         10
       ]
+    }
+  },
+  "partial_credit": {
+    "$comment": "Partial-progress contribution types. Points are awarded only after independent verification (CI for tiers 1-3, a maintainer or reviewer other than the recipients for tiers 4-5). Research-notebook entries earn no points by themselves.",
+    "types": [
+      "lemma",
+      "special-case",
+      "counterexample",
+      "approach-elimination",
+      "computational-result",
+      "formalization",
+      "literature-correction",
+      "complexity-reduction"
+    ],
+    "descriptions": {
+      "lemma": "A useful intermediate lemma, proved",
+      "special-case": "The problem settled in a verified special case or restricted setting",
+      "counterexample": "A counterexample to a conjecture, claim or proposed approach",
+      "approach-elimination": "A rigorous argument that an approach cannot work, with the obstruction identified",
+      "computational-result": "A novel, reproducible computational finding with error analysis",
+      "formalization": "A meaningful formalization of definitions, statements or proofs",
+      "literature-correction": "A verified correction to a published or recorded claim",
+      "complexity-reduction": "A significant reduction of the problem to a simpler or smaller one, proved"
     }
   }
 }

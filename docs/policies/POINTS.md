@@ -12,7 +12,10 @@ traded, and are not a measure of scientific merit.**
 | literature-correction | 10–50 |
 | problem-curation (new well-sourced record) | 5–30 |
 | review (substantive review, verifier bug report) | 5–50 |
+| approach-elimination (rigorous no-go for an approach) | 20–150 |
 | counterexample | 50–250 |
+| special-case (problem settled in a restricted setting) | 50–300 |
+| complexity-reduction (proved reduction to a simpler problem) | 50–300 |
 | computational-result | 50–250 |
 | lemma | 100–500 |
 | subproblem-solution (class B only) | 250–1,000 |
@@ -21,6 +24,22 @@ traded, and are not a measure of scientific merit.**
 
 An award can never exceed the problem's point value (except a major breakthrough). The validator enforces this.
 
+## Partial credit
+
+Verified partial progress earns points through the types listed under `partial_credit` in `schema/taxonomy.json`:
+lemma, special-case, counterexample, approach-elimination, computational-result, formalization, literature-correction
+and complexity-reduction.
+
+- **Verification first.** Every award needs a passing CI verification (tiers 1–3) or approval by a maintainer who is
+  not a recipient (tiers 4–5).
+- **Nothing for effort alone.** Research-notebook entries, compute used and unverified hypotheses earn **no** points.
+  Only accepted submissions reach the ledger.
+- **Attribution carries forward.** A submission's `builds_on` lists the earlier results it uses. The ledger entry
+  records the earlier awards (`builds_on`), and contributor pages show how often a person's results were built upon.
+  Points stay with whoever earned them.
+- **Authorship is separate from points.** The ledger's `authors` field records scientific authorship separately from
+  point recipients. Organizational roles (`governance/maintainers.json`) are a third, independent record.
+
 ## Rules enforced by `tools/validate.mjs`
 
 - Awards happen only after acceptance, through `node tools/ou.mjs accept`, by a listed maintainer, in a reviewed PR.
@@ -28,6 +47,7 @@ An award can never exceed the problem's point value (except a major breakthrough
 - The ledger is append-only and hash-chained: any edit to a past entry breaks the chain and fails CI.
 - Reversals reference the original award, negate it exactly, and can happen only once.
 - Demonstration entries are recorded but excluded from rankings and statistics.
+- `builds_on` may only reference earlier awards on the same problem or on one of its prerequisites or related problems.
 
 ## Anti-abuse
 

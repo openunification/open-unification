@@ -33,6 +33,13 @@ jobs:
           git show FETCH_HEAD:ledger/ledger.jsonl > /tmp/base-ledger.jsonl
           n=$(wc -c < /tmp/base-ledger.jsonl)
           head -c "$n" ledger/ledger.jsonl | cmp -s - /tmp/base-ledger.jsonl || { echo "::error::ledger/ledger.jsonl must only be appended to"; exit 1; }
+      - name: Research-notebook entries are immutable (earlier attempts are preserved even when superseded)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          changed=$(git diff --name-only --no-renames --diff-filter=DMT FETCH_HEAD HEAD -- notebooks | grep -E '^notebooks/[^/]+/entries/' || true)
+          if [ -n "$changed" ]; then echo "::error::notebook entries may not be modified or deleted:"; echo "$changed"; exit 1; fi
       - run: npm audit --audit-level=moderate
       - run: node tools/validate.mjs
       - run: npm test
