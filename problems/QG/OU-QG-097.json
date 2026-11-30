@@ -38,6 +38,18 @@
       "arxiv": "0912.0090",
       "role": "status",
       "arxiv_title": "The Box-Problem in Deformed Special Relativity"
+    },
+    {
+      "citation": "S. Hossenfelder, Bounds on an energy-dependent and observer-independent speed of light from violations of locality, Phys. Rev. Lett. 104 (2010) 140402",
+      "arxiv": "1004.0418",
+      "role": "partial-result",
+      "arxiv_title": "Bounds on an energy-dependent and observer-independent speed of light from violations of locality"
+    },
+    {
+      "citation": "J. Kowalski-Glikman, Introduction to doubly special relativity, Lect. Notes Phys. 669 (2005) 131",
+      "arxiv": "hep-th/0405273",
+      "role": "review",
+      "arxiv_title": "Introduction to Doubly Special Relativity"
     }
   ],
   "status": {
@@ -64,10 +76,11 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-XT-013",
     "OU-QG-094",
     "OU-QG-096",
-    "OU-QG-099"
+    "OU-QG-099",
+    "OU-XT-013",
+    "OU-XT-015"
   ],
   "branches": [
     "B-QGRAV",
@@ -94,6 +107,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-XT-017, never published) into this one; its references and links were carried over."
     }
   ]
 }

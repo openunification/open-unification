@@ -61,9 +61,7 @@
   "prerequisites": [
     "OU-CMT-060"
   ],
-  "related": [
-    "OU-CMT-060"
-  ],
+  "related": [],
   "branches": [
     "B-MANYBODY",
     "B-QINFO"

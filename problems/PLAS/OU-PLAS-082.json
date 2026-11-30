@@ -43,6 +43,18 @@
       "arxiv": "2010.00699",
       "role": "review",
       "arxiv_title": "MHD Turbulence: A Biased Review"
+    },
+    {
+      "citation": "A. Mallet, A. A. Schekochihin, B. D. G. Chandran, Disruption of sheet-like structures in Alfvénic turbulence by magnetic reconnection, Mon. Not. R. Astron. Soc. (2017)",
+      "arxiv": "1612.07604",
+      "role": "partial-result",
+      "arxiv_title": "Disruption of sheetlike structures in Alfvénic turbulence by magnetic reconnection"
+    },
+    {
+      "citation": "S. Boldyrev, N. F. Loureiro, Magnetohydrodynamic turbulence mediated by reconnection, Astrophys. J. (2017)",
+      "arxiv": "1706.07139",
+      "role": "partial-result",
+      "arxiv_title": "Magnetohydrodynamic turbulence mediated by reconnection"
     }
   ],
   "status": {
@@ -71,10 +83,13 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-FLU-040",
+    "OU-PLAS-084",
+    "OU-PLAS-092",
     "OU-PLAS-010",
-    "OU-PLAS-083",
     "OU-PLAS-025",
     "OU-PLAS-026",
+    "OU-PLAS-083",
     "OU-PLAS-085",
     "OU-PLAS-086"
   ],
@@ -103,6 +118,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-FLU-085, never published) into this one; its references and links were carried over."
     }
   ]
 }

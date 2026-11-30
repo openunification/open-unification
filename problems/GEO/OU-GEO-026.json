@@ -32,6 +32,12 @@
       "arxiv": "alg-geom/9712011",
       "role": "partial-result",
       "arxiv_title": "Mirror Principle I"
+    },
+    {
+      "citation": "S. Hosono, A. Klemm, S. Theisen, S.-T. Yau, Mirror symmetry, mirror map and applications to Calabi-Yau hypersurfaces, Commun. Math. Phys. 167 (1995) 301",
+      "arxiv": "hep-th/9308122",
+      "role": "review",
+      "arxiv_title": "Mirror Symmetry, Mirror Map and Applications to Calabi-Yau Hypersurfaces"
     }
   ],
   "status": {
@@ -59,7 +65,9 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-GEO-018"
+    "OU-GEO-018",
+    "OU-STR-050",
+    "OU-GEO-028"
   ],
   "branches": [
     "B-QGRAV"
@@ -85,6 +93,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (2 → 4; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-STR-051, never published) into this one; its references and links were carried over."
     }
   ]
 }

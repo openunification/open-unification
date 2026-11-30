@@ -1,0 +1,99 @@
+{
+  "id": "OU-NUC-103",
+  "title": "The neutron lifetime discrepancy between beam and bottle measurements",
+  "category": "NUC",
+  "classification": "B",
+  "statement": {
+    "informal": "Measurements that count decay protons from a cold neutron beam give a neutron lifetime about nine seconds longer than measurements that count surviving ultracold neutrons stored in material or magnetic bottles, a difference of roughly four standard deviations. Determine whether the discrepancy comes from an unidentified systematic error in one method or from new physics, such as a decay channel that produces no proton.",
+    "formal": "With $\\tau_n^{\\rm beam}$ and $\\tau_n^{\\rm bottle}$ the world averages of the two methods, determine whether $\\tau_n^{\\rm beam}-\\tau_n^{\\rm bottle}$ is consistent with zero once all systematic uncertainties are accounted for, and if not, whether a branching fraction $\\mathrm{Br}(n\\to\\text{no proton})\\approx 1\\%$ is compatible with neutron-star, nuclear-stability and $g_A$–$V_{ud}$ constraints."
+  },
+  "definitions": [
+    "Beam method: the lifetime is inferred from the rate of decay protons in a well-defined volume of a neutron beam.",
+    "Bottle method: the lifetime is inferred from the number of ultracold neutrons remaining in a trap after a variable storage time."
+  ],
+  "assumptions": [
+    "Standard Model neutron beta decay is described by $V_{ud}$ and the axial coupling $g_A$ with known radiative corrections."
+  ],
+  "physical_interpretation": "The neutron lifetime fixes the primordial helium abundance in Big Bang nucleosynthesis and, with $g_A$, tests first-row CKM unitarity; a real discrepancy would signal a non-standard neutron decay.",
+  "references": [
+    {
+      "citation": "F. E. Wietfeldt, G. L. Greene, Colloquium: The neutron lifetime, Rev. Mod. Phys. 83 (2011) 1173",
+      "doi": "10.1103/RevModPhys.83.1173",
+      "role": "review"
+    },
+    {
+      "citation": "A. T. Yue et al., Improved determination of the neutron lifetime, Phys. Rev. Lett. 111 (2013) 222501",
+      "arxiv": "1309.2623",
+      "role": "partial-result",
+      "arxiv_title": "Improved Determination of the Neutron Lifetime"
+    },
+    {
+      "citation": "F. M. Gonzalez et al. (UCNtau), Improved neutron lifetime measurement with UCNtau, Phys. Rev. Lett. 127 (2021) 162501",
+      "arxiv": "2106.10375",
+      "role": "partial-result",
+      "arxiv_title": "Improved neutron lifetime measurement with UCN$τ$"
+    },
+    {
+      "citation": "B. Fornal, B. Grinstein, Dark matter interpretation of the neutron decay anomaly, Phys. Rev. Lett. 120 (2018) 191801",
+      "arxiv": "1801.01124",
+      "role": "partial-result",
+      "arxiv_title": "Dark Matter Interpretation of the Neutron Decay Anomaly"
+    },
+    {
+      "citation": "A. Czarnecki, W. J. Marciano, A. Sirlin, Neutron lifetime and axial coupling connection, Phys. Rev. Lett. 120 (2018) 202002",
+      "arxiv": "1802.01804",
+      "role": "partial-result",
+      "arxiv_title": "Neutron Lifetime and Axial Coupling Connection"
+    }
+  ],
+  "status": {
+    "state": "open",
+    "summary": "Unresolved. Bottle results, led by the magnetic-trap UCNtau experiment, agree with each other and with the Standard Model value implied by $g_A$ and $V_{ud}$; the beam value remains higher, and new beam experiments are under way. (As of the curator's knowledge; requires literature verification.)"
+  },
+  "literature_verified": null,
+  "partial_results": [],
+  "known_limitations": [
+    "Only a small number of independent beam measurements exist, so a systematic error common to them cannot be excluded statistically."
+  ],
+  "difficulty": 6,
+  "verification": {
+    "tiers": [
+      3,
+      4
+    ],
+    "requirements": "Structured expert review of the systematic-error budget; any proposed new-physics channel must be checked against all listed constraints."
+  },
+  "tools": [
+    "systematic-error analysis",
+    "BBN and CKM fits"
+  ],
+  "prerequisites": [],
+  "related": [
+    "OU-NUC-010",
+    "OU-NUC-011",
+    "OU-NUC-012",
+    "OU-NUC-013",
+    "OU-PHEN-035"
+  ],
+  "branches": [
+    "B-EMPIRICAL"
+  ],
+  "unification_relevance": "Indirect: a precision test of the weak interaction that would reveal a new particle or interaction if the discrepancy is physical.",
+  "points": {
+    "value": 500,
+    "rationale": "Well-posed and long-standing experimental puzzle with clear tests."
+  },
+  "formalization": {
+    "status": "none",
+    "lean_decl": null
+  },
+  "review_status": "candidate",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "actor": "open-unification-curation",
+      "change": "Initial record created during cross-category integration, to cover a problem that duplicate removal had left without a record (AI-assisted curation; pending human review).",
+      "ai_model": "claude-opus-5-5"
+    }
+  ]
+}

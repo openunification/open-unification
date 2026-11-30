@@ -38,6 +38,18 @@
       "arxiv": "1903.00009",
       "role": "partial-result",
       "arxiv_title": "A Quadrillion Standard Models from F-theory"
+    },
+    {
+      "citation": "L. B. Anderson, J. Gray, A. Lukas, E. Palti, Two hundred heterotic standard models on smooth Calabi–Yau threefolds, Phys. Rev. D 84 (2011) 106005",
+      "arxiv": "1106.4804",
+      "role": "partial-result",
+      "arxiv_title": "Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds"
+    },
+    {
+      "citation": "R. Blumenhagen, M. Cvetič, P. Langacker, G. Shiu, Toward realistic intersecting D-brane models, Ann. Rev. Nucl. Part. Sci. 55 (2005) 71",
+      "arxiv": "hep-th/0502005",
+      "role": "review",
+      "arxiv_title": "Toward Realistic Intersecting D-Brane Models"
     }
   ],
   "status": {
@@ -69,11 +81,14 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-GAUGE-011",
+    "OU-STR-005",
     "OU-STR-006",
     "OU-STR-086",
-    "OU-STR-087",
+    "OU-GEO-051",
+    "OU-GEO-040",
     "OU-STR-089",
-    "OU-STR-088"
+    "OU-XT-039"
   ],
   "branches": [
     "B-UNIFY",
@@ -101,6 +116,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-XT-038, never published) into this one; its references and links were carried over."
     }
   ]
 }

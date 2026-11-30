@@ -24,6 +24,12 @@
       "arxiv": "1404.6809",
       "arxiv_title": "Fractal free energy landscapes in structural glasses",
       "role": "original"
+    },
+    {
+      "citation": "P. Charbonneau et al., Glass and jamming transitions: from exact results to finite-dimensional descriptions, Annu. Rev. Condens. Matter Phys. 8 (2017) 265",
+      "arxiv": "1605.03008",
+      "role": "review",
+      "arxiv_title": "Glass and Jamming Transitions: From Exact Results to Finite-Dimensional Descriptions"
     }
   ],
   "status": {
@@ -52,8 +58,9 @@
   "prerequisites": [],
   "related": [
     "OU-CMT-066",
-    "OU-STAT-041",
-    "OU-STAT-034"
+    "OU-CMT-071",
+    "OU-STAT-034",
+    "OU-STAT-041"
   ],
   "branches": [
     "B-MANYBODY"
@@ -79,6 +86,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-CMT-069, never published) into this one; its references and links were carried over."
     }
   ]
 }

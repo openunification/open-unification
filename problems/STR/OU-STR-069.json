@@ -33,6 +33,12 @@
       "arxiv": "0706.0236",
       "role": "background",
       "arxiv_title": "Selbstduale Vertexoperatorsuperalgebren und das Babymonster (Self-dual Vertex Operator Super Algebras and the Baby Monster)"
+    },
+    {
+      "citation": "D. Gaiotto, Monster symmetry and extremal CFTs, JHEP 11, 149 (2012)",
+      "arxiv": "0801.0988",
+      "role": "partial-result",
+      "arxiv_title": "Monster symmetry and Extremal CFTs"
     }
   ],
   "status": {
@@ -61,8 +67,10 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-STR-068",
-    "OU-STR-018"
+    "OU-BHQI-013",
+    "OU-GEO-096",
+    "OU-STR-018",
+    "OU-STR-068"
   ],
   "branches": [
     "B-QGRAV"
@@ -88,6 +96,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-GEO-095, never published) into this one; its references and links were carried over."
     }
   ]
 }

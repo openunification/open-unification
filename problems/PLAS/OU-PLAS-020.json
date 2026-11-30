@@ -25,6 +25,18 @@
       "arxiv": "1806.09526",
       "role": "partial-result",
       "arxiv_title": "Proof of Taylor's conjecture on magnetic helicity conservation"
+    },
+    {
+      "citation": "R. Beekie, T. Buckmaster, V. Vicol, Weak solutions of ideal MHD which do not conserve magnetic helicity, Ann. PDE (2020)",
+      "arxiv": "1907.10436",
+      "role": "partial-result",
+      "arxiv_title": "Weak solutions of ideal MHD which do not conserve magnetic helicity"
+    },
+    {
+      "citation": "T. Buckmaster, V. Vicol, Convex integration and phenomenologies in turbulence, EMS Surv. Math. Sci. (2019)",
+      "arxiv": "1901.09023",
+      "role": "review",
+      "arxiv_title": "Convex integration and phenomenologies in turbulence"
     }
   ],
   "status": {
@@ -52,6 +64,9 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-FLU-030",
+    "OU-FLU-034",
+    "OU-FLU-088",
     "OU-PLAS-018",
     "OU-PLAS-021",
     "OU-PLAS-024"
@@ -81,6 +96,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-FLU-089, never published) into this one; its references and links were carried over."
     }
   ]
 }

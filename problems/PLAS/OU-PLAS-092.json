@@ -26,6 +26,18 @@
       "arxiv": "1903.07829",
       "role": "review",
       "arxiv_title": "Dynamo theories"
+    },
+    {
+      "citation": "A. A. Schekochihin, S. C. Cowley, S. F. Taylor, J. L. Maron, J. C. McWilliams, Simulations of the small-scale turbulent dynamo, Astrophys. J. (2004)",
+      "arxiv": "astro-ph/0312046",
+      "role": "partial-result",
+      "arxiv_title": "Simulations of small-scale turbulent dynamo"
+    },
+    {
+      "citation": "R. Monchaux et al., Generation of a magnetic field by dynamo action in a turbulent flow of liquid sodium, Phys. Rev. Lett. (2007)",
+      "arxiv": "physics/0701075",
+      "role": "background",
+      "arxiv_title": "Generation of magnetic field by dynamo action in a turbulent flow of liquid sodium"
     }
   ],
   "status": {
@@ -52,6 +64,8 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-FLU-035",
+    "OU-PLAS-082",
     "OU-PLAS-091",
     "OU-PLAS-096"
   ],
@@ -80,6 +94,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 5; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-FLU-087, never published) into this one; its references and links were carried over."
     }
   ]
 }

@@ -57,9 +57,12 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-COSMO-015",
+    "OU-COSMO-024",
+    "OU-COSMO-051",
+    "OU-COSMO-078",
     "OU-GR-028",
-    "OU-GR-079",
-    "OU-COSMO-015"
+    "OU-GR-079"
   ],
   "branches": [
     "B-CLASSICAL",
@@ -86,6 +89,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-COSMO-087, never published) into this one; its references and links were carried over."
     }
   ]
 }

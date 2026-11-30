@@ -27,6 +27,17 @@
       "arxiv": "2010.00699",
       "role": "background",
       "arxiv_title": "MHD Turbulence: A Biased Review"
+    },
+    {
+      "citation": "Y. Deng, Z. Hani, Full derivation of the wave kinetic equation, Invent. Math. (2023)",
+      "arxiv": "2104.11204",
+      "role": "background",
+      "arxiv_title": "Full derivation of the wave kinetic equation"
+    },
+    {
+      "citation": "S. Nazarenko, Wave Turbulence, Lecture Notes in Physics 825 (Springer, 2011)",
+      "doi": "10.1007/978-3-642-15942-8",
+      "role": "review"
     }
   ],
   "status": {
@@ -55,6 +66,7 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-FLU-074",
     "OU-PLAS-082"
   ],
   "branches": [
@@ -82,6 +94,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-FLU-086, never published) into this one; its references and links were carried over."
     }
   ]
 }

@@ -67,8 +67,8 @@
   "prerequisites": [],
   "related": [
     "OU-CMT-067",
-    "OU-CMT-069",
-    "OU-CMT-111"
+    "OU-STAT-040",
+    "OU-STAT-043"
   ],
   "branches": [
     "B-MANYBODY"

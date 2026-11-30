@@ -42,6 +42,24 @@
       "arxiv": "gr-qc/0505065",
       "role": "review",
       "arxiv_title": "Analogue Gravity"
+    },
+    {
+      "citation": "R. Brout, S. Massar, R. Parentani, P. Spindel, Hawking radiation without trans-Planckian frequencies, Phys. Rev. D 52 (1995) 4559",
+      "arxiv": "hep-th/9506121",
+      "role": "partial-result",
+      "arxiv_title": "Hawking Radiation Without Transplanckian Frequencies"
+    },
+    {
+      "citation": "W. G. Unruh, R. Schützhold, On the universality of the Hawking effect, Phys. Rev. D 71 (2005) 024028",
+      "arxiv": "gr-qc/0408009",
+      "role": "partial-result",
+      "arxiv_title": "On the Universality of the Hawking Effect"
+    },
+    {
+      "citation": "A. Coutant, R. Parentani, S. Finazzi, Black hole radiation with short distance dispersion, an analytical S-matrix approach, Phys. Rev. D 85 (2012) 024021",
+      "arxiv": "1108.1821",
+      "role": "partial-result",
+      "arxiv_title": "Black hole radiation with short distance dispersion, an analytical S-matrix approach"
     }
   ],
   "status": {
@@ -70,10 +88,14 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-AMO-103",
+    "OU-BHQI-001",
+    "OU-BHQI-007",
     "OU-BHQI-074",
     "OU-BHQI-075",
-    "OU-BHQI-001",
-    "OU-AMO-103"
+    "OU-COSMO-007",
+    "OU-XT-013",
+    "OU-XT-026"
   ],
   "branches": [
     "B-BHINFO",
@@ -100,6 +122,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 7; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-XT-025, never published) into this one; its references and links were carried over."
     }
   ]
 }

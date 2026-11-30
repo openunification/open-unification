@@ -19,6 +19,12 @@
       "citation": "J. Harer and D. Zagier, The Euler characteristic of the moduli space of curves, Invent. Math. 85, 457 (1986)",
       "doi": "10.1007/BF01390325",
       "role": "original"
+    },
+    {
+      "citation": "M. Mariño, Les Houches lectures on matrix models and topological strings",
+      "arxiv": "hep-th/0410165",
+      "role": "background",
+      "arxiv_title": "Les Houches lectures on matrix models and topological strings"
     }
   ],
   "status": {
@@ -43,7 +49,9 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-GEO-092"
+    "OU-GEO-092",
+    "OU-STR-028",
+    "OU-STR-123"
   ],
   "branches": [
     "B-QGRAV",
@@ -70,6 +78,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-STR-124, never published) into this one; its references and links were carried over."
     }
   ]
 }

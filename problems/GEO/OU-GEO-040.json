@@ -31,6 +31,12 @@
       "arxiv": "hep-th/0604063",
       "role": "partial-result",
       "arxiv_title": "The theory of superstring with flux on non-Kahler manifolds and the complex Monge-Ampere equation"
+    },
+    {
+      "citation": "M. Garcia-Fernandez, Lectures on the Strominger system, Travaux Math. 24 (2016) 7",
+      "arxiv": "1609.02615",
+      "role": "review",
+      "arxiv_title": "Lectures on the Strominger system"
     }
   ],
   "status": {
@@ -59,8 +65,9 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-GEO-041",
     "OU-STR-010",
-    "OU-GEO-041"
+    "OU-STR-085"
   ],
   "branches": [
     "B-QGRAV",
@@ -87,6 +94,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-STR-088, never published) into this one; its references and links were carried over."
     }
   ]
 }

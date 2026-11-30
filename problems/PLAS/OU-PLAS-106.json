@@ -25,6 +25,17 @@
       "citation": "L. O'C. Drury, An introduction to the theory of diffusive shock acceleration of energetic particles in tenuous plasmas, Rep. Prog. Phys. 46, 973 (1983)",
       "doi": "10.1088/0034-4885/46/8/002",
       "role": "review"
+    },
+    {
+      "citation": "R. D. Blandford and J. P. Ostriker, Particle acceleration by astrophysical shocks, Astrophys. J. Lett. 221 (1978) L29",
+      "doi": "10.1086/182658",
+      "role": "original"
+    },
+    {
+      "citation": "P. Blasi, The origin of galactic cosmic rays, Astron. Astrophys. Rev. 21 (2013) 70",
+      "arxiv": "1311.7346",
+      "role": "review",
+      "arxiv_title": "The Origin of Galactic Cosmic Rays"
     }
   ],
   "status": {
@@ -50,9 +61,11 @@
   ],
   "prerequisites": [],
   "related": [
+    "OU-ASTRO-090",
+    "OU-ASTRO-097",
     "OU-PLAS-101",
-    "OU-PLAS-107",
-    "OU-PLAS-105"
+    "OU-PLAS-105",
+    "OU-PLAS-107"
   ],
   "branches": [
     "B-NONLINEAR",
@@ -79,6 +92,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-ASTRO-096, never published) into this one; its references and links were carried over."
     }
   ]
 }

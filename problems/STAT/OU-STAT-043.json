@@ -24,6 +24,12 @@
       "arxiv": "1011.2578",
       "arxiv_title": "Theoretical perspective on the glass transition and amorphous materials",
       "role": "review"
+    },
+    {
+      "citation": "A. Ninarello, L. Berthier, D. Coslovich, Models and algorithms for the next generation of glass transition studies, Phys. Rev. X 7 (2017) 021039",
+      "arxiv": "1704.08864",
+      "role": "original",
+      "arxiv_title": "Models and algorithms for the next generation of glass transition studies"
     }
   ],
   "status": {
@@ -50,7 +56,8 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-CMT-066"
+    "OU-CMT-066",
+    "OU-CMT-112"
   ],
   "branches": [
     "B-MANYBODY"
@@ -76,6 +83,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (3 → 6; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-CMT-111, never published) into this one; its references and links were carried over."
     }
   ]
 }

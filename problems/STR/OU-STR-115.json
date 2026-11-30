@@ -20,6 +20,18 @@
       "arxiv": "hep-th/9701093",
       "role": "background",
       "arxiv_title": "Effects of D-instantons"
+    },
+    {
+      "citation": "M. B. Green, J. G. Russo, P. Vanhove, Low energy expansion of the four-particle genus-one amplitude in type II superstring theory, JHEP 02 (2008) 020",
+      "arxiv": "0801.0322",
+      "role": "background",
+      "arxiv_title": "Low energy expansion of the four-particle genus-one amplitude in type II superstring theory"
+    },
+    {
+      "citation": "S. Caron-Huot, D. Mazáč, L. Rastelli, D. Simmons-Duffin, Sharp boundaries for the swampland, JHEP 07 (2021) 110",
+      "arxiv": "2102.08951",
+      "role": "background",
+      "arxiv_title": "Sharp Boundaries for the Swampland"
     }
   ],
   "status": {
@@ -46,8 +58,11 @@
   ],
   "prerequisites": [],
   "related": [
-    "OU-STR-114",
+    "OU-QG-028",
+    "OU-QG-029",
+    "OU-STR-004",
     "OU-STR-059",
+    "OU-STR-114",
     "OU-STR-118"
   ],
   "branches": [
@@ -74,6 +89,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (1 → 1; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Merged a duplicate record drafted in another category (OU-XT-047, never published) into this one; its references and links were carried over."
     }
   ]
 }
