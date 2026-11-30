@@ -18,12 +18,14 @@
     {
       "citation": "J. Féjoz, M. Guardia, V. Kaloshin, P. Roldán, Kirkwood gaps and diffusion along mean motion resonances in the restricted planar three-body problem, J. Eur. Math. Soc. 18 (2016) 2315–2403",
       "arxiv": "1109.2892",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Kirkwood gaps and diffusion along mean motion resonances in the restricted planar three-body problem"
     },
     {
       "citation": "J. Laskar, Is the Solar System stable?, Progress in Mathematical Physics 66 (2013) 239–270 (Séminaire Poincaré)",
       "arxiv": "1209.5996",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "Is the Solar System Stable ?"
     }
   ],
   "status": {

@@ -18,12 +18,14 @@
     {
       "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
       "arxiv": "1301.2547",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Billiard Dynamics: An Updated Survey with the Emphasis on Open Problems"
     },
     {
       "citation": "A. Glutsyuk, On quadrilateral orbits in complex algebraic planar billiards, Moscow Math. J. 14 (2014) 239–289",
       "arxiv": "1309.1843",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On quadrilateral orbits in complex algebraic planar billiards"
     }
   ],
   "status": {

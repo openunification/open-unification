@@ -18,12 +18,14 @@
     {
       "citation": "A. Tsygvintsev, The meromorphic non-integrability of the three-body problem, J. Reine Angew. Math. 537 (2001) 127–149",
       "arxiv": "math/0009218",
-      "role": "original"
+      "role": "original",
+      "arxiv_title": "The meromorphic non-integrability of the three-body problem"
     },
     {
       "citation": "A. Tsygvintsev, On some exceptional cases in the integrability of the three-body problem, Celest. Mech. Dyn. Astron. 99 (2007) 23–29",
       "arxiv": "math/0610951",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On some exceptional cases in the integrability of the three-body problem"
     },
     {
       "citation": "J. J. Morales-Ruiz, J.-P. Ramis, C. Simó, Integrability of Hamiltonian systems and differential Galois groups of higher variational equations, Ann. Sci. École Norm. Sup. 40 (2007) 845–884 (preprint)",

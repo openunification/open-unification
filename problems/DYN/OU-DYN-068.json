@@ -18,12 +18,14 @@
     {
       "citation": "H. Hong, H. Chaté, H. Park, L.-H. Tang, Entrainment transition in populations of random frequency oscillators, Phys. Rev. Lett. 99 (2007) 184101",
       "arxiv": "cond-mat/0701646",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Entrainment transition in populations of random frequency oscillators"
     },
     {
       "citation": "L.-H. Tang, To synchronize or not to synchronize, that is the question: finite-size scaling and fluctuation effects in the Kuramoto model, J. Stat. Mech. (2011) P01034",
       "arxiv": "1011.5823",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "To synchronize or not to synchronize, that is the question: finite-size scaling and fluctuation effects in the Kuramoto model"
     }
   ],
   "status": {

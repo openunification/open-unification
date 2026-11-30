@@ -24,12 +24,14 @@
     {
       "citation": "Yu. Ilyashenko, J. Llibre, A restricted version of Hilbert's 16th problem for quadratic vector fields, Moscow Math. J. 10 (2010) 317–335",
       "arxiv": "0910.3443",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A restricted version of the Hilbert's 16th problem for quadratic vector fields"
     },
     {
       "citation": "G. A. Leonov, Hilbert's 16th problem for quadratic systems. New methods based on a transformation to the Liénard equation (2007)",
       "arxiv": "math/0701869",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Hilbert's 16th Problem for Quadratic Systems. New Methods Based on a Transformation to the Lienard Equation"
     }
   ],
   "status": {
@@ -44,7 +46,7 @@
   "known_limitations": [
     "Several degenerate graphics resist cyclicity analysis."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -84,6 +86,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

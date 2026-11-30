@@ -18,17 +18,20 @@
     {
       "citation": "A. Cucchieri, T. Mendes, What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices, PoS LAT2007 (2007) 297",
       "arxiv": "0710.0412",
-      "role": "original"
+      "role": "original",
+      "arxiv_title": "What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices"
     },
     {
       "citation": "I. L. Bogolubsky, E.-M. Ilgenfritz, M. Müller-Preussker, A. Sternbeck, Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared, Phys. Lett. B 676 (2009) 69",
       "arxiv": "0901.0736",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared"
     },
     {
       "citation": "N. Vandersickel, D. Zwanziger, The Gribov problem and QCD dynamics, Phys. Rept. 520 (2012) 175",
       "arxiv": "1202.1491",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "The Gribov problem and QCD dynamics"
     },
     {
       "citation": "T. Kugo, I. Ojima, Local covariant operator formalism of non-Abelian gauge theories and quark confinement problem, Prog. Theor. Phys. Suppl. 66 (1979) 1",

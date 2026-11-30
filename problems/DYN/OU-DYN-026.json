@@ -23,12 +23,14 @@
     {
       "citation": "D. S. Abbot, D. M. Hernandez, S. Hadden, R. J. Webber, G. P. Afentakis, J. Weare, Simple physics and integrators accurately reproduce Mercury instability statistics, Astrophys. J. 944 (2023) 190",
       "arxiv": "2212.14844",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Simple physics and integrators accurately reproduce Mercury instability statistics"
     },
     {
       "citation": "R. E. Zeebe, Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System, Astrophys. J. 811 (2015) 9",
       "arxiv": "1508.04518",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System"
     }
   ],
   "status": {

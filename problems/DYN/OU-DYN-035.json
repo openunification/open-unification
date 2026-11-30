@@ -18,17 +18,20 @@
     {
       "citation": "A. Gorodetski, On stochastic sea of the standard map, Commun. Math. Phys. 309 (2012) 155–192",
       "arxiv": "1007.1474",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On stochastic sea of the standard map"
     },
     {
       "citation": "A. Blumenthal, J. Xue, L.-S. Young, Lyapunov exponents for random perturbations of some area-preserving maps including the standard map, Ann. of Math. 185 (2017) 285–310",
       "arxiv": "1701.07583",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Lyapunov exponents for random perturbations of some area-preserving maps including the standard map"
     },
     {
       "citation": "P. Berger, D. Turaev, On Herman's positive entropy conjecture, Adv. Math. 349 (2019) 1234–1288",
       "arxiv": "1704.02473",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On Herman's Positive Entropy Conjecture"
     },
     {
       "citation": "B. V. Chirikov, A universal instability of many-dimensional oscillator systems, Phys. Rep. 52 (1979) 263–379",

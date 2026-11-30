@@ -18,17 +18,20 @@
     {
       "citation": "M. Onorato, L. Vozella, D. Proment, Y. V. Lvov, Route to thermalization in the α-Fermi–Pasta–Ulam system, Proc. Natl. Acad. Sci. USA 112 (2015) 4208–4213",
       "arxiv": "1402.1603",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A route to thermalization in the $α$-Fermi-Pasta-Ulam system"
     },
     {
       "citation": "Y. V. Lvov, M. Onorato, Double scaling in the relaxation time in the β-Fermi–Pasta–Ulam–Tsingou model, Phys. Rev. Lett. 120 (2018) 144301",
       "arxiv": "1802.07686",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Double scaling in the relaxation time in the $β$-FPUT model"
     },
     {
       "citation": "G. P. Berman, F. M. Izrailev, The Fermi–Pasta–Ulam problem: fifty years of progress, Chaos 15 (2005) 015104",
       "arxiv": "nlin/0411062",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "The Fermi-Pasta-Ulam problem: 50 years of progress"
     }
   ],
   "status": {

@@ -18,17 +18,20 @@
     {
       "citation": "B. Fernandez, D. Gérard-Varet, G. Giacomin, Landau damping in the Kuramoto model, Ann. Henri Poincaré 17 (2016) 1793–1823",
       "arxiv": "1410.6006",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Landau damping in the Kuramoto model"
     },
     {
       "citation": "H. Dietert, B. Fernandez, D. Gérard-Varet, Landau damping to partially locked states in the Kuramoto model, Commun. Pure Appl. Math. 71 (2018) 953–993",
       "arxiv": "1606.04470",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Landau damping to partially locked states in the Kuramoto model"
     },
     {
       "citation": "H. Dietert, Stability of partially locked states in the Kuramoto model through Landau damping with Sobolev regularity (2017)",
       "arxiv": "1707.03475",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Stability of partially locked states in the Kuramoto model through Landau damping with Sobolev regularity"
     },
     {
       "citation": "S. H. Strogatz, From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators, Physica D 143 (2000) 1–20",

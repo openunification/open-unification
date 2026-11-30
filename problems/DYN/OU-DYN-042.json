@@ -18,12 +18,14 @@
     {
       "citation": "F. C. Santos, V. Soares, A. C. Tort, An English translation of Bertrand's theorem, Lat. Am. J. Phys. Educ. 5 (2011) 694–696",
       "arxiv": "0704.2396",
-      "role": "original"
+      "role": "original",
+      "arxiv_title": "An English translation o Bertrand's theorem"
     },
     {
       "citation": "F. C. Santos, V. Soares, A. C. Tort, Determination of the apsidal angles and Bertrand's theorem, Phys. Rev. E 79 (2009) 036605",
       "arxiv": "0809.2069",
-      "role": "background"
+      "role": "background",
+      "arxiv_title": "The determination of the apsidal angles and Bertrand's theorem"
     }
   ],
   "status": {

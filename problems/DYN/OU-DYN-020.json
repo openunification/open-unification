@@ -18,12 +18,14 @@
     {
       "citation": "D. Wilczak, P. Zgliczyński, Heteroclinic connections between periodic orbits in planar restricted circular three body problem – a computer assisted proof, Commun. Math. Phys. 234 (2003) 37–75",
       "arxiv": "math/0201278",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Heteroclinic Connections between Periodic Orbits in Planar Restricted Circular Three Body Problem - A Computer Assisted Proof"
     },
     {
       "citation": "D. Wilczak, P. Zgliczyński, Heteroclinic connections between periodic orbits in planar restricted circular three body problem. Part II, Commun. Math. Phys. 259 (2005) 561–576",
       "arxiv": "math/0401146",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Heteroclinic Connections between Periodic Orbits in Planar Restricted Circular Three Body Problem - Part II"
     }
   ],
   "status": {

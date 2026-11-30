@@ -18,22 +18,26 @@
     {
       "citation": "N. Simányi, D. Szász, Hard ball systems are completely hyperbolic, Ann. of Math. 149 (1999) 35–96",
       "arxiv": "math/9704229",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Hard ball systems are completely hyperbolic"
     },
     {
       "citation": "N. Simányi, Conditional proof of the Boltzmann–Sinai ergodic hypothesis, Invent. Math. 177 (2009) 381–413",
       "arxiv": "math/0605358",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Conditional Proof of the Boltzmann-Sinai Ergodic Hypothesis"
     },
     {
       "citation": "N. Simányi, Unconditional proof of the Boltzmann–Sinai ergodic hypothesis (preprint)",
       "arxiv": "0803.3112",
-      "role": "status"
+      "role": "status",
+      "arxiv_title": "Unconditional Proof of the Boltzmann-Sinai Ergodic Hypothesis"
     },
     {
       "citation": "N. Simányi, Further developments of Sinai's ideas: the Boltzmann–Sinai hypothesis (survey, 2015)",
       "arxiv": "1512.08272",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "Further Developments of Sinai's Ideas: The Boltzmann-Sinai Hypothesis"
     }
   ],
   "status": {
@@ -50,7 +54,7 @@
     "Exceptional masses/radii and singular orbit structure are the core difficulty.",
     "Hard balls in a container with walls (rather than a torus) are not covered by these results."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -94,6 +98,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

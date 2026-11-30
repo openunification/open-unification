@@ -18,12 +18,14 @@
     {
       "citation": "M. Santoprete, Linear stability of the Lagrangian triangle solutions for quasihomogeneous potentials (2009)",
       "arxiv": "0909.4907",
-      "role": "background"
+      "role": "background",
+      "arxiv_title": "Linear stability of the Lagrangian triangle solutions for quasihomogeneous potentials"
     },
     {
       "citation": "X. Hu, Y. Long, S. Sun, Linear stability of elliptic Lagrangian solutions of the planar three-body problem via index theory, Arch. Ration. Mech. Anal. 213 (2014) 993–1045",
       "arxiv": "1206.6162",
-      "role": "background"
+      "role": "background",
+      "arxiv_title": "Linear stability of elliptic Lagrangian solutions of the planar three-body problem via index theory"
     }
   ],
   "status": {

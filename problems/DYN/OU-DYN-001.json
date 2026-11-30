@@ -24,7 +24,8 @@
     {
       "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
       "arxiv": "1305.3191",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Some Problems on the Classical N-Body Problem"
     },
     {
       "citation": "M. Hampton, R. Moeckel, Finiteness of relative equilibria of the four-body problem, Invent. Math. 163 (2006) 289–312",
@@ -57,7 +58,7 @@
     "Computer-algebra methods (BKK bounds, tropical geometry) grow combinatorially with n.",
     "Finiteness fails for some choices of signed (vortex-like) masses, so positivity must be used essentially."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -103,6 +104,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

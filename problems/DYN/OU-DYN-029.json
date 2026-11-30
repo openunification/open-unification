@@ -23,12 +23,14 @@
     {
       "citation": "A. Bounemoura, J.-P. Marco, Improved exponential stability for near-integrable quasi-convex Hamiltonians, Nonlinearity 24 (2011) 97–112",
       "arxiv": "1004.1462",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Improved exponential stability for near-integrable quasi-convex Hamiltonians"
     },
     {
       "citation": "J. Pöschel, A lecture on the classical KAM theorem, Proc. Symp. Pure Math. 69 (2001) 707–732",
       "arxiv": "0908.2234",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "A lecture on the classical KAM theorem"
     }
   ],
   "status": {

@@ -18,17 +18,20 @@
     {
       "citation": "V. Kaloshin, K. Zhang, A strong form of Arnold diffusion for two and a half degrees of freedom (2012); book version Arnold Diffusion for Smooth Systems of Two and a Half Degrees of Freedom, Ann. of Math. Stud. 208 (2020)",
       "arxiv": "1212.1150",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A strong form of Arnold diffusion for two and a half degrees of freedom"
     },
     {
       "citation": "P. Bernard, V. Kaloshin, K. Zhang, Arnold diffusion in arbitrary degrees of freedom and normally hyperbolic invariant cylinders, Acta Math. 217 (2016) 1–79 (arXiv preprint title: ...and crumpled 3-dimensional normally hyperbolic invariant cylinders)",
       "arxiv": "1112.2773",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Arnold diffusion in arbitrary degrees of freedom and crumpled 3-dimensional normally hyperbolic invariant cylinders"
     },
     {
       "citation": "M. Gidea, R. de la Llave, T. M. Seara, A general mechanism of diffusion in Hamiltonian systems: qualitative results, Commun. Pure Appl. Math. 73 (2020) 150–209",
       "arxiv": "1405.0866",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A General Mechanism of Diffusion in Hamiltonian Systems: Qualitative Results"
     },
     {
       "citation": "A. Delshams, R. de la Llave, T. M. Seara, A geometric mechanism for diffusion in Hamiltonian systems overcoming the large gap problem: announcement of results, Electron. Res. Announc. Amer. Math. Soc. 9 (2003) 125–134",
@@ -56,7 +59,7 @@
     "Generic results are cusp-residual, not open-dense; analytic category is largely open.",
     "Multiple resonances in n ≥ 4 present essential difficulties."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -101,6 +104,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

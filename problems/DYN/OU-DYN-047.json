@@ -18,7 +18,8 @@
     {
       "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
       "arxiv": "1301.2547",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Billiard Dynamics: An Updated Survey with the Emphasis on Open Problems"
     },
     {
       "citation": "R. E. Schwartz, Obtuse triangular billiards II: one hundred degrees worth of periodic trajectories, Experiment. Math. 18 (2009) 137–171 (author's copy)",
@@ -28,7 +29,8 @@
     {
       "citation": "J. Garber, B. Marinov, K. Moore, G. Tokarsky, One hundred and twelve point three degree theorem (2018)",
       "arxiv": "1808.06667",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "One Hundred and Twelve Point Three Degree Theorem"
     }
   ],
   "status": {

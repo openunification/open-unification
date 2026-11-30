@@ -55,7 +55,7 @@
     "Energy estimates control the condensate only on length scales much smaller than the thermodynamic system.",
     "Reflection positivity is unavailable for continuum interacting bosons."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -98,6 +98,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

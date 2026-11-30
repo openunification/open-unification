@@ -24,17 +24,20 @@
     {
       "citation": "A. R. Champneys, P. L. Várkonyi, The Painlevé paradox in contact mechanics, IMA J. Appl. Math. 81 (2016) 538–588",
       "arxiv": "1601.03545",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "The Painleve paradox in contact mechanics"
     },
     {
       "citation": "A. Nordmark, P. L. Várkonyi, A. R. Champneys, Dynamics beyond dynamic jam; unfolding the Painlevé paradox singularity, SIAM J. Appl. Dyn. Syst. 17 (2018) 1267–1309",
       "arxiv": "1707.08343",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Dynamics beyond dynamic jam; unfolding the Painlevé paradox singularity"
     },
     {
       "citation": "P. L. Várkonyi, Dynamics of mechanical systems with multiple sliding contacts: new faces of Painlevé's paradox (2016)",
       "arxiv": "1602.04043",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Dynamics of mechanical systems with multiple sliding contacts: new faces of Painlevé's paradox"
     }
   ],
   "status": {

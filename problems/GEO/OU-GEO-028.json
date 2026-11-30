@@ -51,7 +51,7 @@
   "known_limitations": [
     "The number of unknowns in the holomorphic ambiguity grows faster than the number of known boundary conditions."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -99,6 +99,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Merged a duplicate record drafted in another category (OU-STR-052, never published) into this one; its references and links were carried over."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

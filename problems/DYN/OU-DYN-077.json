@@ -18,12 +18,14 @@
     {
       "citation": "T. Dauxois, Fermi, Pasta, Ulam and a mysterious lady, Physics Today 61(1) (2008) 55–57",
       "arxiv": "0801.1590",
-      "role": "background"
+      "role": "background",
+      "arxiv_title": "Fermi, Pasta, Ulam and a mysterious lady"
     },
     {
       "citation": "G. P. Berman, F. M. Izrailev, The Fermi–Pasta–Ulam problem: fifty years of progress, Chaos 15 (2005) 015104",
       "arxiv": "nlin/0411062",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "The Fermi-Pasta-Ulam problem: 50 years of progress"
     }
   ],
   "status": {

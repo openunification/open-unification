@@ -18,17 +18,20 @@
     {
       "citation": "I. A. Taimanov, On first integrals of geodesic flows on a two-torus, Proc. Steklov Inst. Math. 295 (2016) 225–242",
       "arxiv": "1610.04822",
-      "role": "status"
+      "role": "status",
+      "arxiv_title": "On first integrals of geodesic flows on a two-torus"
     },
     {
       "citation": "M. Bialy, A. E. Mironov, Cubic and quartic integrals for geodesic flow on 2-torus via system of hydrodynamic type, Nonlinearity 24 (2011) 3541–3554",
       "arxiv": "1101.3449",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Cubic and Quartic integrals for geodesic flow on 2-torus via system of Hydrodynamic type"
     },
     {
       "citation": "M. Bialy, A. E. Mironov, Rich quasi-linear system for integrable geodesic flows on 2-torus, Discrete Contin. Dyn. Syst. A 29 (2011) 81–90",
       "arxiv": "0907.5088",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Rich quasi-linear system for integrable geodesic flows on 2-torus"
     }
   ],
   "status": {

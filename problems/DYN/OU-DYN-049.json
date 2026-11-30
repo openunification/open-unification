@@ -18,17 +18,20 @@
     {
       "citation": "C. Lutsko, B. Tóth, Invariance principle for the random Lorentz gas – beyond the Boltzmann–Grad limit, Commun. Math. Phys. 379 (2020) 589–632",
       "arxiv": "1812.11325",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Invariance Principle for the Random Lorentz Gas -- Beyond the Boltzmann-Grad Limit"
     },
     {
       "citation": "B. Tóth, Semi-quenched invariance principle for the random Lorentz gas: beyond the Boltzmann–Grad limit (2025)",
       "arxiv": "2501.00519",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Semi-Quenched Invariance Principle for the Random Lorentz Gas -- Beyond the Boltzmann-Grad Limit"
     },
     {
       "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
       "arxiv": "1301.2547",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Billiard Dynamics: An Updated Survey with the Emphasis on Open Problems"
     }
   ],
   "status": {

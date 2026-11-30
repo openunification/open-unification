@@ -19,22 +19,26 @@
     {
       "citation": "A. Avila, J. De Simoi, V. Kaloshin, An integrable deformation of an ellipse of small eccentricity is an ellipse, Ann. of Math. 184 (2016) 527–558",
       "arxiv": "1412.2853",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "An integrable deformation of an ellipse of small eccentricity is an ellipse"
     },
     {
       "citation": "V. Kaloshin, A. Sorrentino, On the local Birkhoff conjecture for convex billiards, Ann. of Math. 188 (2018) 315–380",
       "arxiv": "1612.09194",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On the Local Birkhoff Conjecture for Convex Billiards"
     },
     {
       "citation": "M. Bialy, A. E. Mironov, The Birkhoff–Poritsky conjecture for centrally-symmetric billiard tables, Ann. of Math. 196 (2022) 389–413",
       "arxiv": "2008.03566",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables"
     },
     {
       "citation": "E. Gutkin, Billiard dynamics: an updated survey with the emphasis on open problems, Chaos 22 (2012) 026116",
       "arxiv": "1301.2547",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Billiard Dynamics: An Updated Survey with the Emphasis on Open Problems"
     }
   ],
   "status": {

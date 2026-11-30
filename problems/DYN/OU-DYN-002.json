@@ -23,17 +23,20 @@
     {
       "citation": "M. Moczurad, P. Zgliczyński, Central configurations with unequal masses: finiteness in several exceptional cases of five bodies (2026)",
       "arxiv": "2601.01165",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Central Configurations with Unequal Masses: Finiteness in Several Exceptional Cases of Five Bodies"
     },
     {
       "citation": "T. S. Tomar, Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean (2026 preprint)",
       "arxiv": "2610.13100",
-      "role": "status"
+      "role": "status",
+      "arxiv_title": "Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean"
     },
     {
       "citation": "Z. Chen, Z. Tong, Finiteness of planar central configurations of five bodies for all positive masses: on Smale's sixth problem (2026 preprint)",
       "arxiv": "2610.16107",
-      "role": "status"
+      "role": "status",
+      "arxiv_title": "Finiteness of planar central configurations of five bodies for all positive masses: On Smale's sixth problem"
     },
     {
       "citation": "S. Smale, Mathematical problems for the next century, Math. Intelligencer 20 (1998) 7–15",

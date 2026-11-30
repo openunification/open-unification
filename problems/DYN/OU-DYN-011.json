@@ -23,12 +23,14 @@
     {
       "citation": "J. Xue, Non-collision singularities in a planar 4-body problem, Acta Math. 224 (2020) 253–388",
       "arxiv": "1409.0048",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Noncollision Singularities in a Planar Four-body Problem"
     },
     {
       "citation": "A. Albouy, H. E. Cabral, A. A. Santos, Some problems on the classical n-body problem, Celest. Mech. Dyn. Astron. 113 (2012) 369–375",
       "arxiv": "1305.3191",
-      "role": "problem-list"
+      "role": "problem-list",
+      "arxiv_title": "Some Problems on the Classical N-Body Problem"
     },
     {
       "citation": "A. Chenciner, Three body problem, Scholarpedia 2(10) (2007) 2111",

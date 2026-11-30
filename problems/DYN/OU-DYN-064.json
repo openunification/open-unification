@@ -18,22 +18,26 @@
     {
       "citation": "M. Kassabov, S. H. Strogatz, A. Townsend, Sufficiently dense Kuramoto networks are globally synchronizing, Chaos 31 (2021) 073135",
       "arxiv": "2105.11406",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Sufficiently dense Kuramoto networks are globally synchronizing"
     },
     {
       "citation": "A. Townsend, M. Stillman, S. H. Strogatz, Dense networks that do not synchronize and sparse ones that do, Chaos 30 (2020) 083142",
       "arxiv": "1906.10627",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Dense networks that do not synchronize and sparse ones that do"
     },
     {
       "citation": "R. Taylor, There is no non-zero stable fixed point for dense networks in the homogeneous Kuramoto model, J. Phys. A 45 (2012) 055102",
       "arxiv": "1109.4451",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "There are no non-zero Stable Fixed Points for dense networks in the homogeneous Kuramoto model"
     },
     {
       "citation": "P. Abdalla, A. S. Bandeira, M. Kassabov, V. Souza, S. H. Strogatz, A. Townsend, Expander graphs are globally synchronising (2022)",
       "arxiv": "2210.12788",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Expander graphs are globally synchronizing"
     }
   ],
   "status": {

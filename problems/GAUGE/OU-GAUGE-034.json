@@ -19,22 +19,26 @@
     {
       "citation": "R. Alkofer, L. von Smekal, The infrared behavior of QCD Green's functions: confinement, dynamical symmetry breaking, and hadrons as relativistic bound states, Phys. Rept. 353 (2001) 281",
       "arxiv": "hep-ph/0007355",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "The Infrared Behavior of QCD Green's Functions - Confinement, Dynamical Symmetry Breaking, and Hadrons as Relativistic Bound States"
     },
     {
       "citation": "C. S. Fischer, Infrared properties of QCD from Dyson-Schwinger equations, J. Phys. G 32 (2006) R253",
       "arxiv": "hep-ph/0605173",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "Infrared Properties of QCD from Dyson-Schwinger equations"
     },
     {
       "citation": "A. Cucchieri, T. Mendes, What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices, PoS LAT2007 (2007) 297",
       "arxiv": "0710.0412",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "What's up with IR gluon and ghost propagators in Landau gauge? A puzzling answer from huge lattices"
     },
     {
       "citation": "I. L. Bogolubsky, E.-M. Ilgenfritz, M. Müller-Preussker, A. Sternbeck, Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared, Phys. Lett. B 676 (2009) 69",
       "arxiv": "0901.0736",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Lattice gluodynamics computation of Landau-gauge Green's functions in the deep infrared"
     },
     {
       "citation": "T. Kugo, I. Ojima, Local covariant operator formalism of non-Abelian gauge theories and quark confinement problem, Prog. Theor. Phys. Suppl. 66 (1979) 1",
@@ -44,7 +48,8 @@
     {
       "citation": "D. Dudal, J. A. Gracey, S. P. Sorella, N. Vandersickel, H. Verschelde, A refinement of the Gribov-Zwanziger approach in the Landau gauge: infrared propagators in harmony with the lattice results, Phys. Rev. D 78 (2008) 065047",
       "arxiv": "0806.4348",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A refinement of the Gribov-Zwanziger approach in the Landau gauge: infrared propagators in harmony with the lattice results"
     }
   ],
   "status": {

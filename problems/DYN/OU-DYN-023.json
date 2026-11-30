@@ -18,7 +18,8 @@
     {
       "citation": "J. Laskar, Is the Solar System stable?, Progress in Mathematical Physics 66 (2013) 239–270 (Séminaire Poincaré)",
       "arxiv": "1209.5996",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "Is the Solar System Stable ?"
     },
     {
       "citation": "J. Laskar, M. Gastineau, Existence of collisional trajectories of Mercury, Mars and Venus with the Earth, Nature 459 (2009) 817–819",
@@ -28,17 +29,20 @@
     {
       "citation": "K. Batygin, G. Laughlin, On the dynamical stability of the solar system, Astrophys. J. 683 (2008) 1207–1216",
       "arxiv": "0804.1946",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "On the Dynamical Stability of the Solar System"
     },
     {
       "citation": "R. E. Zeebe, Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System, Astrophys. J. 811 (2015) 9",
       "arxiv": "1508.04518",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Highly stable evolution of Earth's future orbit despite chaotic behavior of the Solar System"
     },
     {
       "citation": "D. S. Abbot, D. M. Hernandez, S. Hadden, R. J. Webber, G. P. Afentakis, J. Weare, Simple physics and integrators accurately reproduce Mercury instability statistics, Astrophys. J. 944 (2023) 190",
       "arxiv": "2212.14844",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Simple physics and integrators accurately reproduce Mercury instability statistics"
     }
   ],
   "status": {
@@ -54,7 +58,7 @@
   "known_limitations": [
     "Rigorous KAM thresholds are far below actual planetary masses; the system is not in a KAM regime for the inner planets."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -99,6 +103,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

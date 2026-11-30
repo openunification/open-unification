@@ -18,7 +18,8 @@
     {
       "citation": "B. Fayad, Lyapunov unstable elliptic equilibria, J. Amer. Math. Soc. 36 (2023) 81–106",
       "arxiv": "1809.09059",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "Lyapunov unstable elliptic equilibria"
     }
   ],
   "status": {
@@ -34,7 +35,7 @@
   "known_limitations": [
     "Instability times are at least double-exponentially long for generic analytic data, so numerics cannot test the conjecture."
   ],
-  "difficulty": 10,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -76,6 +77,11 @@
       "date": "2026-11-30",
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 10; finer grading derived from the record's point value; pending human review)."
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty set to 9: level 10 (field-defining) is reserved for records valued at 8000 points or more."
     }
   ]
 }

@@ -18,17 +18,20 @@
     {
       "citation": "D. M. Abrams, S. H. Strogatz, Chimera states for coupled oscillators, Phys. Rev. Lett. 93 (2004) 174102",
       "arxiv": "nlin/0407045",
-      "role": "original"
+      "role": "original",
+      "arxiv_title": "Chimera States for Coupled Oscillators"
     },
     {
       "citation": "M. J. Panaggio, D. M. Abrams, Chimera states: coexistence of coherence and incoherence in networks of coupled oscillators, Nonlinearity 28 (2015) R67",
       "arxiv": "1403.6204",
-      "role": "review"
+      "role": "review",
+      "arxiv_title": "Chimera states: Coexistence of coherence and incoherence in networks of coupled oscillators"
     },
     {
       "citation": "E. Ott, T. M. Antonsen, Low dimensional behavior of large systems of globally coupled oscillators, Chaos 18 (2008) 037113",
       "arxiv": "0806.0004",
-      "role": "original"
+      "role": "original",
+      "arxiv_title": "Low Dimensional Behavior of Large Systems of Globally Coupled Oscillators"
     }
   ],
   "status": {

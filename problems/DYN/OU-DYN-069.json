@@ -19,17 +19,20 @@
     {
       "citation": "H. Spohn, The critical manifold of the Lorentz–Dirac equation, Europhys. Lett. 50 (2000) 287–292",
       "arxiv": "physics/9911027",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "The critical manifold of the Lorentz-Dirac equation"
     },
     {
       "citation": "S. E. Gralla, A. I. Harte, R. M. Wald, A rigorous derivation of electromagnetic self-force, Phys. Rev. D 80 (2009) 024031",
       "arxiv": "0905.2391",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "A Rigorous Derivation of Electromagnetic Self-force"
     },
     {
       "citation": "M. K.-H. Kiessling, Force on a point charge source of the classical electromagnetic field, Phys. Rev. D 100 (2019) 065012",
       "arxiv": "1907.11239",
-      "role": "partial-result"
+      "role": "partial-result",
+      "arxiv_title": "The force on a point charge source of the classical electromagnetic field"
     }
   ],
   "status": {
