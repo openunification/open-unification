@@ -49,21 +49,44 @@
 
     // ---- draw ----
     const view = el('g'); svg.appendChild(view);
-    const defs = el('defs'); const m = el('marker', { id: 'arr', viewBox: '0 0 10 10', refX: '16', refY: '5', markerWidth: '7', markerHeight: '7', orient: 'auto-start-reverse' });
-    m.appendChild(el('path', { d: 'M0,0 L10,5 L0,10 z', fill: css.getPropertyValue('--A') })); defs.appendChild(m); svg.appendChild(defs);
-    const gHalo = el('g'), gE = el('g'), gN = el('g'), gL = el('g');
-    view.append(gHalo, gE, gN, gL);
+    // Arrowhead sized in user units, with its tip exactly at the end of the path.
+    const defs = el('defs'); const m = el('marker', { id: 'arr', viewBox: '0 0 10 10', refX: '10', refY: '5', markerWidth: '9', markerHeight: '9', markerUnits: 'userSpaceOnUse', orient: 'auto' });
+    m.appendChild(el('path', { d: 'M0,0.5 L10,5 L0,9.5 z', fill: css.getPropertyValue('--A') })); defs.appendChild(m); svg.appendChild(defs);
+    const gHalo = el('g'), gE = el('g'), gN = el('g'), gP = el('g'), gL = el('g');
+    view.append(gHalo, gE, gN, gP, gL); // prerequisite arrows (gP) are drawn above the nodes so they are never hidden
     for (const b of branches) gHalo.appendChild(el('circle', { class: 'cluster', cx: b.x, cy: b.y, r: b.clusterR + 6 }));
+    const home = (n) => (n.kind === 'problem' ? idx.get(n.branchIds[0]) : null);
     const curve = (e) => {
-      // Gentle curves keep long cross-cluster lines from running through other clusters' centres.
       const mx = (e.s.x + e.t.x) / 2, my = (e.s.y + e.t.y) / 2, dx = e.t.x - e.s.x, dy = e.t.y - e.s.y;
-      const bend = e.type === 'motivates' ? 0 : 0.18;
-      return `M${e.s.x},${e.s.y} Q${mx - dy * bend},${my + dx * bend} ${e.t.x},${e.t.y}`;
+      if (e.type !== 'prerequisite') {
+        const bend = e.type === 'motivates' ? 0 : 0.18;
+        return `M${e.s.x},${e.s.y} Q${mx - dy * bend},${my + dx * bend} ${e.t.x},${e.t.y}`;
+      }
+      // Prerequisites bow AWAY from what they would otherwise cross: the branch hub when both ends share a cluster,
+      // the centre of the ring when they are in different clusters.
+      const len = Math.hypot(dx, dy) || 1;
+      const hs = home(e.s), ht = home(e.t);
+      const c = hs && hs === ht ? hs : { x: 0, y: 0 };
+      let ux = mx - c.x, uy = my - c.y, ul = Math.hypot(ux, uy);
+      if (ul < 1e-6) { ux = -dy; uy = dx; ul = len; } // midpoint on the centre: bow sideways
+      const push = hs && hs === ht ? Math.max(18, 0.45 * len) : 0.3 * len;
+      const cx = mx + (ux / ul) * push, cy = my + (uy / ul) * push;
+      // Trim both ends to the node circles: the line leaves the source's edge, and the arrow tip touches the target's edge.
+      const trim = (n, toX, toY, extra) => { const vx = toX - n.x, vy = toY - n.y, d = Math.hypot(vx, vy) || 1, r = radius(n) + extra; return [n.x + (vx / d) * r, n.y + (vy / d) * r]; };
+      const [sx, sy] = trim(e.s, cx, cy, 1), [tx2, ty2] = trim(e.t, cx, cy, 1.5);
+      return `M${sx},${sy} Q${cx},${cy} ${tx2},${ty2}`;
     };
     for (const e of edges) {
-      e.el = el('path', { class: `edge ${e.type}`, d: curve(e), fill: 'none' });
-      if (e.type === 'prerequisite') e.el.setAttribute('marker-end', 'url(#arr)');
-      gE.appendChild(e.el);
+      if (e.type === 'prerequisite') {
+        const d = curve(e);
+        e.el = el('g', { class: 'edge prerequisite' });
+        e.el.append(el('path', { class: 'halo', d, fill: 'none' }), el('path', { class: 'line', d, fill: 'none', 'marker-end': 'url(#arr)' }));
+        const t = el('title'); t.textContent = `${e.s.id} must be resolved before ${e.t.id}`; e.el.appendChild(t);
+        gP.appendChild(e.el);
+      } else {
+        e.el = el('path', { class: `edge ${e.type}`, d: curve(e), fill: 'none' });
+        gE.appendChild(e.el);
+      }
     }
     for (const n of nodes) {
       const g = el('g', { class: `node ${n.kind}${n.progress ? ' progress' : ''}`, transform: `translate(${n.x},${n.y})`, tabindex: '0', role: 'button', 'aria-label': `${n.id}: ${n.title}` });
