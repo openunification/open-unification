@@ -62,7 +62,7 @@ const refLink = (r) => {
   const links = [];
   if (r.arxiv) links.push(`<a href="https://arxiv.org/abs/${esc(r.arxiv)}" rel="noopener">arXiv:${esc(r.arxiv)}</a>`);
   if (r.doi) links.push(`<a href="https://doi.org/${esc(r.doi)}" rel="noopener">doi:${esc(r.doi)}</a>`);
-  if (r.url) links.push(`<a href="${esc(r.url)}" rel="noopener">link</a>`);
+  if (r.url) { let host = 'link'; try { host = new URL(r.url).hostname.replace(/^www\./, ''); } catch { /* keep generic label */ } links.push(`<a href="${esc(r.url)}" rel="noopener">${esc(host)}</a>`); }
   return links.join(' · ');
 };
 // Allow-listed inline math only: text is escaped, then $...$ segments are left for KaTeX (trust:false) client-side.
@@ -312,7 +312,7 @@ page('graph/index.html', {
   <button type="button" id="g-reset" class="btn btn-ghost">Reset view</button>
 </div>
 <div class="graph-wrap"><svg id="graph" role="img" aria-label="Research dependency graph; use the list below for an accessible alternative"></svg><aside id="g-info" class="g-info" aria-live="polite"><p class="muted">Select a problem or branch to see details. Drag to pan, scroll or pinch to zoom.</p></aside></div>
-<div class="g-legend"><span><i class="dot mission"></i>Mission</span><span><i class="dot branch"></i>Branch</span>${Object.keys(tax.classifications).map((c) => `<span><i class="dot cls-${c}"></i>${c}</span>`).join('')}<span><i class="dot progress"></i>verified progress</span></div>
+<div class="g-legend"><span><i class="dot mission"></i>Mission</span><span><i class="dot branch"></i>Branch</span>${Object.keys(tax.classifications).map((c) => `<span><i class="dot cls-${c}"></i>${c}</span>`).join('')}<span><i class="dot progress"></i>verified progress</span><span><i class="arrow"></i>prerequisite (must be resolved first)</span></div>
 <details><summary>Accessible list view</summary>${branchDoc.branches.map((b) => `<h3>${esc(b.title)}</h3><p>${esc(b.description)}</p><ul>${problems.filter((p) => p.branches.includes(b.id)).map((p) => `<li>${pid(p.id)} [${p.classification}]</li>`).join('')}</ul>`).join('')}</details>`,
   scripts: ['graph.js'],
   math: true,
