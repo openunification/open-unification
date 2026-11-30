@@ -52,7 +52,7 @@
   "known_limitations": [
     "The asymptotic geometry of higher-charge monopole moduli spaces is complicated, which obstructs standard L² cohomology techniques."
   ],
-  "difficulty": 4,
+  "difficulty": 8,
   "verification": {
     "tiers": [
       4
@@ -94,6 +94,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Added Segal–Selby (1996) reference (DOI checked via Crossref) after AI pre-launch audit (docs/AUDIT.md L10).",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }

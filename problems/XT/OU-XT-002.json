@@ -75,7 +75,7 @@
     "Higher-derivative terms produce runaway solutions unless treated by order reduction.",
     "Semiclassical gravity may fail as a fundamental description when fluctuations are large (see OU-QG-039)."
   ],
-  "difficulty": 4,
+  "difficulty": 8,
   "verification": {
     "tiers": [
       4
@@ -124,6 +124,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Pre-launch integration: merged duplicate record OU-QG-037 (Local well-posedness of the semiclassical Einstein equations for general spacetimes) into this record; references, partial results and limitations combined. OU-QG-037 is retired.",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (4 → 8; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }

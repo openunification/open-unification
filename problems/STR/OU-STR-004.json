@@ -64,7 +64,7 @@
     "Supermoduli space is not projected for genus ≥ 5, invalidating naive approaches.",
     "Perturbative finiteness does not establish non-perturbative completeness."
   ],
-  "difficulty": 5,
+  "difficulty": 9,
   "verification": {
     "tiers": [
       4
@@ -110,6 +110,11 @@
       "actor": "maintainer tooling (AI, at the direction of @mjg397)",
       "change": "Pre-launch integration: merged duplicate record OU-QG-023 (All-genus finiteness and well-definedness of superstring perturbation theory) into this record; references, partial results and limitations combined. OU-QG-023 is retired.",
       "ai_model": "claude-opus-5-5"
+    },
+    {
+      "date": "2026-11-30",
+      "actor": "maintainer tooling (AI, at the direction of @mjg397)",
+      "change": "Difficulty migrated from the 1–5 scale to the 1–10 scale (5 → 9; finer grading derived from the record's point value; pending human review)."
     }
   ]
 }
