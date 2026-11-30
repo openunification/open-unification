@@ -1,0 +1,26 @@
+{
+  "$comment": "Research Points (RP) policy. RP measure recorded participation, not scientific competence or correctness, and never confer review or approval authority. RP are separate from Contribution Score (the scientific ledger). No monetary value; not transferable. Changes require maintainer review. See docs/PARTICIPATION.md.",
+  "issue": null,
+  "state_dir": "participation",
+  "minutes_per_rp": 10,
+  "session_types": ["reading", "derivation", "programming", "formal-verification", "computation-design", "literature-review", "ai-assisted", "writing", "reviewing", "discussion"],
+  "checkpoint_interval_minutes": 60,
+  "max_session_hours": 8,
+  "max_credited_minutes_per_day": 600,
+  "self_reported": { "max_minutes_per_entry": 240, "max_minutes_per_day": 240, "max_minutes_per_7_days": 900, "max_days_back": 7 },
+  "unattended": { "max_hours": 72 },
+  "milestones": [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000],
+  "referral": {
+    "min_account_age_days": 30,
+    "awards": { "registration": 5, "first-investigation": 15, "first-accepted-contribution": 30, "onboarding-assistance": 10, "research-group": 100 },
+    "max_referral_rp_per_30_days": 150,
+    "max_credited_registrations_per_30_days": 10
+  },
+  "community_distinctions": [
+    { "name": "Community Contributor", "active_referrals": 5 },
+    { "name": "Community Builder", "active_referrals": 25 },
+    { "name": "Research Community Organizer", "active_referrals": 100 },
+    { "name": "Research Network Contributor", "active_referrals": 250 }
+  ],
+  "max_commands_per_comment": 5
+}

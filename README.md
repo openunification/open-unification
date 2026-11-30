@@ -52,7 +52,7 @@ Or paste this into your coding agent:
 | `submissions/<ID>/<login>-<slug>/` | Contributor submissions | **untrusted** |
 | `formal/` | Pinned Lean 4 + Mathlib project with trusted statements | **protected** |
 | `verification/` | Lean checker, symbolic/computational runner | **protected** |
-| `ledger/ledger.jsonl` | Append-only, hash-chained points ledger | **protected** |
+| `ledger/ledger.jsonl` | Append-only, hash-chained Contribution Score ledger | **protected** |
 | `tools/` | `ou` CLI, validator, reference checker | protected |
 | `site/` | Static site generator (deployed to GitHub Pages) | protected |
 | `docs/` | Policies, governance, architecture, prior art, audit | maintainers |
@@ -62,7 +62,9 @@ Or paste this into your coding agent:
 - [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md)
 - Policies: [scientific integrity](docs/policies/SCIENTIFIC_INTEGRITY.md) · [attribution](docs/policies/ATTRIBUTION.md) ·
   [AI disclosure](docs/policies/AI_DISCLOSURE.md) · [scientific review](docs/policies/SCIENTIFIC_REVIEW.md) ·
-  [points](docs/policies/POINTS.md) · [licensing](docs/policies/LICENSING.md)
+  [Contribution Score](docs/policies/POINTS.md) · [licensing](docs/policies/LICENSING.md)
+- [Proposing research problems](proposals/README.md) · [Research participation and referrals](docs/PARTICIPATION.md) ·
+  [Engagement design](docs/ENGAGEMENT.md) · [Research groups](groups/README.md) · [Reservations](docs/RESERVATIONS.md)
 - [Governance](docs/governance/GOVERNANCE.md) · [Architecture](docs/ARCHITECTURE.md) · [Security model](docs/SECURITY_MODEL.md) ·
   [Deployment](docs/DEPLOYMENT.md) · [Prior art](docs/PRIOR_ART.md) · [Project workstreams](docs/project/WORKSTREAMS.md) ·
   [Audit report](docs/AUDIT.md)
@@ -71,4 +73,4 @@ Or paste this into your coding agent:
 
 Code is licensed under [Apache-2.0](LICENSE). Problem records, documentation and research text are licensed under
 [CC BY 4.0](LICENSE-CC-BY-4.0.txt). See [docs/policies/LICENSING.md](docs/policies/LICENSING.md) and [NOTICE](NOTICE).
-Points have no monetary value and are not transferable.
+Contribution Score and Research Points have no monetary value and are not transferable.

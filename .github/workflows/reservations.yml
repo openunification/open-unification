@@ -1,5 +1,7 @@
-# Problem reservations. Applies /reserve, /renew, /release, /join, /leave, /status and /override commands posted on
-# issues labelled "reservations", and expires stale reservations on a schedule.
+# Coordination bot. Applies problem-reservation commands (/reserve, /renew, /release, /join, /leave, /status,
+# /override) and research-participation commands (/session, /compute, /register, /recognize, /revoke-rp) posted on
+# issues labelled "reservations" or "research-sessions"; on a schedule it expires stale reservations and records
+# referral milestones observed in merged repository data.
 #
 # Security: issue_comment and schedule workflows always run the workflow file and code of the default branch, so the
 # commenter cannot change what runs. The comment is untrusted data: it reaches the bot only through an environment
@@ -22,7 +24,7 @@ jobs:
   apply:
     if: >-
       github.event_name != 'issue_comment' ||
-      (contains(github.event.issue.labels.*.name, 'reservations') && !github.event.issue.pull_request && github.event.comment.user.type == 'User' && startsWith(github.event.comment.body, '/'))
+      ((contains(github.event.issue.labels.*.name, 'reservations') || contains(github.event.issue.labels.*.name, 'research-sessions')) && !github.event.issue.pull_request && github.event.comment.user.type == 'User' && startsWith(github.event.comment.body, '/'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -47,5 +49,7 @@ jobs:
           OU_COMMENT_BODY: ${{ github.event.comment.body }}
           OU_ACTOR: ${{ github.event.comment.user.login }}
           OU_ACTOR_TYPE: ${{ github.event.comment.user.type }}
+          OU_COMMENT_AT: ${{ github.event.comment.created_at }}
+          OU_COMMENT_ID: ${{ github.event.comment.id }}
           OU_ISSUE: ${{ github.event.issue.number }}
         run: node tools/reserve-bot.mjs

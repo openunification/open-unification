@@ -7,6 +7,8 @@ import { validate } from './lib/schema.mjs';
 import { entryHash } from './lib/ledger.mjs';
 import { ROOT, readJSON, loadProblems, loadLedger, loadSubmissions } from './lib/data.mjs';
 import { validateNotebooks, validateProfiles, validateReservationPolicy } from './lib/notebooks.mjs';
+import { validateProposals, validateProblemExtensions } from './lib/proposals.mjs';
+import { validateCommunity } from './lib/community.mjs';
 
 const quiet = process.argv.includes('--quiet');
 const errors = [];
@@ -105,6 +107,11 @@ const notebooks = validateNotebooks(new Set(byId.keys()), err);
 const profiles = validateProfiles(err);
 validateReservationPolicy(tax, err);
 const notebookEntries = new Set(notebooks.flatMap((nb) => nb.entries.map((e) => e.path)));
+const { proposals, admitted } = validateProposals({ tax, byId, maintainers, err, warn });
+validateProblemExtensions({ byId, maintainers, admitted, err });
+const proposalByFile = new Map(proposals.map((p) => [p.file, p.rec]));
+const notebookEntryRecs = new Map(notebooks.flatMap((nb) => nb.entries.map((e) => [e.path, e.rec])));
+validateCommunity({ profiles, maintainers, err, ledger: loadLedger(), subByDir: null });
 for (const { file, rec } of subs) {
   for (const b of rec.builds_on || []) {
     if (b.startsWith('notebooks/') && !notebookEntries.has(b)) err(`${file}: builds_on ${b} does not exist`);
@@ -145,7 +152,20 @@ ledger.forEach((entry, i) => {
     else if (entry.type !== 'major-breakthrough' && entry.points > Math.max(prob.points.value, range ? range[0] : 0)) err(`${where}: ${entry.points} points exceeds problem ${prob.id} value ${prob.points.value}`);
     if (prob && entry.type === 'major-breakthrough' && prob.classification !== 'A') err(`${where}: major-breakthrough awards are only possible on class A problems (audit M7)`);
     if (prob && entry.type === 'major-breakthrough' && entry.points > 10 * tax.classifications.A.points[1]) err(`${where}: major-breakthrough award exceeds the hard cap of ${10 * tax.classifications.A.points[1]}`);
-    const sub = subByDir.get(entry.submission);
+    // Accepted problem proposals and exceptional research handoffs are credited from their own records.
+    let sub = subByDir.get(entry.submission);
+    if (entry.submission.startsWith('proposals/')) {
+      const pr = proposalByFile.get(entry.submission);
+      if (entry.type !== 'problem-proposal') err(`${where}: a proposal can only be credited as problem-proposal`);
+      if (!pr) err(`${where}: proposal ${entry.submission} does not exist`);
+      else if (pr.status !== 'accepted' || !pr.review.admitted_as) err(`${where}: only accepted, admitted proposals can be credited (no points for submitting a problem)`);
+      sub = pr ? { problem: pr.review.admitted_as, demonstration: false } : null;
+      if (pr) for (const r of entry.recipients || []) if (!pr.attribution.contributors.some((c) => String(c.github || '').toLowerCase() === String(r.github).toLowerCase())) err(`${where}: recipient ${r.github} is not credited in the proposal's attribution`);
+    } else if (entry.submission.startsWith('notebooks/')) {
+      const ne = notebookEntryRecs.get(entry.submission);
+      if (entry.type !== 'research-handoff') err(`${where}: a notebook entry can only be credited as research-handoff`);
+      sub = ne ? { problem: ne.problem, demonstration: false } : null;
+    } else if (['problem-proposal', 'research-handoff'].includes(entry.type)) err(`${where}: ${entry.type} awards must reference a proposal or notebook entry`);
     if (!sub) err(`${where}: submission ${entry.submission} does not exist in repository`);
     else {
       if (sub.problem !== entry.problem) err(`${where}: ledger problem ${entry.problem} does not match submission manifest ${sub.problem}`);
@@ -189,7 +209,7 @@ const counts = {};
 for (const { rec } of byId.values()) counts[rec.category] = (counts[rec.category] || 0) + 1;
 if (!quiet) {
   for (const w of warnings) console.log(`warn: ${w}`);
-  console.log(`problems: ${byId.size} ${JSON.stringify(counts)}; submissions: ${subs.length}; notebooks: ${notebooks.length}; profiles: ${profiles.length}; ledger entries: ${ledger.length}`);
+  console.log(`problems: ${byId.size} ${JSON.stringify(counts)}; submissions: ${subs.length}; notebooks: ${notebooks.length}; proposals: ${proposals.length}; profiles: ${profiles.length}; ledger entries: ${ledger.length}`);
 }
 if (errors.length) {
   for (const e of errors) console.error(`error: ${e}`);
