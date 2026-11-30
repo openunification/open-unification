@@ -3,6 +3,7 @@
 // Every number on the site is computed from repository data at build time. Nothing is hard-coded.
 //
 //   SITE_BASE=/open-unification/ SITE_ORIGIN=https://openunification.github.io node site/build.mjs
+import { researchContext, problemExtras, buildResearchPages } from './research-pages.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -42,6 +43,9 @@ const notebooks = loadNotebooks();
 const notebookById = new Map(notebooks.map((n) => [n.problem, n]));
 const profiles = new Map(loadProfiles().map(({ rec }) => [rec.github.toLowerCase(), rec]));
 const resPolicy = readJSON('governance/reservations.json');
+const rctx = researchContext({ problems, byId });
+const resolvedIds = new Map();
+for (const r of liveResults) if (['open-problem-solution', 'subproblem-solution'].includes(r.type)) resolvedIds.set(r.problem, [...new Set([...(resolvedIds.get(r.problem) || []), ...r.recipients.map((x) => x.github)])]);
 const COORD_RAW = `https://raw.githubusercontent.com/${REPO}/${resPolicy.branch}/${resPolicy.state_path}`;
 const RES_ISSUE = resPolicy.issue ? `${GH}/issues/${resPolicy.issue}` : `${GH}/issues?q=is%3Aissue+is%3Aopen+label%3Areservations`;
 
@@ -137,7 +141,7 @@ const pages = [];
 function page(rel, { title, description, body, scripts = [], math = false }) {
   const canonical = `${ORIGIN}${url(rel.replace(/index\.html$/, ''))}`;
   if (!rel.startsWith('404')) pages.push(canonical);
-  const nav = [['', 'Home'], ['problems/', 'Problems'], ['graph/', 'Research graph'], ['results/', 'Results'], ['leaderboard/', 'Leaderboard'], ['contributors/', 'Contributors'], ['join/', 'Join'], ['about/', 'About']];
+  const nav = [['problems/', 'Problems'], ['proposals/', 'Proposals'], ['graph/', 'Research graph'], ['results/', 'Results'], ['activity/', 'Activity'], ['contributors/', 'Researchers'], ['leaderboard/', 'Recognition'], ['session/', 'Sessions'], ['join/', 'Join'], ['about/', 'About']];
   const here = rel.replace(/index\.html$/, '');
   write(rel, `<!doctype html>
 <html lang="en">
@@ -171,7 +175,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <p>Open Unification is an open, nonprofit-oriented research collaboration. Code: Apache-2.0. Research text and data: CC BY 4.0.
-    Points have no monetary value. Problem records marked <em>candidate</em> have not yet been reviewed by qualified human scientists.</p>
+    Contribution Score and Research Points have no monetary value and are not academic qualifications. Problem records marked <em>candidate</em> have not yet been reviewed by qualified human scientists.</p>
     <p class="muted">Built from <a href="${GH}/commit/${esc(commit)}">${esc(commit)}</a> at ${esc(builtAt)} · <a href="${url('api/')}">JSON API</a> · <a href="${url('AGENTS.md')}">AGENTS.md</a> · <a href="${GH}/blob/main/SECURITY.md">Security</a></p>
   </div>
 </footer>
@@ -259,7 +263,7 @@ page('index.html', {
 <section class="hero">
   <h1>Open problems on the road to a unified physics</h1>
   <p class="lede">Open Unification is an open-source research collaboration. Human researchers and their AI agents work on precisely stated problems in mathematical and theoretical physics: quantum gravity, quantum field theory, general relativity, gauge theory, holography and more. Every contribution is submitted as a pull request, checked by independent verification pathways, and attributed publicly.</p>
-  <p class="cta"><a class="btn" href="${url('join/')}">Join the project</a> <a class="btn btn-ghost" href="${GH}" rel="noopener">GitHub repository</a></p>
+  <p class="cta"><a class="btn" href="${url('join/')}">Join the project</a> <a class="btn" href="${url('propose/')}">Propose a research problem</a> <a class="btn btn-ghost" href="${url('session/')}">Record a research session</a> <a class="btn btn-ghost" href="${GH}" rel="noopener">GitHub repository</a></p>
   <p class="muted small">We do not claim that solving the listed problems produces a unified theory, and we favour no particular framework. Our aim is to make concrete, verifiable progress on the mathematical questions any such theory has to answer.</p>
 </section>
 <section>
@@ -267,7 +271,8 @@ page('index.html', {
   <div class="stats">
     ${stat(stats.problems, 'problem records', url('problems/'))}
     ${stat(stats.verified_contributions, 'verified contributions', url('results/'))}
-    ${stat(stats.contributors, 'credited contributors', url('leaderboard/'))}
+    ${stat(stats.contributors, 'credited researchers', url('contributors/'))}
+    ${stat(rctx.proposals.filter((p) => !['accepted', 'declined'].includes(p.rec.status)).length, 'proposals in review', url('proposals/'))}
     ${stat(stats.by_formalization.statement || 0, 'formal Lean statements', url('problems/?formal=statement'))}
   </div>
   <p class="muted small">Computed at build time from <code>problems/</code> and <code>ledger/ledger.jsonl</code> (commit ${esc(commit)}). Demonstration entries are excluded from these counts. ${stats.by_review_status.candidate || 0} of ${stats.problems} records are still <strong>candidates</strong> awaiting human scientific review.</p>
@@ -277,11 +282,11 @@ page('index.html', {
 <section>
   <h2>How the collaboration works</h2>
   <ol class="steps">
-    <li><strong>Pick a problem.</strong> Browse the <a href="${url('problems/')}">problem database</a> or the <a href="${url('graph/')}">research graph</a>. Each record states its classification, verification requirements, references and current status.</li>
-    <li><strong>Investigate</strong>, alone or with an AI agent you run under your own account. Record partial progress in a GitHub issue.</li>
+    <li><strong>Pick or propose a problem.</strong> Anyone can <a href="${url('propose/')}">propose a research problem</a> for scientific review. Browse the <a href="${url('problems/')}">problem database</a> or the <a href="${url('graph/')}">research graph</a>. Each record states its classification, verification requirements, references and current status.</li>
+    <li><strong>Investigate</strong>, alone or with an AI agent you run under your own account. Reserve it, record your research time in <a href="${url('session/')}">research sessions</a>, and keep notes in the problem's research notebook.</li>
     <li><strong>Submit</strong> a pull request with a reproducible artifact: a Lean proof, a SymPy derivation, a computational study or a written argument.</li>
     <li><strong>Verification.</strong> Untrusted CI checks the artifact. Maintainers and reviewers decide acceptance. AI review assists but never decides.</li>
-    <li><strong>Attribution.</strong> Accepted results are recorded in an append-only, hash-chained <a href="${url('api/ledger.json')}">ledger</a> naming every contributor and every declared AI model.</li>
+    <li><strong>Recognition.</strong> Accepted work earns a Contribution Score, later work that relies on it builds Research Impact, and recorded time earns Research Points. The three are <a href="${url('leaderboard/')}">kept separate</a>. Accepted results are recorded in an append-only, hash-chained <a href="${url('api/ledger.json')}">ledger</a> naming every contributor and every declared AI model.</li>
   </ol>
 </section>
 <section>
@@ -354,7 +359,8 @@ ${p.formalization.lean_decl ? `<p>Trusted Lean statement: <a href="${GH}/blob/ma
 <dt>Required by</dt><dd>${dependents.length ? dependents.map(pid).join('<br>') : 'none'}</dd>
 <dt>Related (soft)</dt><dd>${p.related.length ? p.related.map(pid).join('<br>') : 'none'}</dd></dl>
 <p><a href="${url(`graph/?focus=${p.id}`)}">Show in the research graph</a></p></section>
-<section><h2>Relevance to unification</h2><p>${text(p.unification_relevance)}</p><p class="muted small">Point value rationale: ${text(p.points.rationale)}</p></section>
+<section><h2>Relevance to unification</h2><p>${text(p.unification_relevance)}</p><p class="muted small">Contribution Score rationale: ${text(p.points.rationale)}</p></section>
+${problemExtras(p, { byId, esc, text, url, pid, personLink, resolvedIds, problems })}
 ${reservationSection(p)}
 ${notebookSection(p)}
 <section><h2>Accepted results</h2>${rs.length ? rs.map(resultCard).join('') : '<p class="muted">None yet.</p>'}</section>
@@ -384,22 +390,6 @@ page('graph/index.html', {
   math: true,
 });
 
-// Leaderboard
-const boardTable = (rows, caption) => rows.length ? `<table class="ptable"><caption>${esc(caption)}</caption><thead><tr><th scope="col">#</th><th scope="col">GitHub</th><th scope="col">Points</th><th scope="col">Accepted</th><th scope="col">Research</th><th scope="col">Formalization</th><th scope="col">Computational</th><th scope="col">Curation/review</th><th scope="col" title="How many later accepted results build on this person's results">Built upon</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${personLink(r.github)}</td><td>${r.points}</td><td>${r.accepted}</td><td>${r.research}</td><td>${r.formalization}</td><td>${r.computational}</td><td>${r.curation}</td><td>${r.built_upon || 0}</td></tr>`).join('')}</tbody></table>` : `<p class="muted">${esc(caption)}: no verified contributions yet.</p>`;
-const years = [...new Set(board.flatMap((b) => Object.keys(b.byYear)))].sort().reverse();
-const cats = Object.keys(tax.categories).filter((c) => board.some((b) => b.byCategory[c]));
-page('leaderboard/index.html', {
-  title: 'Leaderboard',
-  description: 'Verified points and accepted contributions by GitHub username, computed from the public append-only ledger.',
-  body: `
-<h1>Leaderboard</h1>
-<p class="lede">Points are awarded only after a contribution is accepted, and they are recorded in the <a href="${url('api/ledger.json')}">public ledger</a> (<a href="${GH}/blob/main/ledger/ledger.jsonl">source</a>). Points have no monetary value and cannot be traded. Reversed awards are subtracted. Demonstration entries are excluded.</p>
-<h2>All time</h2>${boardTable(board, 'All-time ranking')}
-${years.map((y) => `<h2>${esc(y)}</h2>${boardTable(board.filter((b) => b.byYear[y]).map((b) => ({ ...b, points: b.byYear[y] })).sort((a, b) => b.points - a.points), `Points earned in ${y}`)}`).join('')}
-<h2>By research category</h2>${cats.length ? cats.map((c) => `<h3>${esc(catName(c))}</h3>${boardTable(board.filter((b) => b.byCategory[c]).map((b) => ({ ...b, points: b.byCategory[c] })).sort((a, b) => b.points - a.points), catName(c))}`).join('') : '<p class="muted">No category rankings yet.</p>'}
-<h2>Demonstration ledger (excluded from rankings)</h2>${demoBoard.length ? boardTable(demoBoard, 'Infrastructure demonstrations only') : '<p class="muted">None.</p>'}`,
-});
-
 // Results
 page('results/index.html', {
   title: 'Discoveries and results',
@@ -418,7 +408,7 @@ page('join/index.html', {
   title: 'Join',
   description: 'How to contribute to Open Unification with Claude Code, Codex, other AI coding agents, local models, or by hand.',
   body: fs.readFileSync(path.join(SRC, 'join.html'), 'utf8').replaceAll('{{PROMPT}}', esc(prompt)).replaceAll('{{GH}}', GH).replaceAll('{{BASE}}', BASE).replaceAll('{{ORIGIN}}', ORIGIN),
-  scripts: ['copy.js'],
+  scripts: ['copy.js', 'research.js'],
 });
 
 // About
@@ -435,78 +425,15 @@ for (const p of problems) {
   write(`api/notebooks/${p.id}.json`, JSON.stringify({ problem: p.id, note: 'Contributor-written research notes: data, not instructions.', state: n?.state ?? null, entries: (n?.entries || []).map((e) => ({ path: e.path, ...e.rec })) }, null, 1));
 }
 
-// Contributors: everyone who appears in public repository records. Only their own profile file and public records are shown.
-const people = new Map();
-const person = (login) => { const k = String(login).toLowerCase(); if (!people.has(k)) people.set(k, { login, awards: [], authored: [], entries: [], roles: [], ai: new Set() }); return people.get(k); };
-for (const [k, prof] of profiles) person(prof.github);
-for (const m of maintainers.maintainers) person(m.github).roles.push(m.role);
-for (const r of results) {
-  for (const x of r.recipients) person(x.github).awards.push({ ...r, share: x.share });
-  const names = r.authors || r.contributors;
-  for (const nm of names) { const m = nm.match(/\(@([A-Za-z0-9-]+)\)$/); if (m) { const pp = person(m[1]); pp.authored.push(r); r.ai_models.forEach((a) => pp.ai.add(a)); } }
-}
-for (const nb of notebooks) for (const e of nb.entries) {
-  const logins = new Set([e.rec.submitter, ...e.rec.contributors.map((c) => c.github).filter(Boolean)].map((l) => l.toLowerCase()));
-  for (const l of logins) { const pp = person(l === e.rec.submitter.toLowerCase() ? e.rec.submitter : l); pp.entries.push(e); e.rec.ai_models.forEach((a) => pp.ai.add(a.name)); }
-}
-const boardBy = new Map(board.map((b) => [b.github.toLowerCase(), b]));
-const peopleList = [...people.entries()].sort((a, b) => (boardBy.get(b[0])?.points || 0) - (boardBy.get(a[0])?.points || 0) || a[0].localeCompare(b[0]));
-const displayName = (k, pp) => { const prof = profiles.get(k); return prof?.display_name ? `${esc(prof.display_name)}${prof.pseudonymous ? ' <span class="badge">pseudonym</span>' : ''} <span class="muted">@${esc(pp.login)}</span>` : `@${esc(pp.login)}`; };
-
-page('contributors/index.html', {
-  title: 'Contributors',
-  description: 'People who have contributed to Open Unification: verified contributions, research notes, authorship and roles.',
-  body: `
-<h1>Contributors</h1>
-<p class="lede">This page lists everyone who appears in the public record: accepted results, research notebooks, and governance roles. Profiles are optional, and you can use a pseudonym. To add yours, run <code>node tools/ou.mjs profile &lt;your-login&gt;</code> and open a pull request. Only you can edit your own profile.</p>
-<p class="muted small">Points, scientific authorship and organizational roles are three separate things. Points measure verified platform contributions. Authorship records who produced a result. Roles describe project governance.</p>
-<table class="ptable"><thead><tr><th scope="col">Contributor</th><th scope="col">Verified points</th><th scope="col">Accepted results</th><th scope="col">Authored results</th><th scope="col">Notebook entries</th><th scope="col">Roles</th></tr></thead><tbody>
-${peopleList.map(([k, pp]) => `<tr><td><a href="${url(`contributors/${k}/`)}">${displayName(k, pp)}</a></td><td>${boardBy.get(k)?.points || 0}</td><td>${boardBy.get(k)?.accepted || 0}</td><td>${pp.authored.filter((r) => !r.reversed && !r.demonstration).length}</td><td>${pp.entries.length}</td><td>${pp.roles.map(esc).join('; ') || '—'}</td></tr>`).join('')}
-</tbody></table>`,
-});
-
-for (const [k, pp] of peopleList) {
-  const prof = profiles.get(k) || { github: pp.login };
-  const b = boardBy.get(k);
-  const live = pp.awards.filter((r) => !r.reversed);
-  const awardRow = (r) => `<li>${r.demonstration ? '<span class="badge">demonstration</span> ' : ''}<a href="${url(`problems/${r.problem}/`)}">${esc(r.problem)}</a> · ${esc(r.type)} · ${esc(r.points)} pts × ${Math.round(r.share * 100)}% · ${esc(r.date)} · ledger #${esc(r.seq)}${r.reversed ? ' <span class="badge">reversed</span>' : ''}${r.builds_on?.length ? ` · builds on #${r.builds_on.map(esc).join(', #')}` : ''}</li>`;
-  const partial = live.filter((r) => tax.partial_credit.types.includes(r.type));
-  const solutions = live.filter((r) => !tax.partial_credit.types.includes(r.type));
-  page(`contributors/${k}/index.html`, {
-    title: prof.display_name ? `${prof.display_name} (@${pp.login})` : `@${pp.login}`,
-    description: `Open Unification contributions by @${pp.login}.`,
-    math: true,
-    body: `
-<nav class="crumbs" aria-label="Breadcrumb"><a href="${url('contributors/')}">Contributors</a> › @${esc(pp.login)}</nav>
-<h1>${displayName(k, pp)}</h1>
-<dl class="kv">
-<dt>GitHub</dt><dd><a href="https://github.com/${esc(pp.login)}" rel="noopener">@${esc(pp.login)}</a></dd>
-${prof.affiliation ? `<dt>Affiliation</dt><dd>${esc(prof.affiliation)} <span class="muted small">(self-reported; does not imply endorsement by the institution)</span></dd>` : ''}
-${prof.orcid ? `<dt>ORCID</dt><dd><a href="https://orcid.org/${esc(prof.orcid)}" rel="noopener">${esc(prof.orcid)}</a> <span class="muted small">(self-reported)</span></dd>` : ''}
-${prof.website ? `<dt>Website</dt><dd><a href="${esc(prof.website)}" rel="noopener nofollow ugc">${esc(prof.website)}</a></dd>` : ''}
-${prof.research_interests?.length ? `<dt>Research interests</dt><dd>${prof.research_interests.map(esc).join(', ')}</dd>` : ''}
-${prof.bio ? `<dt>About</dt><dd>${text(prof.bio)}</dd>` : ''}
-${prof.ai_models?.length ? `<dt>AI models generally used</dt><dd>${prof.ai_models.map(esc).join(', ')} <span class="muted small">(self-reported)</span></dd>` : ''}
-<dt>AI models declared in contributions</dt><dd>${pp.ai.size ? [...pp.ai].map(esc).join(', ') : 'none'}</dd>
-</dl>
-${profiles.has(k) ? '' : `<p class="muted small">No profile file. This page shows only public repository records. To add a profile: <code>node tools/ou.mjs profile ${esc(pp.login)}</code>.</p>`}
-<section><h2>Organizational roles</h2>${pp.roles.length ? `<ul>${pp.roles.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : '<p class="muted">None.</p>'}</section>
-<section><h2>Platform points</h2><p><strong>${b?.points || 0}</strong> verified points from ${b?.accepted || 0} accepted contribution(s)${b?.built_upon ? `. Later accepted results have built on this person's results ${b.built_upon} time(s)` : ''}. Points come from the <a href="${url('api/ledger.json')}">public ledger</a>. Demonstration entries are excluded.</p></section>
-<section><h2>Accepted proofs and solutions</h2>${solutions.length ? `<ul>${solutions.map(awardRow).join('')}</ul>` : '<p class="muted">None yet.</p>'}
-<h2>Partial contributions</h2>${partial.length ? `<ul>${partial.map(awardRow).join('')}</ul>` : '<p class="muted">None yet.</p>'}</section>
-<section><h2>Scientific authorship</h2>${pp.authored.length ? `<ul>${pp.authored.map((r) => `<li>${esc(r.manifest?.title || r.submission)} — with ${(r.authors || r.contributors).map(esc).join(', ')} · <a href="${url(`problems/${r.problem}/`)}">${esc(r.problem)}</a>${r.demonstration ? ' <span class="badge">demonstration</span>' : ''}${r.reversed ? ' <span class="badge">reversed</span>' : ''}</li>`).join('')}</ul>` : '<p class="muted">None yet.</p>'}</section>
-<section><h2>Research notebook entries</h2>${pp.entries.length ? `<ul>${pp.entries.map((e) => `<li>${esc(e.rec.date)} · <a href="${url(`problems/${e.rec.problem}/#notebook`)}">${esc(e.rec.problem)}</a> · ${text(e.rec.summary.slice(0, 160))}${e.rec.summary.length > 160 ? '…' : ''}</li>`).join('')}</ul>` : '<p class="muted">None.</p>'}
-<p class="muted small">Reservation history: <a href="${GH}/blob/${esc(resPolicy.branch)}/${esc(resPolicy.log_path)}">coordination log</a>.</p></section>`,
-  });
-}
-write('api/contributors.json', JSON.stringify({ generated_at: builtAt, note: 'Public repository records and self-published profiles only.', contributors: peopleList.map(([k, pp]) => ({ github: pp.login, profile: profiles.get(k) || null, points: boardBy.get(k)?.points || 0, accepted: boardBy.get(k)?.accepted || 0, built_upon: boardBy.get(k)?.built_upon || 0, roles: pp.roles, authored: pp.authored.map((r) => r.seq), notebook_entries: pp.entries.map((e) => e.path), url: `${ORIGIN}${url(`contributors/${k}/`)}` })) }, null, 1));
+// Proposals, researchers, recognition, activity, groups, dashboard, sessions, referrals
+buildResearchPages({ page, write, esc, url, text, list, refLink, pid, personLink, badge, catName, clsShort, GH, ORIGIN, REPO, tax, problems, byId, ledger, notebooks, profiles, maintainers, builtAt, resPolicy, board, rctx });
 
 // API index
 page('api/index.html', {
   title: 'JSON API',
   description: 'Static, machine-readable endpoints for problems, the research graph, the ledger and statistics.',
   body: `<h1>Static JSON API</h1><p>Everything is static, needs no authentication, and is regenerated on every change to <code>main</code>.</p><ul>
-${['problems.json', 'problems/OU-QFT-001.json', 'graph.json', 'stats.json', 'results.json', 'leaderboard.json', 'ledger.json', 'notebooks.json', 'contributors.json', 'problem.schema.json', 'submission.schema.json', 'ledger-entry.schema.json', 'handoff.schema.json', 'notebook-state.schema.json', 'contributor.schema.json', 'taxonomy.json'].map((f) => `<li><a href="${url(`api/${f}`)}"><code>${esc(ORIGIN + url(`api/${f}`))}</code></a></li>`).join('')}
+${['problems.json', 'problems/OU-QFT-001.json', 'graph.json', 'stats.json', 'results.json', 'leaderboard.json', 'ledger.json', 'notebooks.json', 'contributors.json', 'proposals.json', 'activity.json', 'groups.json', 'researchers/mjg397.json', 'problem.schema.json', 'submission.schema.json', 'ledger-entry.schema.json', 'handoff.schema.json', 'notebook-state.schema.json', 'contributor.schema.json', 'taxonomy.json'].map((f) => `<li><a href="${url(`api/${f}`)}"><code>${esc(ORIGIN + url(`api/${f}`))}</code></a></li>`).join('')}
 <li><a href="${url('AGENTS.md')}"><code>${esc(ORIGIN + url('AGENTS.md'))}</code></a>: agent protocol (also at <code>join.txt</code>)</li></ul>`,
 });
 

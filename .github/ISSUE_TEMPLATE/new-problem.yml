@@ -1,8 +1,11 @@
-name: Propose a problem
-description: Propose a new research problem with provenance.
+name: Discuss a possible research problem
+description: Discuss an idea before writing a formal proposal (formal proposals are files under proposals/).
 title: "Problem proposal: "
 labels: [problem-proposal]
 body:
+  - type: markdown
+    attributes:
+      value: "Formal proposals are reviewed as files: use the website form (https://openunification.github.io/open-unification/propose/) or `node tools/ou.mjs propose`. See proposals/README.md. Use this issue to discuss an idea first."
   - type: dropdown
     id: category
     attributes: { label: Category, options: [QG, GR, QFT, GAUGE, BHQI, GEO, COSMO, STR, QF, XT] }

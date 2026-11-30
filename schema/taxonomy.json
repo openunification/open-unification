@@ -235,6 +235,18 @@
       50,
       300
     ],
+    "problem-decomposition": [
+      20,
+      200
+    ],
+    "replication": [
+      10,
+      150
+    ],
+    "negative-result": [
+      10,
+      100
+    ],
     "lemma": [
       100,
       500
@@ -256,6 +268,14 @@
       0
     ],
     "problem-curation": [
+      5,
+      30
+    ],
+    "problem-proposal": [
+      20,
+      500
+    ],
+    "research-handoff": [
       5,
       30
     ],
@@ -316,7 +336,10 @@
       "computational-result",
       "formalization",
       "literature-correction",
-      "complexity-reduction"
+      "complexity-reduction",
+      "negative-result",
+      "problem-decomposition",
+      "replication"
     ],
     "descriptions": {
       "lemma": "A useful intermediate lemma, proved",
@@ -326,7 +349,51 @@
       "computational-result": "A novel, reproducible computational finding with error analysis",
       "formalization": "A meaningful formalization of definitions, statements or proofs",
       "literature-correction": "A verified correction to a published or recorded claim",
-      "complexity-reduction": "A significant reduction of the problem to a simpler or smaller one, proved"
+      "complexity-reduction": "A significant reduction of the problem to a simpler or smaller one, proved",
+      "negative-result": "A reproducible negative result (a computation or check that rules something out)",
+      "problem-decomposition": "An accepted decomposition of a problem into justified subproblems or conditions",
+      "replication": "An independent replication of an accepted computational or experimental-analysis result"
     }
+  },
+  "contribution_defaults": {
+    "$comment": "Starting values proposed by `ou accept --points suggest`; the reviewing maintainer decides.",
+    "problem-proposal": 50,
+    "research-handoff": 10
+  },
+  "contribution_categories": {
+    "$comment": "Scientifically meaningful groupings of Contribution Score types (docs/policies/POINTS.md).",
+    "Discoveries and solutions": [
+      "open-problem-solution",
+      "subproblem-solution",
+      "major-breakthrough"
+    ],
+    "Verified partial results": [
+      "lemma",
+      "special-case",
+      "counterexample",
+      "approach-elimination",
+      "complexity-reduction",
+      "negative-result"
+    ],
+    "Formalization": [
+      "formalization",
+      "benchmark-reproduction"
+    ],
+    "Computation and replication": [
+      "computational-result",
+      "replication"
+    ],
+    "Research questions": [
+      "problem-proposal",
+      "problem-decomposition",
+      "problem-curation"
+    ],
+    "Review and correction": [
+      "review",
+      "literature-correction"
+    ],
+    "Research continuity": [
+      "research-handoff"
+    ]
   }
 }

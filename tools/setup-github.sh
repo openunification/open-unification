@@ -31,6 +31,7 @@ JSON
 echo "== labels"
 label() { "$GH" label create "$1" --repo "$REPO" --color "$2" --description "$3" --force >/dev/null; }
 label reservations 0e8a16 "Problem reservations (commands: /reserve, /renew, /release)"
+label research-sessions 0e8a16 "Research sessions and registration (commands: /session, /compute, /register)"
 label discussion c2e0c6 "Discussion of a problem"
 label submission 1d76db "Contribution to a problem"
 label literature-correction fbca04 "Correction to a problem record"

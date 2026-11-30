@@ -19,13 +19,32 @@
 //   ou release <R-NNNNNN> [--handoff <PR or commit URL>]
 //   ou join <R-NNNNNN> | ou leave <R-NNNNNN>
 //
-// Contributor profile (optional; every field except github is optional):
+// Research problem proposals and decomposition:
+//   ou propose <login> <slug> [--kind K] [--parent ID]    scaffold proposals/<login>-<slug>.json (draft)
+//   ou decompose <parent-ID> <login> <slug>               scaffold a subproblem proposal
+//   ou proposal-check <proposals/file.json>               validation plus automated similarity check
+//   ou relate <ID> <target-ID> --kind K --justification TEXT --by <login>   propose a decomposition relation
+//
+// Research sessions and Research Points (posted as comments with your own gh login; RP measure participation only):
+//   ou register [--ref <login>]                           register (optionally crediting who invited you)
+//   ou session start [ID] --type T | pause | resume | checkpoint [--note] [--evidence URL] | end [--evidence URL]
+//   ou session log --minutes N --type T [ID] [--date YYYY-MM-DD]   self-reported time (labelled, capped)
+//   ou session note TEXT                                  private note, saved only on your computer
+//   ou session status <login>                             Research Points, hours, milestone progress
+//   ou compute start [ID] | ou compute end                unattended computation (recorded, earns no RP)
+//   ou referral-link <login>
+//
+// Contributor profile and record:
 //   ou profile <github-login>                              scaffold contributors/<login>.json
+//   ou export <login> [--bibtex]                           contribution record with artifacts and verification evidence
 //
 // Maintainer commands (append to the hash-chained ledger; must be committed through a reviewed PR):
 //   ou accept <submission-dir> --points N --by <maintainer> [--pr N] [--evidence TEXT] [--split login=0.5,login2=0.5]
 //             [--type T] [--builds-on 3,7]
 //   ou reverse <seq> --by <maintainer> --note TEXT
+//   ou review-proposal <file> --by <reviewer> --action A --note TEXT [--check k=true,...] [--approve BASIS]
+//   ou admit <file> --by <maintainer> --note TEXT [--id OU-XX-NNN] [--points N] [--branch B-XX]
+//   ou validate-relation <ID> <index> --by <reviewer>
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -34,6 +53,7 @@ import { entryHash } from './lib/ledger.mjs';
 import { computeLeaderboard } from './lib/scoring.mjs';
 import { loadNotebook } from './lib/notebooks.mjs';
 import { describe, emptyState } from './lib/reservations.mjs';
+import { researchCommands } from './lib/cli-research.mjs';
 
 const API = process.env.OU_API || 'https://openunification.github.io/open-unification/api';
 const REPO = process.env.OU_REPO || 'openunification/open-unification';
@@ -206,7 +226,7 @@ const commands = {
   async accept() {
     const dir = (positional[0] || die('usage: ou accept <submission-dir> --points N --by <maintainer>')).replaceAll('\\', '/').replace(/\/$/, '');
     const rel = path.posix.normalize(path.relative(ROOT, path.resolve(dir)).replaceAll('\\', '/'));
-    const m = readJSON(`${rel}/submission.json`);
+    const m = rel.startsWith('proposals/') ? proposalManifest(readJSON(rel)) : rel.startsWith('notebooks/') ? notebookManifest(readJSON(rel)) : readJSON(`${rel}/submission.json`);
     const by = flag('by') || die('--by <maintainer> required');
     const type0 = m.type === 'partial-progress' ? flag('type') : m.type;
     let points = flag('points') ?? die('--points required (a number, or "suggest")');
@@ -214,9 +234,10 @@ const commands = {
       // Default proposal for a drafted ledger PR: the problem's value, clamped to the contribution type's range.
       // The maintainer reviewing the ledger PR can change it.
       const prob = (await problems()).find((p) => p.id === m.problem) || die(`unknown problem ${m.problem}`);
-      const range = readJSON('schema/taxonomy.json').contribution_types[type0] || die(`no default points for type ${type0}; give --points`);
+      const taxo = readJSON('schema/taxonomy.json');
+      const range = taxo.contribution_types[type0] || die(`no default points for type ${type0}; give --points`);
       if (type0 === 'major-breakthrough') die('major-breakthrough awards need explicit --points');
-      points = Math.min(Math.max(prob.points.value, range[0]), range[1]);
+      points = taxo.contribution_defaults?.[type0] ?? Math.min(Math.max(prob.points.value, range[0]), range[1]);
     }
     points = Number(points);
     const split = flag('split');
@@ -309,17 +330,28 @@ async function coordinationState() {
 }
 
 // Posts a reservation command as a comment from the user's own gh login on the open issue labelled "reservations".
-function postCommand(line) {
-  const pol = readJSON('governance/reservations.json');
+function postCommand(line, label = 'reservations') {
+  const pol = readJSON(label === 'reservations' ? 'governance/reservations.json' : 'governance/participation.json');
   let issue = pol.issue;
   if (!issue) {
-    const r = spawnSync('gh', ['issue', 'list', '--repo', REPO, '--label', 'reservations', '--state', 'open', '--limit', '1', '--json', 'number', '--jq', '.[0].number'], { encoding: 'utf8' });
-    issue = Number(r.stdout.trim()) || die('could not find the open "reservations" issue; is gh installed and logged in?');
+    const r = spawnSync('gh', ['issue', 'list', '--repo', REPO, '--label', label, '--state', 'open', '--limit', '1', '--json', 'number', '--jq', '.[0].number'], { encoding: 'utf8' });
+    issue = Number(r.stdout.trim()) || die(`could not find the open "${label}" issue; is gh installed and logged in?`);
   }
   if (flag('dry-run')) return console.log(`would comment on ${REPO}#${issue}: ${line}`);
   const r = spawnSync('gh', ['issue', 'comment', String(issue), '--repo', REPO, '--body', line], { stdio: 'inherit' });
   if (r.status !== 0) process.exit(r.status ?? 1);
   console.log(`posted "${line}". The bot replies on ${REPO}#${issue} within a minute or two; check with: node tools/ou.mjs status`);
+}
+
+// Proposals and notebook entries are credited from their own records (problem-proposal / research-handoff).
+function proposalManifest(p) {
+  if (p.status !== 'accepted' || !p.review.admitted_as) die('only accepted, admitted proposals can be credited');
+  return { problem: p.review.admitted_as, type: 'problem-proposal', submitter: p.proposer, demonstration: false, ai_models: p.ai_models,
+    contributors: p.attribution.contributors.filter((c) => c.github).map((c) => ({ name: c.name, github: c.github, role: c.role, share: c.share ?? (c.role === 'added-to-open-unification' ? 1 : 0.5) })) };
+}
+function notebookManifest(e) {
+  return { problem: e.problem, type: 'research-handoff', submitter: e.submitter, demonstration: false, ai_models: e.ai_models,
+    contributors: e.contributors.map((c) => ({ ...c, share: 1 })) };
 }
 
 function normalise(rs) { const t = rs.reduce((s, r) => s + r.share, 0) || 1; return rs.map((r) => ({ ...r, share: r.share / t })); }
@@ -341,6 +373,16 @@ function appendLedger(partial) {
     die('ledger entry rejected by validation; ledger restored');
   }
   console.log(`ledger entry #${entry.seq} appended (${entry.action}, ${entry.points} pts). Commit it through a pull request.`);
+}
+
+Object.assign(commands, researchCommands({ flag, positional, die, today, postCommand, coordinationTotals }));
+
+// Research Point totals from the coordination branch (OU_PARTICIPATION_FILE overrides it for tests).
+async function coordinationTotals() {
+  if (process.env.OU_PARTICIPATION_FILE) return JSON.parse(fs.readFileSync(process.env.OU_PARTICIPATION_FILE, 'utf8'));
+  const pol = readJSON('governance/reservations.json');
+  const res = await fetch(`https://raw.githubusercontent.com/${REPO}/${pol.branch}/participation/totals.json`, { cache: 'no-store' });
+  return res.ok ? res.json() : { users: {}, milestones: [] };
 }
 
 if (!commands[cmd]) {

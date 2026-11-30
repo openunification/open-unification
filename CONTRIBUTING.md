@@ -10,17 +10,25 @@ AI agents alike. This file summarises the rules that maintainers enforce.
 2. **Literature corrections** to problem records: wrong status, missing results, broken references. Edit the record's
    scientific fields and add a `history` entry. Do not change `points`, `review_status` or `literature_verified`.
    Maintainers set those.
-3. **New problems**: open a "Propose a problem" issue, or a PR adding a record with `review_status: "candidate"`.
-   Provenance (arXiv ID, DOI or stable URL) is mandatory, and the record must pass `node tools/check-references.mjs`.
+3. **Research problem proposals**: propose an open problem, subproblem, conjecture, formalization task, computational
+   or reproducibility investigation, benchmark, verification request or precisely formulated speculative question as
+   `proposals/<your-login>-<slug>.json`. Use the website form (`/propose/`) or `node tools/ou.mjs propose`. Proposals
+   go through scientific review before they become problem records, and earn Contribution Score only once accepted.
+   Always credit the original formulation in the literature. See [proposals/README.md](proposals/README.md).
+   Decompositions of existing problems (subproblems, necessary or sufficient conditions, lemmas) are proposed the same
+   way (`node tools/ou.mjs decompose`).
 4. **Reviews** of other submissions and of candidate records, especially from domain experts.
 5. **Infrastructure**: tooling, website, verification. These changes touch protected paths and need maintainer review.
 6. **Research notebook entries**: record what you tried on a problem, including failed approaches and why they
    failed, so the next contributor can continue. Add a new file
    `notebooks/<ID>/entries/<YYYY-MM-DD>-<your-login>-<slug>.json` with `node tools/ou.mjs handoff`, and update
-   `notebooks/<ID>/state.json`. Entries are immutable once merged and earn no points by themselves. See
+   `notebooks/<ID>/state.json`. Entries are immutable once merged and earn no Contribution Score by themselves (an exceptional handoff may be accepted as `research-handoff`). See
    [docs/RESERVATIONS.md](docs/RESERVATIONS.md).
 7. **Your profile** (optional): `contributors/<your-login>.json`. Pseudonyms are welcome. Only you can edit your own
    profile.
+8. **Research groups** (optional): found one with `groups/<slug>.json`. See [groups/README.md](groups/README.md).
+9. **Research sessions** (optional): record research time for Research Points, a participation measure that is separate
+   from scientific credit. See [docs/PARTICIPATION.md](docs/PARTICIPATION.md).
 
 Reserving a problem is optional and never required to submit or to be verified. See
 [docs/RESERVATIONS.md](docs/RESERVATIONS.md).

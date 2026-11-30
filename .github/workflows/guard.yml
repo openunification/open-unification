@@ -82,6 +82,38 @@ jobs:
               esac
             done <<< "$changes"
 
+            # Problem proposals: only your own (proposals/<your-login>-<slug>.json); the review section and review
+            # states are maintainer/reviewer-only.
+            fetchf() { gh api "repos/$REPO/contents/$1?ref=$2" --jq .content 2>/dev/null | base64 -d 2>/dev/null || true; }
+            for f in $(printf '%s\n' "$files" | grep -E '^proposals/' || true); do
+              lf=$(printf '%s' "$f" | tr '[:upper:]' '[:lower:]')
+              case "$lf" in proposals/"$author_lc"-*.json) ;; *) echo "::error::$f: you may only add or edit proposals named proposals/${author_lc}-<slug>.json"; exit 1 ;; esac
+              base=$(fetchf "$f" "$BASE_SHA"); head=$(fetchf "$f" "$HEAD_SHA")
+              if [ -z "$head" ]; then echo "::error::$f: proposals may not be deleted; a maintainer can decline them"; exit 1; fi
+              printf '%s' "$head" | jq -e . >/dev/null || { echo "::error::$f: invalid JSON"; exit 1; }
+              [ "$(printf '%s' "$head" | jq -r '.proposer | ascii_downcase')" = "$author_lc" ] || { echo "::error::$f: proposer must be $AUTHOR"; exit 1; }
+              if [ -z "$base" ]; then
+                ok=$(printf '%s' "$head" | jq -r '(.status == "draft" or .status == "submitted") and (.review.history == []) and (.review.scientific_approval == null) and (.review.admitted_as == null) and ([.review.checklist[] | select(. != null)] | length == 0)')
+                [ "$ok" = true ] || { echo "::error::$f: new proposals must be draft or submitted with an empty review section"; exit 1; }
+              else
+                [ "$(printf '%s' "$base" | jq -S .review)" = "$(printf '%s' "$head" | jq -S .review)" ] || { echo "::error::$f: only maintainers and scientific reviewers may change the review section"; exit 1; }
+                bs=$(printf '%s' "$base" | jq -r .status); hs=$(printf '%s' "$head" | jq -r .status)
+                case "$bs" in
+                  draft|submitted) case "$hs" in draft|submitted) ;; *) echo "::error::$f: status $hs can only be set by reviewers"; exit 1 ;; esac ;;
+                  *) [ "$hs" = "$bs" ] || { echo "::error::$f: status can only be changed by reviewers"; exit 1; } ;;
+                esac
+              fi
+            done
+
+            # Research groups: anyone may found a group listing themselves as coordinator; only its coordinators edit it.
+            for f in $(printf '%s\n' "$files" | grep -E '^groups/' || true); do
+              printf '%s' "$f" | grep -qE '^groups/[a-z0-9][a-z0-9-]{1,60}\.json$' || { echo "::error::$f: groups contain only <slug>.json files"; exit 1; }
+              base=$(fetchf "$f" "$BASE_SHA"); head=$(fetchf "$f" "$HEAD_SHA")
+              if [ -z "$head" ]; then echo "::error::$f: groups may only be removed by maintainers"; exit 1; fi
+              src=${base:-$head}
+              printf '%s' "$src" | jq -e --arg a "$author_lc" '[.coordinators[] | ascii_downcase] | index($a) != null' >/dev/null || { echo "::error::$f: only the group's coordinators may edit it"; exit 1; }
+            done
+
             # Problem records: compare PARSED base and head JSON for maintainer-controlled fields (audit H1).
             for f in $(printf '%s\n' "$files" | grep -E '^problems/[A-Z]+/OU-[A-Z]+-[0-9]{3}\.json$' || true); do
               fetch() { gh api "repos/$REPO/contents/$f?ref=$1" --jq .content 2>/dev/null | base64 -d 2>/dev/null || true; }
@@ -89,13 +121,13 @@ jobs:
               if [ -z "$head" ]; then echo "::error::$f: contributors may not delete or rename problem records"; exit 1; fi
               if ! printf '%s' "$head" | jq -e . >/dev/null; then echo "::error::$f: invalid JSON"; exit 1; fi
               if [ -z "$base" ]; then
-                ok=$(printf '%s' "$head" | jq -r '(.review_status == "candidate") and (.literature_verified == null) and ((.formalization.lean_decl // null) == null)')
-                [ "$ok" = true ] || { echo "::error::$f: new records must be candidates without literature_verified or lean_decl"; exit 1; }
+                ok=$(printf '%s' "$head" | jq -r '(.review_status == "candidate") and (.literature_verified == null) and ((.formalization.lean_decl // null) == null) and (.origin == null) and ([.relations[]? | select(.status == "validated")] | length == 0)')
+                [ "$ok" = true ] || { echo "::error::$f: new records must be candidates without literature_verified, lean_decl, origin or validated relations"; exit 1; }
                 continue
               fi
-              sel='{id, category, points, review_status, literature_verified, lean_decl: .formalization.lean_decl}'
+              sel='{id, category, points, review_status, literature_verified, lean_decl: .formalization.lean_decl, origin, validated_relations: [.relations[]? | select(.status == "validated")]}'
               if [ "$(printf '%s' "$base" | jq -S "$sel")" != "$(printf '%s' "$head" | jq -S "$sel")" ]; then
-                echo "::error::$f: contributors may not change id, category, points, review_status, literature_verified or lean_decl"
+                echo "::error::$f: contributors may not change id, category, points, review_status, literature_verified, lean_decl, origin or validated relations"
                 exit 1
               fi
             done

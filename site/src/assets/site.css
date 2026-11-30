@@ -123,3 +123,37 @@ main { overflow-x: clip; }
 .outcome-failed, .outcome-abandoned { border-color: #c0573f; }
 .outcome-succeeded { border-color: #3f8c5a; }
 .outcome-partial, .outcome-in-progress { border-color: #b3922d; }
+
+/* ---- research progression: metrics, proposals, sessions, dashboard ---- */
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .8rem; margin: 1rem 0; }
+.metric { display: flex; flex-direction: column; gap: .15rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; }
+.metric-n { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; color: var(--ink); }
+.metric-l { font-weight: 600; }
+.metric-d { color: var(--muted); font-size: .85rem; }
+.progress { height: .5rem; background: var(--accent-soft); border-radius: 999px; overflow: hidden; max-width: 32rem; }
+.progress > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.milestone p { margin: .4rem 0; }
+.live-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--info-line); margin-right: .45rem; vertical-align: middle; }
+.live-dot.paused { background: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .live-dot:not(.paused) { animation: ou-pulse 2.4s ease-in-out infinite; } }
+@keyframes ou-pulse { 50% { opacity: .35; } }
+.chart { position: relative; max-width: 44rem; margin: .5rem 0 1rem; }
+.chart-svg { width: 100%; height: auto; display: block; color: var(--accent); }
+.chart-bar { fill: currentColor; }
+.chart-grid { stroke: var(--line); stroke-width: 1; }
+.chart-axis { fill: var(--muted); font-size: 10px; font-family: var(--sans); }
+.chart-hit { fill: transparent; cursor: default; outline: none; }
+.chart-hit:focus { stroke: var(--ink); stroke-width: 1; }
+.chart-tip { position: absolute; top: 0; transform: translateX(-50%); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: .15rem .45rem; font-size: .8rem; white-space: nowrap; pointer-events: none; }
+.propose fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 1rem; padding: .6rem 1rem 1rem; background: var(--surface); }
+.propose legend { font-weight: 600; padding: 0 .3rem; }
+.propose label { display: block; margin: .6rem 0 0; font-size: .92rem; }
+.propose input:not([type=checkbox]), .propose select, .propose textarea { display: block; width: 100%; max-width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: .35rem .5rem; margin-top: .2rem; box-sizing: border-box; }
+.propose pre { max-height: 20rem; overflow: auto; background: var(--surface); border: 1px solid var(--line); padding: .6rem; font-size: .8rem; }
+.activity { list-style: none; padding: 0; }
+.activity li { padding: .45rem 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: .4rem; align-items: baseline; }
+.act-date { font-family: var(--mono); font-size: .85rem; color: var(--muted); }
+.rel-list li { margin: .4rem 0; }
+.distinctions li { margin: .2rem 0; }
+.session-buttons .btn { margin: .15rem 0; }
+.badge.prop-accepted { border-color: var(--info-line); } .badge.prop-declined { color: var(--muted); } .badge.prop-under-review, .badge.prop-revision-requested { border-color: var(--warn-line); }

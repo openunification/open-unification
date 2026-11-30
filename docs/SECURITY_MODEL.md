@@ -125,6 +125,37 @@ See [RESERVATIONS.md](RESERVATIONS.md) for the full design. In summary:
 - **Live status on the website.** The site reads reservation state from `raw.githubusercontent.com`. Content Security
   Policy allows `connect-src` to that host only. The data is rendered with `textContent`.
 
+## Research participation, proposals and groups
+
+- **Participation commands.**
+  - `/session`, `/compute`, `/register`, `/recognize` and `/revoke-rp` go through the same bot and workflow as
+    reservations, with the same isolation and a strict grammar.
+  - The authoritative time is the comment's server-side `created_at`, passed in by the workflow. Each comment id is
+    processed once.
+  - The participation log is append-only and hash-chained, and totals are recomputed from the whole log, so
+    refreshes, extra tabs, duplicated deliveries and out-of-order runs cannot add Research Points.
+  - Caps and checkpoint rules are in `governance/participation.json`, a protected path.
+  - `/recognize` and `/revoke-rp` are accepted only from maintainers listed on `main`.
+  - Referral milestones are observed from merged repository data, never declared.
+- **No client-side accounting.** The website only generates command text and displays public totals. It holds no
+  credentials and cannot write anything.
+- **Research Points carry no authority.** Nothing in validation, scoring, the guard or the ledger reads Research Points.
+- **Proposals.**
+  - `guard.yml` lets a non-maintainer add or edit only `proposals/<their-login>-*.json`, with status `draft` or
+    `submitted`, and refuses any change to the `review` section or to a reviewed status.
+  - The validator recomputes status from the review history. It rejects:
+    - review actions by non-reviewers;
+    - decisions by the proposer;
+    - acceptance without the full checklist, or, for open problems, without scientific approval from a non-author;
+    - attribution of a literature question's original formulation to a contributor.
+  - Duplicate detection is advisory only.
+- **Problem records.** `origin` and validated `relations` are maintainer-controlled (the guard compares parsed JSON).
+  Strong relations need a written justification. Validation must come from a reviewer other than the proposer. Parent
+  problems are never marked resolved automatically.
+- **Groups.** Only a group's coordinators may edit `groups/<slug>.json`.
+- **Citations.** `governance/citations.json` (external citations and publications) is protected, so it is written
+  only by maintainers.
+
 ## Abuse and spam
 
 Reservations are advisory and capped (see above). Duplicate or trivial submissions earn nothing. GitHub's interaction limits and first-time

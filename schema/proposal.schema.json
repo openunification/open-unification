@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openunification.github.io/open-unification/schema/proposal.schema.json",
+  "title": "Research problem proposal (proposals/<proposer-login>-<slug>.json). Draft -> Submitted -> Under review -> Revision requested -> Accepted or Declined. The proposer edits the scientific content; only maintainers and scientific reviewers edit `review` and set review states. Accepted proposals are admitted as problem records with tools/ou.mjs admit. Proposals that are not accepted remain visibly labelled as unverified.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "proposer", "kind", "title", "category", "classification", "statement", "significance", "definitions", "assumptions", "resolution_criteria", "prerequisite_knowledge", "references", "prior_attempts", "related_problems", "dependencies", "verification", "estimates", "attribution", "ai_models", "review", "license_agreement"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9-]+$", "description": "Equals the file name without .json: <proposer-login>-<slug>." },
+    "status": { "enum": ["draft", "submitted", "under-review", "revision-requested", "accepted", "declined"] },
+    "proposer": { "type": "string", "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$", "description": "GitHub login of the person adding the problem to Open Unification." },
+    "kind": { "enum": ["open-problem", "subproblem", "conjecture", "formalization-task", "computational-investigation", "reproducibility-investigation", "benchmark", "verification-request", "speculative-question"] },
+    "title": { "type": "string", "minLength": 8, "maxLength": 160 },
+    "category": { "type": "string", "pattern": "^[A-Z]+$", "description": "Research discipline: a category code from schema/taxonomy.json." },
+    "classification": { "enum": ["A", "B", "C", "D", "E", "F"] },
+    "parent": { "type": ["string", "null"], "pattern": "^OU-[A-Z]+-[0-9]{3}$", "description": "For subproblems: the parent problem." },
+    "statement": {
+      "type": "object", "additionalProperties": false, "required": ["formal", "accessible"],
+      "properties": {
+        "formal": { "type": ["string", "null"], "maxLength": 6000, "description": "Precise mathematical statement (LaTeX in $...$). null only for speculative questions." },
+        "accessible": { "type": "string", "minLength": 40, "maxLength": 4000, "description": "Explanation for a scientifically literate non-specialist." }
+      }
+    },
+    "significance": { "type": "string", "minLength": 30, "maxLength": 3000 },
+    "definitions": { "type": "array", "maxItems": 40, "items": { "type": "string", "maxLength": 1500 } },
+    "assumptions": { "type": "array", "maxItems": 40, "items": { "type": "string", "maxLength": 1500 } },
+    "resolution_criteria": { "type": "string", "minLength": 30, "maxLength": 3000, "description": "What would count as resolving the problem (and as a counterexample, if applicable)." },
+    "prerequisite_knowledge": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 400 } },
+    "references": {
+      "type": "array", "maxItems": 60,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["citation", "role"],
+        "properties": {
+          "citation": { "type": "string", "maxLength": 400 },
+          "arxiv": { "type": "string", "pattern": "^([0-9]{4}\\.[0-9]{4,5}|[a-z\\-]+(\\.[A-Z]{2})?/[0-9]{7})$" },
+          "doi": { "type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "role": { "enum": ["original-formulation", "open-status", "background", "prior-attempt", "partial-result"] }
+        }
+      }
+    },
+    "prior_attempts": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 1500 } },
+    "related_problems": { "type": "array", "maxItems": 30, "items": { "type": "string", "pattern": "^OU-[A-Z]+-[0-9]{3}$" } },
+    "dependencies": {
+      "type": "array", "maxItems": 30,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["target", "kind", "justification"],
+        "properties": {
+          "target": { "type": "string", "pattern": "^OU-[A-Z]+-[0-9]{3}$" },
+          "kind": { "enum": ["subproblem-of", "necessary-condition-for", "sufficient-condition-for", "lemma-for", "computational-prerequisite-for", "alternative-pathway-to", "requires", "heuristic-relation", "speculative-connection"] },
+          "justification": { "type": "string", "minLength": 10, "maxLength": 3000 }
+        }
+      }
+    },
+    "verification": {
+      "type": "object", "additionalProperties": false, "required": ["tiers", "methodology"],
+      "properties": { "tiers": { "type": "array", "minItems": 1, "items": { "enum": [1, 2, 3, 4, 5] } }, "methodology": { "type": "string", "minLength": 20, "maxLength": 3000 } }
+    },
+    "estimates": {
+      "type": "object", "additionalProperties": false, "required": ["difficulty", "difficulty_uncertainty", "effort", "effort_uncertainty"],
+      "properties": {
+        "difficulty": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "difficulty_uncertainty": { "enum": ["low", "medium", "high"] },
+        "effort": { "enum": ["hours", "days", "weeks", "months", "years", "unknown"] },
+        "effort_uncertainty": { "enum": ["low", "medium", "high"] }
+      }
+    },
+    "attribution": {
+      "type": "object", "additionalProperties": false, "required": ["literature_origin", "original_to_proposer", "contributors"],
+      "properties": {
+        "literature_origin": { "type": ["string", "null"], "maxLength": 600, "description": "Who first formulated the question in the scientific literature, with citation. null only if original_to_proposer is true." },
+        "original_to_proposer": { "type": "boolean", "description": "true only if, to the proposer's knowledge, the question is first formulated here. Never claim an existing conjecture as your own." },
+        "contributors": {
+          "type": "array", "minItems": 1, "maxItems": 20,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["name", "role"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+              "github": { "type": "string", "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$" },
+              "role": { "enum": ["added-to-open-unification", "refined-formulation", "identified-dependencies", "developed-resolution-criteria", "literature-search", "original-formulation"] },
+              "share": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        }
+      }
+    },
+    "ai_models": { "type": "array", "maxItems": 20, "items": { "type": "object", "additionalProperties": false, "required": ["name", "role"], "properties": { "name": { "type": "string", "maxLength": 120 }, "provider": { "type": "string", "maxLength": 120 }, "role": { "type": "string", "maxLength": 300 } } } },
+    "review": {
+      "type": "object", "additionalProperties": false, "required": ["history", "checklist", "scientific_approval", "admitted_as"],
+      "description": "Maintainer/reviewer section. Contributors may not change it (enforced by guard.yml).",
+      "properties": {
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["date", "by", "action", "note"],
+            "properties": {
+              "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+              "by": { "type": "string" },
+              "action": { "enum": ["start-review", "request-revision", "request-literature-search", "comment", "accept", "decline", "reopen"] },
+              "note": { "type": "string", "minLength": 3, "maxLength": 4000 }
+            }
+          }
+        },
+        "checklist": {
+          "type": "object", "additionalProperties": false,
+          "required": ["precise", "unresolved", "literature_supports_status", "not_duplicate", "meaningful", "coherent_assumptions", "adequate_resolution_criteria", "classification_correct", "dependencies_accurate"],
+          "properties": {
+            "precise": { "type": ["boolean", "null"] }, "unresolved": { "type": ["boolean", "null"] }, "literature_supports_status": { "type": ["boolean", "null"] },
+            "not_duplicate": { "type": ["boolean", "null"] }, "meaningful": { "type": ["boolean", "null"] }, "coherent_assumptions": { "type": ["boolean", "null"] },
+            "adequate_resolution_criteria": { "type": ["boolean", "null"] }, "classification_correct": { "type": ["boolean", "null"] }, "dependencies_accurate": { "type": ["boolean", "null"] }
+          }
+        },
+        "scientific_approval": { "type": ["object", "null"], "additionalProperties": false, "required": ["by", "date", "basis"], "properties": { "by": { "type": "string" }, "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }, "basis": { "type": "string", "minLength": 10, "maxLength": 2000 } } },
+        "admitted_as": { "type": ["string", "null"], "pattern": "^OU-[A-Z]+-[0-9]{3}$" }
+      }
+    },
+    "license_agreement": { "const": true }
+  }
+}

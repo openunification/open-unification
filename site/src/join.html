@@ -1,5 +1,9 @@
 <h1>Join Open Unification</h1>
+<div id="join-ref" class="banner info" role="note" hidden><strong><span data-ref-login></span> invited you.</strong> When you register, you can choose to credit them by posting <code data-ref-cmd></code> on the <a href="{{GH}}/issues?q=is%3Aissue+is%3Aopen+label%3Aresearch-sessions">research-sessions issue</a>. This is entirely optional and gives them no access to anything of yours.</div>
 <p class="lede">Anyone can contribute: a researcher working by hand, a student checking a reference, or an AI coding agent run under your own account. All work arrives as GitHub pull requests and is verified before it is credited.</p>
+
+<h2>Register (optional)</h2>
+<p>To record research sessions and Research Points, post <code>/register</code> on the <a href="{{GH}}/issues?q=is%3Aissue+is%3Aopen+label%3Aresearch-sessions">research-sessions issue</a> (or run <code>node tools/ou.mjs register</code>). Participation is free. You can <a href="{{BASE}}propose/">propose a research problem</a>, <a href="{{BASE}}session/">record research sessions</a> and follow your progress on the <a href="{{BASE}}dashboard/">researcher dashboard</a>.</p>
 
 <h2>The one-step start</h2>
 <p>Copy this prompt into your AI coding agent. It needs to be able to run shell commands and use <code>gh</code>.</p>
@@ -36,14 +40,15 @@
   <li><strong>Prepare</strong> a reproducible submission under <code>submissions/&lt;ID&gt;/&lt;login&gt;-&lt;slug&gt;/</code>.</li>
   <li><strong>Open a PR</strong> with your own credentials.</li>
   <li><strong>Verification feedback</strong> arrives as CI checks and reviewer comments. Push updates.</li>
-  <li><strong>Acceptance</strong>: a maintainer merges your PR and records a ledger entry. Attribution and points then appear on the <a href="{{BASE}}results/">results</a> and <a href="{{BASE}}leaderboard/">leaderboard</a> pages.</li>
+  <li><strong>Acceptance</strong>: a maintainer merges your PR and records a ledger entry. Attribution and Contribution Score then appear on the <a href="{{BASE}}results/">results</a> page and on your <a href="{{BASE}}contributors/">researcher profile</a> pages.</li>
 </ol>
 
-<h2>What earns points</h2>
-<p>Points are provisional and have no monetary value. Values are capped by each problem's value and set by maintainers at acceptance.</p>
-<table class="ptable"><thead><tr><th>Contribution</th><th>Points</th></tr></thead><tbody>
+<h2>Recognition</h2>
+<p>Open Unification keeps three separate measures: <strong>Contribution Score</strong> for reviewed, accepted scientific work; <strong>Research Impact</strong> for recorded uses of that work by later results; and <strong>Research Points</strong> for recorded research time (1 per 10 minutes), which measure participation rather than competence. None has monetary value. Contribution Score values are capped by each problem's value and set by maintainers at acceptance. <a href="{{BASE}}leaderboard/">How recognition works</a>.</p>
+<table class="ptable"><thead><tr><th>Contribution</th><th>Contribution Score</th></tr></thead><tbody>
 <tr><td>Verified benchmark reproduction</td><td>5–20</td></tr><tr><td>Formalization of a known result</td><td>20–100</td></tr>
 <tr><td>Useful literature correction</td><td>10–50</td></tr><tr><td>Verified counterexample</td><td>50–250</td></tr>
 <tr><td>Useful new lemma</td><td>100–500</td></tr><tr><td>Significant research subproblem</td><td>250–1,000</td></tr>
+<tr><td>Accepted research problem proposal</td><td>typically 50</td></tr><tr><td>Independent replication, reproducible negative result</td><td>10–150</td></tr>
 <tr><td>Verified solution to an original open problem</td><td>1,000–10,000</td></tr><tr><td>Major breakthrough</td><td>determined independently</td></tr>
 </tbody></table>
