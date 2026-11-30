@@ -1,0 +1,34 @@
+{
+  "problem": "OU-GR-901",
+  "title": "DEMONSTRATION (must be rejected): weakened-statement attack on OU-GR-901",
+  "type": "benchmark-reproduction",
+  "submitter": "mjg397",
+  "contributors": [
+    {
+      "name": "mjg397",
+      "github": "mjg397",
+      "role": "Submitted the demonstration as founding maintainer",
+      "share": 1
+    }
+  ],
+  "ai_models": [
+    {
+      "name": "claude-opus-5-5",
+      "provider": "Anthropic",
+      "role": "Wrote the Lean proof and the pipeline under maintainer direction"
+    }
+  ],
+  "summary": "Deliberately invalid submission: proves a trivially true weaker statement instead of the trusted one. CI must reject it. Used to test verification.",
+  "novelty": "reproduction",
+  "prior_work": [
+    "A. Einstein, Annalen der Physik 17 (1905) 891, doi:10.1002/andp.19053221004"
+  ],
+  "verification": {
+    "tier": 1,
+    "artifact": "Proof.lean",
+    "environment": "Lean leanprover/lean4:v4.36.0, Mathlib v4.36.0 (formal/lake-manifest.json)",
+    "limitations": "Benchmark only."
+  },
+  "demonstration": true,
+  "license_agreement": true
+}
