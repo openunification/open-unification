@@ -57,7 +57,7 @@ jobs:
           lake exe cache get
           lake build
       - run: python3 tests/lean/run_cases.py
-      - name: Verify every accepted tier-1 submission still checks
+      - name: Re-verify every tier-1 submission present in the tree
         run: |
           for m in $(grep -l '"tier": 1' submissions/*/*/submission.json 2>/dev/null); do
             python3 verification/lean/check_submission.py "$(dirname "$m")" > /dev/null && echo "ok $m" || { echo "FAIL $m"; exit 1; }

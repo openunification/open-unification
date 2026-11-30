@@ -18,7 +18,9 @@
     const edges = data.edges.filter((e) => idx.has(e.source) && idx.has(e.target)).map((e) => ({ ...e, s: idx.get(e.source), t: idx.get(e.target) }));
     const mission = idx.get('MISSION'); if (mission) { mission.fx = 0; mission.fy = 0; }
     const branches = nodes.filter((n) => n.kind === 'branch');
-    branches.forEach((b, i) => { const a = (2 * Math.PI * i) / branches.length; b.x = Math.cos(a) * 260; b.y = Math.sin(a) * 260; });
+    // Branches are pinned on a ring so the layout stays legible; problems settle around the branches they bear on.
+    branches.forEach((b, i) => { const a = (2 * Math.PI * i) / branches.length - Math.PI / 2; b.x = b.fx = Math.cos(a) * 340; b.y = b.fy = Math.sin(a) * 340; });
+    nodes.filter((n) => n.kind === 'problem').forEach((n) => { const bs = edges.filter((e) => e.s === n && e.type === 'contributes').map((e) => e.t); if (bs.length) { n.x = bs.reduce((s, b) => s + b.x, 0) / bs.length * 1.25 + (Math.random() - 0.5) * 40; n.y = bs.reduce((s, b) => s + b.y, 0) / bs.length * 1.25 + (Math.random() - 0.5) * 40; } });
 
     // simulation
     for (let it = 0; it < 450; it++) {
@@ -28,7 +30,7 @@
         if (d2 > 90000) continue; const f = (900 * alpha) / d2; a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
       }
       for (const e of edges) {
-        const L = e.type === 'motivates' ? 260 : e.type === 'contributes' ? 120 : 60; const k = e.type === 'contributes' ? 0.012 : 0.03;
+        const L = e.type === 'motivates' ? 340 : e.type === 'contributes' ? 90 : 60; const k = e.type === 'contributes' ? 0.012 : 0.03;
         const dx = e.t.x - e.s.x, dy = e.t.y - e.s.y, d = Math.sqrt(dx * dx + dy * dy) || 1, f = ((d - L) * k * alpha) / d;
         e.s.vx += dx * f; e.s.vy += dy * f; e.t.vx -= dx * f; e.t.vy -= dy * f;
       }
@@ -52,7 +54,7 @@
 
     // pan & zoom
     let tx = 0, ty = 0, sc = 1, drag = null;
-    const fit = () => { const r = svg.getBoundingClientRect(); tx = r.width / 2; ty = r.height / 2; sc = Math.min(r.width, r.height) / 900; upd(); };
+    const fit = () => { const r = svg.getBoundingClientRect(); tx = r.width / 2; ty = r.height / 2; sc = Math.min(r.width, r.height) / 1050; upd(); };
     const upd = () => view.setAttribute('transform', `translate(${tx},${ty}) scale(${sc})`);
     svg.addEventListener('pointerdown', (e) => { drag = { x: e.clientX - tx, y: e.clientY - ty }; svg.setPointerCapture(e.pointerId); });
     svg.addEventListener('pointermove', (e) => { if (drag) { tx = e.clientX - drag.x; ty = e.clientY - drag.y; upd(); } });
