@@ -22,8 +22,9 @@ JSON
 "$GH" api -X PUT "repos/$REPO/vulnerability-alerts" --silent || true
 "$GH" api -X PUT "repos/$REPO/automated-security-fixes" --silent || true
 "$GH" api -X PUT "repos/$REPO/private-vulnerability-reporting" --silent || true
-# Default GITHUB_TOKEN read-only; Actions may not approve PRs.
-"$GH" api -X PUT "repos/$REPO/actions/permissions/workflow" -f default_workflow_permissions=read -F can_approve_pull_request_reviews=false --silent
+# Default GITHUB_TOKEN read-only. Actions may create PRs (needed by ledger-draft.yml to open DRAFT ledger PRs).
+# GitHub couples this with "may approve PRs"; a bot approval cannot satisfy the required code-owner review.
+"$GH" api -X PUT "repos/$REPO/actions/permissions/workflow" -f default_workflow_permissions=read -F can_approve_pull_request_reviews=true --silent
 # Require approval before running workflows for first-time outside contributors.
 "$GH" api -X PUT "repos/$REPO/actions/permissions/fork-pr-contributor-approval" -f approval_policy=first_time_contributors --silent || true
 

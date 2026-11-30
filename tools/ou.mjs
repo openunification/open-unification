@@ -108,7 +108,17 @@ const commands = {
     const rel = path.posix.normalize(path.relative(ROOT, path.resolve(dir)).replaceAll('\\', '/'));
     const m = readJSON(`${rel}/submission.json`);
     const by = flag('by') || die('--by <maintainer> required');
-    const points = Number(flag('points') ?? die('--points required'));
+    const type0 = m.type === 'partial-progress' ? flag('type') : m.type;
+    let points = flag('points') ?? die('--points required (a number, or "suggest")');
+    if (points === 'suggest') {
+      // Default proposal for a drafted ledger PR: the problem's value, clamped to the contribution type's range.
+      // The maintainer reviewing the ledger PR can change it.
+      const prob = (await problems()).find((p) => p.id === m.problem) || die(`unknown problem ${m.problem}`);
+      const range = readJSON('schema/taxonomy.json').contribution_types[type0] || die(`no default points for type ${type0}; give --points`);
+      if (type0 === 'major-breakthrough') die('major-breakthrough awards need explicit --points');
+      points = Math.min(Math.max(prob.points.value, range[0]), range[1]);
+    }
+    points = Number(points);
     const split = flag('split');
     const recipients = split
       ? String(split).split(',').map((s) => { const [github, share] = s.split('='); return { github, share: Number(share) }; })
