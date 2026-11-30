@@ -33,6 +33,14 @@ All actions are pinned to full commit SHAs. `persist-credentials: false` on ever
    `ledger.jsonl` is append-only relative to the base branch.
 4. **Deployment** (trusted): only `push` to `main`.
 
+**Drafted ledger PRs.** `ledger-draft.yml` runs on push to `main` (already-merged, reviewed content only). For each
+newly merged submission it opens a **draft** PR that appends the suggested entry (`ou accept --points suggest`).
+The guard lets `github-actions[bot]` touch only `ledger/ledger.jsonl` and `ledger/HEAD`. The required checks run
+when the maintainer marks the PR ready for review, and nothing is recorded until they merge it. If the entry cannot be
+created (for example, self-approval with no second maintainer), the bot opens an issue instead. Because GitHub couples
+"Actions may create PRs" with "Actions may approve PRs", that setting is on; a bot approval cannot satisfy the required
+code-owner review.
+
 A submission therefore cannot change its own score, acceptance record or verification rules. `guard` (whose code always
 comes from the base branch) fails any PR from a non-maintainer that touches protected paths, places files under another
 user's login, deletes a problem record, or changes a record's `id`, `category`, `points`, `review_status`,

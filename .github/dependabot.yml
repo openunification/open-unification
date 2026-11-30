@@ -1,15 +1,27 @@
 version: 2
+# One grouped PR per ecosystem, so interdependent packages (sympy / mpmath / einsteinpy) are bumped together and
+# never conflict with each other. Dependabot rebases its own PRs automatically when main moves. A maintainer still
+# reviews and merges every update.
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
+    groups:
+      actions:
+        patterns: ['*']
   - package-ecosystem: npm
     directory: /
     schedule: { interval: weekly }
+    groups:
+      npm:
+        patterns: ['*']
   - package-ecosystem: pip
     directory: /verification/symbolic
     schedule: { interval: monthly }
+    groups:
+      symbolic:
+        patterns: ['*']
     ignore:
       # sympy (all released versions so far) requires mpmath<1.4; bump mpmath only together with a sympy that allows it.
       - dependency-name: mpmath
-        versions: [">=1.4"]
+        versions: ['>=1.4']

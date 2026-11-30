@@ -5,7 +5,7 @@ name: guard
 
 on:
   pull_request_target:
-    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+    types: [opened, synchronize, reopened, ready_for_review, edited, labeled, unlabeled]
     branches: [main]
 
 permissions:
@@ -42,7 +42,12 @@ jobs:
           protected=$(printf '%s\n' "$files" | grep -E '^(\.github/|formal/|verification/|ledger/|schema/|governance/|tools/|site/|graph/|tests/|package(-lock)?\.json$|AGENTS\.md$|CODEOWNERS$|SECURITY\.md$|LICENSE|\.gitattributes$)' || true)
 
           if [ -n "$protected" ] && [ "$is_maintainer" != true ]; then
-            if [ "$AUTHOR" = "dependabot[bot]" ]; then
+            if [ "$AUTHOR" = "github-actions[bot]" ]; then
+              # The ledger-draft workflow may only append to the ledger; the maintainer still reviews and merges.
+              other=$(printf '%s\n' "$files" | grep -vE '^ledger/(ledger\.jsonl|HEAD)$' || true)
+              if [ -n "$other" ]; then echo "::error::Bot PR touches files other than the ledger:"; printf '%s\n' "$other"; exit 1; fi
+              echo "::notice::Drafted ledger PR; maintainer review required."
+            elif [ "$AUTHOR" = "dependabot[bot]" ]; then
               # Dependabot may only touch dependency manifests and pinned action SHAs; CODEOWNERS review still applies.
               other=$(printf '%s\n' "$protected" | grep -vE '^(package(-lock)?\.json|verification/symbolic/requirements\.txt|\.github/workflows/[A-Za-z0-9_.-]+\.yml)$' || true)
               if [ -n "$other" ]; then echo "::error::Dependabot PR touches unexpected protected paths:"; printf '%s\n' "$other"; exit 1; fi

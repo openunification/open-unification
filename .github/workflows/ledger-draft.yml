@@ -1,0 +1,110 @@
+# Drafts the points-ledger PR for every submission merged into main, so the maintainer only has to review it.
+# Trusted: runs only on push to main (code already reviewed and merged) or by manual dispatch. It never decides points
+# by itself. It opens a DRAFT pull request with the suggested entry, and nothing is recorded until a maintainer marks
+# it ready for review (which runs the required checks) and merges it.
+name: ledger-draft
+
+on:
+  push:
+    branches: [main]
+    paths: ['submissions/**']
+  workflow_dispatch:
+    inputs:
+      submission:
+        description: 'Submission directory, e.g. submissions/OU-GR-901/mjg397-demo-lorentz-interval'
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ledger-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Draft ledger PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          INPUT_SUBMISSION: ${{ inputs.submission }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -n "$INPUT_SUBMISSION" ]; then
+            dirs="$INPUT_SUBMISSION"
+          else
+            dirs=$(git diff --name-only --diff-filter=A "$BEFORE" "$AFTER" -- submissions | awk -F/ 'NF>=4 {print $1"/"$2"/"$3}' | sort -u)
+          fi
+          maintainers=$(jq -r '.maintainers[].github' governance/maintainers.json)
+
+          for d in $dirs; do
+            if ! printf '%s' "$d" | grep -qE '^submissions/OU-[A-Z]+-[0-9]{3}/[A-Za-z0-9-]+$' || [ ! -f "$d/submission.json" ]; then
+              echo "::warning::skipping $d (not a submission directory)"; continue
+            fi
+            if grep -qF "\"submission\":\"$d\"" ledger/ledger.jsonl 2>/dev/null; then echo "$d already in ledger"; continue; fi
+
+            # The PR that brought the submission in, and the maintainer who merged it (proposed approver).
+            sha=$(git log --diff-filter=A --format=%H -1 -- "$d/submission.json")
+            pr=$(gh api "repos/$REPO/commits/$sha/pulls" --jq '[.[] | select(.merged_at != null)][0].number // empty')
+            merger=""
+            [ -n "$pr" ] && merger=$(gh api "repos/$REPO/pulls/$pr" --jq '.merged_by.login // empty')
+            [ -n "$merger" ] || merger="$ACTOR"
+            printf '%s\n' "$maintainers" | grep -qixF "$merger" || merger=$(printf '%s\n' "$maintainers" | head -1)
+            branch="ledger/auto-$(basename "$d")"
+            if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then echo "$branch already drafted"; continue; fi
+
+            evidence="Merged PR #${pr:-?}; CI verification passed. Drafted automatically; points reviewed by the approving maintainer."
+            git checkout -q -B "$branch" origin/main
+            note=""
+            if ! out=$(node tools/ou.mjs accept "$d" --points suggest --by "$merger" ${pr:+--pr "$pr"} --evidence "$evidence" 2>&1); then
+              echo "::warning::could not draft $d: $out"
+              note="$out"
+              gh issue create -R "$REPO" --title "Ledger entry needed: $d" --label ledger \
+                --body "The ledger draft bot could not create an entry automatically for \`$d\` (PR #${pr:-?}):\`\`\`
+          $note
+          \`\`\`
+          A maintainer should run \`node tools/ou.mjs accept $d --points N --by <maintainer>\` and open a ledger PR. (A common cause: no second maintainer to approve a founding maintainer's own non-demonstration submission.)"
+              git checkout -q main; continue
+            fi
+            entry=$(tail -1 ledger/ledger.jsonl)
+            git add ledger/ledger.jsonl ledger/HEAD
+            git commit -q -m "Ledger: award for $d"
+            git push -q origin "$branch"
+            demo=$(printf '%s' "$entry" | jq -r '.demonstration')
+            labels=(--label ledger)
+            [ "$demo" = true ] && labels+=(--label demonstration)
+            gh pr create -R "$REPO" --draft --base main --head "$branch" "${labels[@]}" \
+              --title "Ledger: $(printf '%s' "$entry" | jq -r '"\(.points) pts \(.type) on \(.problem)"')$( [ "$demo" = true ] && echo ' (DEMONSTRATION)')" \
+              --body "Automatically drafted ledger entry for \`$d\` (merged in #${pr:-?}).
+
+          | field | value |
+          |---|---|
+          | problem | $(printf '%s' "$entry" | jq -r .problem) |
+          | type | $(printf '%s' "$entry" | jq -r .type) |
+          | points (suggested) | $(printf '%s' "$entry" | jq -r .points) |
+          | recipients | $(printf '%s' "$entry" | jq -r '[.recipients[] | "@\(.github) ×\(.share)"] | join(", ")') |
+          | AI models | $(printf '%s' "$entry" | jq -r '.ai_models | join(", ")') |
+          | approver | @$merger |
+          | demonstration | $demo |
+
+          **To accept:** check the points, click **Ready for review** (this runs the required checks), then merge.
+          **To change the points:** close this PR and run \`node tools/ou.mjs accept $d --points N --by $merger\` yourself.
+          Nothing is recorded until this PR is merged."
+            git checkout -q main
+          done
