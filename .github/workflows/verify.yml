@@ -38,7 +38,7 @@ jobs:
           # Delete first so that files the PR ADDED under protected directories cannot survive (audit L3).
           rm -rf tools schema verification formal governance ledger graph tests site
           git checkout "$BASE_SHA" -- tools schema verification formal governance ledger graph tests site package.json package-lock.json
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
       - name: Validate database (base-branch validator, PR data)
